@@ -1285,5 +1285,45 @@
         "reason": "fact_ledger[1] trích đoạn từ skysports.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ skysports.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ skysports.com không còn xuất hiện tại thời điểm xuất bản"
       }
     ]
+  },
+  {
+    "slot": "2026-11-29 10:16",
+    "slot_kind": "regular",
+    "checked_at": "2026-11-29T03:16:43.880370+00:00",
+    "prepared_candidates": 44,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "trien-vong-gia-vang-tuan-toi-gioi-chuyen-gia-chia-re-sau-nhip-hoi-phuc-m-b6f52b09",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      },
+      {
+        "id": "kn-holdings-khoi-cong-du-an-ien-mat-troi-noi-hon-7-661-ty-ong-tai-ak-lak-208fb86d",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      },
+      {
+        "id": "atlanta-falcons-chia-tay-tua-tagovailoa-sau-quang-thoi-gian-ngan-ngui-56baf2ba",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: espn.com (HTTP 202)"
+      },
+      {
+        "id": "hang-thu-manchester-united-te-nhat-trong-5-giai-au-hang-au-chau-au-e5d170e0",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: espn.com (HTTP 202)"
+      },
+      {
+        "id": "manchester-united-tham-bai-truoc-brentford-trong-ngay-ra-mat-cua-pochett-c9cf99c9",
+        "status": "HOLD",
+        "reason": "fact_ledger[1] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản"
+      },
+      {
+        "id": "u010anh-gia-kindle-paperwhite-2026-su-tro-lai-cua-phim-lat-trang-va-bai--7f428352",
+        "status": "EXPIRED",
+        "reason": "Candidate freshness window expired before publication"
+      }
+    ]
   }
 ]

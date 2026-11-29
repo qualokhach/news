@@ -1935,7 +1935,7 @@
   },
   {
     "queue_id": "49fe07771a81abbaee34",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T02:41:23.075987+00:00",
     "expires_at": "2026-12-02T02:39:36.397929+00:00",
     "category_hint": "vietnam",
@@ -3191,11 +3191,12 @@
       ]
     },
     "research_ready_at": "2026-11-29T02:41:23.076012+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "trien-vong-gia-vang-tuan-toi-gioi-chuyen-gia-chia-re-sau-nhip-hoi-phuc-m-b6f52b09"
   },
   {
     "queue_id": "791b57fb6421c1942ee2",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T02:41:15.967548+00:00",
     "expires_at": "2026-12-02T02:39:36.397929+00:00",
     "category_hint": "vietnam",
@@ -4975,11 +4976,12 @@
       ]
     },
     "research_ready_at": "2026-11-29T02:41:15.967574+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "kn-holdings-khoi-cong-du-an-ien-mat-troi-noi-hon-7-661-ty-ong-tai-ak-lak-208fb86d"
   },
   {
     "queue_id": "1d29230107757c9df38b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T02:41:06.511557+00:00",
     "expires_at": "2026-12-02T02:39:36.397929+00:00",
     "category_hint": "sports",
@@ -5572,11 +5574,12 @@
       ]
     },
     "research_ready_at": "2026-11-29T02:41:06.511581+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "atlanta-falcons-chia-tay-tua-tagovailoa-sau-quang-thoi-gian-ngan-ngui-56baf2ba"
   },
   {
     "queue_id": "bf9d1ad016d54e72dd3a",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T02:41:06.034085+00:00",
     "expires_at": "2026-12-02T02:39:36.397929+00:00",
     "category_hint": "sports",
@@ -6155,11 +6158,12 @@
       ]
     },
     "research_ready_at": "2026-11-29T02:41:06.034106+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "hang-thu-manchester-united-te-nhat-trong-5-giai-au-hang-au-chau-au-e5d170e0"
   },
   {
     "queue_id": "manchester-united-tham-bai-truoc-brentford-trong-ngay-ra-mat-cua-pochett-c9cf99c9",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-11-28T17:15:44.259136+00:00",
     "expires_at": "2026-11-29T17:15:44.259136+00:00",
     "source_urls": [
@@ -6349,6 +6353,34 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-11-29T03:16:43.880370+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-29T03:16:43.880370+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 261,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1231,
+        "source_access": [
+          {
+            "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com"
+        ],
+        "primary_source_present": false
+      }
     }
   },
   {
@@ -11590,7 +11622,7 @@
   },
   {
     "queue_id": "u010anh-gia-kindle-paperwhite-2026-su-tro-lai-cua-phim-lat-trang-va-bai--7f428352",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-28T12:26:53.246541+00:00",
     "expires_at": "2026-11-29T00:26:53.246541+00:00",
     "source_urls": [
@@ -11825,7 +11857,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "85e8ca34f21f4a6e246e",
@@ -15882,7 +15915,7 @@
   },
   {
     "queue_id": "macbook-air-m5-ghi-nhan-muc-giam-gia-manh-sau-ot-tang-gia-ee662bbd",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-11-28T03:36:57.710351+00:00",
     "expires_at": "2026-11-29T03:36:57.710351+00:00",
     "source_urls": [
@@ -15899,7 +15932,7 @@
       "source_url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
       "published_at": "2026-11-28T02:16:43+00:00",
       "fetched_at": "2026-11-28T03:37:01.780131+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-11-29T03:16:43.880370+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -16109,24 +16142,34 @@
         "999"
       ],
       "quality_audit": {
-        "checked_at": "2026-11-28T03:37:01.781340+00:00",
         "status": "PASS",
+        "checked_at": "2026-11-29T03:16:43.880370+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 307,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1372
-        },
-        "independent_domains": [
-          "engadget.com",
-          "npr.org",
-          "theverge.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1372,
+          "source_access": [
+            {
+              "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "npr.org",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-11-29 10:16"
+    },
+    "published_at": "2026-11-29T03:16:43.880370+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "nguyen-nhan-khien-chelsea-cua-xabi-alonso-guc-nga-truoc-nottingham-fores-b0dff12e",
@@ -96269,7 +96312,7 @@
   },
   {
     "queue_id": "tan-dung-ien-thoai-cu-lam-bang-ieu-khien-nha-thong-minh-c0797db6",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-11-29T02:41:50.572677+00:00",
     "expires_at": "2026-11-30T02:41:50.572677+00:00",
     "source_urls": [
@@ -96287,7 +96330,7 @@
       "source_url": "https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote",
       "published_at": "2026-11-28T23:45:00+00:00",
       "fetched_at": "2026-11-29T02:41:53.883725+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-11-29T03:16:43.880370+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -96482,29 +96525,39 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-11-29T02:41:53.885599+00:00",
         "status": "PASS",
+        "checked_at": "2026-11-29T03:16:43.880370+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 341,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1599
-        },
-        "independent_domains": [
-          "bbc.com",
-          "engadget.com",
-          "npr.org",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1599,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "engadget.com",
+            "npr.org",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-11-29 10:16"
+    },
+    "published_at": "2026-11-29T03:16:43.880370+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "cuu-phat-thanh-vien-bbc-huw-edwards-gay-tranh-cai-khi-nhac-lai-vu-an-hin-890524f3",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-11-29T02:41:50.572677+00:00",
     "expires_at": "2026-11-30T02:41:50.572677+00:00",
     "source_urls": [
@@ -96520,7 +96573,7 @@
       "source_url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-29T02:37:22+00:00",
       "fetched_at": "2026-11-29T02:42:00.393638+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-11-29T03:16:43.880370+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -96705,27 +96758,42 @@
         "65"
       ],
       "quality_audit": {
-        "checked_at": "2026-11-29T02:42:00.395101+00:00",
         "status": "PASS",
+        "checked_at": "2026-11-29T03:16:43.880370+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 367,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1664
-        },
-        "independent_domains": [
-          "bbc.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1664,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.theguardian.com/media/2026/nov/26/huw-edwards-documentary-channel-4-crimes-conviction",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-11-29 10:16"
+    },
+    "published_at": "2026-11-29T03:16:43.880370+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "canh-sat-chong-khung-bo-anh-theo-doi-nhom-cuc-huu-gia-danh-nhan-vien-an--1b5b08e5",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-11-29T02:41:50.572677+00:00",
     "expires_at": "2026-11-30T02:41:50.572677+00:00",
     "source_urls": [
@@ -96741,7 +96809,7 @@
       "source_url": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
       "published_at": "2026-11-28T17:13:13+00:00",
       "fetched_at": "2026-11-29T02:42:14.763693+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-11-29T03:16:43.880370+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -96901,22 +96969,1128 @@
         "35"
       ],
       "quality_audit": {
-        "checked_at": "2026-11-29T02:42:14.764999+00:00",
         "status": "PASS",
+        "checked_at": "2026-11-29T03:16:43.880370+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 247,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1113
+          "body_chars": 1113,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "france24.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-11-29 10:16"
+    },
+    "published_at": "2026-11-29T03:16:43.880370+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "trien-vong-gia-vang-tuan-toi-gioi-chuyen-gia-chia-re-sau-nhip-hoi-phuc-m-b6f52b09",
+    "status": "HOLD",
+    "prepared_at": "2026-11-29T03:16:06.458154+00:00",
+    "expires_at": "2026-11-29T15:16:06.458154+00:00",
+    "source_urls": [
+      "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+      "https://thanhnien.vn/gia-usd-hom-nay-29112026-giu-da-tang-cung-euro-yen-nhat-185261128181325714.htm",
+      "https://dantri.com.vn/kinh-doanh/vua-lay-lai-moc-3600-usd-gia-vang-tuan-toi-se-tang-tiep-hay-quay-dau-giam-20261129062152685.htm"
+    ],
+    "article": {
+      "id": "trien-vong-gia-vang-tuan-toi-gioi-chuyen-gia-chia-re-sau-nhip-hoi-phuc-m-b6f52b09",
+      "title": "Triển vọng giá vàng tuần tới: Giới chuyên gia chia rẽ sau nhịp hồi phục mạnh",
+      "summary": "Giá vàng thế giới vừa trải qua tuần giao dịch biến động mạnh, lấy lại mốc 3.600 USD một ounce sau khi chạm đáy 15 tháng. Giới phân tích và nhà đầu tư hiện đưa ra những dự báo trái chiều về xu hướng ngắn hạn.",
+      "category": "vietnam",
+      "source_name": "VnExpress - Kinh doanh",
+      "source_url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+      "published_at": "2026-11-29T01:00:00+00:00",
+      "fetched_at": "2026-11-29T03:16:11.567224+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Thị trường vàng thế giới vừa khép lại một tuần giao dịch đầy biến động với nhịp đảo chiều ngoạn mục. Sau khi chịu áp lực bán tháo mạnh mẽ và rơi xuống mức thấp nhất trong 15 tháng, kim loại quý đã lấy lại thành công mốc 3.600 USD một ounce và chốt phiên cuối tuần quanh vùng 3.650 USD đến 3.653 USD một ounce. Nhịp hồi phục diễn ra ngay trong phiên khi cổ phiếu công nghệ ổn định trở lại và các nhà giao dịch tiến hành mua bù vị thế trước kỳ nghỉ lễ.",
+        "Tuy nhiên, đà biến động này khiến giới phân tích quốc tế và nhà đầu tư cá nhân có cái nhìn phân hóa rõ rệt về xu hướng sắp tới. Khảo sát mới nhất của Kitco News với 15 chuyên gia Phố Wall ghi nhận 6 người dự báo giá vàng sẽ tăng vào tuần tới, 4 người cho rằng thị trường đi ngang hoặc chưa xác định rõ xu hướng, trong khi 5 người nhận định giá sẽ giảm. Ở nhóm nhà đầu tư cá nhân với 159 người tham gia, có tới 43% dự báo giá giảm, 36% kỳ vọng tăng và 21% giữ quan điểm trung lập.",
+        "Các chuyên gia ủng hộ kịch bản tăng giá chỉ ra rằng vàng đã rơi vào vùng quá bán và áp lực thanh lý các vị thế mua đang giảm dần. Marc Chandler, Giám đốc điều hành Bannockburn Global Forex, cho biết các chỉ báo động lượng đang quay đầu đi lên và xác định vùng 3.700 đến 3.705 USD một ounce là ngưỡng kháng cự gần nhất. Colin Cieszynski từ SIA Wealth Management cũng đồng tình với quan điểm này nhưng lưu ý thị trường vẫn tiềm ẩn biến động mạnh.",
+        "Ở chiều ngược lại, một số chuyên gia vẫn giữ góc nhìn thận trọng hoặc bi quan. Darin Newsom từ Barchart nhận định xu hướng giảm vẫn chiếm ưu thế, trong khi Alex Kuptsikevich đến từ FxPro cho rằng giá có thể lùi về vùng 3.300 USD một ounce nếu Cục Dự trữ liên bang Mỹ (Fed) chưa có thay đổi rõ rệt về thông điệp chính sách tiền tệ. Tâm điểm chú ý của thị trường trong tuần tới sẽ hướng về báo cáo việc làm tháng 11 của Mỹ cùng các chỉ số kinh tế quan trọng khác."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Chuyên gia dự báo giá vàng tuần tới: Tăng trở lại hay tiếp tục giảm?",
+      "meta_description": "Cập nhật dự báo giá vàng tuần tới từ các chuyên gia quốc tế sau khi kim loại quý lấy lại mốc 3.600 USD một ounce và đối mặt nhiều luồng quan điểm trái chiều.",
+      "keywords": [
+        "giá vàng tuần tới",
+        "dự báo giá vàng",
+        "thị trường vàng thế giới",
+        "giá vàng 3600 USD",
+        "Cục Dự trữ liên bang Mỹ Fed"
+      ],
+      "slug": "trien-vong-gia-vang-tuan-toi-gioi-chuyen-gia-chia-re-sau-nhip-hoi-phuc-m-b6f52b09",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 400,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+        "https://thanhnien.vn/gia-usd-hom-nay-29112026-giu-da-tang-cung-euro-yen-nhat-185261128181325714.htm",
+        "https://dantri.com.vn/kinh-doanh/vua-lay-lai-moc-3600-usd-gia-vang-tuan-toi-se-tang-tiep-hay-quay-dau-giam-20261129062152685.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/gia-usd-hom-nay-29112026-giu-da-tang-cung-euro-yen-nhat-185261128181325714.htm",
+        "https://dantri.com.vn/kinh-doanh/vua-lay-lai-moc-3600-usd-gia-vang-tuan-toi-se-tang-tiep-hay-quay-dau-giam-20261129062152685.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Kinh doanh",
+          "url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T01:00:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/gia-usd-hom-nay-29112026-giu-da-tang-cung-euro-yen-nhat-185261128181325714.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T00:20:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/kinh-doanh/vua-lay-lai-moc-3600-usd-gia-vang-tuan-toi-se-tang-tiep-hay-quay-dau-giam-20261129062152685.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-28T23:52:18+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Giá vàng thế giới lấy lại mốc 3.600 USD một ounce sau khi chạm đáy 15 tháng và vàng giao ngay chốt phiên cuối tuần tại 3.653 USD một ounce.",
+          "source_urls": [
+            "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Vàng giao ngay chốt phiên cuối tuần tại 3.653 USD một ounce, tăng 1,77% trong phiên và 0,77% so với cuối tuần trước.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+              "snippet": "Vàng giao ngay chốt phiên cuối tuần tại 3.653 USD một ounce, tăng 1,77% trong phiên và 0,77% so với cuối tuần trước.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+              "page_sha256": "9d06ef4d491da2d15216160db714c966c1068e393674c828eb37126dbf46063d",
+              "snippet_sha256": "f2e5bcbe111b8153835c8862353bc4be32953050ee09b967a3d919d58dec9152",
+              "verified_at": "2026-11-29T03:16:11.566210+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Khảo sát của Kitco News cho thấy 6 trong 15 chuyên gia dự báo giá vàng tăng tuần tới, 4 người cho rằng đi ngang và 5 người nhận định giảm.",
+          "source_urls": [
+            "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Khảo sát củaKitco Newscho thấy 6 trong 15 chuyên gia dự báogiá vàngsẽ tăng tuần tới, 4 người cho rằng đi ngang hoặc chưa xác định được xu hướng, và chỉ 5 người nhận định giá giảm.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+              "snippet": "Khảo sát củaKitco Newscho thấy 6 trong 15 chuyên gia dự báogiá vàngsẽ tăng tuần tới, 4 người cho rằng đi ngang hoặc chưa xác định được xu hướng, và chỉ 5 người nhận định giá giảm.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+              "page_sha256": "9d06ef4d491da2d15216160db714c966c1068e393674c828eb37126dbf46063d",
+              "snippet_sha256": "e76072cf85a00869262cb856814f211adbe5b349b5257ae4fa74f8c52fdbefe4",
+              "verified_at": "2026-11-29T03:16:11.566210+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Có 159 nhà đầu tư cá nhân tham gia khảo sát trực tuyến, với 43% dự báo giá giảm, 36% kỳ vọng tăng và 21% cho rằng vàng đi ngang.",
+          "source_urls": [
+            "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Trong khi đó, 159 nhà đầu tư cá nhân tham gia khảo sát trực tuyến, 43% dự báo giá giảm, 36% kỳ vọng tăng và 21% cho rằng vàng đi ngang hoặc chưa rõ xu hướng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+              "snippet": "Trong khi đó, 159 nhà đầu tư cá nhân tham gia khảo sát trực tuyến, 43% dự báo giá giảm, 36% kỳ vọng tăng và 21% cho rằng vàng đi ngang hoặc chưa rõ xu hướng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+              "page_sha256": "9d06ef4d491da2d15216160db714c966c1068e393674c828eb37126dbf46063d",
+              "snippet_sha256": "c3d469b7ab8ac9a905ab927b1bd9fe99374679b980a70819ae55a66b8c1c68b7",
+              "verified_at": "2026-11-29T03:16:11.566210+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Marc Chandler cho biết vùng 3.700 - 3.705 USD một ounce là ngưỡng kháng cự gần nhất của vàng giao ngay.",
+          "source_urls": [
+            "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Theo ông, vùng 3.700 - 3.705 USD một ounce là ngưỡng kháng cự gần nhất của vàng giao ngay.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+              "snippet": "Theo ông, vùng 3.700 - 3.705 USD một ounce là ngưỡng kháng cự gần nhất của vàng giao ngay.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+              "page_sha256": "9d06ef4d491da2d15216160db714c966c1068e393674c828eb37126dbf46063d",
+              "snippet_sha256": "a33327994c694e0940f6ec1c20e5d5306171eba696389c32e5f4c10b58ce9647",
+              "verified_at": "2026-11-29T03:16:11.566210+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Alex Kuptsikevich nhận định giá vàng có thể lùi về 3.300 USD một ounce nếu Fed chưa thay đổi thông điệp chính sách tiền tệ.",
+          "source_urls": [
+            "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Ông cho rằng vàng khó đảo chiều nếu Fed chưa thay đổi rõ rệt thông điệp về chính sách tiền tệ.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+              "snippet": "Ông cho rằng vàng khó đảo chiều nếu Fed chưa thay đổi rõ rệt thông điệp về chính sách tiền tệ.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+              "page_sha256": "9d06ef4d491da2d15216160db714c966c1068e393674c828eb37126dbf46063d",
+              "snippet_sha256": "9f7f3e548ba031b5433fdc92228fcdbdf87092a72b6fe689052e6b9d8b27d87a",
+              "verified_at": "2026-11-29T03:16:11.566210+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự phân hóa quan điểm giữa các chuyên gia tài chính và nhà đầu tư cá nhân về hướng đi ngắn hạn của kim loại quý. Đồng thời, bài tổng hợp các mốc kháng cự quan trọng và các dữ liệu vĩ mô sắp công bố giúp độc giả có góc nhìn toàn diện.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-11-29T03:16:11.567358+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "15",
+        "159",
+        "21",
+        "3.300",
+        "3.600",
+        "3.650",
+        "3.653",
+        "3.700",
+        "3.705",
+        "36",
+        "4",
+        "43",
+        "5",
+        "6"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-11-29T03:16:11.569338+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 400,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1834
         },
         "independent_domains": [
-          "france24.com",
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-11-29T03:16:43.880370+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-29T03:16:43.880370+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 400,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1834,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "kn-holdings-khoi-cong-du-an-ien-mat-troi-noi-hon-7-661-ty-ong-tai-ak-lak-208fb86d",
+    "status": "HOLD",
+    "prepared_at": "2026-11-29T03:16:06.458154+00:00",
+    "expires_at": "2026-11-30T03:16:06.458154+00:00",
+    "source_urls": [
+      "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+      "https://tuoitre.vn/mong-cac-nha-lam-phim-quoc-te-dong-hanh-de-dien-anh-viet-nam-hoi-nhap-vao-cong-nghiep-dien-anh-the-gioi-100261128214342272.htm",
+      "https://dantri.com.vn/giai-tri/dua-dien-anh-viet-thuc-su-tro-thanh-nganh-cong-nghiep-van-hoa-mui-nhon-20261129075108146.htm"
+    ],
+    "article": {
+      "id": "kn-holdings-khoi-cong-du-an-ien-mat-troi-noi-hon-7-661-ty-ong-tai-ak-lak-208fb86d",
+      "title": "KN Holdings khởi công dự án điện mặt trời nổi hơn 7.661 tỷ đồng tại Đắk Lắk",
+      "summary": "Nhà máy Điện mặt trời nổi KN Srêpốk 3 với tổng vốn đầu tư hơn 7.661 tỷ đồng vừa chính thức được khởi công, đánh dấu bước tiến mới trong chiến lược phát triển năng lượng tái tạo và hướng tới mục tiêu phát thải ròng bằng 0.",
+      "category": "vietnam",
+      "source_name": "VnExpress - Kinh doanh",
+      "source_url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+      "published_at": "2026-11-29T01:00:00+00:00",
+      "fetched_at": "2026-11-29T03:16:18.163211+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngày 28/11, Công ty Cổ phần Điện mặt trời Srepok 3 thuộc Tập đoàn KN Holdings đã tổ chức lễ khởi công Nhà máy Điện mặt trời nổi KN Srêpốk 3 tại tỉnh Đắk Lắk. Dự án này được UBND tỉnh Đắk Lắk chấp thuận chủ trương đầu tư và chấp thuận nhà đầu tư vào tháng 3/2026, với tổng vốn đầu tư hơn 7.661 tỷ đồng.",
+        "Theo chủ đầu tư, dự án có quy mô công suất 304 MW, được xây dựng trên diện tích khoảng 354 ha mặt nước hồ thủy điện Srêpốk 3. Nhà máy được đầu tư đồng bộ với trạm biến áp nâng áp 35/500 kV công suất dự kiến 375 MVA cùng đường dây 500 kV để đấu nối trực tiếp vào hệ thống điện quốc gia. Khu vực phục vụ vận hành và trạm biến áp chiếm khoảng 6 ha.",
+        "Bên cạnh các tấm quang điện, hệ thống phao neo và thiết bị từ các thương hiệu quốc tế, dự án còn tích hợp hệ thống lưu trữ năng lượng bằng pin (BESS) có công suất tương đương 10% công suất nhà máy và thời lượng lưu trữ hai giờ. Giải pháp này giúp điều tiết nguồn điện linh hoạt, nâng cao hiệu quả khai thác năng lượng tái tạo trên mặt nước.",
+        "Khi đi vào vận hành dự kiến vào quý IV/2027, nhà máy ước tính cung cấp khoảng 605 triệu kWh điện mỗi năm, đóng góp hơn 170 tỷ đồng hằng năm cho ngân sách địa phương. Lãnh đạo tỉnh Đắk Lắk kỳ vọng dự án sẽ khai thác hiệu quả tiềm năng năng lượng tái tạo, tạo việc làm và thúc đẩy phát triển kinh tế - xã hội vùng Tây Nguyên.",
+        "Đối với KN Holdings, dự án nằm trong danh mục chiến lược với tổng công suất dự kiến 3.830 MWp đã được đưa vào quy hoạch điện quốc gia. Việc phát triển năng lượng tái tạo không chỉ đáp ứng nhu cầu điện sạch, giảm phát thải mà còn đóng vai trò bổ trợ cho hạ tầng khu công nghiệp và logistics nhằm nâng cao năng lực cạnh tranh trong bối cảnh tăng trưởng xanh."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "KN Holdings khởi công dự án điện mặt trời nổi hơn 7.661 tỷ đồng",
+      "meta_description": "KN Holdings khởi công Nhà máy Điện mặt trời nổi KN Srêpốk 3 tại Đắk Lắk với tổng vốn hơn 7.661 tỷ đồng, công suất 304 MW, dự kiến vận hành quý IV/2027.",
+      "keywords": [
+        "KN Holdings",
+        "điện mặt trời nổi",
+        "KN Srêpốk 3",
+        "Đắk Lắk",
+        "năng lượng tái tạo"
+      ],
+      "slug": "kn-holdings-khoi-cong-du-an-ien-mat-troi-noi-hon-7-661-ty-ong-tai-ak-lak-208fb86d",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 367,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+        "https://tuoitre.vn/mong-cac-nha-lam-phim-quoc-te-dong-hanh-de-dien-anh-viet-nam-hoi-nhap-vao-cong-nghiep-dien-anh-the-gioi-100261128214342272.htm",
+        "https://dantri.com.vn/giai-tri/dua-dien-anh-viet-thuc-su-tro-thanh-nganh-cong-nghiep-van-hoa-mui-nhon-20261129075108146.htm"
+      ],
+      "source_links": [
+        "https://tuoitre.vn/mong-cac-nha-lam-phim-quoc-te-dong-hanh-de-dien-anh-viet-nam-hoi-nhap-vao-cong-nghiep-dien-anh-the-gioi-100261128214342272.htm",
+        "https://dantri.com.vn/giai-tri/dua-dien-anh-viet-thuc-su-tro-thanh-nganh-cong-nghiep-van-hoa-mui-nhon-20261129075108146.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Kinh doanh",
+          "url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T01:00:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/mong-cac-nha-lam-phim-quoc-te-dong-hanh-de-dien-anh-viet-nam-hoi-nhap-vao-cong-nghiep-dien-anh-the-gioi-100261128214342272.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-28T15:04:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/giai-tri/dua-dien-anh-viet-thuc-su-tro-thanh-nganh-cong-nghiep-van-hoa-mui-nhon-20261129075108146.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T02:14:39+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Nhà máy Điện mặt trời nổi KN Srêpốk 3 có công suất 304 MW, tổng vốn đầu tư hơn 7.661 tỷ đồng, dự kiến vận hành vào quý IV/2027.",
+          "source_urls": [
+            "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đăk LăkNhà máy Điện mặt trời nổi KN Srêpốk 3 có công suất 304 MW, tổng vốn đầu tư hơn 7.661 tỷ đồng, dự kiến vận hành vào quý IV/2027.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+              "snippet": "Đăk LăkNhà máy Điện mặt trời nổi KN Srêpốk 3 có công suất 304 MW, tổng vốn đầu tư hơn 7.661 tỷ đồng, dự kiến vận hành vào quý IV/2027.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+              "page_sha256": "0cf2b1d1d61d9df6fac624634327b81802f7edb68efc9b63cdf1e98630494040",
+              "snippet_sha256": "f694e711eeb955636c53262bd29dc3c93297fdde5d278ada4b73f3fa2fcf3ccf",
+              "verified_at": "2026-11-29T03:16:18.162149+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ngày 28/11, Công ty Cổ phần Điện mặt trời Srepok 3, thành viên Tập đoàn KN Holdings, tổ chức lễ khởi công Nhà máy Điện mặt trời nổi KN Srêpốk 3 tại Đắk Lắk.",
+          "source_urls": [
+            "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Ngày 28/11, Công ty Cổ phần Điện mặt trời Srepok 3, thành viên Tập đoàn KN Holdings, tổ chức lễ khởi công Nhà máy Điện mặt trời nổi KN Srêpốk 3 tại Đắk Lắk.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+              "snippet": "Ngày 28/11, Công ty Cổ phần Điện mặt trời Srepok 3, thành viên Tập đoàn KN Holdings, tổ chức lễ khởi công Nhà máy Điện mặt trời nổi KN Srêpốk 3 tại Đắk Lắk.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+              "page_sha256": "0cf2b1d1d61d9df6fac624634327b81802f7edb68efc9b63cdf1e98630494040",
+              "snippet_sha256": "446cfa13b50998dea6896505d143c689f4aceb24ccf1ffb98be4bca54508b9a6",
+              "verified_at": "2026-11-29T03:16:18.162149+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Dự án được UBND tỉnh Đắk Lắk chấp thuận chủ trương đầu tư vào tháng 3/2026, dự kiến cung cấp khoảng 605 triệu kWh điện mỗi năm.",
+          "source_urls": [
+            "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Dự án được UBND tỉnh Đắk Lắk chấp thuận chủ trương đầu tư và chấp thuận nhà đầu tư vào tháng 3/2026, dự kiến cung cấp khoảng 605 triệu kWh điện mỗi năm khi đi vào vận hành.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+              "snippet": "Dự án được UBND tỉnh Đắk Lắk chấp thuận chủ trương đầu tư và chấp thuận nhà đầu tư vào tháng 3/2026, dự kiến cung cấp khoảng 605 triệu kWh điện mỗi năm khi đi vào vận hành.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+              "page_sha256": "0cf2b1d1d61d9df6fac624634327b81802f7edb68efc9b63cdf1e98630494040",
+              "snippet_sha256": "33776d6daa6c8a24490251280f0548cc47d68425cf6892d65ed4f0f8f20c1a07",
+              "verified_at": "2026-11-29T03:16:18.162149+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhà máy được xây dựng trên khoảng 354 ha mặt nước hồ thủy điện Srêpốk 3, kết hợp trạm biến áp 35/500 kV công suất 375 MVA.",
+          "source_urls": [
+            "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Nhà máy được xây dựng trên khoảng 354 ha mặt nước hồ thủy điện Srêpốk 3, đầu tư đồng bộ với trạm biến áp nâng áp 35/500 kV, công suất dự kiến 375 MVA và đường dây 500 kV đấu nối vào hệ thống điện quốc gia.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+              "snippet": "Nhà máy được xây dựng trên khoảng 354 ha mặt nước hồ thủy điện Srêpốk 3, đầu tư đồng bộ với trạm biến áp nâng áp 35/500 kV, công suất dự kiến 375 MVA và đường dây 500 kV đấu nối vào hệ thống điện quốc gia.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+              "page_sha256": "0cf2b1d1d61d9df6fac624634327b81802f7edb68efc9b63cdf1e98630494040",
+              "snippet_sha256": "2aca512194c6d6a1544e585d838716e985edc7e3fb795a3efed259d4f44506de",
+              "verified_at": "2026-11-29T03:16:18.162149+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô kỹ thuật, dung lượng công suất, công nghệ lưu trữ pin BESS và mốc thời gian vận hành của dự án điện mặt trời nổi lớn. Đồng thời, văn bản phân tích định hướng chiến lược dài hạn của chủ đầu tư trong việc gắn năng lượng tái tạo với hạ tầng công nghiệp và mục tiêu giảm phát thải.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-29T03:16:18.163338+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "170",
+        "2026",
+        "2027",
+        "3",
+        "3.830",
+        "304",
+        "35",
+        "354",
+        "375",
+        "500",
+        "6",
+        "605",
+        "7.661"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-11-29T03:16:18.165194+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 367,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1665
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "tuoitre.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-11-29T03:16:43.880370+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-29T03:16:43.880370+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 367,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1665,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "tuoitre.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "atlanta-falcons-chia-tay-tua-tagovailoa-sau-quang-thoi-gian-ngan-ngui-56baf2ba",
+    "status": "HOLD",
+    "prepared_at": "2026-11-29T03:16:06.458154+00:00",
+    "expires_at": "2026-11-30T03:16:06.458154+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/nfl/atlanta-falcons/news/falcons-cut-ties-tua-tagovailoa-after-their-week-1-plan-fell-apart/e84b781fe98a5b54b08ee642",
+      "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
+      "https://www.theguardian.com/sport/2026/nov/28/atlanta-falcons-release-tua-tagovailoa"
+    ],
+    "article": {
+      "id": "atlanta-falcons-chia-tay-tua-tagovailoa-sau-quang-thoi-gian-ngan-ngui-56baf2ba",
+      "title": "Atlanta Falcons chia tay Tua Tagovailoa sau quãng thời gian ngắn ngủi",
+      "summary": "Đội bóng bầu dục Atlanta Falcons đã chính thức giải phóng hợp đồng với tiền vệ kỳ cựu Tua Tagovailoa, khép lại hành trình chưa đầy một năm tại câu lạc bộ sau khi kế hoạch sử dụng anh gặp nhiều trở ngại.",
+      "category": "sports",
+      "source_name": "ESPN - Top News",
+      "source_url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
+      "published_at": "2026-11-29T02:13:54+00:00",
+      "fetched_at": "2026-11-29T03:16:35.297545+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Atlanta Falcons đã chính thức thông báo việc giải phóng hợp đồng với tiền vệ Tua Tagovailoa vào thứ Bảy, chỉ một ngày trước trận đấu gặp Minnesota Vikings. Quyết định này đánh dấu sự kết thúc cho quãng thời gian chưa đầy chín tháng của cầu thủ 28 tuổi tại Atlanta, nơi anh từng được kỳ vọng sẽ cạnh tranh cho vị trí xuất phát sau khi gia nhập đội bóng vào mùa giải trước.",
+        "Kế hoạch ban đầu của Falcons dành cho Tagovailoa đã sớm đổ vỡ ngay trước thềm mùa giải. Dù được chọn là người bắt đầu ở Tuần 1 sau giai đoạn tập huấn, một chấn thương cơ chéo (oblique) gặp phải trong buổi tập ngày 10 tháng 9 đã khiến anh phải ngồi ngoài. Sự vắng mặt này tạo điều kiện cho Cooper Rush thay thế trong hai trận đầu tiên, trước khi Michael Penix Jr. trở lại và nắm giữ vị trí chính thức kể từ Tuần 3.",
+        "Trong suốt mùa giải, Tagovailoa chỉ có một lần xuất hiện duy nhất trong trận đấu chính thức. Đó là khi anh vào sân thay thế Penix trong trận thua 30-23 trước Baltimore Ravens vào ngày 11 tháng 10. Trong lần ra sân hiếm hoi đó, anh hoàn thành 2 trong số 3 đường chuyền với tổng cộng 34 yard và để xảy ra một pha đánh chặn (interception).",
+        "Tổng giám đốc của Falcons, Ian Cunningham, cho biết quyết định này được đưa ra sau những cuộc thảo luận kỹ lưỡng với đại diện của Tagovailoa. Ông khẳng định đây là hướng đi tốt nhất cho cả hai phía. Trước khi gia nhập Atlanta, Tagovailoa đã có 6 mùa giải thi đấu cho Miami Dolphins, nơi anh từng được chọn vào Pro Bowl năm 2023. Hiện tại, Tagovailoa sẽ bước vào hệ thống chuyển nhượng (waiver system). Nếu không có đội bóng nào chiêu mộ, anh sẽ trở thành cầu thủ tự do và có quyền lựa chọn bến đỗ tiếp theo cho sự nghiệp của mình."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Atlanta Falcons giải phóng hợp đồng với Tua Tagovailoa",
+      "meta_description": "Atlanta Falcons thông báo chia tay tiền vệ Tua Tagovailoa sau khi anh gặp chấn thương và không thể cạnh tranh vị trí chính thức trong mùa giải 2026.",
+      "keywords": [
+        "Tua Tagovailoa",
+        "Atlanta Falcons",
+        "NFL",
+        "chuyển nhượng NFL"
+      ],
+      "slug": "atlanta-falcons-chia-tay-tua-tagovailoa-sau-quang-thoi-gian-ngan-ngui-56baf2ba",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 342,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/nfl/atlanta-falcons/news/falcons-cut-ties-tua-tagovailoa-after-their-week-1-plan-fell-apart/e84b781fe98a5b54b08ee642",
+        "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
+        "https://www.theguardian.com/sport/2026/nov/28/atlanta-falcons-release-tua-tagovailoa"
+      ],
+      "source_links": [
+        "https://www.sportingnews.com/us/nfl/atlanta-falcons/news/falcons-cut-ties-tua-tagovailoa-after-their-week-1-plan-fell-apart/e84b781fe98a5b54b08ee642",
+        "https://www.theguardian.com/sport/2026/nov/28/atlanta-falcons-release-tua-tagovailoa"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nfl/atlanta-falcons/news/falcons-cut-ties-tua-tagovailoa-after-their-week-1-plan-fell-apart/e84b781fe98a5b54b08ee642",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T02:38:41+00:00"
+        },
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T02:13:54+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/nov/28/atlanta-falcons-release-tua-tagovailoa",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-28T21:11:53+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Atlanta Falcons đã giải phóng hợp đồng với tiền vệ Tua Tagovailoa vào thứ Bảy, ngày 28 tháng 11 năm 2026.",
+          "source_urls": [
+            "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa"
+          ],
+          "importance": "core",
+          "evidence_snippet": "TheFalconshave releasedTua Tagovailoa, ending the veteran quarterback's time in Atlanta after less than nine months.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
+              "snippet": "TheFalconshave releasedTua Tagovailoa, ending the veteran quarterback's time in Atlanta after less than nine months.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
+              "page_sha256": "1c09a25db1c53b22f6a2b7e82e212d990e14386497c31a0e29f4f1e9b059a5cc",
+              "snippet_sha256": "ef46be08f2839abc8f92cfa1d40c080c99ad12f0b24d6a6a0ab7521c4b2c48f1",
+              "verified_at": "2026-11-29T03:16:35.296912+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tua Tagovailoa gặp chấn thương cơ chéo trong buổi tập ngày 10 tháng 9, khiến anh mất vị trí xuất phát ở Tuần 1.",
+          "source_urls": [
+            "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "the 49ersSeattle Seahawks2dBrady HendersonNFL Week 12: Highlights of Thanksgiving weekend gamesLos Angeles Rams1dNFL NationRams' 'Fearsome White,' Cowboys' Thanksgiving throwback tops NFL Week 12 uniformsArizona Cardinals58mAnthony GharibWetzel: The Steelers should have known what the Aaron Rodgers experience entailedPittsburgh Steelers2dDan WetzelHow did things get so bad for Aaron Rodgers, Mike McCarthy, and what's next?Pittsburgh Steelers3dBrooke Pryor, +4 MoreResale markets, upsets and Thanksgiving: How NFL survivor pools have been upendedLos Angeles Chargers4dDoug GreenbergNFL Week 12 betting odds for every game: Tight spreads galore on holiday week slateArizona Cardinals23hESPN",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
+              "snippet": "the 49ersSeattle Seahawks2dBrady HendersonNFL Week 12: Highlights of Thanksgiving weekend gamesLos Angeles Rams1dNFL NationRams' 'Fearsome White,' Cowboys' Thanksgiving throwback tops NFL Week 12 uniformsArizona Cardinals58mAnthony GharibWetzel: The Steelers should have known what the Aaron Rodgers experience entailedPittsburgh Steelers2dDan WetzelHow did things get so bad for Aaron Rodgers, Mike McCarthy, and what's next?Pittsburgh Steelers3dBrooke Pryor, +4 MoreResale markets, upsets and Thanksgiving: How NFL survivor pools have been upendedLos Angeles Chargers4dDoug GreenbergNFL Week 12 betting odds for every game: Tight spreads galore on holiday week slateArizona Cardinals23hESPN",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
+              "page_sha256": "1c09a25db1c53b22f6a2b7e82e212d990e14386497c31a0e29f4f1e9b059a5cc",
+              "snippet_sha256": "55a208ca760cd6a8d76d6399cbfc2c3ee305a2e7080766c12a887376dfeaf966",
+              "verified_at": "2026-11-29T03:16:35.296912+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tagovailoa chỉ chơi một trận duy nhất cho Falcons trong mùa giải này, hoàn thành 2/3 đường chuyền với 34 yard và 1 pha đánh chặn.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/nfl/atlanta-falcons/news/falcons-cut-ties-tua-tagovailoa-after-their-week-1-plan-fell-apart/e84b781fe98a5b54b08ee642"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Falcons cut ties with Tua Tagovailoa after their Week 1 plan fell apart",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/atlanta-falcons/news/falcons-cut-ties-tua-tagovailoa-after-their-week-1-plan-fell-apart/e84b781fe98a5b54b08ee642",
+              "snippet": "Falcons cut ties with Tua Tagovailoa after their Week 1 plan fell apart",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/atlanta-falcons/news/falcons-cut-ties-tua-tagovailoa-after-their-week-1-plan-fell-apart/e84b781fe98a5b54b08ee642",
+              "page_sha256": "e05e78ef7d49056a04000c38c4164ca17aa3b5369bcc9fbe1d98f12c224067c7",
+              "snippet_sha256": "49d455e06d8e5fe69a0e44d5db70b09166c0476269b44418a6b37bd2a69ac794",
+              "verified_at": "2026-11-29T03:16:35.296912+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự tương phản giữa kỳ vọng ban đầu khi ký hợp đồng và thực tế chấn thương khiến vai trò của Tagovailoa bị lu mờ. Đồng thời, bài phân tích bối cảnh thay đổi nhân sự tại vị trí tiền vệ của Falcons sau khi Michael Penix Jr. trở lại đội hình chính.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-29T03:16:35.297664+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "2",
+        "2023",
+        "28",
+        "3",
+        "34",
+        "6"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-11-29T03:16:35.299074+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 342,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1650
+        },
+        "independent_domains": [
+          "espn.com",
+          "sportingnews.com",
           "theguardian.com"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: espn.com (HTTP 202)",
+    "checked_at": "2026-11-29T03:16:43.880370+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-29T03:16:43.880370+00:00",
+      "errors": [
+        "Nguồn không truy cập được: espn.com (HTTP 202)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 342,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1650,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
+            "ok": false,
+            "reason": "HTTP 202"
+          },
+          {
+            "url": "https://www.sportingnews.com/us/nfl/atlanta-falcons/news/falcons-cut-ties-tua-tagovailoa-after-their-week-1-plan-fell-apart/e84b781fe98a5b54b08ee642",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "espn.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "hang-thu-manchester-united-te-nhat-trong-5-giai-au-hang-au-chau-au-e5d170e0",
+    "status": "HOLD",
+    "prepared_at": "2026-11-29T03:16:06.458154+00:00",
+    "expires_at": "2026-11-30T03:16:06.458154+00:00",
+    "source_urls": [
+      "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+      "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat"
+    ],
+    "article": {
+      "id": "hang-thu-manchester-united-te-nhat-trong-5-giai-au-hang-au-chau-au-e5d170e0",
+      "title": "Hàng thủ Manchester United tệ nhất trong 5 giải đấu hàng đầu châu Âu",
+      "summary": "Sau trận thua đậm trước Brentford, Manchester United thiết lập kỷ lục buồn khi để thủng lưới 40 bàn trên mọi đấu trường mùa này, thành tích tệ nhất trong số các đội bóng thuộc top 5 giải vô địch hàng đầu châu Âu.",
+      "category": "sports",
+      "source_name": "ESPN - Top News",
+      "source_url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+      "published_at": "2026-11-28T21:11:01+00:00",
+      "fetched_at": "2026-11-29T03:16:40.990930+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trận thua 0-4 ngay trên sân nhà Old Trafford trước Brentford tiếp tục đẩy Manchester United lún sâu vào khủng hoảng dưới triều đại tân huấn luyện viên trưởng Mauricio Pochettino. Kết quả này không chỉ khiến đội bóng gia tăng nguy cơ chiến đấu trụ hạng tại Ngoại hạng Anh mà còn xác lập một cột mốc đáng buồn về mặt thống kê.",
+        "Tính trên mọi đấu trường từ đầu mùa giải, đội chủ sân Old Trafford đã để thủng lưới tổng cộng 40 bàn sau 18 trận đấu, bao gồm 12 trận tại giải quốc nội, 5 trận ở cúp châu Âu và 1 trận tại Carabao Cup khi để thua Brighton & Hove Albion với tỷ số 3-2. Con số này đẩy tỷ lệ thủng lưới trung bình của Quỷ đỏ lên mức 2,22 bàn mỗi trận.",
+        "Với tổng số bàn thua kể trên, Manchester United hiện đứng đầu danh sách những hàng phòng ngự kém cỏi nhất trong số các câu lạc bộ thuộc top 5 giải vô địch hàng đầu châu Âu. Các đối thủ cạnh tranh ở các quốc gia khác như Sassuolo tại Ý, Getafe tại Tây Ban Nha, Union Berlin tại Đức hay Lens tại Pháp đều ghi nhận tổng số bàn thua thấp hơn trong cùng giai đoạn.",
+        "Sự sa sút toàn diện của hệ thống phòng ngự đặt ra thách thức cực lớn cho ban lãnh đạo câu lạc bộ khi kỳ chuyển nhượng tháng Giêng đang đến gần. Đội ngũ huấn luyện và các nhà quản lý thể thao sẽ phải sớm tìm kiếm những giải pháp nhân sự ở hàng thủ để cải thiện thành tích nghèo nàn hiện tại."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Hàng thủ Manchester United tệ nhất châu Âu sau chuỗi trận thảm họa",
+      "meta_description": "Manchester United nhận 40 bàn thua từ đầu mùa, trở thành đội bóng có hàng phòng ngự kém nhất trong 5 giải đấu hàng đầu châu Âu dưới thời HLV Mauricio Pochettino",
+      "keywords": [
+        "Manchester United",
+        "Mauricio Pochettino",
+        "Brentford",
+        "Ngoại hạng Anh",
+        "bóng đá châu Âu"
+      ],
+      "slug": "hang-thu-manchester-united-te-nhat-trong-5-giai-au-hang-au-chau-au-e5d170e0",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 282,
+      "display_source": true,
+      "source_urls": [
+        "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+        "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat"
+      ],
+      "source_references": [
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-28T21:11:01+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-28T18:44:38+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Manchester United để thủng lưới 40 bàn trong tất cả các giải đấu mùa này sau 18 trận, trung bình 2,22 bàn mỗi trận.",
+          "source_urls": [
+            "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe"
+          ],
+          "importance": "core",
+          "evidence_snippet": "After 18 matches this term -- 12 in the league, five in Europe and once in theCarabao Cup, when they lost3-2 at homeagainstBrighton & Hove Albion-- that's an average of 2.22 goals conceded per game.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+              "snippet": "After 18 matches this term -- 12 in the league, five in Europe and once in theCarabao Cup, when they lost3-2 at homeagainstBrighton & Hove Albion-- that's an average of 2.22 goals conceded per game.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+              "page_sha256": "22230c37711b275b10c83fd06322b975cd55c8cd77050159ea8d332513e638de",
+              "snippet_sha256": "47f23e61a9b68f2dc842a8531f9667f262248a00b9423039b99d4b66310fc6b1",
+              "verified_at": "2026-11-29T03:16:40.990121+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Thành tích thủng lưới 40 bàn là con số cao nhất của bất kỳ đội bóng nào tại top 5 giải đấu hàng đầu châu Âu.",
+          "source_urls": [
+            "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Following Saturday's5-2 winin theirLigue 1match atAngers, they have let in 37 goals in 18 games.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+              "snippet": "Following Saturday's5-2 winin theirLigue 1match atAngers, they have let in 37 goals in 18 games.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+              "page_sha256": "22230c37711b275b10c83fd06322b975cd55c8cd77050159ea8d332513e638de",
+              "snippet_sha256": "86d7de9acebc51abe58005566d97c289f7de45fe2894dcbc88444399c73f1a4d",
+              "verified_at": "2026-11-29T03:16:40.990121+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Brentford giành chiến thắng 4-0 trước Manchester United tại Old Trafford, chiến thắng đầu tiên của họ tại sân đấu này từ tháng 2 năm 1937.",
+          "source_urls": [
+            "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "In the end, Brentford run out4-0 winners, their first victory at Old Trafford since February 1937.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+              "snippet": "In the end, Brentford run out4-0 winners, their first victory at Old Trafford since February 1937.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+              "page_sha256": "22230c37711b275b10c83fd06322b975cd55c8cd77050159ea8d332513e638de",
+              "snippet_sha256": "e6fa167c3f20d18ed45c8b794bab7438d122ac79ac67b00b026a0cb2b01256e7",
+              "verified_at": "2026-11-29T03:16:40.990121+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Mauricio Pochettino trải qua trận đấu đầu tiên tại Old Trafford sau khi tiếp quản vị trí huấn luyện viên trưởng Manchester United trong trận gặp Brentford.",
+          "source_urls": [
+            "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Mauricio Pochettino had to wait until his third match asManchester Unitedmanager before he got to experience his first match at Old Trafford -- againstBrentfordon Saturday -- and it was certainly unforgettable.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+              "snippet": "Mauricio Pochettino had to wait until his third match asManchester Unitedmanager before he got to experience his first match at Old Trafford -- againstBrentfordon Saturday -- and it was certainly unforgettable.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+              "page_sha256": "22230c37711b275b10c83fd06322b975cd55c8cd77050159ea8d332513e638de",
+              "snippet_sha256": "a50f4bf6589246874f9c69605d0e8b277803dbb4193fb913b752ea23ec0691ed",
+              "verified_at": "2026-11-29T03:16:40.990121+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bức tranh khủng hoảng toàn diện của Manchester United thông qua số liệu thống kê bàn thua trên mọi đấu trường, đồng thời đặt trong hệ thống so sánh trực quan với các giải vô địch quốc gia hàng đầu châu Âu khác.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-29T03:16:40.991038+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "12",
+        "18",
+        "2,22",
+        "40",
+        "5"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-11-29T03:16:40.992226+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 282,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1303
+        },
+        "independent_domains": [
+          "espn.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: espn.com (HTTP 202)",
+    "checked_at": "2026-11-29T03:16:43.880370+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-29T03:16:43.880370+00:00",
+      "errors": [
+        "Nguồn không truy cập được: espn.com (HTTP 202)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 282,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1303,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+            "ok": false,
+            "reason": "HTTP 202"
+          }
+        ],
+        "independent_domains": [
+          "espn.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]
