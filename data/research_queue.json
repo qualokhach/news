@@ -3,7 +3,7 @@
     "queue_id": "10f54cbf961d68a1f67f",
     "status": "WRITING_PENDING",
     "staged_at": "2026-11-29T17:13:44.749606+00:00",
-    "expires_at": "2026-12-02T17:11:51.604211+00:00",
+    "expires_at": "2026-12-02T17:14:19.193277+00:00",
     "category_hint": "sports",
     "lead_title": "Hull hold on for all three points at Palace",
     "source_urls": [
@@ -637,11 +637,14 @@
       ]
     },
     "research_ready_at": "2026-11-29T17:13:44.749630+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc ",
+    "write_attempts": 1,
+    "next_write_after": "2026-11-29T21:14:19.193277+00:00"
   },
   {
     "queue_id": "1b13b08b02ca2bf706fc",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T17:13:43.028619+00:00",
     "expires_at": "2026-12-02T17:11:51.604211+00:00",
     "category_hint": "technology",
@@ -1767,11 +1770,12 @@
       ]
     },
     "research_ready_at": "2026-11-29T17:13:43.028645+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nhieu-thiet-bi-cong-nghe-giam-gia-sau-trong-ot-mua-sam-cyber-monday-2026-fe5c8a66"
   },
   {
     "queue_id": "162ae1116d4b3a5fa0ff",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T17:13:42.319793+00:00",
     "expires_at": "2026-12-02T17:11:51.604211+00:00",
     "category_hint": "technology",
@@ -2382,7 +2386,8 @@
       ]
     },
     "research_ready_at": "2026-11-29T17:13:42.319818+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "chi-phi-tu-lap-rap-mot-chiec-pc-co-cau-hinh-tuong-uong-playstation-5-la--71b9a83e"
   },
   {
     "queue_id": "696317f512405493e74b",
@@ -91936,5 +91941,409 @@
     },
     "published_at": "2026-11-28T17:50:05.755051+00:00",
     "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "nhieu-thiet-bi-cong-nghe-giam-gia-sau-trong-ot-mua-sam-cyber-monday-2026-fe5c8a66",
+    "status": "READY",
+    "prepared_at": "2026-11-29T17:14:19.193277+00:00",
+    "expires_at": "2026-11-30T17:14:19.193277+00:00",
+    "source_urls": [
+      "https://www.wired.com/live/cyber-monday-live-2026",
+      "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale"
+    ],
+    "article": {
+      "id": "nhieu-thiet-bi-cong-nghe-giam-gia-sau-trong-ot-mua-sam-cyber-monday-2026-fe5c8a66",
+      "title": "Nhiều thiết bị công nghệ giảm giá sâu trong đợt mua sắm Cyber Monday 2026",
+      "summary": "Các chuyên gia công nghệ từ nhiều trang tin lớn đang liên tục cập nhật các chương trình giảm giá đáng chú ý cho tai nghe, máy pha cà phê, ấm đun nước và thiết bị gia dụng trong đợt mua sắm Cyber Monday 2026.",
+      "category": "technology",
+      "source_name": "Wired - All",
+      "source_url": "https://www.wired.com/live/cyber-monday-live-2026",
+      "published_at": "2026-11-29T16:41:29+00:00",
+      "fetched_at": "2026-11-29T17:19:48.467101+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Thị trường mua sắm trực tuyến đang bước vào giai đoạn cao điểm với chuỗi chương trình cập nhật trực tiếp các mức giá ưu đãi từ các chuyên gia đánh giá sản phẩm. Bên cạnh các mặt hàng điện tử quen thuộc, nhiều thiết bị gia dụng và phụ kiện âm thanh cũng ghi nhận mức giảm đáng kể so với giá gốc.",
+        "Cụ thể, dòng tai nghe thể thao mở tai Shokz OpenRun Pro 2 hiện được bán ở mức 124,95 USD, giảm khoảng 55 USD tại các hệ thống bán lẻ như Amazon, Best Buy và Walmart. Mức giá này tương đương với mức thấp nhất từng ghi nhận của sản phẩm dành cho người ưa vận động ngoài trời.",
+        "Bên cạnh đó, các trang chuyên gia cũng điểm danh một số thiết bị nhà bếp và làm việc như ấm đun nước điện Fellow Stagg EKG giảm còn 160 USD (giảm 40 USD), robot hút bụi Roborock Qrevo 2 Pro giảm còn 450 USD (giảm 350 USD) hay máy pha cà phê Bruvi BV-01 với mức giá ưu đãi trong đợt mua sắm lớn cuối năm."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Ưu đãi công nghệ nổi bật dịp Cyber Monday 2026",
+      "meta_description": "Cập nhật các chương trình giảm giá thiết bị công nghệ, tai nghe thể thao và đồ gia dụng thông minh trong dịp mua sắm Cyber Monday 2026.",
+      "keywords": [
+        "Cyber Monday 2026",
+        "ưu đãi công nghệ",
+        "giảm giá tai nghe",
+        "mua sắm trực tuyến"
+      ],
+      "slug": "nhieu-thiet-bi-cong-nghe-giam-gia-sau-trong-ot-mua-sam-cyber-monday-2026-fe5c8a66",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 190,
+      "display_source": true,
+      "source_urls": [
+        "https://www.wired.com/live/cyber-monday-live-2026",
+        "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale"
+      ],
+      "source_links": [
+        "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale"
+      ],
+      "source_references": [
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/live/cyber-monday-live-2026",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T16:41:29+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T15:36:03+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tai nghe Shokz OpenRun Pro 2 giảm xuống mức 124.95 USD (giảm khoảng 55 USD) tại Amazon, Best Buy và Walmart.",
+          "source_urls": [
+            "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale"
+          ],
+          "importance": "core",
+          "evidence_snippet": "They’re down to $124.95 ($55 off) atAmazon,Best Buy,andWalmartfor Black Friday / Cyber Monday, which matches their lowest price to date.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+              "snippet": "They’re down to $124.95 ($55 off) atAmazon,Best Buy,andWalmartfor Black Friday / Cyber Monday, which matches their lowest price to date.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+              "page_sha256": "75f72626b9bb264537f47b740e3495768db9f05c83877c8fdf9470a96aed2499",
+              "snippet_sha256": "6bf4cd44240f0a1f0c66ff3400810f6f5dd572a6b39ac517f655cb51dba89845",
+              "verified_at": "2026-11-29T17:19:48.466411+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ấm đun nước điện Fellow Stagg EKG có giá 160 USD, giảm 40 USD.",
+          "source_urls": [
+            "https://www.wired.com/live/cyber-monday-live-2026"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Fellow Stagg EKG Electric Kettle for $160 ($40 off)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/live/cyber-monday-live-2026",
+              "snippet": "Fellow Stagg EKG Electric Kettle for $160 ($40 off)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/live/cyber-monday-live-2026",
+              "page_sha256": "f27da03255bcdb3a18b54b7fb28e5c50b097be78871f7551b7176f3b56ee9804",
+              "snippet_sha256": "68f06e8d0d78cf9ebeb0499e663fffcc7d1263977dd9155e1d5706a274e6ef12",
+              "verified_at": "2026-11-29T17:19:48.466411+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Robot hút bụi Roborock Qrevo 2 Pro có giá 450 USD, giảm 350 USD.",
+          "source_urls": [
+            "https://www.wired.com/live/cyber-monday-live-2026"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Roborock Qrevo 2 Pro Robot Vacuum for $450 ($350 off)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/live/cyber-monday-live-2026",
+              "snippet": "Roborock Qrevo 2 Pro Robot Vacuum for $450 ($350 off)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/live/cyber-monday-live-2026",
+              "page_sha256": "f27da03255bcdb3a18b54b7fb28e5c50b097be78871f7551b7176f3b56ee9804",
+              "snippet_sha256": "5029e4cd53377d1e950d16c1ad6a3c5665c5e2dd5b9bdf0a3ca5a3bbc3b65850",
+              "verified_at": "2026-11-29T17:19:48.466411+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp các thông tin ưu đãi mới nhất từ hai nguồn tin công nghệ, làm rõ các mức giảm giá cụ thể của từng thiết bị. Nội dung giúp độc giả nắm bắt nhanh biến động giá thị trường mà không đi vào quảng cáo chi tiết.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-29T17:19:48.467201+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "01",
+        "124,95",
+        "160",
+        "2",
+        "350",
+        "40",
+        "450",
+        "55"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-11-29T17:19:48.468370+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 190,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 870
+        },
+        "independent_domains": [
+          "theverge.com",
+          "wired.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "chi-phi-tu-lap-rap-mot-chiec-pc-co-cau-hinh-tuong-uong-playstation-5-la--71b9a83e",
+    "status": "READY",
+    "prepared_at": "2026-11-29T17:14:19.193277+00:00",
+    "expires_at": "2026-11-30T17:14:19.193277+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+      "https://www.sportingnews.com/us/ncaa-football/ohio-state/news/ryan-days-buyout-details-ohio-state/4690196290b4dbbc13a15386"
+    ],
+    "article": {
+      "id": "chi-phi-tu-lap-rap-mot-chiec-pc-co-cau-hinh-tuong-uong-playstation-5-la--71b9a83e",
+      "title": "Chi phí tự lắp ráp một chiếc PC có cấu hình tương đương PlayStation 5 là bao nhiêu?",
+      "summary": "Việc tự lắp ráp một bộ máy tính cá nhân (PC) có cấu hình phần cứng tương đương với máy chơi game tiêu chuẩn PlayStation 5 tốn kém khoảng 920 USD với linh kiện mới, và có thể lên tới 1.140 USD tính cả bản quyền hệ điều hành cùng tay cầm.",
+      "category": "technology",
+      "source_name": "Engadget - All",
+      "source_url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+      "published_at": "2026-11-29T16:45:00+00:00",
+      "fetched_at": "2026-11-29T17:19:54.070929+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Sự thay đổi về giá bán của máy chơi game PlayStation 5 trong thời gian gần đây đã thu hẹp khoảng cách chi phí đáng kể so với việc tự xây dựng một bộ máy tính chơi game phổ thông. Sau đợt tăng giá vào tháng 4 năm 2026, dòng máy này hiện có giá niêm yết 649 USD sau sáu năm ra mắt, khiến người dùng phải chi thêm 150 USD so với mức giá ban đầu vào năm 2020.",
+        "Để sở hữu một dàn PC có cấu hình phần cứng tương đương với bảng mạch xử lý của máy console bằng các linh kiện mới theo giá hiện tại, người dùng cần chi khoảng 920 USD. Tổng chi phí này sẽ chạm mốc khoảng 1.140 USD nếu cộng thêm chi phí mua bản quyền hệ điều hành Windows 11 Home cùng một bộ tay cầm chơi game DualSense tương thích.",
+        "Trong khi đó, việc lựa chọn phương án sử dụng linh kiện cũ hoặc đã qua sử dụng không giúp tiết kiệm quá nhiều như kỳ vọng. Một bộ máy tính lắp từ linh kiện cũ có giá khoảng 720 USD, nhưng khi đặt lên bàn cân với một chiếc máy PlayStation 5 phiên bản ổ đĩa đã qua sử dụng có giá dao động từ 435 đến 470 USD, việc tự ráp PC vẫn đắt hơn khoảng 280 USD.",
+        "Bên cạnh yếu tố tài chính, hiệu năng thực tế giữa hai hệ thống cũng có sự chênh lệch tùy theo từng tựa game. Dù sử dụng các dòng linh kiện tương đương như vi xử lý AMD Ryzen và card đồ họa chuyên dụng, máy console vẫn duy trì lợi thế tối ưu hóa đồng bộ phần cứng cố định từ nhà phát triển mà các dòng máy tính cá nhân với hàng nghìn cấu hình khác nhau khó lòng đạt được đồng đều."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Chi phí tự lắp ráp PC tương đương PlayStation 5",
+      "meta_description": "Khám phá mức chi phí thực tế khi tự lắp ráp một bộ PC có cấu hình phần cứng tương đương máy chơi game PlayStation 5 của Sony.",
+      "keywords": [
+        "PlayStation 5",
+        "PC gaming",
+        "phần cứng",
+        "chi phí lắp PC",
+        "Sony"
+      ],
+      "slug": "chi-phi-tu-lap-rap-mot-chiec-pc-co-cau-hinh-tuong-uong-playstation-5-la--71b9a83e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 317,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+        "https://www.sportingnews.com/us/ncaa-football/ohio-state/news/ryan-days-buyout-details-ohio-state/4690196290b4dbbc13a15386"
+      ],
+      "source_links": [
+        "https://www.sportingnews.com/us/ncaa-football/ohio-state/news/ryan-days-buyout-details-ohio-state/4690196290b4dbbc13a15386"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T16:45:00+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/ncaa-football/ohio-state/news/ryan-days-buyout-details-ohio-state/4690196290b4dbbc13a15386",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-27T08:30:02+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "PlayStation 5 có giá 649 USD sau đợt tăng giá vào tháng 4 năm 2026.",
+          "source_urls": [
+            "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The PlayStation 5 is now $649 six years after launch following the April 2026 price increase.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+              "snippet": "The PlayStation 5 is now $649 six years after launch following the April 2026 price increase.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+              "page_sha256": "4e632eb2f552d538117738a1442360f5f5311f390d5ed4faae41f833945d0be5",
+              "snippet_sha256": "e18954f8fbd476699566aebd177f0d03398dd07f5671482eac6857b49af4e661",
+              "verified_at": "2026-11-29T17:19:54.070321+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Xây dựng PC dùng linh kiện mới có cấu hình tương đương PS5 tốn khoảng 920 USD, hoặc khoảng 1.140 USD nếu tính cả Windows và tay cầm.",
+          "source_urls": [
+            "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Using new parts at today's prices, you can build a PC with similar hardware to a PS5 for about $920, or around $1,140 once you've paid for Windows and a controller.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+              "snippet": "Using new parts at today's prices, you can build a PC with similar hardware to a PS5 for about $920, or around $1,140 once you've paid for Windows and a controller.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+              "page_sha256": "4e632eb2f552d538117738a1442360f5f5311f390d5ed4faae41f833945d0be5",
+              "snippet_sha256": "bd58303b969b2239afaee070b35ebe3107b49d62cc35ec31878f37c42d7b35dc",
+              "verified_at": "2026-11-29T17:19:54.070321+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "PC lắp từ linh kiện cũ có giá khoảng 720 USD, trong khi PS5 cũ có giá khoảng 435 đến 470 USD.",
+          "source_urls": [
+            "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Meanwhile, it's $435 to $470 for a used PS5, so the PC is still around $280 more.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+              "snippet": "Meanwhile, it's $435 to $470 for a used PS5, so the PC is still around $280 more.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+              "page_sha256": "4e632eb2f552d538117738a1442360f5f5311f390d5ed4faae41f833945d0be5",
+              "snippet_sha256": "6a54d6eb9608e92511ad2757da2bc2576786457434701451a4d0c70fb1765a77",
+              "verified_at": "2026-11-29T17:19:54.070321+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết phân tích chi tiết mức chi phí bằng con số cụ thể cho cả hai phương án linh kiện mới và linh kiện cũ. Đồng thời, văn bản làm rõ những khác biệt cốt lõi về hiệu năng thực tế và khả năng tối ưu hóa của nhà phát triển game giữa nền tảng PC và máy console.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-29T17:19:54.071034+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1.140",
+        "11",
+        "150",
+        "2020",
+        "2026",
+        "280",
+        "435",
+        "470",
+        "5",
+        "649",
+        "720",
+        "920"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-11-29T17:19:54.072230+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 317,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1414
+        },
+        "independent_domains": [
+          "engadget.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
