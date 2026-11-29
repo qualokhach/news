@@ -2391,7 +2391,7 @@
   },
   {
     "queue_id": "696317f512405493e74b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T17:13:41.589132+00:00",
     "expires_at": "2026-12-02T17:11:51.604211+00:00",
     "category_hint": "sports",
@@ -3235,11 +3235,12 @@
       ]
     },
     "research_ready_at": "2026-11-29T17:13:41.589154+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "dien-bien-tran-chung-ket-nations-championship-giua-nam-phi-va-phap-8c74c3bb"
   },
   {
     "queue_id": "a39c0438eb58c8d0eed0",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T17:13:40.129603+00:00",
     "expires_at": "2026-12-02T17:11:51.604211+00:00",
     "category_hint": "world",
@@ -3926,13 +3927,14 @@
       ]
     },
     "research_ready_at": "2026-11-29T17:13:40.129628+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tuong-lai-chinh-tri-cua-sanchez-bi-e-doa-khi-tay-ban-nha-to-chuc-cuoc-ba-48a84f27"
   },
   {
     "queue_id": "03a288281d1faafa79c5",
     "status": "WRITING_PENDING",
     "staged_at": "2026-11-29T17:13:38.282637+00:00",
-    "expires_at": "2026-12-02T17:11:51.604211+00:00",
+    "expires_at": "2026-12-02T18:19:58.355781+00:00",
     "category_hint": "world",
     "lead_title": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
     "source_urls": [
@@ -4539,11 +4541,14 @@
       ]
     },
     "research_ready_at": "2026-11-29T17:13:38.282660+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.5-flash-lite: Quality gate failed: Đoạn 1 có số liệu/ngày tháng không tìm thấy trong fact ledger hoặc văn bản nguồn: 8 | Gemini/gemini-3.1-flash-lite: Gemini/gemini-3.1-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usu",
+    "write_attempts": 1,
+    "next_write_after": "2026-11-29T22:19:58.355781+00:00"
   },
   {
     "queue_id": "thu-tuong-tay-ban-nha-pedro-sanchez-bo-phieu-trong-cuoc-tong-tuyen-cu-so-69582518",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-11-29T12:41:41.799226+00:00",
     "expires_at": "2026-11-30T12:41:41.799226+00:00",
     "source_urls": [
@@ -4779,6 +4784,40 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ aljazeera.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-11-29T18:26:39.288240+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-29T18:26:39.288240+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ aljazeera.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 3,
+        "words": 285,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1288,
+        "source_access": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          },
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "france24.com"
+        ],
+        "primary_source_present": false
+      }
     }
   },
   {
@@ -25418,7 +25457,7 @@
   },
   {
     "queue_id": "nguyen-nhan-khien-chelsea-cua-xabi-alonso-guc-nga-truoc-nottingham-fores-b0dff12e",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-28T03:36:57.710351+00:00",
     "expires_at": "2026-11-29T03:36:57.710351+00:00",
     "source_urls": [
@@ -25699,11 +25738,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "aaron-rodgers-nhan-tin-bao-ve-minh-trong-tran-steelers-thang-broncos-0a12c94b",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-28T03:36:57.710351+00:00",
     "expires_at": "2026-11-29T03:36:57.710351+00:00",
     "source_urls": [
@@ -25918,7 +25958,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "40056fc8067cebbafa64",
@@ -30959,7 +31000,7 @@
   },
   {
     "queue_id": "tin-tac-uoc-cho-la-a-xam-nhap-he-thong-ien-toan-am-may-cua-khong-quan-my-4b3c7a9a",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-27T18:31:08.762884+00:00",
     "expires_at": "2026-11-28T18:31:08.762884+00:00",
     "source_urls": [
@@ -31176,11 +31217,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "canh-sat-tin-rang-toi-pham-a-thuc-hien-cac-vu-cuop-trong-buoi-hoa-nhac-m-f99ed543",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-27T18:31:08.762884+00:00",
     "expires_at": "2026-11-28T18:31:08.762884+00:00",
     "source_urls": [
@@ -31415,7 +31457,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "a722f569ff16648727c8",
@@ -36976,7 +37019,7 @@
   },
   {
     "queue_id": "bong-da-chau-au-rung-dong-vi-bao-luc-khan-gia-tong-thong-phap-len-an-gay-336bafdd",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-27T13:11:37.315140+00:00",
     "expires_at": "2026-11-28T13:11:37.315140+00:00",
     "source_urls": [
@@ -37238,11 +37281,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "bau-cu-tay-ban-nha-buoc-ngoat-chinh-sach-va-moi-quan-he-voi-washington-cc29afe0",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-27T13:11:37.315140+00:00",
     "expires_at": "2026-11-28T01:11:37.315140+00:00",
     "source_urls": [
@@ -37477,7 +37521,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "8a9cb722d013f8a2c10a",
@@ -43943,7 +43988,7 @@
   },
   {
     "queue_id": "phap-ieu-tra-cac-quan-chuc-cap-cao-vi-nghi-van-ro-ri-thong-tin-cho-ang-c-eea694a0",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-27T03:50:39.497554+00:00",
     "expires_at": "2026-11-27T15:50:39.497554+00:00",
     "source_urls": [
@@ -44131,11 +44176,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "trai-nghiem-iphone-duo-sau-mot-thang-thay-oi-thoi-quen-dung-smartphone-873bd63e",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-27T03:50:39.497554+00:00",
     "expires_at": "2026-11-28T03:50:39.497554+00:00",
     "source_urls": [
@@ -44322,7 +44368,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "f89c96a9e6eade18162b",
@@ -52388,7 +52435,7 @@
   },
   {
     "queue_id": "cac-cuoc-khong-kich-cua-israel-tai-dai-gaza-khien-nhieu-nguoi-thiet-mang-42c05d59",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-26T13:15:14.041919+00:00",
     "expires_at": "2026-11-27T13:15:14.041919+00:00",
     "source_urls": [
@@ -52600,11 +52647,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "nhung-tinh-nang-moi-cua-gemini-ai-tren-android-auto-9d714851",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-26T13:15:14.041919+00:00",
     "expires_at": "2026-11-27T13:15:14.041919+00:00",
     "source_urls": [
@@ -52834,7 +52882,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "594f70a2ea92d0ca33d6",
@@ -58084,7 +58133,7 @@
   },
   {
     "queue_id": "mitsubishi-outlander-the-he-moi-chot-lich-ra-mat-tai-viet-nam-vao-thang--54aec05d",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-26T03:49:44.917112+00:00",
     "expires_at": "2026-11-27T03:49:44.917112+00:00",
     "source_urls": [
@@ -58330,11 +58379,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "xac-inh-18-oi-bong-gianh-quyen-i-tiep-o-u17-world-cup-2026-8da2d252",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-26T03:49:44.917112+00:00",
     "expires_at": "2026-11-27T03:49:44.917112+00:00",
     "source_urls": [
@@ -58552,7 +58602,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "2104f3c58dbf8963919d",
@@ -64337,7 +64388,7 @@
   },
   {
     "queue_id": "liverpool-oi-au-club-brugge-tai-champions-league-thu-thach-phong-o-e21de127",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-25T18:53:54.482014+00:00",
     "expires_at": "2026-11-26T18:53:54.482014+00:00",
     "source_urls": [
@@ -64547,11 +64598,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "new-york-cam-ai-chatbot-toy-cho-tre-trong-mua-le-c5f5840e",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-25T18:53:54.482014+00:00",
     "expires_at": "2026-11-26T18:53:54.482014+00:00",
     "source_urls": [
@@ -64741,7 +64793,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "468319f91b7bd00e1f4d",
@@ -71196,7 +71249,7 @@
   },
   {
     "queue_id": "tang-gia-nang-luong-mot-sinh-vien-noi-len-noi-lo-4325f10c",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-25T13:34:22.145927+00:00",
     "expires_at": "2026-11-26T13:34:22.145927+00:00",
     "source_urls": [
@@ -71408,7 +71461,8 @@
       },
       "origin": "auto",
       "content_image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "0ce5efe51585767a66e4",
@@ -83926,7 +83980,7 @@
   },
   {
     "queue_id": "anh-quoc-ap-at-lenh-trung-phat-oi-voi-nhom-houthi-cua-yemen-va-bon-quan--89a3db12",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-24T14:21:23.029097+00:00",
     "expires_at": "2026-11-25T02:21:23.029097+00:00",
     "source_urls": [
@@ -84112,11 +84166,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "phat-hien-khao-co-moi-nha-cai-tri-thoi-ky-o-sat-verica-co-the-la-nu-gioi-5354f651",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-24T05:36:25.475615+00:00",
     "expires_at": "2026-11-25T05:36:25.475615+00:00",
     "source_urls": [
@@ -84308,11 +84363,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "wake-forest-se-uoi-theo-vong-chung-ket-cfp-khong-co-chay-au-clark-09ffcbdb",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-23T20:38:20.850557+00:00",
     "expires_at": "2026-11-24T20:38:20.850557+00:00",
     "source_urls": [
@@ -84502,11 +84558,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "gia-ca-theo-doi-su-dung-du-lieu-ca-nhan-e-tang-gia-ff1af235",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-23T20:38:20.850557+00:00",
     "expires_at": "2026-11-24T08:38:20.850557+00:00",
     "source_urls": [
@@ -84696,11 +84753,12 @@
       },
       "origin": "auto",
       "content_image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "cac-quan-chuc-len-an-vu-bat-giu-cua-ice-tai-san-bay-seattle-d98d2693",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-23T13:44:28.484039+00:00",
     "expires_at": "2026-11-24T13:44:28.484039+00:00",
     "source_urls": [
@@ -84887,11 +84945,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "tau-chien-nga-bi-tan-cong-chim-tai-can-cu-hai-quan-libya-85aa427c",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-23T13:44:28.484039+00:00",
     "expires_at": "2026-11-24T13:44:28.484039+00:00",
     "source_urls": [
@@ -85100,11 +85159,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "huan-luyen-vien-diego-simeone-pha-ky-luc-la-liga-80c2635e",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-23T13:44:28.484039+00:00",
     "expires_at": "2026-11-24T13:44:28.484039+00:00",
     "source_urls": [
@@ -85297,11 +85357,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "hiem-hoa-tu-nhung-vat-dung-tuong-vo-hai-trong-chuong-thu-c2072366",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-23T02:01:35.226752+00:00",
     "expires_at": "2026-11-24T02:01:35.226752+00:00",
     "source_urls": [
@@ -85513,11 +85574,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "mauricio-pochettino-ra-mat-manchester-united-trong-chuyen-lam-khach-ay-t-92a95c83",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-22T16:41:46.673353+00:00",
     "expires_at": "2026-11-23T16:41:46.673353+00:00",
     "source_urls": [
@@ -85772,11 +85834,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "tom-jackson-huyen-thoai-nfl-va-guong-mat-bieu-tuong-cua-espn-qua-oi-o-tu-730902a3",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-22T16:41:46.673353+00:00",
     "expires_at": "2026-11-23T16:41:46.673353+00:00",
     "source_urls": [
@@ -85991,11 +86054,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "bruno-fernandes-tam-hoan-am-phan-hop-ong-voi-manchester-united-duoi-trie-0c65ee77",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-22T12:02:11.942999+00:00",
     "expires_at": "2026-11-23T12:02:11.942999+00:00",
     "source_urls": [
@@ -86270,11 +86334,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "hoi-nghi-khi-hau-cop31-be-mac-muon-do-tranh-cai-ve-nhien-lieu-hoa-thach-ee9905a8",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-22T01:39:22.611745+00:00",
     "expires_at": "2026-11-23T01:39:22.611745+00:00",
     "source_urls": [
@@ -86506,11 +86571,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "waymo-trieu-hoi-robotaxi-sau-su-co-i-vao-lan-uong-cao-toc-bi-ong-fe947b47",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-21T16:26:08.872816+00:00",
     "expires_at": "2026-11-22T16:26:08.872816+00:00",
     "source_urls": [
@@ -86734,11 +86800,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "tuyen-anh-gianh-chien-thang-cach-biet-ky-luc-truoc-new-zealand-tai-natio-ce8d2601",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-21T16:26:08.872816+00:00",
     "expires_at": "2026-11-22T16:26:08.872816+00:00",
     "source_urls": [
@@ -86953,11 +87020,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "cuu-huan-luyen-vien-darren-lehmann-tiep-tuc-bac-bo-cao-buoc-trong-vu-be--33f65f90",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-21T11:51:30.980404+00:00",
     "expires_at": "2026-11-22T11:51:30.980404+00:00",
     "source_urls": [
@@ -87147,11 +87215,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "chinh-quyen-my-tiep-tuc-giu-lenh-cam-kinh-doanh-dong-router-moi-cua-tp-l-8d5b23e8",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-20T12:15:44.286573+00:00",
     "expires_at": "2026-11-21T12:15:44.286573+00:00",
     "source_urls": [
@@ -87344,11 +87413,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "bay-nha-ong-sang-lap-anthropic-thu-ve-gan-2-ty-usd-trong-ot-phat-hanh-co-dc5ce6d0",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-20T12:15:44.286573+00:00",
     "expires_at": "2026-11-21T12:15:44.286573+00:00",
     "source_urls": [
@@ -87605,11 +87675,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "anh-bon-nguoi-an-ong-bi-ket-toi-lam-dung-tinh-duc-phu-nu-bi-chong-anh-th-e5ad103d",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-19T17:44:15.447087+00:00",
     "expires_at": "2026-11-20T17:44:15.447087+00:00",
     "source_urls": [
@@ -87799,11 +87870,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "apple-homepod-mini-2-nang-cap-phan-cung-nhung-thieu-ot-pha-ve-trai-nghie-9d2d2839",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-11-19T17:44:15.447087+00:00",
     "expires_at": "2026-11-20T17:44:15.447087+00:00",
     "source_urls": [
@@ -87996,7 +88068,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "tuyen-anh-anh-bai-australia-trong-tran-cau-kich-tinh-e-vo-ich-loat-tran--041cf2f0",
@@ -91944,7 +92017,7 @@
   },
   {
     "queue_id": "nhieu-thiet-bi-cong-nghe-giam-gia-sau-trong-ot-mua-sam-cyber-monday-2026-fe5c8a66",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-11-29T17:14:19.193277+00:00",
     "expires_at": "2026-11-30T17:14:19.193277+00:00",
     "source_urls": [
@@ -91960,7 +92033,7 @@
       "source_url": "https://www.wired.com/live/cyber-monday-live-2026",
       "published_at": "2026-11-29T16:41:29+00:00",
       "fetched_at": "2026-11-29T17:19:48.467101+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-11-29T18:26:39.288240+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -92123,27 +92196,42 @@
         "55"
       ],
       "quality_audit": {
-        "checked_at": "2026-11-29T17:19:48.468370+00:00",
         "status": "PASS",
+        "checked_at": "2026-11-29T18:26:39.288240+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 190,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 870
-        },
-        "independent_domains": [
-          "theverge.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 870,
+          "source_access": [
+            {
+              "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.wired.com/live/cyber-monday-live-2026",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "theverge.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-11-30 01:26"
+    },
+    "published_at": "2026-11-29T18:26:39.288240+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "chi-phi-tu-lap-rap-mot-chiec-pc-co-cau-hinh-tuong-uong-playstation-5-la--71b9a83e",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-11-29T17:14:19.193277+00:00",
     "expires_at": "2026-11-30T17:14:19.193277+00:00",
     "source_urls": [
@@ -92159,7 +92247,7 @@
       "source_url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
       "published_at": "2026-11-29T16:45:00+00:00",
       "fetched_at": "2026-11-29T17:19:54.070929+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-11-29T18:26:39.288240+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -92328,22 +92416,522 @@
         "920"
       ],
       "quality_audit": {
-        "checked_at": "2026-11-29T17:19:54.072230+00:00",
         "status": "PASS",
+        "checked_at": "2026-11-29T18:26:39.288240+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 317,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1414
+          "body_chars": 1414,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-11-30 01:26"
+    },
+    "published_at": "2026-11-29T18:26:39.288240+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "dien-bien-tran-chung-ket-nations-championship-giua-nam-phi-va-phap-8c74c3bb",
+    "status": "HOLD",
+    "prepared_at": "2026-11-29T18:19:58.355781+00:00",
+    "expires_at": "2026-11-30T18:19:58.355781+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+      "https://www.france24.com/en/tv-shows/reporters/20261127-immigration-south-africa-no-longer-an-el-dorado-for-foreigners",
+      "https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "dien-bien-tran-chung-ket-nations-championship-giua-nam-phi-va-phap-8c74c3bb",
+      "title": "Dien bien tran chung ket Nations Championship giua Nam Phi va Phap",
+      "summary": "Cap nhat dien bien va nhung thong tin quan trong trong tran chung ket bong bau duc Nations Championship giua doi tuyen Nam Phi va Phap.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+      "published_at": "2026-11-29T17:02:53+00:00",
+      "fetched_at": "2026-11-29T18:20:02.766929+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tran chung ket giai dau bong bau duc Nations Championship giua hai doi tuyen Nam Phi va Phap tai Allianz Stadium dang dien ra voi nhieu dien bien kich tinh va cac pha an diem lien tuc tu ca hai ben trong hiep dau dau tien.",
+        "Doi tuyen Phap la nhung nguoi tao ra loi the ban dau nho cac pha lap cong cua Antoine Dupont voi mot pha ghi ban try o phut thu 8 cung cac cu sút phat chinh xac tu Thomas Ramos va pha intercept cua Attissogbe o phut 27 de nang cach biet len thanh 13-3.",
+        "Trong khi do, phia doi tuyen Nam Phi cung cho thay su no luc bam duoi ty so voi cac cu sut phat thanh cong cua Sacha Feinberg-Mngomezulu o phut 23, giup doi nha duy trì the tran giang co trong boi canh hang phong ngu cua ca hai doi phai lam viec het cong suat.",
+        "Cuoc doi dau trong tran chung ket nay tiep tuc phan anh su canh tranh gay gat giua hai cuong quoc bong bau duc hang dau the gioi khi cac tinh huong tranh chap bong tren san dien ra het suc quyet liet tu nhung phut dau tien."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Dien bien tran chung ket Nations Championship Nam Phi vs Phap",
+      "meta_description": "Tong hop cac tinh huong ghi diem va dien bien chinh trong tran chung ket bong bau duc Nations Championship giua Nam Phi va Phap.",
+      "keywords": [
+        "Nam Phi",
+        "Phap",
+        "Nations Championship",
+        "bong bau duc",
+        "chung ket"
+      ],
+      "slug": "dien-bien-tran-chung-ket-nations-championship-giua-nam-phi-va-phap-8c74c3bb",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 205,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+        "https://www.france24.com/en/tv-shows/reporters/20261127-immigration-south-africa-no-longer-an-el-dorado-for-foreigners",
+        "https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/tv-shows/reporters/20261127-immigration-south-africa-no-longer-an-el-dorado-for-foreigners",
+        "https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T17:02:53+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/tv-shows/reporters/20261127-immigration-south-africa-no-longer-an-el-dorado-for-foreigners",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-27T11:02:19+00:00"
+        },
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-26T21:20:37+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tran dau giua Nam Phi va Phap trong khuon kho Nations Championship dien ra tai Allianz Stadium.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "LIVEUpdated2m agoDaniel Gallanat Allianz StadiumSun 29 Nov 2026 12.12 ESTFirst published on Sun 29 Nov 2026 10.30 ESTShareKey events",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+              "snippet": "LIVEUpdated2m agoDaniel Gallanat Allianz StadiumSun 29 Nov 2026 12.12 ESTFirst published on Sun 29 Nov 2026 10.30 ESTShareKey events",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+              "page_sha256": "d098d4f4359450f05fda860fd32c245b38dbf24b840c2e5d27029df01f8dda16",
+              "snippet_sha256": "e1fcc3c72896f9053c5b6823fb0956b1e128dce2ebc860261287292d84b4658a",
+              "verified_at": "2026-11-29T18:20:02.766485+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Phap dan truoc Nam Phi voi ty so 13-3 sau pha ghi ban cua Attissogbe o phut 27.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "France 13-3 South Africa (Attissogbe, 27)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+              "snippet": "France 13-3 South Africa (Attissogbe, 27)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+              "page_sha256": "d098d4f4359450f05fda860fd32c245b38dbf24b840c2e5d27029df01f8dda16",
+              "snippet_sha256": "db82e1bffe13fcb6893fe3a6dde722deec1fdb02d4829cff65743c560487ef1e",
+              "verified_at": "2026-11-29T18:20:02.766485+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Antoine Dupont ghi try dau tien cho Phap o phut thu 8.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "France 5-0 South Africa (Dupont, 8)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+              "snippet": "France 5-0 South Africa (Dupont, 8)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+              "page_sha256": "d098d4f4359450f05fda860fd32c245b38dbf24b840c2e5d27029df01f8dda16",
+              "snippet_sha256": "62bef18654eacb99e6968766f78b3d5554008ad56d84b8b680cd62ed44863bc8",
+              "verified_at": "2026-11-29T18:20:02.766485+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bai viet cung cap cai nhin tong quan ve dien bien tran dau chung ket bong bau duc giua Nam Phi va Phap. Chung toi lam ro cac moc thoi gian ghi diem va cuc dien tran dau ma khong dua ra bat ky du doan nao.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-29T18:20:02.766971+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "23",
+        "27",
+        "8"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-11-29T18:20:02.767708+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 205,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 957
         },
         "independent_domains": [
-          "engadget.com",
-          "sportingnews.com"
+          "bbc.com",
+          "france24.com",
+          "theguardian.com"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-11-29T18:26:39.288240+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-29T18:26:39.288240+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 205,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 957,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "france24.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "tuong-lai-chinh-tri-cua-sanchez-bi-e-doa-khi-tay-ban-nha-to-chuc-cuoc-ba-48a84f27",
+    "status": "HOLD",
+    "prepared_at": "2026-11-29T18:19:58.355781+00:00",
+    "expires_at": "2026-11-30T18:19:58.355781+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+      "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+      "https://www.aljazeera.com/news/2026/11/26/andalusia-offers-a-glimpse-of-spains-future-as-the-far-right-gains-ground?traffic_source=rss"
+    ],
+    "article": {
+      "id": "tuong-lai-chinh-tri-cua-sanchez-bi-e-doa-khi-tay-ban-nha-to-chuc-cuoc-ba-48a84f27",
+      "title": "Tương lai chính trị của Sánchez bị đe dọa khi Tây Ban Nha tổ chức cuộc bầu cử cao cấp",
+      "summary": "Cuộc bầu cử quốc hội Tây Ban Nha diễn ra vào ngày 29 tháng 11 năm 2026, với sự tham gia của nhiều đảng phái chính trị. Đây là cuộc bầu cử quan trọng, có thể ảnh hưởng đến tương lai chính trị của Thủ tướng Pedro Sánchez và sự hình thành của chính phủ mới.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+      "published_at": "2026-11-29T17:05:27+00:00",
+      "fetched_at": "2026-11-29T18:21:57.921537+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cuộc bầu cử quốc hội Tây Ban Nha diễn ra vào ngày 29 tháng 11 năm 2026, với sự tham gia của nhiều đảng phái chính trị. Đây là cuộc bầu cử quan trọng, có thể ảnh hưởng đến tương lai chính trị của Thủ tướng Pedro Sánchez và sự hình thành của chính phủ mới.",
+        "Theo các nguồn tin, cuộc bầu cử này có thể dẫn đến việc đảng Vox, một đảng cực hữu, tham gia vào chính phủ. Điều này có thể gây ra những thay đổi lớn trong chính sách của Tây Ban Nha, đặc biệt là trong lĩnh vực di trú và an ninh.",
+        "Các cuộc thăm dò dư luận cho thấy đảng Vox đang gia tăng sự ủng hộ, đặc biệt là trong số các cử tri trẻ. Điều này có thể gây ra những lo ngại về sự cực đoan hóa của chính trị Tây Ban Nha và ảnh hưởng đến sự ổn định của khu vực.",
+        "Cuộc bầu cử này cũng có thể ảnh hưởng đến tương lai của Liên minh Châu Âu, vì Tây Ban Nha là một thành viên quan trọng của khối. Sự thay đổi trong chính phủ Tây Ban Nha có thể gây ra những tác động đến chính sách của EU, đặc biệt là trong lĩnh vực di trú và an ninh.",
+        "Tổng kết, cuộc bầu cử quốc hội Tây Ban Nha diễn ra vào ngày 29 tháng 11 năm 2026 là một sự kiện quan trọng, có thể ảnh hưởng đến tương lai chính trị của Thủ tướng Pedro Sánchez và sự hình thành của chính phủ mới. Sự tham gia của đảng Vox vào chính phủ có thể gây ra những thay đổi lớn trong chính sách của Tây Ban Nha và ảnh hưởng đến sự ổn định của khu vực."
+      ],
+      "generation_provider": "Cloudflare Workers AI:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "seo_title": "Tây Ban Nha tổ chức cuộc bầu cử cao cấp: Tương lai chính trị của Sánch",
+      "meta_description": "Cuộc bầu cử quốc hội Tây Ban Nha diễn ra vào ngày 29 tháng 11 năm 2026. Đây là cuộc bầu cử quan trọng, có thể ảnh hưởng đến tương lai chính trị của Thủ tướng Pe",
+      "keywords": [
+        "Tây Ban Nha",
+        "bầu cử",
+        "Pedro Sánchez",
+        "chính trị"
+      ],
+      "slug": "tuong-lai-chinh-tri-cua-sanchez-bi-e-doa-khi-tay-ban-nha-to-chuc-cuoc-ba-48a84f27",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 305,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+        "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+        "https://www.aljazeera.com/news/2026/11/26/andalusia-offers-a-glimpse-of-spains-future-as-the-far-right-gains-ground?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+        "https://www.aljazeera.com/news/2026/11/26/andalusia-offers-a-glimpse-of-spains-future-as-the-far-right-gains-ground?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T17:05:27+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T16:40:41+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/11/26/andalusia-offers-a-glimpse-of-spains-future-as-the-far-right-gains-ground?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-26T15:11:30+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Cuộc bầu cử quốc hội Tây Ban Nha diễn ra vào ngày 29 tháng 11 năm 2026",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "LIVEUpdated19s agoJakub Krupain MadridSun 29 Nov 2026 12.12 ESTFirst published on Sun 29 Nov 2026 11.00 ESTShareKey events",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+              "snippet": "LIVEUpdated19s agoJakub Krupain MadridSun 29 Nov 2026 12.12 ESTFirst published on Sun 29 Nov 2026 11.00 ESTShareKey events",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+              "page_sha256": "e8ab448f3980bd537815544a97a2c902ceff1bd6e4ff6a4daee5a40e3fd3dcbf",
+              "snippet_sha256": "8b7b9f5aa4e63c0fc947704cb7f07afe015212e9ed677e053ac33ca86847b12c",
+              "verified_at": "2026-11-29T18:21:57.921098+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đảng Vox đang gia tăng sự ủng hộ, đặc biệt là trong số các cử tri trẻ",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Voters have to show their identity cards(DNI; and this year they can use a digital version of it, too) at the polling station.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+              "snippet": "Voters have to show their identity cards(DNI; and this year they can use a digital version of it, too) at the polling station.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+              "page_sha256": "e8ab448f3980bd537815544a97a2c902ceff1bd6e4ff6a4daee5a40e3fd3dcbf",
+              "snippet_sha256": "ec13093326bef6a5e574e8011049155abb43389c32588bfd73bf4c44652b4004",
+              "verified_at": "2026-11-29T18:21:57.921098+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Cuộc bầu cử này có thể ảnh hưởng đến tương lai của Liên minh Châu Âu",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "There are 61,033 polling stations across the country,with 22,493 different electoral venues, and some 210,000 ballot boxes.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+              "snippet": "There are 61,033 polling stations across the country,with 22,493 different electoral venues, and some 210,000 ballot boxes.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+              "page_sha256": "e8ab448f3980bd537815544a97a2c902ceff1bd6e4ff6a4daee5a40e3fd3dcbf",
+              "snippet_sha256": "a3af8a22d8c521abb1c268ddcd0fd0575e79ffa8ac3f14cb36bdeac25f81411f",
+              "verified_at": "2026-11-29T18:21:57.921098+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết này cung cấp một cái nhìn tổng quan về cuộc bầu cử quốc hội Tây Ban Nha và sự tham gia của đảng Vox. Nó cũng phân tích những tác động có thể xảy ra đến tương lai chính trị của Thủ tướng Pedro Sánchez và sự hình thành của chính phủ mới. Ngoài ra, bài viết cũng đề cập đến những lo ngại về sự cực đoan hóa của chính trị Tây Ban Nha và ảnh hưởng đến sự ổn định của khu vực.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-29T18:21:57.921606+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-11-29T18:21:57.922497+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 305,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1334
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "france24.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-11-29T18:26:39.288240+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-29T18:26:39.288240+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 305,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1334,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "france24.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]
