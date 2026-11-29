@@ -2194,7 +2194,7 @@
   },
   {
     "queue_id": "81e3df641d8de7dce262",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T12:40:59.760509+00:00",
     "expires_at": "2026-12-02T12:38:20.398902+00:00",
     "category_hint": "sports",
@@ -2963,11 +2963,12 @@
       ]
     },
     "research_ready_at": "2026-11-29T12:40:59.760528+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tuyen-anh-anh-bai-australia-trong-tran-cau-kich-tinh-e-vo-ich-loat-tran--041cf2f0"
   },
   {
     "queue_id": "995a0a1f77e91acb44c2",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T12:40:58.281830+00:00",
     "expires_at": "2026-12-02T12:38:20.398902+00:00",
     "category_hint": "sports",
@@ -3531,11 +3532,12 @@
       ]
     },
     "research_ready_at": "2026-11-29T12:40:58.281851+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "scotland-oi-au-argentina-tai-nations-championship-hai-oi-thay-oi-lon-tru-661bded0"
   },
   {
     "queue_id": "e9e1d8638c10a0a5b206",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T12:40:56.521260+00:00",
     "expires_at": "2026-12-02T12:38:20.398902+00:00",
     "category_hint": "vietnam",
@@ -4395,11 +4397,12 @@
       ]
     },
     "research_ready_at": "2026-11-29T12:40:56.521282+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nha-tho-uc-ba-sai-gon-len-en-giang-sinh-2026-2813e63f"
   },
   {
     "queue_id": "a3911629b6f5e71d9422",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T12:40:48.299683+00:00",
     "expires_at": "2026-12-02T12:38:20.398902+00:00",
     "category_hint": "vietnam",
@@ -5176,7 +5179,8 @@
       ]
     },
     "research_ready_at": "2026-11-29T12:40:48.299706+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "khoi-to-6-bi-can-lien-quan-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-du-4a586b8e"
   },
   {
     "queue_id": "e8d8b84cf602e2e3a70f",
@@ -92361,7 +92365,7 @@
   },
   {
     "queue_id": "phat-hien-moi-ve-moc-thoi-gian-kich-hoat-ong-co-kien-tao-cua-trai-at-5050bfc3",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-11-29T12:41:41.799226+00:00",
     "expires_at": "2026-11-30T12:41:41.799226+00:00",
     "source_urls": [
@@ -92378,7 +92382,7 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
       "published_at": "2026-11-29T04:15:58+00:00",
       "fetched_at": "2026-11-29T12:41:46.048999+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-11-29T13:49:04.922416+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -92555,28 +92559,38 @@
         "2,5"
       ],
       "quality_audit": {
-        "checked_at": "2026-11-29T12:41:46.050382+00:00",
         "status": "PASS",
+        "checked_at": "2026-11-29T13:49:04.922416+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 378,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1698
-        },
-        "independent_domains": [
-          "arstechnica.com",
-          "sciencedaily.com",
-          "sportingnews.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1698,
+          "source_access": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "arstechnica.com",
+            "sciencedaily.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-11-29 20:49"
+    },
+    "published_at": "2026-11-29T13:49:04.922416+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "nghi-van-iran-su-dung-mang-internet-ve-tinh-starlink-trong-cac-cuoc-tan--2460805c",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-11-29T12:41:41.799226+00:00",
     "expires_at": "2026-11-30T12:41:41.799226+00:00",
     "source_urls": [
@@ -92595,7 +92609,7 @@
       "source_url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
       "published_at": "2026-11-29T12:05:31+00:00",
       "fetched_at": "2026-11-29T12:41:51.861770+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-11-29T13:49:04.922416+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -92808,26 +92822,36 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-11-29T12:41:51.862845+00:00",
         "status": "PASS",
+        "checked_at": "2026-11-29T13:49:04.922416+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 299,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1357
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "cnbc.com",
-          "dantri.com.vn",
-          "techcrunch.com",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1357,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "cnbc.com",
+            "dantri.com.vn",
+            "techcrunch.com",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-11-29 20:49"
+    },
+    "published_at": "2026-11-29T13:49:04.922416+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "thu-tuong-tay-ban-nha-pedro-sanchez-bo-phieu-trong-cuoc-tong-tuyen-cu-so-69582518",
@@ -93068,5 +93092,919 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "tuyen-anh-anh-bai-australia-trong-tran-cau-kich-tinh-e-vo-ich-loat-tran--041cf2f0",
+    "status": "HOLD",
+    "prepared_at": "2026-11-29T13:48:15.651372+00:00",
+    "expires_at": "2026-11-30T13:48:15.651372+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
+      "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+      "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "tuyen-anh-anh-bai-australia-trong-tran-cau-kich-tinh-e-vo-ich-loat-tran--041cf2f0",
+      "title": "Tuyển Anh đánh bại Australia trong trận cầu kịch tính để vô địch loạt trận T20",
+      "summary": "Tuyển Anh đã chính thức giành chiến thắng chung cuộc trong loạt trận T20 trước Australia sau màn so tài nghẹt thở tại Sydney, dù đội trưởng chủ nhà Mitch Marsh đã có một thế kỷ điểm vô cùng xuất sắc.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
+      "published_at": "2026-11-29T12:14:03+00:00",
+      "fetched_at": "2026-11-29T13:48:25.813140+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tuyển Anh đã chính thức khép lại loạt trận đấu T20 với Australia bằng chiến thắng nghẹt thở bảy điểm tại sân vận động Sydney Cricket Ground, qua đó vươn lên dẫn trước ba trận đấu trên tổng số bốn lượt trận và nắm chắc phần thắng trong tay khi vẫn còn một trận chưa đấu ở phía trước.",
+        "Trận đấu diễn ra trong không khí vô cùng căng thẳng khi tuyển Anh từng rơi vào tình thế khó khăn ở những phút đầu tiên sau khi hàng công liên tiếp để mất wicket quan trọng trên mặt sân có phần phức tạp. Tuy nhiên, màn trình diễn kiên cường của các cầu thủ tuyến dưới đã giúp đội khách lội ngược dòng thành công và thiết lập được tổng số điểm thử thách khá cao cho đối thủ cạnh tranh trực tiếp.",
+        "Đóng vai trò then chốt trong công cuộc cứu vãn tình thế cho tuyển Anh chính là Sam Curran với một nửa thế kỷ điểm bất bại đầy ấn tượng từ hai mươi sáu cú đánh, kết hợp cùng những đóng góp quan trọng từ các đồng đội ở tuyến dưới để đưa tổng điểm của đội khách lên mức một trăm tám mươi mốt điểm sau bảy lượt.",
+        "Phía bên kia chiến tuyến, đội trưởng Australia là Mitch Marsh đã thi đấu bùng nổ mãnh liệt và mang lại hy vọng lớn cho đội chủ nhà thông qua một trăm mười chín điểm từ năm mươi bảy lần đánh bóng. Dù vậy, nỗ lực cá nhân của Marsh vẫn không đủ để bù đắp khi các tay đập còn lại của Australia đều không thể vượt qua mốc mười tám điểm trong suốt cả trận đấu.",
+        "Bước vào thời điểm quyết định của trận đấu khi đội chủ nhà chỉ cần một khoảng cách điểm rất ngắn ở những phút cuối, tuyển Anh đã trao trọng trách cho cầu thủ ném bóng tốc độ Henry Crocombe. Bằng sự bình tĩnh đáng kinh ngạc trong những khoảnh khắc áp lực cao, cầu thủ trẻ này đã tận dụng tối đa cơ hội để giành lấy những wicket mang tính quyết định, khép lại hy vọng lội ngược dòng của đối thủ và mang về chiến thắng chung cuộc đầy xứng đáng cho đoàn quân đến từ xứ sở sương mù."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Anh vô địch loạt trận T20 trước Australia sau trận cầu kịch tính tại S",
+      "meta_description": "Tuyển Anh vượt qua Australia với cách biệt 7 điểm ở trận T20 thứ tư nhờ sự xuất sắc của Sam Curran và pha lập công quyết định từ Henry Crocombe.",
+      "keywords": [
+        "bong da",
+        "the thao",
+        "T20",
+        "Anh",
+        "Australia"
+      ],
+      "slug": "tuyen-anh-anh-bai-australia-trong-tran-cau-kich-tinh-e-vo-ich-loat-tran--041cf2f0",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 393,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
+        "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+        "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+        "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T12:14:03+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T10:20:00+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T12:27:37+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tuyển Anh đánh bại Australia trong trận T20 thứ tư với cách biệt bảy điểm tại Sydney để dẫn trước ba trên bốn trận trong loạt trận.",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Scorecard: Australia vs England, fourth T20I, Sydney",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+              "snippet": "Scorecard: Australia vs England, fourth T20I, Sydney",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+              "page_sha256": "7d48e3d5148cc7f0b855e7be38f105424c0f8ff9e8276e0190b9f06570b439f9",
+              "snippet_sha256": "df58a3efb3c7404aabaaf8fd3a7bc5931e9436485c7eda16495d65a33dedf798",
+              "verified_at": "2026-11-29T13:48:25.812553+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Mitch Marsh ghi một trăm mười chín điểm từ năm mươi bảy quả bóng nhưng không thể giúp Australia giành chiến thắng.",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow"
+          ],
+          "importance": "core",
+          "evidence_snippet": "England clinched a series win over Australia courtesy of a thrilling seven-run victory in the fourth T20I in Sydney, despite a magnificent hundred from Australia captain Mitch Marsh.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+              "snippet": "England clinched a series win over Australia courtesy of a thrilling seven-run victory in the fourth T20I in Sydney, despite a magnificent hundred from Australia captain Mitch Marsh.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+              "page_sha256": "7d48e3d5148cc7f0b855e7be38f105424c0f8ff9e8276e0190b9f06570b439f9",
+              "snippet_sha256": "a90792137b3b0e1482b1327119a5f322bda5af45127a9c7c4b76622694b42484",
+              "verified_at": "2026-11-29T13:48:25.812553+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sam Curran ghi năm mươi điểm không mất wicket từ hai mươi sáu bóng để vực dậy tuyển Anh đạt tổng số điểm một trăm tám mươi mốt.",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow"
+          ],
+          "importance": "core",
+          "evidence_snippet": "It means that England have the series sewn up with a match to spare, with the final game taking place in Canberra on Tuesday, where the tourists will be without skipper Harry Brook and wicketkeeper Jordan Cox, who both now join up with the Test squad in South Africa.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+              "snippet": "It means that England have the series sewn up with a match to spare, with the final game taking place in Canberra on Tuesday, where the tourists will be without skipper Harry Brook and wicketkeeper Jordan Cox, who both now join up with the Test squad in South Africa.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+              "page_sha256": "7d48e3d5148cc7f0b855e7be38f105424c0f8ff9e8276e0190b9f06570b439f9",
+              "snippet_sha256": "f2f47eac0f39fcef9ca040c5a3c79160a74ee1a81c7c0569aaee379596755c42",
+              "verified_at": "2026-11-29T13:48:25.812553+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Henry Crocombe thực hiện những cú ném quyết định ở lượt cuối cùng để loại bỏ Mitch Marsh và Joel Davies, bảo toàn chiến thắng cho Anh.",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow"
+          ],
+          "importance": "core",
+          "evidence_snippet": "With 12 required off the last, England turned to 25-year-old fast bowler Henry Crocombe, in just his third T20I appearance, and he delivered the decisive blow in a magnificent final over that accounted for the key wicket of Marsh and Joel Davies (0) off back-to-back deliveries.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+              "snippet": "With 12 required off the last, England turned to 25-year-old fast bowler Henry Crocombe, in just his third T20I appearance, and he delivered the decisive blow in a magnificent final over that accounted for the key wicket of Marsh and Joel Davies (0) off back-to-back deliveries.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+              "page_sha256": "7d48e3d5148cc7f0b855e7be38f105424c0f8ff9e8276e0190b9f06570b439f9",
+              "snippet_sha256": "afe58cd76835f4d677118756cd5b985d1cd17b46dcaac73d9606e111c56972dc",
+              "verified_at": "2026-11-29T13:48:25.812553+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết phân tích chi tiết diễn biến kịch tính của trận đấu T20 thứ tư giữa Anh và Australia, làm rõ vai trò bước ngoặt của Sam Curran ở hiệp đầu và bản lĩnh của Henry Crocombe ở những quả ném quyết định cuối trận, đồng thời ghi nhận nỗ lực đơn độc nhưng bất thành của đội trưởng Mitch Marsh.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-29T13:48:25.813238+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "20"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-11-29T13:48:25.814518+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 393,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1813
+        },
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[3] trích đoạn từ skysports.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-11-29T13:49:04.922416+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-29T13:49:04.922416+00:00",
+      "errors": [
+        "fact_ledger[3] trích đoạn từ skysports.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 393,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1813,
+        "source_access": [
+          {
+            "url": "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "scotland-oi-au-argentina-tai-nations-championship-hai-oi-thay-oi-lon-tru-661bded0",
+    "status": "HOLD",
+    "prepared_at": "2026-11-29T13:48:15.651372+00:00",
+    "expires_at": "2026-11-30T13:48:15.651372+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+      "https://www.bbc.co.uk/sport/rugby-union/articles/cwkgmdpdd25zo?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "scotland-oi-au-argentina-tai-nations-championship-hai-oi-thay-oi-lon-tru-661bded0",
+      "title": "Scotland đối đầu Argentina tại Nations Championship: Hai đội thay đổi lớn trước giờ G",
+      "summary": "Đội tuyển rugby Scotland thực hiện 11 sự thay đổi trong đội hình xuất phát khi bước vào trận đấu tranh hạng bảy với Argentina tại giải đấu Nations Championship diễn ra ở sân vận động Allianz, Twickenham.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+      "published_at": "2026-11-29T12:21:05+00:00",
+      "fetched_at": "2026-11-29T13:48:31.967676+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Đội tuyển rugby union Scotland bước vào trận đấu cuối cùng tại giải đấu Nations Championship gặp Argentina với 11 sự thay đổi trong đội hình xuất phát so với trận đấu trước đó. Cuộc đối đầu này diễn ra tại sân vận động Allianz, Twickenham, với mục tiêu tranh vị trí thứ bảy chung cuộc của giải đấu.",
+        "Huấn luyện viên trưởng Gregor Townsend chào đón sự trở lại của tiền vệ tài hoa Finn Russell cùng đội trưởng Rory Darge sau chấn thương. Trong khi đó, cầu thủ ghi nhiều try nhất lịch sử cho Scotland là Darcy Graham tiếp tục giữ vị trí ở hành lang cánh, cùng với các đồng đội như Rory Hutchinson, Jamie Dobie và Jonny Gray giữ lại suất đá chính từ chiến thắng trước Nhật Bản.",
+        "Ở phía bên kia chiến tuyến, đội tuyển Argentina dưới sự dẫn dắt của huấn luyện viên Felipe Contepomi cũng có những sự điều chỉnh nhân sự. Đội trưởng Julián Montoya tiếp tục dẫn dắt hàng tiền đạo Pumas, trong bối cảnh đội tuyển Nam Mỹ hướng tới việc cải thiện sự ổn định sau những kết quả gặp phải trước các đối thủ hàng đầu trong tháng này.",
+        "Trận đấu này là một phần trong ngày hội thể thao lớn tại Tây Nam London, nơi các bên đang cạnh tranh những thứ hạng cuối cùng của giải đấu quốc tế. Cả Scotland và Argentina đều sở hữu nhiều cá nhân có khả năng tạo ra khác biệt trên sân trong cuộc so tài đáng chú ý này."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Scotland đấu Argentina Nations Championship: Đội hình và thông tin trư",
+      "meta_description": "Cập nhật thông tin trước trận đấu rugby giữa Scotland và Argentina trong khuôn khổ Nations Championship tại Twickenham với nhiều thay đổi về lực lượng.",
+      "keywords": [
+        "Scotland",
+        "Argentina",
+        "Nations Championship",
+        "rugby union",
+        "Gregor Townsend",
+        "Twickenham"
+      ],
+      "slug": "scotland-oi-au-argentina-tai-nations-championship-hai-oi-thay-oi-lon-tru-661bded0",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 262,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+        "https://www.bbc.co.uk/sport/rugby-union/articles/cwkgmdpdd25zo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/sport/rugby-union/articles/cwkgmdpdd25zo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T12:21:05+00:00"
+        },
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwkgmdpdd25zo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-27T12:15:11+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Scotland thực hiện 11 thay đổi trong đội hình xuất phát gặp Argentina tại Nations Championship ở Twickenham.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Scotland:15 Blair Kinghorn; 14 Kyle Steyn, 13 Huw Jones, 12 Rory Hutchinson, 11 Darcy Graham; 10 Finn Russell, 9 Jamie Dobie; 1 Rory Sutherland, 2 Ewan Ashman, 3 D’Arcy Rae, 4 Gregor Brown, 5 Jonny Gray, 6 Josh Bayliss, 7 Rory Darge (capt), 8 Magnus Bradbury.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+              "snippet": "Scotland:15 Blair Kinghorn; 14 Kyle Steyn, 13 Huw Jones, 12 Rory Hutchinson, 11 Darcy Graham; 10 Finn Russell, 9 Jamie Dobie; 1 Rory Sutherland, 2 Ewan Ashman, 3 D’Arcy Rae, 4 Gregor Brown, 5 Jonny Gray, 6 Josh Bayliss, 7 Rory Darge (capt), 8 Magnus Bradbury.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+              "page_sha256": "0b9462ab0bbb0a55a2ddd9358f240bce270b3448362fd0b19160a5c57b947a43",
+              "snippet_sha256": "274d2177366070a99f24a0470ec6c903baf27683a495fb0eeec59278b139ea85",
+              "verified_at": "2026-11-29T13:48:31.967080+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Rory Darge trở lại sau chấn thương để làm đội trưởng Scotland, và Finn Russell trở lại vị trí fly-half.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Finn Russell returns at fly-half, with Blair Kinghorn at full-back and Huw Jones in midfield.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+              "snippet": "Finn Russell returns at fly-half, with Blair Kinghorn at full-back and Huw Jones in midfield.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+              "page_sha256": "0b9462ab0bbb0a55a2ddd9358f240bce270b3448362fd0b19160a5c57b947a43",
+              "snippet_sha256": "6922630718f6b2c9da79001252b17af66ed07b0d1bff3812fedd27aab2570693",
+              "verified_at": "2026-11-29T13:48:31.967080+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trận đấu giữa Scotland và Argentina là màn so tài mang tính chất tranh vị trí thứ bảy và thứ tám tại Nations Championship.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Argentina captain Julian Montoya (right) and Scotland captain Sione Tuipulotu with the Nations Championship Hemisphere Trophy.Photograph: John Sibley/Action Images/ReutersView image in fullscreenArgentina captain Julian Montoya (right) and Scotland captain Sione Tuipulotu with the Nations Championship Hemisphere Trophy.Photograph: John Sibley/Action Images/ReutersKey events",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+              "snippet": "Argentina captain Julian Montoya (right) and Scotland captain Sione Tuipulotu with the Nations Championship Hemisphere Trophy.Photograph: John Sibley/Action Images/ReutersView image in fullscreenArgentina captain Julian Montoya (right) and Scotland captain Sione Tuipulotu with the Nations Championship Hemisphere Trophy.Photograph: John Sibley/Action Images/ReutersKey events",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+              "page_sha256": "0b9462ab0bbb0a55a2ddd9358f240bce270b3448362fd0b19160a5c57b947a43",
+              "snippet_sha256": "4a02aaeac47503d5935a2e7f6e1cc5c3f94229b3877847d33a747843516407e1",
+              "verified_at": "2026-11-29T13:48:31.967080+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ những thay đổi lớn về nhân sự trong đội hình hai đội Scotland và Argentina trước thềm trận đấu phân hạng tại Nations Championship. Đồng thời, văn bản cung cấp bối cảnh về mục tiêu tranh vị trí thứ bảy và tình hình lực lượng của cả hai phía dựa trên các tài liệu chính thống.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-29T13:48:31.967751+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "11"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-11-29T13:48:31.968690+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 262,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1280
+        },
+        "independent_domains": [
+          "bbc.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-11-29T13:49:04.922416+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-29T13:49:04.922416+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 262,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1280,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "nha-tho-uc-ba-sai-gon-len-en-giang-sinh-2026-2813e63f",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-11-29T13:48:15.651372+00:00",
+    "expires_at": "2026-11-30T13:48:15.651372+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+      "https://dantri.com.vn/thoi-su/ben-trong-nha-tho-hon-100-nam-tuoi-o-ninh-binh-sau-vu-chay-20261129150550622.htm"
+    ],
+    "article": {
+      "id": "nha-tho-uc-ba-sai-gon-len-en-giang-sinh-2026-2813e63f",
+      "title": "Nhà thờ Đức Bà Sài Gòn lên đèn Giáng sinh 2026",
+      "summary": "Tối 8.12, nhà thờ Đức Bà Sài Gòn sẽ chính thức lên đèn Giáng sinh 2026, người dân và du khách có thể đến đây check-in, tận hưởng không khí lễ hội cuối năm.",
+      "category": "vietnam",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+      "published_at": "2026-11-29T09:27:00+00:00",
+      "fetched_at": "2026-11-29T13:48:57.975733+00:00",
+      "appnho_published_at": "2026-11-29T13:49:04.922416+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tối 8.12, nhà thờ Đức Bà Sài Gòn sẽ chính thức lên đèn Giáng sinh 2026, người dân và du khách có thể đến đây check-in, tận hưởng không khí lễ hội cuối năm.",
+        "Khác với sắc vàng chủ đạo năm ngoái, hệ thống đèn năm nay nổi bật với tông xanh kết hợp nhiều màu sắc, tạo diện mạo mới cho công trình kiến trúc hơn trăm năm tuổi.",
+        "Dự kiến, hệ thống đèn sẽ được thắp sáng hằng đêm để người dân và du khách có thể đến vui chơi, chụp ảnh trong dịp Giáng sinh và năm mới 2027."
+      ],
+      "generation_provider": "Cloudflare Workers AI:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "seo_title": "Nhà thờ Đức Bà Sài Gòn lên đèn Giáng sinh 2026",
+      "meta_description": "Tối 8.12, nhà thờ Đức Bà Sài Gòn sẽ chính thức lên đèn Giáng sinh 2026",
+      "keywords": [
+        "Nhà thờ Đức Bà Sài Gòn",
+        "Giáng sinh 2026",
+        "lễ hội cuối năm",
+        "Nhà thờ Đức Bà Sài Gòn lên đèn Giáng sinh 2026",
+        "Việt Nam"
+      ],
+      "slug": "nha-tho-uc-ba-sai-gon-len-en-giang-sinh-2026-2813e63f",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 102,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+        "https://dantri.com.vn/thoi-su/ben-trong-nha-tho-hon-100-nam-tuoi-o-ninh-binh-sau-vu-chay-20261129150550622.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/thoi-su/ben-trong-nha-tho-hon-100-nam-tuoi-o-ninh-binh-sau-vu-chay-20261129150550622.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T09:27:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/thoi-su/ben-trong-nha-tho-hon-100-nam-tuoi-o-ninh-binh-sau-vu-chay-20261129150550622.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T09:00:07+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Nhà thờ Đức Bà Sài Gòn sẽ chính thức lên đèn Giáng sinh 2026 vào tối 8.12",
+          "source_urls": [
+            "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Nhà thờ sẽ chính thức lên đèn đón Giáng sinh 2026 vào khoảng 18 giờ 45 ngày 8.12, sau khi kết thúc thánh lễ.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+              "snippet": "Nhà thờ sẽ chính thức lên đèn đón Giáng sinh 2026 vào khoảng 18 giờ 45 ngày 8.12, sau khi kết thúc thánh lễ.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+              "page_sha256": "1b89e087b1cdce13e2fac501a2ee7036c346bd80aff2253ec2c018bce1185135",
+              "snippet_sha256": "11184d71e8f687cc6233033abb3f3d740968882d0a8e543c16b4fdbeed09f81d",
+              "verified_at": "2026-11-29T13:48:57.975202+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hệ thống đèn năm nay nổi bật với tông xanh kết hợp nhiều màu sắc",
+          "source_urls": [
+            "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Khác với sắc vàng chủ đạo năm ngoái, hệ thống đèn năm nay nổi bật với tông xanh kết hợp nhiều màu sắc, tạo diện mạo mới cho công trình kiến trúc hơn trăm năm tuổi.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+              "snippet": "Khác với sắc vàng chủ đạo năm ngoái, hệ thống đèn năm nay nổi bật với tông xanh kết hợp nhiều màu sắc, tạo diện mạo mới cho công trình kiến trúc hơn trăm năm tuổi.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+              "page_sha256": "1b89e087b1cdce13e2fac501a2ee7036c346bd80aff2253ec2c018bce1185135",
+              "snippet_sha256": "e146e20545722059e9960a71d6df9b115fa60ae5d0d0c0f81a9c2f3a60d163a0",
+              "verified_at": "2026-11-29T13:48:57.975202+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Dự kiến, hệ thống đèn sẽ được thắp sáng hằng đêm để người dân và du khách có thể đến vui chơi, chụp ảnh trong dịp Giáng sinh và năm mới 2027",
+          "source_urls": [
+            "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Dự kiến, hệ thống đèn sẽ được thắp sáng hằng đêm để người dân và du khách có thể đến vui chơi, chụp ảnh trong dịp Giáng sinh và năm mới 2027.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+              "snippet": "Dự kiến, hệ thống đèn sẽ được thắp sáng hằng đêm để người dân và du khách có thể đến vui chơi, chụp ảnh trong dịp Giáng sinh và năm mới 2027.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+              "page_sha256": "1b89e087b1cdce13e2fac501a2ee7036c346bd80aff2253ec2c018bce1185135",
+              "snippet_sha256": "a2e7e98d2732cc0084b7c6fee6074c6baa5cd47bce2f613afee06bbcab8dfd02",
+              "verified_at": "2026-11-29T13:48:57.975202+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết này cung cấp thông tin về sự kiện nhà thờ Đức Bà Sài Gòn lên đèn Giáng sinh 2026, giúp người đọc hiểu rõ hơn về ý nghĩa và tầm quan trọng của sự kiện này. Đồng thời, bài viết cũng cung cấp thông tin về hệ thống đèn trang trí và thời gian thắp sáng, giúp người đọc có thể lên kế hoạch tham gia sự kiện.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-29T13:48:57.975791+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2026",
+        "2027",
+        "8.12"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-11-29T13:49:04.922416+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 102,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 459,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-11-29 20:49"
+    },
+    "published_at": "2026-11-29T13:49:04.922416+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "khoi-to-6-bi-can-lien-quan-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-du-4a586b8e",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-11-29T13:48:15.651372+00:00",
+    "expires_at": "2026-11-30T13:48:15.651372+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+      "https://thanhnien.vn/hau-kiem-thay-cho-giay-phep-xay-dung-185261128195039874.htm"
+    ],
+    "article": {
+      "id": "khoi-to-6-bi-can-lien-quan-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-du-4a586b8e",
+      "title": "Khởi tố 6 bị can liên quan vụ làm giả kết quả thí nghiệm vật liệu xây dựng",
+      "summary": "Cơ quan An ninh điều tra Công an tỉnh Hưng Yên đã khởi tố vụ án và 6 bị can liên quan đến hành vi làm giả kết quả thí nghiệm vật liệu xây dựng nhằm hợp thức hóa hồ sơ chất lượng công trình.",
+      "category": "vietnam",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+      "published_at": "2026-11-29T10:12:34+00:00",
+      "fetched_at": "2026-11-29T13:49:02.316471+00:00",
+      "appnho_published_at": "2026-11-29T13:49:04.922416+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngày 29/11, Công an tỉnh Hưng Yên cho biết Cơ quan An ninh điều tra đã khởi tố vụ án, khởi tố 6 bị can để điều tra về tội Làm giả con dấu, tài liệu của cơ quan, tổ chức; sử dụng con dấu, tài liệu giả của cơ quan, tổ chức.",
+        "Sáu người bị khởi tố gồm: Nguyễn Tiến Mạnh (SN 1964), Phạm Thị Hồng Hạnh (SN 1985), Vũ Thanh Trưởng (SN 1981), Phan Thị Nga (SN 1978), Đinh Thị Khánh Hà (SN 1980) và Đỗ Hữu Bằng (SN 1986).",
+        "Qua công tác nắm tình hình hoạt động của các phòng thí nghiệm chuyên ngành xây dựng trên địa bàn, Phòng An ninh kinh tế Công an tỉnh Hưng Yên phát hiện dấu hiệu làm giả giấy tờ, tài liệu trong hoạt động thí nghiệm và lập hồ sơ chất lượng công trình nhằm hợp thức hóa hồ sơ quản lý chất lượng để phục vụ việc thanh quyết toán.",
+        "Quá trình xác minh cho thấy sai phạm xảy ra tại Phòng kiểm định cơ lý vật liệu xây dựng LAS-XD567 thuộc Công ty cổ phần tư vấn thiết kế xây dựng Toàn Thắng và Trung tâm thí nghiệm và kiểm định chất lượng công trình LAS-XD53.002 thuộc Công ty cổ phần tư vấn khảo sát và thí nghiệm công trình.",
+        "Cơ quan chức năng đang tiếp tục điều tra, làm rõ trách nhiệm của các cơ quan, tổ chức và cá nhân có liên quan để xử lý theo quy định của pháp luật."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Khởi tố 6 bị can vụ làm giả kết quả thí nghiệm vật liệu xây dựng ở Hưn",
+      "meta_description": "Công an tỉnh Hưng Yên khởi tố 6 bị can về tội làm giả con dấu, tài liệu của cơ quan, tổ chức để hợp thức hóa hồ sơ chất lượng công trình xây dựng.",
+      "keywords": [
+        "khởi tố bị can",
+        "thí nghiệm vật liệu xây dựng",
+        "Hưng Yên",
+        "an ninh điều tra",
+        "làm giả tài liệu"
+      ],
+      "slug": "khoi-to-6-bi-can-lien-quan-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-du-4a586b8e",
+      "images": [],
+      "content_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/X%C3%A2y_d%E1%BB%B1ng_trang_web_MediaWiki_c%C6%A1_b%E1%BA%A3n_-_2023.pdf/page1-960px-X%C3%A2y_d%E1%BB%B1ng_trang_web_MediaWiki_c%C6%A1_b%E1%BA%A3n_-_2023.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "content_image_alt": "Khởi tố 6 bị can liên quan vụ làm giả kết quả thí nghiệm vật liệu xây dựng",
+      "content_image_credit": "Song Ngư (CC BY-SA 4.0)",
+      "content_image_credit_url": "https://commons.wikimedia.org/wiki/File:X%C3%A2y_d%E1%BB%B1ng_trang_web_MediaWiki_c%C6%A1_b%E1%BA%A3n_-_2023.pdf",
+      "word_count": 257,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+        "https://thanhnien.vn/hau-kiem-thay-cho-giay-phep-xay-dung-185261128195039874.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/hau-kiem-thay-cho-giay-phep-xay-dung-185261128195039874.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T10:12:34+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/hau-kiem-thay-cho-giay-phep-xay-dung-185261128195039874.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-28T22:50:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Cơ quan An ninh điều tra Công an tỉnh Hưng Yên khởi tố vụ án và 6 bị can về tội làm giả, sử dụng con dấu, tài liệu của cơ quan, tổ chức.",
+          "source_urls": [
+            "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Ngày 29/11, Công an tỉnh Hưng Yên cho biết, Cơ quan An ninh điều tra đã khởi tố vụ án, khởi tố 6 bị can để điều tra về tội Làm giả con dấu, tài liệu của cơ quan, tổ chức; sử dụng con dấu, tài liệu giả của cơ quan, tổ chức.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+              "snippet": "Ngày 29/11, Công an tỉnh Hưng Yên cho biết, Cơ quan An ninh điều tra đã khởi tố vụ án, khởi tố 6 bị can để điều tra về tội Làm giả con dấu, tài liệu của cơ quan, tổ chức; sử dụng con dấu, tài liệu giả của cơ quan, tổ chức.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+              "page_sha256": "a464165a3bbe38311772b4c7ed61d346d2cf8519d0852b3daf1a382c08702666",
+              "snippet_sha256": "fd0e3526a536adb69c87565da1bbac3d4d81880ce32004369fa1f06782013ebf",
+              "verified_at": "2026-11-29T13:49:02.315953+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Danh sách 6 bị can gồm Nguyễn Tiến Mạnh, Phạm Thị Hồng Hạnh, Vũ Thanh Trưởng, Phan Thị Nga, Đinh Thị Khánh Hà và Đỗ Hữu Bằng.",
+          "source_urls": [
+            "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "6 bị can bị khởi tố gồm: Nguyễn Tiến Mạnh (SN 1964), Phạm Thị Hồng Hạnh (SN 1985), Vũ Thanh Trưởng (SN 1981), Phan Thị Nga (SN 1978), Đinh Thị Khánh Hà (SN 1980) và Đỗ Hữu Bằng (SN 1986).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+              "snippet": "6 bị can bị khởi tố gồm: Nguyễn Tiến Mạnh (SN 1964), Phạm Thị Hồng Hạnh (SN 1985), Vũ Thanh Trưởng (SN 1981), Phan Thị Nga (SN 1978), Đinh Thị Khánh Hà (SN 1980) và Đỗ Hữu Bằng (SN 1986).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+              "page_sha256": "a464165a3bbe38311772b4c7ed61d346d2cf8519d0852b3daf1a382c08702666",
+              "snippet_sha256": "2e47e4cf15f7656046171a6117214e632ddc8a71d6b8170f3866b8fe24e50044",
+              "verified_at": "2026-11-29T13:49:02.315953+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sai phạm xảy ra tại Phòng kiểm định cơ lý vật liệu xây dựng LAS-XD567 thuộc Công ty cổ phần tư vấn thiết kế xây dựng Toàn Thắng và Trung tâm thí nghiệm và kiểm định chất lượng công trình LAS-XD53.002.",
+          "source_urls": [
+            "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Quá trình xác minh, Phòng An ninh kinh tế phối hợp với Cơ quan An ninh điều tra xác định sai phạm xảy ra tại Phòng kiểm định cơ lý vật liệu xây dựng LAS-XD567 thuộc Công ty cổ phần tư vấn thiết kế xây dựng Toàn Thắng và Trung tâm thí nghiệm và kiểm định chất lượng công trình LAS-XD53.002 thuộc Công ty cổ phần tư vấn khảo sát và thí nghiệm công trình.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+              "snippet": "Quá trình xác minh, Phòng An ninh kinh tế phối hợp với Cơ quan An ninh điều tra xác định sai phạm xảy ra tại Phòng kiểm định cơ lý vật liệu xây dựng LAS-XD567 thuộc Công ty cổ phần tư vấn thiết kế xây dựng Toàn Thắng và Trung tâm thí nghiệm và kiểm định chất lượng công trình LAS-XD53.002 thuộc Công ty cổ phần tư vấn khảo sát và thí nghiệm công trình.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+              "page_sha256": "a464165a3bbe38311772b4c7ed61d346d2cf8519d0852b3daf1a382c08702666",
+              "snippet_sha256": "83a83874a11f70405e716de726151561096b1e627327ace3d7abd8aab8c3dafb",
+              "verified_at": "2026-11-29T13:49:02.315953+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ thông tin chi tiết về quyết định khởi tố 6 bị can trong vụ án làm giả kết quả thí nghiệm vật liệu xây dựng tại Hưng Yên. Nội dung tập trung xác định rõ danh tính các bị can, tội danh và các đơn vị phòng thí nghiệm chuyên ngành xây dựng liên quan trực tiếp đến sai phạm.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-29T13:49:02.316547+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1964",
+        "1978",
+        "1980",
+        "1981",
+        "1985",
+        "1986",
+        "53.002",
+        "567",
+        "6"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-11-29T13:49:04.922416+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 257,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1172,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "content_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "publication_slot": "2026-11-29 20:49"
+    },
+    "published_at": "2026-11-29T13:49:04.922416+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]

@@ -1325,5 +1325,25 @@
         "reason": "Candidate freshness window expired before publication"
       }
     ]
+  },
+  {
+    "slot": "2026-11-29 20:49",
+    "slot_kind": "digest",
+    "checked_at": "2026-11-29T13:49:04.922416+00:00",
+    "prepared_candidates": 41,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "tuyen-anh-anh-bai-australia-trong-tran-cau-kich-tinh-e-vo-ich-loat-tran--041cf2f0",
+        "status": "HOLD",
+        "reason": "fact_ledger[3] trích đoạn từ skysports.com không còn xuất hiện tại thời điểm xuất bản"
+      },
+      {
+        "id": "scotland-oi-au-argentina-tai-nations-championship-hai-oi-thay-oi-lon-tru-661bded0",
+        "status": "HOLD",
+        "reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]
