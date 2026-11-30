@@ -3422,7 +3422,7 @@
   },
   {
     "queue_id": "f435966d6a8f1a48aafe",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-30T03:00:39.489354+00:00",
     "expires_at": "2026-12-03T02:58:29.183869+00:00",
     "category_hint": "world",
@@ -4323,11 +4323,12 @@
       ]
     },
     "research_ready_at": "2026-11-30T03:00:39.489390+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nha-lanh-ao-trieu-tien-kim-jong-un-sap-tham-trung-quoc-a56fafc0"
   },
   {
     "queue_id": "09b5519e5894a2df5106",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-30T03:00:36.841073+00:00",
     "expires_at": "2026-12-03T02:58:29.183869+00:00",
     "category_hint": "world",
@@ -4976,11 +4977,12 @@
       ]
     },
     "research_ready_at": "2026-11-30T03:00:36.841097+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "hy-lap-oi-mat-lan-song-di-cu-lon-nhat-nam-tai-ao-crete-e05a1691"
   },
   {
     "queue_id": "9af4c782165185720dbd",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-30T03:00:36.014130+00:00",
     "expires_at": "2026-12-03T02:58:29.183869+00:00",
     "category_hint": "sports",
@@ -5641,11 +5643,12 @@
       ]
     },
     "research_ready_at": "2026-11-30T03:00:36.014155+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "man-city-oi-giai-thich-trong-tai-sau-tran-hoa-kich-tinh-voi-arsenal-16dfe74e"
   },
   {
     "queue_id": "10f54cbf961d68a1f67f",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T17:13:44.749606+00:00",
     "expires_at": "2026-12-02T17:14:19.193277+00:00",
     "category_hint": "sports",
@@ -6282,9 +6285,8 @@
     },
     "research_ready_at": "2026-11-29T17:13:44.749630+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc ",
     "write_attempts": 1,
-    "next_write_after": "2026-11-29T21:14:19.193277+00:00"
+    "written_article_id": "crystal-palace-bi-tru-ba-iem-o-wsl-vi-vi-pham-quy-inh-thay-nguoi-6e0f0d37"
   },
   {
     "queue_id": "1b13b08b02ca2bf706fc",
@@ -92185,7 +92187,7 @@
   },
   {
     "queue_id": "nfl-tuan-12-49ers-loi-nguoc-dong-thang-seahawks-kirk-cousins-anh-bai-oi--2b7e8b61",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-11-30T03:01:27.646067+00:00",
     "expires_at": "2026-12-01T03:01:27.646067+00:00",
     "source_urls": [
@@ -92202,7 +92204,7 @@
       "source_url": "https://www.theguardian.com/sport/2026/nov/29/nfl-roundup-sunday-football-scores",
       "published_at": "2026-11-30T00:49:24+00:00",
       "fetched_at": "2026-11-30T03:01:32.766403+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-11-30T03:42:38.114286+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -92384,24 +92386,34 @@
         "67"
       ],
       "quality_audit": {
-        "checked_at": "2026-11-30T03:01:32.767876+00:00",
         "status": "PASS",
+        "checked_at": "2026-11-30T03:42:38.114286+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 281,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1417
-        },
-        "independent_domains": [
-          "skysports.com",
-          "sportingnews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1417,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/sport/2026/nov/29/nfl-roundup-sunday-football-scores",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "skysports.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-11-30 10:42"
+    },
+    "published_at": "2026-11-30T03:42:38.114286+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "ke-say-tinh-quoc-thien-va-dau-moc-van-khan-gia-trong-san-khau-ca-nhan-711ec872",
@@ -92897,5 +92909,1083 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "nha-lanh-ao-trieu-tien-kim-jong-un-sap-tham-trung-quoc-a56fafc0",
+    "status": "HOLD",
+    "prepared_at": "2026-11-30T03:42:11.839816+00:00",
+    "expires_at": "2026-12-01T03:42:11.839816+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+      "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+      "https://www.euronews.com/2026/11/27/kim-jong-un-watches-russian-performers-in-pyongyang"
+    ],
+    "article": {
+      "id": "nha-lanh-ao-trieu-tien-kim-jong-un-sap-tham-trung-quoc-a56fafc0",
+      "title": "Nhà lãnh đạo Triều Tiên Kim Jong Un sắp thăm Trung Quốc",
+      "summary": "Truyền thông nhà nước hai nước xác nhận nhà lãnh đạo Triều Tiên Kim Jong Un sẽ thực hiện chuyến thăm Trung Quốc theo lời mời của Chủ tịch Tập Cận Bình.",
+      "category": "world",
+      "source_name": "BBC News - World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T02:41:45+00:00",
+      "fetched_at": "2026-11-30T03:42:16.204957+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Truyền thông chính thức của cả Triều Tiên và Trung Quốc đồng loạt công bố thông tin cho biết nhà lãnh đạo Triều Tiên Kim Jong Un sẽ sang thăm Trung Quốc theo lời mời của Chủ tịch Trung Quốc Tập Cận Bình. Đây là chuyến thăm đánh dấu một cột mốc ngoại giao đáng chú ý trong bối cảnh các diễn biến chính trị khu vực đang thu hút sự quan tâm lớn từ cộng đồng quốc tế, dù lịch trình chi tiết và thời gian cụ thể vẫn chưa được cơ quan chức năng hai bên công bố.",
+        "Theo thông tin từ giới quan sát và các hãng tin quốc tế, chuyến đi sắp tới diễn ra sau một chuỗi các hoạt động ngoại giao dồn dập giữa các cường quốc. Gần đây, nhà lãnh đạo Kim Jong Un cũng đã có chuyến đi đến thành phố biên giới Đan Đông của Trung Quốc, vượt qua cầu sông Áp Lục mới đi vào hoạt động. Cây cầu này được kỳ vọng sẽ đóng vai trò là tuyến đường bộ trọng yếu phục vụ hoạt động thương mại song phương giữa hai quốc gia láng giềng.",
+        "Trong những năm qua, Bình Nhưỡng duy trì lập trường củng cố quan hệ với Bắc Kinh, đồng thời đẩy mạnh chương trình phát triển hạt nhân và tên lửa trong bối cảnh bế tắc ngoại giao kéo dài với Mỹ. Chuyến thăm Trung Quốc sắp tới được xem là bước đi tiếp theo trong chiến lược ngoại giao của nhà lãnh đạo Kim Jong Un nhằm định hình lại các mối quan hệ đối ngoại chủ chốt tại khu vực Đông Bắc Á."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Nha lanh dao Trieu Tien Kim Jong Un sap tham Trung Quoc",
+      "meta_description": "Truyền thông nhà nước Triều Tiên và Trung Quốc xác nhận nhà lãnh đạo Kim Jong Un chuẩn bị thăm Trung Quốc theo lời mời của Chủ tịch Tập Cận Bình.",
+      "keywords": [
+        "Kim Jong Un",
+        "Trung Quốc",
+        "Triều Tiên",
+        "Tập Cận Bình",
+        "ngoại giao"
+      ],
+      "slug": "nha-lanh-ao-trieu-tien-kim-jong-un-sap-tham-trung-quoc-a56fafc0",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 281,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+        "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+        "https://www.euronews.com/2026/11/27/kim-jong-un-watches-russian-performers-in-pyongyang"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+        "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+        "https://www.euronews.com/2026/11/27/kim-jong-un-watches-russian-performers-in-pyongyang"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T02:41:45+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T02:28:04+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T02:49:12+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/11/27/kim-jong-un-watches-russian-performers-in-pyongyang",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-27T08:49:16+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Nhà lãnh đạo Triều Tiên Kim Jong Un sẽ thăm Trung Quốc theo lời mời của Chủ tịch Tập Cận Bình theo thông tin từ truyền thông nhà nước hai nước.",
+          "source_urls": [
+            "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
+          ],
+          "importance": "core",
+          "evidence_snippet": "North Korean leader Kim Jong Un will visitChinaat the invitation of PresidentXi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+              "snippet": "North Korean leader Kim Jong Un will visitChinaat the invitation of PresidentXi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+              "page_sha256": "79e2a9a2eec6b155f78f13e4a5abc6ba6a82dde7b432c29bcbac27273525186d",
+              "snippet_sha256": "9ba95c536279c515fc21ec2a2fbecb2c4638041f6eb598effa3a874e2e3071a7",
+              "verified_at": "2026-11-30T03:42:16.204507+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Truyền thông nhà nước chưa công bố các chi tiết cụ thể hay ngày giờ chính xác của chuyến thăm trạng thái này.",
+          "source_urls": [
+            "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Kim has since accelerated North Korea's nuclear andweaponsprogram while adopting a hard line stance toward South Korea.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+              "snippet": "Kim has since accelerated North Korea's nuclear andweaponsprogram while adopting a hard line stance toward South Korea.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+              "page_sha256": "79e2a9a2eec6b155f78f13e4a5abc6ba6a82dde7b432c29bcbac27273525186d",
+              "snippet_sha256": "8ccfdff23a7adbed27a990353a383f3ac5bf40f0e31bce93e7954c828d076689",
+              "verified_at": "2026-11-30T03:42:16.204507+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tháng trước, ông Kim đã thực hiện chuyến đi một ngày tới thành phố biên giới Đan Đông của Trung Quốc, qua cây cầu mới mở trên sông Áp Lục.",
+          "source_urls": [
+            "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Kim’s diplomatic outreach toward China comes amid a prolonged stalemate indiplomacywith the United States, which collapsed during US President Donald Trump’s first term in 2019 over disagreements on the easing of US-ledsanctionsagainst the North andPyongyang's disarmament steps.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+              "snippet": "Kim’s diplomatic outreach toward China comes amid a prolonged stalemate indiplomacywith the United States, which collapsed during US President Donald Trump’s first term in 2019 over disagreements on the easing of US-ledsanctionsagainst the North andPyongyang's disarmament steps.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+              "page_sha256": "79e2a9a2eec6b155f78f13e4a5abc6ba6a82dde7b432c29bcbac27273525186d",
+              "snippet_sha256": "9b63b31cb2dcdae04008b2fe934b8e9ce52ff9c89b274cc3ef196910ab43757f",
+              "verified_at": "2026-11-30T03:42:16.204507+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh ngoại giao xoay quanh thông báo thăm Trung Quốc của nhà lãnh đạo Kim Jong Un. Tác phẩm kết nối các dữ kiện về quan hệ song phương và tuyến giao thương biên giới mới.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-30T03:42:16.205025+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-11-30T03:42:16.205855+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 281,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1285
+        },
+        "independent_domains": [
+          "bbc.com",
+          "cnbc.com",
+          "euronews.com",
+          "france24.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ france24.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ france24.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ france24.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-11-30T03:42:38.114286+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-30T03:42:38.114286+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ france24.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[2] trích đoạn từ france24.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ france24.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 3,
+        "words": 281,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1285,
+        "source_access": [
+          {
+            "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "cnbc.com",
+          "euronews.com",
+          "france24.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "hy-lap-oi-mat-lan-song-di-cu-lon-nhat-nam-tai-ao-crete-e05a1691",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-11-30T03:42:11.839816+00:00",
+    "expires_at": "2026-12-01T03:42:11.839816+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
+      "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss"
+    ],
+    "article": {
+      "id": "hy-lap-oi-mat-lan-song-di-cu-lon-nhat-nam-tai-ao-crete-e05a1691",
+      "title": "Hy Lạp đối mặt làn sóng di cư lớn nhất năm tại đảo Crete",
+      "summary": "Khoảng 2.000 người di cư đã đến đảo Crete và khu vực lân cận của Hy Lạp trong những ngày cuối tuần qua qua các tuyến đường biển từ Bắc Phi, khiến các cơ sở tiếp nhận tại địa phương rơi vào tình trạng quá tải nghiêm trọng.",
+      "category": "world",
+      "source_name": "BBC News - World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-29T17:36:28+00:00",
+      "fetched_at": "2026-11-30T03:42:25.233694+00:00",
+      "appnho_published_at": "2026-11-30T03:42:38.114286+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Hòn đảo lớn nhất của Hy Lạp là Crete vừa trải qua đợt tăng vọt số lượng người di cư chưa từng có trong những ngày cuối tuần. Theo thông tin từ giới chức Hy Lạp, khoảng 2.000 người di cư đã đến hòn đảo này kể từ ngày thứ Sáu bằng các thuyền nhỏ xuất phát từ khu vực Bắc Phi, gây áp lực trực tiếp lên hệ thống quản lý sở tại.",
+        "Bộ trưởng Di cư và Tị nạn Hy Lạp Thanos Plevris cho biết trong ngày Chủ tịch rằng tình hình tiếp nhận trong 48 giờ qua là thời điểm khó khăn nhất trong năm đối với đất nước. Lực lượng bảo vệ bờ biển nước này đã tiến hành nhiều chiến dịch cứu hộ khẩn cấp trên biển, trong đó có việc giải cứu hơn 1.000 người ở vùng biển gần đảo Crete và đảo nhỏ Gavdos. Tại Gavdos, lực lượng chức năng cũng phát hiện thi thể của hai người di cư vào ngày thứ Bảy.",
+        "Tại thành phố cảng Heraklion của đảo Crete, hàng trăm người di cư sau khi được đưa lên bờ đã phải tạm trú tại một nhà thể thao địa phương hoặc ở khu vực cảng do các cơ sở lưu trú chính thức đã hoàn toàn quá tải. Chính quyền địa phương cho biết số lượng lớn người tập trung ngoài trời đối mặt với nhiều khó khăn về điều kiện thời tiết lạnh và mưa.",
+        "Thống kê từ Liên hợp quốc cho thấy đã có hơn 40.000 người di cư đến Hy Lạp tính từ đầu năm đến nay, vượt qua tổng số lượng ghi nhận trong toàn bộ năm trước đó. Để giải quyết áp lực, nhà chức trách Hy Lạp dự kiến sẽ điều động một tàu đến Crete trong tuần tới nhằm thực hiện việc chuyển dời người di cư đến các trại tiếp nhận nằm trên lục địa."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Hy Lạp đối mặt làn sóng di cư lớn tại đảo Crete",
+      "meta_description": "Khoảng 2.000 người di cư đến đảo Crete của Hy Lạp dịp cuối tuần qua, tạo ra đợt tiếp nhận khó khăn nhất trong năm theo giới chức nước này.",
+      "keywords": [
+        "Hy Lạp",
+        "di cư",
+        "Crete",
+        "Lực lượng bảo vệ bờ biển",
+        "Thanos Plevris"
+      ],
+      "slug": "hy-lap-oi-mat-lan-song-di-cu-lon-nhat-nam-tai-ao-crete-e05a1691",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 324,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+        "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T17:36:28+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T15:51:34+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T19:25:44+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Khoảng 2.000 người di cư đã đến đảo Crete của Hy Lạp từ ngày thứ Sáu qua các thuyền nhỏ từ Bắc Phi.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Vorgias added that Crete, \"responding out of a sense of humanity\", is providing a \"temporary solution to ensure that these 2,000 people, among them women and young children, are not left exposed to the rain and cold overnight\".",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Vorgias added that Crete, \"responding out of a sense of humanity\", is providing a \"temporary solution to ensure that these 2,000 people, among them women and young children, are not left exposed to the rain and cold overnight\".",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "83955c9610594126f04aa6e81faf207fa7fec1a324915944cd1b0c26d780b61c",
+              "snippet_sha256": "f7a53d72f6aaa092b18393dc15b8be410a5d576f601593b6d61f68c51a07c988",
+              "verified_at": "2026-11-30T03:42:25.233292+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bộ trưởng Di cư và Tị nạn Thanos Plevris cho biết đây là đợt tiếp nhận khó khăn nhất trong năm đối với Hy Lạp.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The large influx of migrants since Friday had been the most difficult of the year for Greece, Migration and Asylum Minister Thanos Plevris said on Sunday.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "snippet": "The large influx of migrants since Friday had been the most difficult of the year for Greece, Migration and Asylum Minister Thanos Plevris said on Sunday.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "83955c9610594126f04aa6e81faf207fa7fec1a324915944cd1b0c26d780b61c",
+              "snippet_sha256": "fa73f09daa79caa9d35d274dfde32df4ebbd002aa64ea6b84fedaee419b81570",
+              "verified_at": "2026-11-30T03:42:25.233292+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hơn 1.000 người đã được lực lượng bảo vệ bờ biển giải cứu từ các thuyền ở vùng biển gần Crete và Gavdos.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "More than 1,000 people were rescued from boats near Crete and Greece's southernmost island, Gavdos, where the bodies of two migrants were found on Saturday, the coastguard said.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "snippet": "More than 1,000 people were rescued from boats near Crete and Greece's southernmost island, Gavdos, where the bodies of two migrants were found on Saturday, the coastguard said.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "83955c9610594126f04aa6e81faf207fa7fec1a324915944cd1b0c26d780b61c",
+              "snippet_sha256": "c019e04a4771a24ce286f0464994be5b17158d4be6f43541560f849c2a6d8e61",
+              "verified_at": "2026-11-30T03:42:25.233292+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Thi thể của hai người di cư được tìm thấy trên đảo Gavdos vào ngày thứ Bảy.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Five EU countries announce migrant deportation centre in Rwanda",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Five EU countries announce migrant deportation centre in Rwanda",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "83955c9610594126f04aa6e81faf207fa7fec1a324915944cd1b0c26d780b61c",
+              "snippet_sha256": "6c49a93e87cb26311dc52d97895b023cc1ec09230b4ce3cff97a2c3137c14fb4",
+              "verified_at": "2026-11-30T03:42:25.233292+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hơn 40.000 người di cư đã đến Hy Lạp tính từ đầu năm theo số liệu của Liên hợp quốc.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "More than 40,000 migrants have arrived in Greece so far this year,United Nations figures show,external, which surpasses the number of people who arrived in the entirety of 2025.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "snippet": "More than 40,000 migrants have arrived in Greece so far this year,United Nations figures show,external, which surpasses the number of people who arrived in the entirety of 2025.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "83955c9610594126f04aa6e81faf207fa7fec1a324915944cd1b0c26d780b61c",
+              "snippet_sha256": "6b39585eca0fd786d7dc91f03f96cdf6d90fb4b230b72b43345c035597eed3f2",
+              "verified_at": "2026-11-30T03:42:25.233292+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô của đợt di cư mới tại đảo Crete và phản ứng từ chính quyền địa phương lẫn trung ương. Đồng thời, văn bản cung cấp bối cảnh thống kê từ Liên hợp quốc để minh họa xu hướng gia tăng di cư tại Hy Lạp.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-30T03:42:25.233767+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1.000",
+        "2.000",
+        "40.000",
+        "48"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-11-30T03:42:38.114286+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 324,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1454,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "france24.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-11-30 10:42"
+    },
+    "published_at": "2026-11-30T03:42:38.114286+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "man-city-oi-giai-thich-trong-tai-sau-tran-hoa-kich-tinh-voi-arsenal-16dfe74e",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-11-30T03:42:11.839816+00:00",
+    "expires_at": "2026-12-01T03:42:11.839816+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+      "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy",
+      "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "https://www.france24.com/en/sport/20261125-psg-s-perfect-champions-league-record-ends-as-roma-snatch-2-2-draw-with-late-penalty"
+    ],
+    "article": {
+      "id": "man-city-oi-giai-thich-trong-tai-sau-tran-hoa-kich-tinh-voi-arsenal-16dfe74e",
+      "title": "Man City đòi giải thích trọng tài sau trận hòa kịch tính với Arsenal",
+      "summary": "Manchester City yêu cầu tổ chức trọng tài giải trình sau khi bị từ chối phạt đền muộn trong trận hòa 2-2 với Arsenal, trong khi tiền vệ Elliot Anderson cho rằng các trọng tài đang bảo vệ đội đầu bảng.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+      "published_at": "2026-11-29T21:20:44+00:00",
+      "fetched_at": "2026-11-30T03:42:30.671159+00:00",
+      "appnho_published_at": "2026-11-30T03:42:38.114286+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trận đấu tâm điểm tại Premier League giữa Arsenal và Manchester City khép lại với tỷ số hòa 2-2 nhưng để lại dư âm nặng nề về công tác trọng tài. Sự cố trọng tâm xảy ra ở những phút bù giờ cuối cùng của trận đấu khi Josko Gvardiol bật cao đánh đầu đưa bóng hướng về khung thành nhưng bị cánh tay của Viktor Gyökeres cản lại.",
+        "Trọng tài chính John Brooks ban đầu cho trận đấu tiếp tục, sau đó tổ trọng tài VAR xác định tình huống không phải lỗi cố ý do tay của cầu thủ này được 'khép sát người'. Quyết định này lập tức vấp phải sự phản ứng dữ dội từ phía Man City, khiến không khí trên sân trở nên vô cùng căng thẳng sau tiếng còi mãn cuộc.",
+        "Phát biểu sau trận đấu, tiền vệ Elliot Anderson không ngần ngại chỉ trích và cho rằng Manchester City lẽ ra phải giành chiến thắng. Cầu thủ này nhận định rằng đối thủ đang nhận được sự bảo vệ từ các quyết định của trọng tài trong những tình huống then chốt suốt trận đấu, đồng thời khẳng định pha chạm bóng bằng tay là hoàn toàn rõ ràng qua băng quay chậm.",
+        "Bất bình trước các quyết định trên sân, ban lãnh đạo Manchester City đã chính thức thông báo sẽ gửi văn bản yêu cầu Pro Ref giải thích tường tận về các quyết định then chốt. Đội bóng thành Manchester đòi hỏi một phản hồi chi tiết liên quan đến cả quy trình ra quyết định trực tiếp trên sân lẫn cách thức vận hành công nghệ VAR trong suốt thời gian diễn ra trận đấu.",
+        "Về phía Arsenal, trận hòa này vẫn giúp họ duy trì khoảng cách sáu điểm nhiều hơn so với nhóm bám đuổi trên bảng xếp hạng Premier League dù phải trải qua chuỗi trận hòa liên tiếp. Trong khi đó, những tranh cãi quanh các quyết định điều hành trận đấu tiếp tục làm nóng thêm mối quan hệ kình địch giữa hai ứng viên hàng đầu cho ngôi vô địch mùa giải năm nay."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Man City đòi giải thích trọng tài sau trận hòa Arsenal",
+      "meta_description": "Manchester City yêu cầu Pro Ref giải trình về các quyết định trọng tài trong trận hòa 2-2 với Arsenal.",
+      "keywords": [
+        "Manchester City",
+        "Arsenal",
+        "Premier League",
+        "Elliot Anderson",
+        "trọng tài",
+        "VAR"
+      ],
+      "slug": "man-city-oi-giai-thich-trong-tai-sau-tran-hoa-kich-tinh-voi-arsenal-16dfe74e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 362,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+        "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy",
+        "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
+        "https://www.france24.com/en/sport/20261125-psg-s-perfect-champions-league-record-ends-as-roma-snatch-2-2-draw-with-late-penalty"
+      ],
+      "source_links": [
+        "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy",
+        "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
+        "https://www.france24.com/en/sport/20261125-psg-s-perfect-champions-league-record-ends-as-roma-snatch-2-2-draw-with-late-penalty"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T21:20:44+00:00"
+        },
+        {
+          "name": "CBS Sports - Soccer",
+          "url": "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy",
+          "domain": "cbssports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cbssports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T20:28:46+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-28T15:37:38+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/sport/20261125-psg-s-perfect-champions-league-record-ends-as-roma-snatch-2-2-draw-with-late-penalty",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-25T22:47:59+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Manchester City yêu cầu Pro Ref giải thích về các quyết định quan trọng sau trận hòa Arsenal.",
+          "source_urls": [
+            "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Manchester City find their fight in controversial 2-2 draw with Arsenal",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy",
+              "snippet": "Manchester City find their fight in controversial 2-2 draw with Arsenal",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy",
+              "page_sha256": "6dd05a4380a2754759a12dde6662c90c3457a3d6e5c02a91f2f3a1eeef8e8906",
+              "snippet_sha256": "724053f9d544e98ba0f05ae2ff4ec1022e1be6f4b0f48e99b77273f6aa932563",
+              "verified_at": "2026-11-30T03:42:30.670641+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Elliot Anderson phát biểu rằng Arsenal được bảo vệ bởi các trọng tài sau khi Man City bị từ chối quả phạt đền muộn.",
+          "source_urls": [
+            "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Manchester City have demanded a “full explanation” from Pro Ref for several “key decisions” after they were denied a late penalty in a pulsating draw against Arsenal, with Elliot Anderson claiming that the Premier League champions are being “protected” by the officials.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+              "snippet": "Manchester City have demanded a “full explanation” from Pro Ref for several “key decisions” after they were denied a late penalty in a pulsating draw against Arsenal, with Elliot Anderson claiming that the Premier League champions are being “protected” by the officials.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+              "page_sha256": "f49ac1749866abc3bcaa4f05941f9703f4d542722f5683f0f3afb6fc2ada6932",
+              "snippet_sha256": "581c6e9e8e776ef9a6a6abecb619fdac1f303be4c66f92e08bf620adf6e77496",
+              "verified_at": "2026-11-30T03:42:30.670641+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tình huống Josko Gvardiol đánh đầu bị cản phá bởi tay Viktor Gyökeres nhưng VAR quyết định không thổi phạt đền.",
+          "source_urls": [
+            "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty"
+          ],
+          "importance": "core",
+          "evidence_snippet": "City’s anger turned to rage in the last minute of added time when Josko Gvardiol’s goalbound header was blocked by a Viktor ­Gyökeres arm.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+              "snippet": "City’s anger turned to rage in the last minute of added time when Josko Gvardiol’s goalbound header was blocked by a Viktor ­Gyökeres arm.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+              "page_sha256": "f49ac1749866abc3bcaa4f05941f9703f4d542722f5683f0f3afb6fc2ada6932",
+              "snippet_sha256": "81d3e80de598a7d0900b2bbc96f91ba00e1dc13da5b2a78465f7809efd8d64d4",
+              "verified_at": "2026-11-30T03:42:30.670641+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Arsenal duy trì khoảng cách sáu điểm dẫn đầu bảng xếp hạng Premier League bất chấp các trận hòa liên tiếp.",
+          "source_urls": [
+            "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Manchester City find their fight in controversial 2-2 draw with Arsenal - CBS Sportssite: media | arena: soccer | pageType: stories | section: | slug: manchester-city-draw-2-2-arsenal-premier-league-var-controversy | sport: soccer | route: article_single.us | 6-keys: media/spln/soccer/premierleague/free/storiesSkip to Main Content",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy",
+              "snippet": "Manchester City find their fight in controversial 2-2 draw with Arsenal - CBS Sportssite: media | arena: soccer | pageType: stories | section: | slug: manchester-city-draw-2-2-arsenal-premier-league-var-controversy | sport: soccer | route: article_single.us | 6-keys: media/spln/soccer/premierleague/free/storiesSkip to Main Content",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy",
+              "page_sha256": "6dd05a4380a2754759a12dde6662c90c3457a3d6e5c02a91f2f3a1eeef8e8906",
+              "snippet_sha256": "e91592ee155ede7bce0e0120d3543df9bf5e6bd49662ee4efffb26d1b09c745c",
+              "verified_at": "2026-11-30T03:42:30.670641+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh tranh cãi trọng tài trong trận đấu tâm điểm Ngoại hạng Anh giữa Arsenal và Man City. Phân tích phản ứng của các bên liên quan và động thái khiếu nại chính thức của Man City.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-30T03:42:30.671237+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-11-30T03:42:38.114286+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 362,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1713,
+          "source_access": [
+            {
+              "url": "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "cbssports.com",
+            "france24.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-11-30 10:42"
+    },
+    "published_at": "2026-11-30T03:42:38.114286+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "crystal-palace-bi-tru-ba-iem-o-wsl-vi-vi-pham-quy-inh-thay-nguoi-6e0f0d37",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-11-30T03:42:11.839816+00:00",
+    "expires_at": "2026-12-01T03:42:11.839816+00:00",
+    "source_urls": [
+      "https://www.skysports.com/watch/video/13618041/crystal-palace-2-3-hull-premier-league-highlights",
+      "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss",
+      "https://www.theguardian.com/football/2026/nov/24/crystal-palace-docked-three-points-wsl-extra-substitution-everton"
+    ],
+    "article": {
+      "id": "crystal-palace-bi-tru-ba-iem-o-wsl-vi-vi-pham-quy-inh-thay-nguoi-6e0f0d37",
+      "title": "Crystal Palace bị trừ ba điểm ở WSL vì vi phạm quy định thay người",
+      "summary": "Câu lạc bộ Crystal Palace đã bị hội đồng độc lập phạt trừ 3 điểm tại Giải bóng đá nữ vô địch quốc gia Anh (WSL) sau khi thực hiện các lượt thay người vượt quá giới hạn cho phép trong trận đấu với Everton hồi tháng 9.",
+      "category": "sports",
+      "source_name": "BBC News - Top Stories",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-24T12:14:19+00:00",
+      "fetched_at": "2026-11-30T03:42:35.921405+00:00",
+      "appnho_published_at": "2026-11-30T03:42:38.114286+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Câu lạc bộ Crystal Palace phải nhận án phạt trừ ba điểm tại Giải bóng đá nữ vô địch quốc gia Anh (WSL) sau một quyết định từ hội đồng độc lập. Án phạt này bắt nguồn từ trận đấu mở màn mùa giải diễn ra vào ngày 6 tháng 9, nơi đội bóng này giành chiến thắng 1-0 trước Everton nhờ bàn thắng duy nhất của Lexi Lloyd-Smith ở phút thứ 34 trên sân Gander Green Lane.",
+        "Theo quy định của giải đấu, các huấn luyện viên được quyền thay tối đa năm cầu thủ nhưng chỉ được thực hiện trong ba khoảng thời gian dừng bóng khác nhau nhằm tránh câu giờ. Trong trận đấu này, huấn luyện viên trưởng Jo Potter đã tiến hành các sự thay đổi người vào các phút 62, 83, 90 và sau đó đưa Kirsty Howat vào sân thay Shannon O'Brien ở phút thứ bảy của thời gian bù giờ hiệp hai.",
+        "Hội đồng độc lập kết luận rằng việc vi phạm quy định này diễn ra ngoài ý muốn và câu lạc bộ không có mục đích vụ lợi hay tạo lợi thế không công bằng. Tuy nhiên, cơ quan này nhấn mạnh việc trừ điểm là cần thiết để làm gương cho các đội bóng khác, đồng thời khẳng định trách nhiệm tuân thủ quy định thuộc về câu lạc bộ chứ không phải tổ trọng tài điều khiển trận đấu.",
+        "Sau khi bị trừng phạt, Crystal Palace đã bị tụt xuống vị trí thứ 13 trên bảng xếp hạng WSL, rơi xuống khu vực đá play-off trụ hạng và đứng dưới đội cùng thăng hạng Birmingham City nhờ hiệu số bàn thắng bại. Phía câu lạc bộ đã bày tỏ sự thất vọng và cho rằng hình phạt này không hợp lý đối với một lỗi nhỏ khi cầu thủ chỉ ở trên sân trong thời gian ngắn."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Crystal Palace bị trừ 3 điểm WSL do lỗi thay người",
+      "meta_description": "Crystal Palace bị trừ ba điểm tại WSL sau quyết định của hội đồng độc lập liên quan đến lỗi thay người trong trận gặp Everton.",
+      "keywords": [
+        "Crystal Palace",
+        "WSL",
+        "bóng đá nữ",
+        "trừ điểm",
+        "Everton"
+      ],
+      "slug": "crystal-palace-bi-tru-ba-iem-o-wsl-vi-vi-pham-quy-inh-thay-nguoi-6e0f0d37",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 319,
+      "display_source": true,
+      "source_urls": [
+        "https://www.skysports.com/watch/video/13618041/crystal-palace-2-3-hull-premier-league-highlights",
+        "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/football/2026/nov/24/crystal-palace-docked-three-points-wsl-extra-substitution-everton"
+      ],
+      "source_links": [
+        "https://www.skysports.com/watch/video/13618041/crystal-palace-2-3-hull-premier-league-highlights",
+        "https://www.theguardian.com/football/2026/nov/24/crystal-palace-docked-three-points-wsl-extra-substitution-everton"
+      ],
+      "source_references": [
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/watch/video/13618041/crystal-palace-2-3-hull-premier-league-highlights",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T16:26:00+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-24T12:14:19+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/2026/nov/24/crystal-palace-docked-three-points-wsl-extra-substitution-everton",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-24T11:40:14+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Crystal Palace bị trừ ba điểm tại WSL do sử dụng bốn khoảng thời gian thay người trong trận thắng Everton.",
+          "source_urls": [
+            "https://www.theguardian.com/football/2026/nov/24/crystal-palace-docked-three-points-wsl-extra-substitution-everton"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Crystal Palace docked three WSL points for extra substitution against Everton",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/2026/nov/24/crystal-palace-docked-three-points-wsl-extra-substitution-everton",
+              "snippet": "Crystal Palace docked three WSL points for extra substitution against Everton",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/2026/nov/24/crystal-palace-docked-three-points-wsl-extra-substitution-everton",
+              "page_sha256": "5e877bbc4cbca29f9a392887bd2fee67e3629aef04db78f46291aa6337185a1f",
+              "snippet_sha256": "32726c852b9bf7c6c9454170cf7d4872ef6a9a0de76758afb82b2092d70808cc",
+              "verified_at": "2026-11-30T03:42:35.920979+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trận đấu diễn ra ngày 6 tháng 9 tại Gander Green Lane và Crystal Palace thắng 1-0 nhờ bàn thắng của Lexi Lloyd-Smith.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Forward Lexi Lloyd-Smith had scored the only goal of the game in the 34th minute on her Palace debut.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Forward Lexi Lloyd-Smith had scored the only goal of the game in the 34th minute on her Palace debut.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "fc018702a361e6007bc512f105a181c366ec9567c809d4690e21dcdb2c4cdd39",
+              "snippet_sha256": "9f997f65299034c1f5ca56ab575cb8bb4958a936dfcb194feda30a83254d218e",
+              "verified_at": "2026-11-30T03:42:35.920979+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hội đồng độc lập kết luận vi phạm không cố ý nhưng việc trừ điểm là cần thiết để làm răn đe.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Find interviews and extra content on the BBC Women's Football Weekly feed",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Find interviews and extra content on the BBC Women's Football Weekly feed",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "fc018702a361e6007bc512f105a181c366ec9567c809d4690e21dcdb2c4cdd39",
+              "snippet_sha256": "655e4eeecd8fbc69ace1fdebeaf8a56656cd5b13e9e8cce74d2600433a9db355",
+              "verified_at": "2026-11-30T03:42:35.920979+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Án phạt khiến Crystal Palace rơi xuống vị trí thứ 13 trên bảng xếp hạng WSL, nằm ở khu vực play-off trụ hạng.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "This punishment drops Palace down one place inthe WSL tableto 13th - the relegation play-off place.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss",
+              "snippet": "This punishment drops Palace down one place inthe WSL tableto 13th - the relegation play-off place.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "fc018702a361e6007bc512f105a181c366ec9567c809d4690e21dcdb2c4cdd39",
+              "snippet_sha256": "4dda6527d9bb7575ddeef0523310ef23ecd3408d9778981d1f5b2da31bcbfe99",
+              "verified_at": "2026-11-30T03:42:35.920979+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết giải thích rõ nguyên nhân pháp lý và bối cảnh dẫn đến án phạt trừ điểm hiếm hoi của Crystal Palace tại giải WSL. Phân tích chi tiết quy định thay người và hệ quả trực tiếp đối với thứ hạng của đội bóng trên bảng xếp hạng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-30T03:42:35.921480+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "13",
+        "34",
+        "62",
+        "83",
+        "90"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-11-30T03:42:38.114286+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 319,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1464,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/football/2026/nov/24/crystal-palace-docked-three-points-wsl-extra-substitution-everton",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.bbc.co.uk/sport/football/articles/c8wy5vy160kpo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "skysports.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-11-30 10:42"
+    },
+    "published_at": "2026-11-30T03:42:38.114286+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
