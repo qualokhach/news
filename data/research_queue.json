@@ -2350,7 +2350,7 @@
   },
   {
     "queue_id": "f8540950998cd82094ab",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-30T14:32:16.990456+00:00",
     "expires_at": "2026-12-03T14:30:14.723804+00:00",
     "category_hint": "world",
@@ -3474,11 +3474,12 @@
       ]
     },
     "research_ready_at": "2026-11-30T14:32:16.990475+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "pedro-sanchez-tu-chuc-lanh-ao-ang-xa-hoi-chu-nghia-tay-ban-nha-sau-khi-t-420b8282"
   },
   {
     "queue_id": "40253ea1545f0348bf2d",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-30T14:32:14.824643+00:00",
     "expires_at": "2026-12-03T14:30:14.723804+00:00",
     "category_hint": "world",
@@ -4250,11 +4251,12 @@
       ]
     },
     "research_ready_at": "2026-11-30T14:32:14.824662+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "andy-burnham-chuan-bi-lan-au-oi-mat-voi-chat-van-tu-uy-ban-lien-lac-4deb5bf0"
   },
   {
     "queue_id": "f7bf22299002cbb25166",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-30T14:32:12.513019+00:00",
     "expires_at": "2026-12-03T14:30:14.723804+00:00",
     "category_hint": "vietnam",
@@ -5068,11 +5070,12 @@
       ]
     },
     "research_ready_at": "2026-11-30T14:32:12.513040+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-5d0ae0e8"
   },
   {
     "queue_id": "1464f1074e72997255c8",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-30T14:32:05.630322+00:00",
     "expires_at": "2026-12-03T14:30:14.723804+00:00",
     "category_hint": "vietnam",
@@ -6945,7 +6948,8 @@
       ]
     },
     "research_ready_at": "2026-11-30T14:32:05.630343+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cung-thu-loc-thi-ao-bung-no-tai-ai-hoi-the-thao-toan-quoc-huong-toi-sea--cb8d05d5"
   },
   {
     "queue_id": "ke-say-tinh-quoc-thien-va-dau-moc-van-khan-gia-trong-san-khau-ca-nhan-711ec872",
@@ -91450,7 +91454,7 @@
   },
   {
     "queue_id": "bang-xep-hang-suc-manh-top-5-oi-bong-giu-vung-vi-tri-sau-tuan-au-kinh-ic-df9cd256",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-11-30T14:32:51.614320+00:00",
     "expires_at": "2026-12-01T14:32:51.614320+00:00",
     "source_urls": [
@@ -91466,7 +91470,7 @@
       "source_url": "https://www.espn.com/college-football/story/_/id/50628042/2026-power-rankings-top-25-rivalry-week",
       "published_at": "2026-11-30T14:29:45+00:00",
       "fetched_at": "2026-11-30T14:32:55.710339+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-11-30T16:15:57.706057+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -91678,27 +91682,42 @@
         "49"
       ],
       "quality_audit": {
-        "checked_at": "2026-11-30T14:32:55.711538+00:00",
         "status": "PASS",
+        "checked_at": "2026-11-30T16:15:57.706057+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 300,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1430
-        },
-        "independent_domains": [
-          "espn.com",
-          "sportingnews.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1430,
+          "source_access": [
+            {
+              "url": "https://www.espn.com/college-football/story/_/id/50628042/2026-power-rankings-top-25-rivalry-week",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.sportingnews.com/us/nfl/news/nfl-power-rankings-week-13-bears-steelers-patriots-seahawks-browns/17e7bb532a175c27259f3fa8",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "espn.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-11-30 23:15"
+    },
+    "published_at": "2026-11-30T16:15:57.706057+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "eero-buoc-chan-vao-mang-doanh-nghiep-voi-he-thong-mang-thu-nghiem-tren-h-2cd648df",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-11-30T14:32:51.614320+00:00",
     "expires_at": "2026-12-01T14:32:51.614320+00:00",
     "source_urls": [
@@ -91714,7 +91733,7 @@
       "source_url": "https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi",
       "published_at": "2026-11-30T14:23:07+00:00",
       "fetched_at": "2026-11-30T14:33:01.144484+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-11-30T16:15:57.706057+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -91879,23 +91898,33 @@
         "9"
       ],
       "quality_audit": {
-        "checked_at": "2026-11-30T14:33:01.145441+00:00",
         "status": "PASS",
+        "checked_at": "2026-11-30T16:15:57.706057+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 288,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1387
-        },
-        "independent_domains": [
-          "theverge.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1387,
+          "source_access": [
+            {
+              "url": "https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "theverge.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-11-30 23:15"
+    },
+    "published_at": "2026-11-30T16:15:57.706057+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "cam-nang-mua-sam-cyber-monday-2026-san-deal-cong-nghe-thong-minh-giua-mu-cf41ea32",
@@ -92118,5 +92147,1061 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "pedro-sanchez-tu-chuc-lanh-ao-ang-xa-hoi-chu-nghia-tay-ban-nha-sau-khi-t-420b8282",
+    "status": "HOLD",
+    "prepared_at": "2026-11-30T16:14:29.642524+00:00",
+    "expires_at": "2026-12-01T16:14:29.642524+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+      "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+      "https://www.euronews.com/2026/11/30/he-deserves-to-lose-trump-welcomes-sanchezs-defeat-in-spain",
+      "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+    ],
+    "article": {
+      "id": "pedro-sanchez-tu-chuc-lanh-ao-ang-xa-hoi-chu-nghia-tay-ban-nha-sau-khi-t-420b8282",
+      "title": "Pedro Sánchez Từ Chức Lãnh Đạo Đảng Xã Hội Chủ Nghĩa Tây Ban Nha Sau Khi Thua Cuộc Bầu Cử",
+      "summary": "Pedro Sánchez, Thủ tướng Tây Ban Nha, đã từ chức lãnh đạo Đảng Xã Hội Chủ Nghĩa Tây Ban Nha sau khi thua cuộc bầu cử. Đây là một bước ngoặt quan trọng trong chính trị Tây Ban Nha và có thể ảnh hưởng đến tương lai của đất nước.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+      "published_at": "2026-11-30T14:23:43+00:00",
+      "fetched_at": "2026-11-30T16:15:38.986995+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Pedro Sánchez, Thủ tướng Tây Ban Nha, đã từ chức lãnh đạo Đảng Xã Hội Chủ Nghĩa Tây Ban Nha sau khi thua cuộc bầu cử. Đây là một bước ngoặt quan trọng trong chính trị Tây Ban Nha và có thể ảnh hưởng đến tương lai của đất nước. Sánchez đã lãnh đạo Đảng Xã Hội Chủ Nghĩa trong 8 năm và đã thực hiện nhiều cải cách quan trọng, nhưng ông đã thất bại trong việc duy trì đa số trong Quốc hội.",
+        "Kết quả bầu cử đã cho thấy sự thay đổi quan trọng trong chính trị Tây Ban Nha, với sự trỗi dậy của các đảng phái cánh hữu và cực hữu. Đảng Nhân Dân (PP) và Đảng Vox đã giành được đa số trong Quốc hội, và Alberto Núñez Feijóo, lãnh đạo PP, có thể trở thành Thủ tướng mới của Tây Ban Nha. Feijóo đã cam kết sẽ thực hiện các chính sách mới để giải quyết các vấn đề kinh tế và xã hội của đất nước.",
+        "Sự từ chức của Sánchez đã được chào đón bởi các lãnh đạo cánh hữu và cực hữu ở châu Âu, bao gồm cả Tổng thống Mỹ Donald Trump. Trump đã tweet rằng Sánchez \"đã làm một công việc tồi tệ\" và \"xứng đáng thua cuộc\". Tuy nhiên, sự từ chức của Sánchez cũng đã được tiếc nuối bởi nhiều người ủng hộ ông, những người coi ông là một lãnh đạo quan trọng trong việc bảo vệ các giá trị tiến bộ và xã hội chủ nghĩa.",
+        "Tương lai của Tây Ban Nha hiện đang bị ảnh hưởng bởi sự thay đổi này. Với sự trỗi dậy của các đảng phái cánh hữu và cực hữu, đất nước có thể sẽ chứng kiến sự thay đổi quan trọng trong các chính sách kinh tế và xã hội. Tuy nhiên, vẫn còn nhiều câu hỏi về việc liệu các đảng phái này có thể thực hiện được các cam kết của mình và giải quyết được các vấn đề của đất nước hay không."
+      ],
+      "generation_provider": "Cloudflare Workers AI:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "seo_title": "Pedro Sánchez Từ Chức Lãnh Đạo Đảng Xã Hội Chủ Nghĩa Tây Ban Nha",
+      "meta_description": "Pedro Sánchez, Thủ tướng Tây Ban Nha, đã từ chức lãnh đạo Đảng Xã Hội Chủ Nghĩa Tây Ban Nha sau khi thua cuộc bầu cử.",
+      "keywords": [
+        "Tây Ban Nha",
+        "Pedro Sánchez",
+        "Đảng Xã Hội Chủ Nghĩa",
+        "bầu cử"
+      ],
+      "slug": "pedro-sanchez-tu-chuc-lanh-ao-ang-xa-hoi-chu-nghia-tay-ban-nha-sau-khi-t-420b8282",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 348,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+        "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+        "https://www.euronews.com/2026/11/30/he-deserves-to-lose-trump-welcomes-sanchezs-defeat-in-spain",
+        "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+      ],
+      "source_links": [
+        "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+        "https://www.euronews.com/2026/11/30/he-deserves-to-lose-trump-welcomes-sanchezs-defeat-in-spain",
+        "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T14:23:43+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T12:20:11+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/11/30/he-deserves-to-lose-trump-welcomes-sanchezs-defeat-in-spain",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T07:44:44+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T02:24:45+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Pedro Sánchez đã từ chức lãnh đạo Đảng Xã Hội Chủ Nghĩa Tây Ban Nha sau khi thua cuộc bầu cử.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+          ],
+          "importance": "core",
+          "evidence_snippet": "1:25Pedro Sánchez resigns as leader of Spain’s Socialist party after election loss – video",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+              "snippet": "1:25Pedro Sánchez resigns as leader of Spain’s Socialist party after election loss – video",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+              "page_sha256": "0d53a60ad2501e6f2c44bbeb1712823a1f0a065296069c701ab4c6d3356bca0f",
+              "snippet_sha256": "04ba7a724724d5ebc505dd925c710e9fd6aac3d8db743917f49702e4c8fb0ab1",
+              "verified_at": "2026-11-30T16:15:38.986355+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Kết quả bầu cử đã cho thấy sự thay đổi quan trọng trong chính trị Tây Ban Nha, với sự trỗi dậy của các đảng phái cánh hữu và cực hữu.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "View image in fullscreenIrene Montero speaks to reporters.Photograph: GAA/GTRES/Shutterstock",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+              "snippet": "View image in fullscreenIrene Montero speaks to reporters.Photograph: GAA/GTRES/Shutterstock",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+              "page_sha256": "0d53a60ad2501e6f2c44bbeb1712823a1f0a065296069c701ab4c6d3356bca0f",
+              "snippet_sha256": "bbca72c8402ff494a56d4029dee0427e74d42f164de25fedbe7b492f47c63dd9",
+              "verified_at": "2026-11-30T16:15:38.986355+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Alberto Núñez Feijóo, lãnh đạo Đảng Nhân Dân, có thể trở thành Thủ tướng mới của Tây Ban Nha.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Kaczyński’s PiS is trailing in polls behind Donald Tusk’s centre-right Civic Coalition, but polls suggest it could try to emulate Feijóo and form a government with two libertarian-right and far-right parties,the Confederation and the Confederation of the Polish Crown.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+              "snippet": "Kaczyński’s PiS is trailing in polls behind Donald Tusk’s centre-right Civic Coalition, but polls suggest it could try to emulate Feijóo and form a government with two libertarian-right and far-right parties,the Confederation and the Confederation of the Polish Crown.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+              "page_sha256": "0d53a60ad2501e6f2c44bbeb1712823a1f0a065296069c701ab4c6d3356bca0f",
+              "snippet_sha256": "052225be49a6226717988003b28f2add6b2d9d8ec71af56b1f182c40d0f0bc00",
+              "verified_at": "2026-11-30T16:15:38.986355+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết này cung cấp một cái nhìn tổng quan về sự kiện quan trọng trong chính trị Tây Ban Nha, với sự từ chức của Pedro Sánchez và sự trỗi dậy của các đảng phái cánh hữu và cực hữu. Bài viết cũng phân tích các tác động có thể của sự kiện này đến tương lai của đất nước và các giá trị tiến bộ và xã hội chủ nghĩa. Với việc sử dụng các nguồn tin cậy và phân tích khách quan, bài viết này cung cấp một cái nhìn sâu sắc và toàn diện về tình hình chính trị hiện tại của Tây Ban Nha.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-30T16:15:38.987088+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "8"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-11-30T16:15:38.988442+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 348,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1558
+        },
+        "independent_domains": [
+          "cnbc.com",
+          "euronews.com",
+          "npr.org",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-11-30T16:15:57.706057+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-30T16:15:57.706057+00:00",
+      "errors": [
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 348,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1558,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "cnbc.com",
+          "euronews.com",
+          "npr.org",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "andy-burnham-chuan-bi-lan-au-oi-mat-voi-chat-van-tu-uy-ban-lien-lac-4deb5bf0",
+    "status": "HOLD",
+    "prepared_at": "2026-11-30T16:14:29.642524+00:00",
+    "expires_at": "2026-12-01T04:14:29.642524+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+      "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+      "https://www.euronews.com/2026/11/27/son-of-myanmars-suu-kyi-relieved-by-first-call-in-five-years-questions-militarys-motives",
+      "https://www.espn.com/nfl/story/_/id/50599736/2026-nfl-week-12-los-angeles-rams-green-bay-packers"
+    ],
+    "article": {
+      "id": "andy-burnham-chuan-bi-lan-au-oi-mat-voi-chat-van-tu-uy-ban-lien-lac-4deb5bf0",
+      "title": "Andy Burnham chuẩn bị lần đầu đối mặt với chất vấn từ Ủy ban Liên lạc",
+      "summary": "Andy Burnham sẽ có buổi điều trần đầu tiên trước Ủy ban Liên lạc quốc hội Anh, nơi ông phải đối mặt với các câu hỏi từ 12 thành viên và chủ tịch ủy ban về các thách thức trong nước và toàn cầu.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+      "published_at": "2026-11-30T14:24:11+00:00",
+      "fetched_at": "2026-11-30T16:15:44.445799+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Andy Burnham chuẩn bị bước vào phiên điều trần quan trọng trước Ủy ban Liên lạc quốc hội vào lúc 2 giờ 30 chiều, đánh dấu lần đầu tiên ông đối mặt với cơ quan này trên cương vị của mình.",
+        "Theo thông tin từ ủy ban, buổi chất vấn sẽ có sự tham gia của chủ tịch Meg Hillier cùng với 12 thành viên ủy ban. Nhóm nghị sĩ này sẽ đặt ra các câu hỏi xoay quanh những thách thức quan trọng về cả chính sách trong nước lẫn các vấn đề toàn cầu.",
+        "Danh sách các nghị sĩ tham gia đặt câu hỏi bao gồm nhiều gương mặt chủ chốt phụ trách các ủy ban lựa chọn khác nhau như Liam Byrne đứng đầu ủy ban kinh doanh, Dame Caroline Dinenage phụ trách văn hóa và truyền thông, cùng Layla Moran đại diện cho mảng y tế và xã hội.",
+        "Trước thềm phiên điều trần, Liam Byrne đã lên tiếng chia sẻ về những mối quan tâm lớn liên quan đến các rủi ro công nghệ, đặc biệt là các vấn đề về trí tuệ nhân tạo và các thách thức an ninh mạng đối với cơ quan phúc lợi và hưu trí.",
+        "Sự kiện này diễn ra trong bối cảnh các nhà lập pháp Anh đang gia tăng áp lực giám sát đối với các chiến lược chính sách dài hạn và năng lực quản trị rủi ro từ phía chính phủ trong giai đoạn hiện nay."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Andy Burnham lần đầu điều trần trước Ủy ban Liên lạc quốc hội Anh",
+      "meta_description": "Cập nhật thông tin về phiên chất vấn đầu tiên của Andy Burnham trước Ủy ban Liên lạc quốc hội Anh với sự tham gia của nhiều nghị sĩ và chủ tịch Meg Hillier.",
+      "keywords": [
+        "Andy Burnham",
+        "Ủy ban Liên lạc",
+        "chính trị Anh",
+        "quốc hội Anh"
+      ],
+      "slug": "andy-burnham-chuan-bi-lan-au-oi-mat-voi-chat-van-tu-uy-ban-lien-lac-4deb5bf0",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 251,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+        "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+        "https://www.euronews.com/2026/11/27/son-of-myanmars-suu-kyi-relieved-by-first-call-in-five-years-questions-militarys-motives",
+        "https://www.espn.com/nfl/story/_/id/50599736/2026-nfl-week-12-los-angeles-rams-green-bay-packers"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+        "https://www.euronews.com/2026/11/27/son-of-myanmars-suu-kyi-relieved-by-first-call-in-five-years-questions-militarys-motives",
+        "https://www.espn.com/nfl/story/_/id/50599736/2026-nfl-week-12-los-angeles-rams-green-bay-packers"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T14:24:11+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-28T20:47:34+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/11/27/son-of-myanmars-suu-kyi-relieved-by-first-call-in-five-years-questions-militarys-motives",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-27T12:29:26+00:00"
+        },
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/nfl/story/_/id/50599736/2026-nfl-week-12-los-angeles-rams-green-bay-packers",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-26T18:00:26+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Andy Burnham sẽ tham gia phiên chất vấn tại ủy ban liên lạc vào lúc 2 giờ 30 chiều.",
+          "source_urls": [
+            "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "2h agoBurnham to tell liaison committee about his safety concerns about AI",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+              "snippet": "2h agoBurnham to tell liaison committee about his safety concerns about AI",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+              "page_sha256": "1776f44c8598618b63f061cd7033dbae445a7120790a54505bc9f36b1f104686",
+              "snippet_sha256": "8b72d64d2f1ae58ec94fbb36106aa5a9176bd5daf0e5d962d2bcc7a4402612b5",
+              "verified_at": "2026-11-30T16:15:44.445327+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ủy ban có 12 thành viên đặt câu hỏi cùng với chủ tịch Meg Hillier.",
+          "source_urls": [
+            "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "According to the committee, there will be 12 members asking questions – plus Meg Hillier, the chair.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+              "snippet": "According to the committee, there will be 12 members asking questions – plus Meg Hillier, the chair.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+              "page_sha256": "1776f44c8598618b63f061cd7033dbae445a7120790a54505bc9f36b1f104686",
+              "snippet_sha256": "cde0a84fb53155dce12614b9372614658ecdf4d1f541c9098b684b5cb3a2a258",
+              "verified_at": "2026-11-30T16:15:44.445327+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Liam Byrne là một trong những chủ tịch ủy ban lựa chọn tham gia đặt câu hỏi cho Andy Burnham.",
+          "source_urls": [
+            "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Liam Byrne, the Labour chair of the business committee, will be one of the select committee chairs questioningAndy Burnhamat the liaison committee later.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+              "snippet": "Liam Byrne, the Labour chair of the business committee, will be one of the select committee chairs questioningAndy Burnhamat the liaison committee later.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+              "page_sha256": "1776f44c8598618b63f061cd7033dbae445a7120790a54505bc9f36b1f104686",
+              "snippet_sha256": "a445f4f6f266f734cfd58e4ad17b9ff1b6a3da053954ff72833d42f1e8429c07",
+              "verified_at": "2026-11-30T16:15:44.445327+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh và thành phần tham gia phiên điều trần đầu tiên của Andy Burnham trước Ủy ban Liên lạc. Nội dung tập trung phân tích danh sách các nghị sĩ đặt câu hỏi và những chủ đề trọng tâm được quan tâm.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-11-30T16:15:44.445871+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "12",
+        "2",
+        "30"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-11-30T16:15:44.446843+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 251,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1128
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "espn.com",
+          "euronews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-11-30T16:15:57.706057+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-11-30T16:15:57.706057+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 251,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1128,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "espn.com",
+          "euronews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-5d0ae0e8",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-11-30T16:14:29.642524+00:00",
+    "expires_at": "2026-12-01T16:14:29.642524+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+      "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm",
+      "https://tuoitre.vn/cung-sanofi-nang-cao-cham-soc-suc-khoe-cong-dong-100261130132958585.htm"
+    ],
+    "article": {
+      "id": "generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-5d0ae0e8",
+      "title": "Generali ra mắt sản phẩm bảo hiểm sức khỏe cá nhân VITA - Sức khỏe như ý",
+      "summary": "Generali vừa chính thức giới thiệu sản phẩm bảo hiểm sức khỏe cá nhân VITA - Sức khỏe như ý, mang đến các chương trình bảo vệ đa dạng trong bối cảnh chi phí y tế và nhu cầu chăm sóc sức khỏe ngày càng tăng.",
+      "category": "vietnam",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+      "published_at": "2026-11-30T11:45:46+00:00",
+      "fetched_at": "2026-11-30T16:15:50.000206+00:00",
+      "appnho_published_at": "2026-11-30T16:15:57.706057+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trước bối cảnh chi phí dịch vụ y tế ngày càng gia tăng, doanh nghiệp bảo hiểm Generali đã chính thức ra mắt sản phẩm bảo hiểm sức khỏe cá nhân mang tên VITA - Sức khỏe như ý. Sản phẩm này được thiết kế nhằm đáp ứng nhu cầu bảo vệ đa dạng và phù hợp với khả năng tài chính của nhiều đối tượng khách hàng khác nhau.",
+        "Theo thông tin công bố, sản phẩm xây dựng dựa trên cấu trúc gồm giải pháp linh hoạt, hai lựa chọn chi trả, ba kế hoạch bảo hiểm cùng bốn nhóm quyền lợi sức khỏe. Cụ thể, đối với quyền lợi nội trú, người tham gia có thể chọn mức đồng chi trả 0% hoặc 20%. Phương án đồng chi trả 20% giúp chia sẻ một phần chi phí điều trị với công ty bảo hiểm để đổi lấy mức phí tham gia thấp hơn.",
+        "Bên cạnh đó, ba kế hoạch bảo vệ ứng với hạn mức hàng năm của quyền lợi nội trú lần lượt là 50 triệu đồng, 120 triệu đồng và 350 triệu đồng. Trong đó, kế hoạch 50 phù hợp với người lần đầu tham gia, còn kế hoạch 350 mở rộng phạm vi bảo hiểm nội trú trên toàn cầu ngoại trừ Hoa Kỳ, đáp ứng nhu cầu của những người thường xuyên di chuyển ra nước ngoài.",
+        "Về quyền lợi bổ sung, khách hàng có thể chọn thêm ngoại trú, nha khoa hoặc thai sản tùy theo điều kiện của từng kế hoạch. Việc giải quyết quyền lợi bảo hiểm và bảo lãnh viện phí được hỗ trợ qua mạng lưới hơn 500 cơ sở y tế trên toàn quốc cùng ứng dụng trực tuyến GenVita, tạo sự thuận tiện cho người sử dụng."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Generali ra mắt bảo hiểm sức khỏe cá nhân VITA - Sức khỏe như ý",
+      "meta_description": "Generali ra mắt sản phẩm bảo hiểm sức khỏe cá nhân VITA - Sức khỏe như ý với nhiều lựa chọn linh hoạt về chi phí và quyền lợi.",
+      "keywords": [
+        "Generali",
+        "VITA - Sức khỏe như ý",
+        "bảo hiểm sức khỏe cá nhân",
+        "bảo hiểm y tế"
+      ],
+      "slug": "generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-5d0ae0e8",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 300,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+        "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm",
+        "https://tuoitre.vn/cung-sanofi-nang-cao-cham-soc-suc-khoe-cong-dong-100261130132958585.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm",
+        "https://tuoitre.vn/cung-sanofi-nang-cao-cham-soc-suc-khoe-cong-dong-100261130132958585.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T11:45:46+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T10:20:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/cung-sanofi-nang-cao-cham-soc-suc-khoe-cong-dong-100261130132958585.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T12:30:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Generali ra mắt sản phẩm bảo hiểm sức khỏe cá nhân VITA - Sức khỏe như ý.",
+          "source_urls": [
+            "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Generali ra mắt sản phẩm bảo hiểm sức khỏe cá nhân VITA - Sức Khỏe Như Ý",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm",
+              "snippet": "Generali ra mắt sản phẩm bảo hiểm sức khỏe cá nhân VITA - Sức Khỏe Như Ý",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm",
+              "page_sha256": "1896ce71626ad900c0b60bfb4dc98500fa1b3338ef8130e609805ef109f66d96",
+              "snippet_sha256": "33ebe79349c517a3c0d76843706f21e4ce7f64e3359a1e1953900afbeaaf1ac0",
+              "verified_at": "2026-11-30T16:15:49.999494+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Quyền lợi nội trú có hai lựa chọn đồng chi trả là 0% hoặc 20%.",
+          "source_urls": [
+            "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+            "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đối với quyền lợi nội trú, khách hàng có thể chọn mức đồng chi trả 0% hoặc 20%.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+              "snippet": "Đối với quyền lợi nội trú, khách hàng có thể chọn mức đồng chi trả 0% hoặc 20%.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            },
+            {
+              "source_url": "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm",
+              "snippet": "Đối với quyền lợi nội trú, khách hàng có thể chọn mức đồng chi trả 0% hoặc 20%.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+              "page_sha256": "52e760237b360e60bf650c86de15c82785c058ccc65e6d17e2f158a941732a91",
+              "snippet_sha256": "13edf042fa70a3d6ba3c08f60c2825a50c9efdb2ce5bc9a3939e6b5229c51acb",
+              "verified_at": "2026-11-30T16:15:49.999494+00:00",
+              "match_method": "exact_normalized_substring"
+            },
+            {
+              "source_url": "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm",
+              "page_sha256": "1896ce71626ad900c0b60bfb4dc98500fa1b3338ef8130e609805ef109f66d96",
+              "snippet_sha256": "13edf042fa70a3d6ba3c08f60c2825a50c9efdb2ce5bc9a3939e6b5229c51acb",
+              "verified_at": "2026-11-30T16:15:49.999494+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sản phẩm có ba kế hoạch bảo vệ với hạn mức nội trú hàng năm lần lượt là 50 triệu đồng, 120 triệu đồng và 350 triệu đồng.",
+          "source_urls": [
+            "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "VITA - Sức khỏe như ý có ba kế hoạch bảo vệ với hạn mức hàng năm của quyền lợi nội trú lần lượt là 50 triệu đồng, 120 triệu đồng và 350 triệu đồng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+              "snippet": "VITA - Sức khỏe như ý có ba kế hoạch bảo vệ với hạn mức hàng năm của quyền lợi nội trú lần lượt là 50 triệu đồng, 120 triệu đồng và 350 triệu đồng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+              "page_sha256": "52e760237b360e60bf650c86de15c82785c058ccc65e6d17e2f158a941732a91",
+              "snippet_sha256": "c6c4f0d89c46a1c7c344e9b9ba8e72b5372f17c1b129edcd33e35a78513346b6",
+              "verified_at": "2026-11-30T16:15:49.999494+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Khách hàng có thể sử dụng dịch vụ bảo lãnh viện phí tại hơn 500 bệnh viện, phòng khám trên toàn quốc.",
+          "source_urls": [
+            "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+            "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Khách hàng có thể sử dụng dịch vụ bảo lãnh viện phí tại mạng lưới hơn 500 bệnh viện, phòng khám trên toàn quốc, đồng thời gửi yêu cầu giải quyết quyền lợi bảo hiểm trực tuyến qua ứng dụng GenVita một cách dễ dàng, nhanh chóng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+              "snippet": "Khách hàng có thể sử dụng dịch vụ bảo lãnh viện phí tại mạng lưới hơn 500 bệnh viện, phòng khám trên toàn quốc, đồng thời gửi yêu cầu giải quyết quyền lợi bảo hiểm trực tuyến qua ứng dụng GenVita một cách dễ dàng, nhanh chóng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            },
+            {
+              "source_url": "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm",
+              "snippet": "Khách hàng có thể sử dụng dịch vụ bảo lãnh viện phí tại mạng lưới hơn 500 bệnh viện, phòng khám trên toàn quốc, đồng thời gửi yêu cầu giải quyết quyền lợi bảo hiểm trực tuyến qua ứng dụng GenVita một cách dễ dàng, nhanh chóng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+              "page_sha256": "52e760237b360e60bf650c86de15c82785c058ccc65e6d17e2f158a941732a91",
+              "snippet_sha256": "f9454d2fae63c6b18e5f24a7772b6123dd2347ccb12f14f6af78137f98e93163",
+              "verified_at": "2026-11-30T16:15:49.999494+00:00",
+              "match_method": "exact_normalized_substring"
+            },
+            {
+              "source_url": "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm",
+              "page_sha256": "1896ce71626ad900c0b60bfb4dc98500fa1b3338ef8130e609805ef109f66d96",
+              "snippet_sha256": "f9454d2fae63c6b18e5f24a7772b6123dd2347ccb12f14f6af78137f98e93163",
+              "verified_at": "2026-11-30T16:15:49.999494+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ cấu trúc chi tiết và các lựa chọn quyền lợi của sản phẩm bảo hiểm sức khỏe cá nhân mới ra mắt. Bối cảnh chi phí y tế gia tăng được đặt song song để làm nổi bật nhu cầu tiếp cận các giải pháp tài chính y tế linh hoạt của người dân.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-30T16:15:50.000291+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "0",
+        "120",
+        "20",
+        "350",
+        "50",
+        "500"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-11-30T16:15:57.706057+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 300,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1348,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/generali-ra-mat-san-pham-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-185261130172656027.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://dantri.com.vn/kinh-doanh/generali-ra-mat-bao-hiem-suc-khoe-ca-nhan-vita-suc-khoe-nhu-y-20261130183619598.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-11-30 23:15"
+    },
+    "published_at": "2026-11-30T16:15:57.706057+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "cung-thu-loc-thi-ao-bung-no-tai-ai-hoi-the-thao-toan-quoc-huong-toi-sea--cb8d05d5",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-11-30T16:14:29.642524+00:00",
+    "expires_at": "2026-12-01T16:14:29.642524+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+      "https://dantri.com.vn/the-thao/dien-bien-hap-dan-o-mon-bong-chuyen-dai-hoi-the-thao-toan-quoc-2026-20261130185004453.htm"
+    ],
+    "article": {
+      "id": "cung-thu-loc-thi-ao-bung-no-tai-ai-hoi-the-thao-toan-quoc-huong-toi-sea--cb8d05d5",
+      "title": "Cung thủ Lộc Thị Đào bùng nổ tại Đại hội Thể thao toàn quốc, hướng tới SEA Games 34",
+      "summary": "Nữ cung thủ Lộc Thị Đào vừa có kỳ Đại hội Thể thao toàn quốc 2026 thành công nhất sự nghiệp với 4 huy chương vàng, qua đó tạo đà tâm lý vững chắc để hướng tới mục tiêu chinh phục huy chương vàng SEA Games 34.",
+      "category": "sports",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+      "published_at": "2026-11-30T11:50:00+00:00",
+      "fetched_at": "2026-11-30T16:15:55.395693+00:00",
+      "appnho_published_at": "2026-11-30T16:15:57.706057+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tại Đại hội Thể thao toàn quốc 2026, cung thủ Lộc Thị Đào đã có màn trình diễn ấn tượng khi giành tổng cộng 4 huy chương vàng, 2 huy chương bạc và phá 1 kỷ lục đại hội. Các tấm huy chương vàng của cô đến từ những nội dung quan trọng gồm 70 m x 2 toàn năng, 60 m, đấu loại trực tiếp và đồng đội nữ. Trong đó, thành tích ở cự ly 60 m ghi nhận kỷ lục mới của đại hội.",
+        "Chia sẻ về kết quả này, nữ cung thủ cho biết đây là kỳ đại hội thành công nhất trong sự nghiệp của cô. Thành quả trên đến từ một hành trình tập luyện miệt mài, sự hậu phương vững chắc từ gia đình cùng quá trình hoàn thiện kỹ thuật ngày càng nâng cao. Nhìn lại kỳ SEA Games 33 tại Thái Lan khi bắn cung Việt Nam không giành được huy chương vàng, Lộc Thị Đào rút ra bài học sâu sắc về sự tập trung tuyệt đối trong từng tích tắc phát tên.",
+        "Với sự tự tin cùng nền tảng chuyên môn vững vàng sau kỳ đại hội trong nước, Lộc Thị Đào đang hướng tới sự chuẩn bị kỹ lưỡng cho mục tiêu lớn tiếp theo. Nữ tuyển thủ đặt quyết tâm cao độ sẽ chinh phục huy chương vàng tại SEA Games 34 diễn ra ở Malaysia vào năm sau."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Cung thủ Lộc Thị Đào giành 4 HCV Đại hội Thể thao toàn quốc 2026",
+      "meta_description": "Cung thủ Lộc Thị Đào khép lại kỳ Đại hội Thể thao toàn quốc 2026 với 4 HCV, 1 kỷ lục đại hội và đặt quyết tâm cao tại SEA Games 34.",
+      "keywords": [
+        "Lộc Thị Đào",
+        "bắn cung",
+        "Đại hội Thể thao toàn quốc 2026",
+        "SEA Games 34",
+        "thể thao Việt Nam"
+      ],
+      "slug": "cung-thu-loc-thi-ao-bung-no-tai-ai-hoi-the-thao-toan-quoc-huong-toi-sea--cb8d05d5",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 242,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+        "https://dantri.com.vn/the-thao/dien-bien-hap-dan-o-mon-bong-chuyen-dai-hoi-the-thao-toan-quoc-2026-20261130185004453.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/the-thao/dien-bien-hap-dan-o-mon-bong-chuyen-dai-hoi-the-thao-toan-quoc-2026-20261130185004453.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T11:50:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-thao/dien-bien-hap-dan-o-mon-bong-chuyen-dai-hoi-the-thao-toan-quoc-2026-20261130185004453.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T13:54:53+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Lộc Thị Đào giành 4 HCV, 2 HCB và 1 kỷ lục đại hội tại Đại hội Thể thao toàn quốc 2026.",
+          "source_urls": [
+            "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đồng Nguyên Khang- dongnguyenkhang@gmail.com30/11/2026 18:50 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Lộc Thị Đào có kỳ Đại hội Thể thao toàn quốc thành công nhất sự nghiệp với 4 HCV, 2 HCB và 1 kỷ lục đại hội.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+              "snippet": "Đồng Nguyên Khang- dongnguyenkhang@gmail.com30/11/2026 18:50 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Lộc Thị Đào có kỳ Đại hội Thể thao toàn quốc thành công nhất sự nghiệp với 4 HCV, 2 HCB và 1 kỷ lục đại hội.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+              "page_sha256": "347b2fbbd2a7083171210c38d9bf3babc29143459bd9319c4d84ff6db95abc27",
+              "snippet_sha256": "3de21bc5de1ef4f76e874d68e95a390f32e47db8600671d16d26beb64e18a9d6",
+              "verified_at": "2026-11-30T16:15:55.395100+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Lộc Thị Đào giành HCV ở các nội dung 70m x 2, 60m (phá kỷ lục), đấu loại trực tiếp và đồng đội nữ, cùng 2 HCB ở nội dung 50m và đồng đội hỗn hợp nam nữ.",
+          "source_urls": [
+            "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "TạiĐại hội Thể thao toàn quốc 2026, Lộc Thị Đào giành HCV ở 4 nội dung: 70 m x 2 (còn gọi là nội dung toàn năng), 60 m, đấu loại trực tiếp và đồng đội nữ.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+              "snippet": "TạiĐại hội Thể thao toàn quốc 2026, Lộc Thị Đào giành HCV ở 4 nội dung: 70 m x 2 (còn gọi là nội dung toàn năng), 60 m, đấu loại trực tiếp và đồng đội nữ.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+              "page_sha256": "347b2fbbd2a7083171210c38d9bf3babc29143459bd9319c4d84ff6db95abc27",
+              "snippet_sha256": "185a3882cbfc7317b3c36d87c753f6f1bffdf98354c286237b0d0bf52634bdde",
+              "verified_at": "2026-11-30T16:15:55.395100+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bắn cung Việt Nam không có HCV nào tại SEA Games 33 ở Thái Lan.",
+          "source_urls": [
+            "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "TạiSEA Games33 ở Thái Lan, bắn cung Việt Nam không có HCV nào.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+              "snippet": "TạiSEA Games33 ở Thái Lan, bắn cung Việt Nam không có HCV nào.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+              "page_sha256": "347b2fbbd2a7083171210c38d9bf3babc29143459bd9319c4d84ff6db95abc27",
+              "snippet_sha256": "82f540af342bb002049c53af276da802685ad92f4a120e99061d3e4dff266c1d",
+              "verified_at": "2026-11-30T16:15:55.395100+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "SEA Games 34 sẽ diễn ra ở Malaysia vào năm sau và Lộc Thị Đào sẵn sàng cho mục tiêu chinh phục HCV.",
+          "source_urls": [
+            "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "SEA Games 34 sẽ diễn ra ở Malaysia vào năm sau.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+              "snippet": "SEA Games 34 sẽ diễn ra ở Malaysia vào năm sau.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+              "page_sha256": "347b2fbbd2a7083171210c38d9bf3babc29143459bd9319c4d84ff6db95abc27",
+              "snippet_sha256": "f8fdac862d3064dba257668f01dc0802666bfd6bd64382aba9e3221e29ab3442",
+              "verified_at": "2026-11-30T16:15:55.395100+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bước chuyển từ kỳ Đại hội Thể thao toàn quốc 2026 sang mục tiêu SEA Games 34 của Lộc Thị Đào. Đồng thời, nội dung cũng phân tích những khó khăn đặc thù của môn bắn cung và sự chuẩn bị tâm lý của vận động viên.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-11-30T16:15:55.395756+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "2",
+        "2026",
+        "33",
+        "34",
+        "4",
+        "60",
+        "70"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-11-30T16:15:57.706057+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 242,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1063,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-11-30 23:15"
+    },
+    "published_at": "2026-11-30T16:15:57.706057+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
