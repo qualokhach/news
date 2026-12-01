@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "e432f3d259d9de1ed403",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-01T10:16:18.320162+00:00",
     "expires_at": "2026-12-04T10:13:27.959856+00:00",
     "category_hint": "technology",
@@ -529,11 +529,12 @@
       ]
     },
     "research_ready_at": "2026-12-01T10:16:18.320185+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cong-cu-lap-trinh-cursor-chinh-thuc-oi-ten-thanh-grok-build-sau-thuong-v-5aba3efa"
   },
   {
     "queue_id": "d0d9c578a3ac2263d29d",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-01T10:16:17.296843+00:00",
     "expires_at": "2026-12-04T10:13:27.959856+00:00",
     "category_hint": "sports",
@@ -1137,11 +1138,12 @@
       ]
     },
     "research_ready_at": "2026-12-01T10:16:17.296864+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "james-anderson-ung-truoc-co-hoi-ra-mat-surrey-trong-tran-mo-man-county-c-d2828dac"
   },
   {
     "queue_id": "60f11ec92d69d0f719b2",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-01T10:16:16.311276+00:00",
     "expires_at": "2026-12-04T10:13:27.959856+00:00",
     "category_hint": "sports",
@@ -1720,7 +1722,8 @@
       ]
     },
     "research_ready_at": "2026-12-01T10:16:16.311297+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "lich-thi-au-county-championship-2027-warwickshire-bao-ve-ngoi-vuong-f50440e1"
   },
   {
     "queue_id": "4cc0535d2a764e991f70",
@@ -92008,5 +92011,608 @@
       "origin": "auto"
     },
     "result_reason": "Candidate freshness window expired before publication"
+  },
+  {
+    "queue_id": "cong-cu-lap-trinh-cursor-chinh-thuc-oi-ten-thanh-grok-build-sau-thuong-v-5aba3efa",
+    "status": "READY",
+    "prepared_at": "2026-12-01T10:16:47.299361+00:00",
+    "expires_at": "2026-12-02T10:16:47.299361+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+      "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss"
+    ],
+    "article": {
+      "id": "cong-cu-lap-trinh-cursor-chinh-thuc-oi-ten-thanh-grok-build-sau-thuong-v-5aba3efa",
+      "title": "Công cụ lập trình Cursor chính thức đổi tên thành Grok Build sau thương vụ thâu tóm",
+      "summary": "Sau thương vụ thâu tóm khởi nghiệp AI Cursor vào tháng 8, công ty đã quyết định hợp nhất các công cụ lập trình dưới tên gọi mới Grok Build, đi kèm nhiều cải tiến về hiệu suất.",
+      "category": "technology",
+      "source_name": "Engadget - All",
+      "source_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+      "published_at": "2026-11-30T22:01:43+00:00",
+      "fetched_at": "2026-12-01T10:16:50.606154+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ứng dụng hỗ trợ lập trình Cursor đã chính thức được đổi tên thành Grok Build, theo thông báo từ bài đăng trên blog được công bố vào thứ Hai. Sự thay đổi này diễn ra sau khi công ty hoàn tất thương vụ thâu tóm khởi nghiệp AI Cursor vào tháng 8, đưa các công cụ lập trình về chung một tên gọi thống nhất.",
+        "Mặc dù mang tên gọi mới, Grok Build vẫn giữ lại các tính năng cốt lõi và khung tác nhân từng làm nên tên tuổi của Cursor. Công cụ terminal của công ty tiếp tục duy trì giao diện quen thuộc nhưng đã được chạy trên phần mềm của Cursor nhằm điều phối các tác nhân lập trình một cách hiệu quả hơn.",
+        "Bên cạnh việc đổi tên, giao diện quản lý tác nhân lập trình đã được viết lại hoàn toàn từ đầu. Phía công ty cho biết hệ thống mới có độ phản hồi nhanh hơn ba lần và việc chuyển đổi giữa các cuộc trò chuyện dài diễn ra gần như tức thì, mang lại trải nghiệm tối ưu cho người dùng.",
+        "Về khả năng hỗ trợ mô hình, công cụ terminal hiện tương thích với các hệ thống từ Anthropic, Google cũng như một số mô hình mã nguồn mở. Trong khi đó, các lệnh tự động hóa qua dòng lệnh và API hiện có vẫn sẽ tiếp tục hoạt động bình thường trong thời gian tới."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Cursor chính thức đổi tên thành Grok Build",
+      "meta_description": "Công cụ lập trình AI Cursor đã chính thức đổi tên thành Grok Build, giữ lại khung tác nhân và tích hợp nhiều cải tiến giao diện đáng chú ý.",
+      "keywords": [
+        "Cursor",
+        "Grok Build",
+        "SpaceX",
+        "AI coding",
+        "công nghệ"
+      ],
+      "slug": "cong-cu-lap-trinh-cursor-chinh-thuc-oi-ten-thanh-grok-build-sau-thuong-v-5aba3efa",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 247,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+        "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T22:01:43+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T07:38:13+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Cursor is now Grok Build, but retains the agent harness that made it popular.",
+          "source_urls": [
+            "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Cursor is now Grok Build, but retains the agent harness that made it popular.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+              "snippet": "Cursor is now Grok Build, but retains the agent harness that made it popular.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+              "page_sha256": "5a1238a8f0357eac4d7d2ef2a0db9e6da6331716367a18b83076de2948e71dea",
+              "snippet_sha256": "52f5bfb516820645c27d0aa07f44788107d116aa3b71aa92dad1a726a602361c",
+              "verified_at": "2026-12-01T10:16:50.605770+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Following SpaceX's acquisition of AI startup Cursor in August, the company is bringing its AI coding tools under a single name.",
+          "source_urls": [
+            "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Following SpaceX's acquisition ofAI startup Cursor in August, the company is bringing its AI coding tools under a single name.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+              "snippet": "Following SpaceX's acquisition ofAI startup Cursor in August, the company is bringing its AI coding tools under a single name.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+              "page_sha256": "5a1238a8f0357eac4d7d2ef2a0db9e6da6331716367a18b83076de2948e71dea",
+              "snippet_sha256": "568303e47e9d6683dd2b0dc46ff553b64338abb3c2e437be1688e772059d2583",
+              "verified_at": "2026-12-01T10:16:50.605770+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "The terminal tool now supports models from Anthropic and Google, along with some open-weight systems.",
+          "source_urls": [
+            "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The terminal tool now supports models from Anthropic and Google, along with some open-weight systems.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+              "snippet": "The terminal tool now supports models from Anthropic and Google, along with some open-weight systems.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+              "page_sha256": "5a1238a8f0357eac4d7d2ef2a0db9e6da6331716367a18b83076de2948e71dea",
+              "snippet_sha256": "0b8f4fbadecddee7eb60ba82e79ff265379082663310e52ae87b7aa8852a41df",
+              "verified_at": "2026-12-01T10:16:50.605770+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ những thay đổi cụ thể về tên gọi, hiệu suất kỹ thuật và khả năng tương thích mô hình của công cụ lập trình sau thương vụ thâu tóm. Đồng thời, thông tin cũng cập nhật các mốc thời gian và yêu cầu kỹ thuật mới cho người dùng hiện tại.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-01T10:16:50.606220+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-12-01T10:16:50.606967+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 247,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1132
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "engadget.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "james-anderson-ung-truoc-co-hoi-ra-mat-surrey-trong-tran-mo-man-county-c-d2828dac",
+    "status": "READY",
+    "prepared_at": "2026-12-01T10:16:47.299361+00:00",
+    "expires_at": "2026-12-02T10:16:47.299361+00:00",
+    "source_urls": [
+      "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
+      "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/victor-wembanyama-speaks-skill-could-make-him-win-mvp-future/0e79f9a55d9d27701e77fedc",
+      "https://www.theguardian.com/sport/2026/nov/25/greg-fisilau-to-make-england-debut-start-in-blockbuster-all-blacks-rematch-rugby-union"
+    ],
+    "article": {
+      "id": "james-anderson-ung-truoc-co-hoi-ra-mat-surrey-trong-tran-mo-man-county-c-d2828dac",
+      "title": "James Anderson đứng trước cơ hội ra mắt Surrey trong trận mở màn County Championship 2027",
+      "summary": "Lịch thi đấu giải County Championship mùa giải 2027 đã được công bố, hé mở khả năng ra mắt của tay ném kỳ cựu James Anderson trong màu áo câu lạc bộ mới Surrey đối đầu với Glamorgan.",
+      "category": "sports",
+      "source_name": "Sky Sports - Football",
+      "source_url": "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
+      "published_at": "2026-12-01T10:00:00+00:00",
+      "fetched_at": "2026-12-01T10:16:55.654233+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Giải bóng gậy hạng nhất Anh County Championship mùa giải 2027 vừa công bố lịch thi đấu chính thức, trong đó tâm điểm chú ý đổ dồn về lịch ra quân của các ngôi sao hàng đầu. Cụ thể, vận động viên kỳ cựu James Anderson đứng trước cơ hội thực hiện trận đấu ra mắt màu áo câu lạc bộ Surrey khi đội bóng mới của anh có chuyến làm khách trước Glamorgan tại Cardiff.",
+        "Trận đấu mở màn này được ấn định diễn ra từ thứ Sáu, ngày 2 tháng 4. Sự kiện đánh dấu chương mới trong sự nghiệp của Anderson, người hiện giữ kỷ lục là cầu thủ ghi nhiều wicket nhất lịch sử tuyển Test của Anh. Trước đó, anh đã chuyển đến gia nhập Surrey tại The Kia Oval theo bản hợp đồng kéo dài một năm, sau khi bất ngờ nhận quyết định thanh lý hợp đồng từ câu lạc bộ gắn bó từ thưở niên thiếu là Lancashire.",
+        "Ở tuổi 44, tay ném kỳ cựu này kỳ vọng sẽ đóng góp chuyên môn đáng kể nhằm giúp Surrey chinh phục danh hiệu vô địch County Championship thứ 23 trong lịch sử câu lạc bộ. Lần gần nhất đội bóng hoàn tất chuỗi thành công đỉnh cao là cú hat-trick danh hiệu kéo dài từ năm 2022 đến 2024, trong khi ngôi vương hai mùa giải tiếp theo lần lượt thuộc về Nottinghamshire và Warwickshire.",
+        "Bên cạnh tâm điểm xoay quanh Anderson và Surrey, lịch thi đấu vòng mở màn giải đấu còn chứng kiến nhiều cuộc đối đầu đáng chú ý khác trên khắp các sân cỏ nước Anh. Đội đương kim vô địch Warwickshire sẽ bắt đầu hành trình bảo vệ ngôi vương bằng chuyến làm khách trước đội á quân mùa giải trước là Somerset tại Taunton. Trong khi đó, Nottinghamshire tiếp đón đội bóng mới thăng hạng Kent tại sân nhà Trent Bridge sau một kỳ chuyển nhượng mùa đông tích cực với những sự bổ sung nhân sự đáng chú ý."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "James Anderson ra mắt Surrey tại County Championship 2027",
+      "meta_description": "Cập nhật lịch thi đấu County Championship 2027 và thông tin James Anderson có thể ra mắt Surrey gặp Glamorgan.",
+      "keywords": [
+        "James Anderson",
+        "County Championship",
+        "Surrey",
+        "Glamorgan",
+        "Cricket Anh"
+      ],
+      "slug": "james-anderson-ung-truoc-co-hoi-ra-mat-surrey-trong-tran-mo-man-county-c-d2828dac",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 343,
+      "display_source": true,
+      "source_urls": [
+        "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
+        "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/victor-wembanyama-speaks-skill-could-make-him-win-mvp-future/0e79f9a55d9d27701e77fedc",
+        "https://www.theguardian.com/sport/2026/nov/25/greg-fisilau-to-make-england-debut-start-in-blockbuster-all-blacks-rematch-rugby-union"
+      ],
+      "source_links": [
+        "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/victor-wembanyama-speaks-skill-could-make-him-win-mvp-future/0e79f9a55d9d27701e77fedc",
+        "https://www.theguardian.com/sport/2026/nov/25/greg-fisilau-to-make-england-debut-start-in-blockbuster-all-blacks-rematch-rugby-union"
+      ],
+      "source_references": [
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T10:00:00+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/victor-wembanyama-speaks-skill-could-make-him-win-mvp-future/0e79f9a55d9d27701e77fedc",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-28T08:03:28+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/nov/25/greg-fisilau-to-make-england-debut-start-in-blockbuster-all-blacks-rematch-rugby-union",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-25T16:22:13+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "James Anderson có thể ra mắt Surrey gặp Glamorgan vào ngày 2 tháng 4",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2"
+          ],
+          "importance": "core",
+          "evidence_snippet": "James Anderson could make his County Championship debut for Surrey against Glamorgan, with his new side handed a season-opener in Cardiff from Friday April 2.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
+              "snippet": "James Anderson could make his County Championship debut for Surrey against Glamorgan, with his new side handed a season-opener in Cardiff from Friday April 2.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
+              "page_sha256": "dcf3f905a31fb7272c1eac63d800908441bca5d4838bab38e20f8efea8ae67f2",
+              "snippet_sha256": "29fcfb014fe5b81a88f278a15b0a52a8d7e0cc83ca2ae682af4562b6d437b0bf",
+              "verified_at": "2026-12-01T10:16:55.653844+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "James Anderson gia nhập Surrey theo hợp đồng một năm sau khi rời Lancashire",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Image:James Anderson signed for Surrey after his release from Lancashire",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
+              "snippet": "Image:James Anderson signed for Surrey after his release from Lancashire",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
+              "page_sha256": "dcf3f905a31fb7272c1eac63d800908441bca5d4838bab38e20f8efea8ae67f2",
+              "snippet_sha256": "3a9fdd8fee76d0a8011d437877e9c1040ac2baf2ac8f65b32198551a7fd5d159",
+              "verified_at": "2026-12-01T10:16:55.653844+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Warwickshire đối đầu Somerset tại Taunton trong trận mở màn của nhà vô địch",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Defending championsWarwickshireopen up against last term's runners-upSomersetat Taunton, whileNottinghamshire, whose winter recruitment drive has seen the signings of England seam bowler Ollie Robinson and veteran wicketkeeper John Simpson from Sussex, host newly-promotedKentat Trent Bridge.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
+              "snippet": "Defending championsWarwickshireopen up against last term's runners-upSomersetat Taunton, whileNottinghamshire, whose winter recruitment drive has seen the signings of England seam bowler Ollie Robinson and veteran wicketkeeper John Simpson from Sussex, host newly-promotedKentat Trent Bridge.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
+              "page_sha256": "dcf3f905a31fb7272c1eac63d800908441bca5d4838bab38e20f8efea8ae67f2",
+              "snippet_sha256": "79e68ef015c909b804abc082617ccac6fbbe33c7dc8c95c9626d938a4b0374b5",
+              "verified_at": "2026-12-01T10:16:55.653844+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh chuyển nhượng và mốc thời gian ra quân của James Anderson trong mùa giải mới. Cung cấp bức tranh toàn cảnh về lịch thi đấu vòng mở màn giải County Championship 2027.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-01T10:16:55.654315+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2022",
+        "2024",
+        "2027",
+        "23",
+        "44"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-01T10:16:55.655240+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 343,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1638
+        },
+        "independent_domains": [
+          "skysports.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "lich-thi-au-county-championship-2027-warwickshire-bao-ve-ngoi-vuong-f50440e1",
+    "status": "READY",
+    "prepared_at": "2026-12-01T10:16:47.299361+00:00",
+    "expires_at": "2026-12-02T10:16:47.299361+00:00",
+    "source_urls": [
+      "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule",
+      "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "lich-thi-au-county-championship-2027-warwickshire-bao-ve-ngoi-vuong-f50440e1",
+      "title": "Lịch thi đấu County Championship 2027: Warwickshire bảo vệ ngôi vương",
+      "summary": "Lịch thi đấu giải cricket County Championship 2027 đã được công bố, với đương kim vô địch Warwickshire làm khách trước Somerset vào ngày 2/4 trong trận mở màn mùa giải.",
+      "category": "sports",
+      "source_name": "Sky Sports - Football",
+      "source_url": "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule",
+      "published_at": "2026-12-01T10:00:00+00:00",
+      "fetched_at": "2026-12-01T10:17:01.107137+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Lịch thi đấu giải cricket Rothesay County Championship mùa giải 2027 chính thức được công bố, đánh dấu cột mốc khởi tranh sớm nhất từ trước đến nay trong lịch sử giải đấu quốc nội. Đương kim vô địch Warwickshire sẽ bắt đầu hành trình bảo vệ danh hiệu bằng chuyến làm khách trước đội á quân mùa giải trước là Somerset tại Taunton vào ngày 2 tháng 4.",
+        "Bên cạnh đó, các đội bóng khác cũng bước vào vòng đấu đầu tiên với nhiều chuyến làm khách đáng chú ý. Đội bóng mới thăng hạng Kent sẽ hành quân đến sân Trent Bridge để chạm trán Nottinghamshire, trong khi Durham có chuyến đấu sân khách gặp Sussex. Ở một diễn biến khác, tay ném kỳ cựu James Anderson được kỳ vọng sẽ có trận ra mắt màu áo Surrey trong cuộc đối đầu với Glamorgan tại Sophia Gardens.",
+        "Mùa giải năm nay tiếp tục duy trì cấu trúc chia thành nhiều giai đoạn, bao gồm khối trận mở đầu kéo dài qua tháng 4 và tháng 5, trước khi tạm nghỉ hoặc đan xen với các lịch trình thi đấu khác vào mùa hè. Giải đấu hạng nhất sẽ khép lại với bốn vòng đấu quyết định diễn ra trong tháng 9, mang đến cuộc đua vô địch khốc liệt cho các CLB tham dự."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Lịch thi đấu County Championship 2027: Warwickshire và các trận mở màn",
+      "meta_description": "Cập nhật lịch thi đấu giải cricket County Championship 2027, trận mở màn của Warwickshire và thông tin chi tiết về mùa giải mới.",
+      "keywords": [
+        "County Championship 2027",
+        "Warwickshire",
+        "cricket Anh",
+        "lịch thi đấu thể thao"
+      ],
+      "slug": "lich-thi-au-county-championship-2027-warwickshire-bao-ve-ngoi-vuong-f50440e1",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 226,
+      "display_source": true,
+      "source_urls": [
+        "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule",
+        "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T10:00:00+00:00"
+        },
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T10:02:25+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Đương kim vô địch Warwickshire bắt đầu bảo vệ danh hiệu bằng trận làm khách trước Somerset vào ngày 2 tháng 4.",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Somerset v Warwickshire - The Cooper Associates County Ground (Division One)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule",
+              "snippet": "Somerset v Warwickshire - The Cooper Associates County Ground (Division One)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule",
+              "page_sha256": "d67893656bccc1e2b41194cf9cc52c32f3fd21003e7adfcd26f9fa0bdf7063ef",
+              "snippet_sha256": "e50029b33b9fcf5197a49a5b9c16be409c6de9b0d5c3ab240bcddd9de3c7a9c5",
+              "verified_at": "2026-12-01T10:17:01.106711+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Kent và Durham làm khách trước Nottinghamshire và Sussex trong vòng đấu mở màn.",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Newly-promoted Kent and Ben Stokes' Durham visit Nottinghamshire and Sussex as part of the opening round of fixtures, while 44-year-old former England and Lancashire pace bowler James Anderson could make his Surrey debut away at Glamorgan.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule",
+              "snippet": "Newly-promoted Kent and Ben Stokes' Durham visit Nottinghamshire and Sussex as part of the opening round of fixtures, while 44-year-old former England and Lancashire pace bowler James Anderson could make his Surrey debut away at Glamorgan.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule",
+              "page_sha256": "d67893656bccc1e2b41194cf9cc52c32f3fd21003e7adfcd26f9fa0bdf7063ef",
+              "snippet_sha256": "156c315363565bf2ae48e59d4814143e556f0a019960888cde694ceb4c3b9f42",
+              "verified_at": "2026-12-01T10:17:01.106711+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "James Anderson có thể ra mắt trong màu áo Surrey tại Glamorgan.",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Warwickshire begin their Rothesay County Championship defence away at Somerset; newly-promoted Kent and Ben Stokes' Durham visit Nottinghamshire and Sussex in opening round of fixtures; James Anderson set to make Surrey debut at Glamorgan; the 2027 season runs from April 2 to September 21",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule",
+              "snippet": "Warwickshire begin their Rothesay County Championship defence away at Somerset; newly-promoted Kent and Ben Stokes' Durham visit Nottinghamshire and Sussex in opening round of fixtures; James Anderson set to make Surrey debut at Glamorgan; the 2027 season runs from April 2 to September 21",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13618358/county-championship-cricket-2027-fixtures-dates-and-full-match-schedule",
+              "page_sha256": "d67893656bccc1e2b41194cf9cc52c32f3fd21003e7adfcd26f9fa0bdf7063ef",
+              "snippet_sha256": "73c151b580e02ebbfb91c37f45e43182409a8b99b28d546ad129f36fc9d2d362",
+              "verified_at": "2026-12-01T10:17:01.106711+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp lịch thi đấu chính thức của giải County Championship 2027 dựa trên thông tin từ các cơ quan thể thao lớn. Nội dung làm rõ các cặp đấu mở màn quan trọng và cấu trúc thời gian của mùa giải mới.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-01T10:17:01.107199+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2027"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-01T10:17:01.107888+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 226,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1087
+        },
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
