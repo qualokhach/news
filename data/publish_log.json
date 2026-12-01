@@ -1549,5 +1549,20 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-01 18:13",
+    "slot_kind": "regular",
+    "checked_at": "2026-12-01T11:13:18.971790+00:00",
+    "prepared_candidates": 12,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "hai-phong-vo-ich-mon-audition-tai-ai-hoi-the-thao-toan-quoc-lan-thu-x-89649ae5",
+        "status": "HOLD",
+        "reason": "fact_ledger[1] trích đoạn từ thanhnien.vn không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ thanhnien.vn không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]

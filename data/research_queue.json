@@ -1727,7 +1727,7 @@
   },
   {
     "queue_id": "4cc0535d2a764e991f70",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-01T10:16:15.836789+00:00",
     "expires_at": "2026-12-04T10:13:27.959856+00:00",
     "category_hint": "world",
@@ -2536,11 +2536,12 @@
       ]
     },
     "research_ready_at": "2026-12-01T10:16:15.836809+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tan-cong-nham-vao-cac-nha-tho-tai-bo-tay-trong-boi-canh-bao-luc-gia-tang-da009b9b"
   },
   {
     "queue_id": "82933c4e8bf9efcc9d34",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-01T10:16:14.963495+00:00",
     "expires_at": "2026-12-04T10:13:27.959856+00:00",
     "category_hint": "world",
@@ -3344,11 +3345,12 @@
       ]
     },
     "research_ready_at": "2026-12-01T10:16:14.963516+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "uc-va-y-canh-bao-ukraine-ve-nguy-co-mo-rong-xung-ot-ra-ngoai-bien-gioi-58e285e6"
   },
   {
     "queue_id": "a23e3ea68e62c6f240ef",
-    "status": "WRITING_PENDING",
+    "status": "REJECT",
     "staged_at": "2026-12-01T10:16:13.779727+00:00",
     "expires_at": "2026-12-04T10:13:27.959856+00:00",
     "category_hint": "vietnam",
@@ -3915,11 +3917,12 @@
       ]
     },
     "research_ready_at": "2026-12-01T10:16:13.779752+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "editorial_reason": "Duplicate title, body, or article ID"
   },
   {
     "queue_id": "6a17011f6317b4f70242",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-01T10:16:08.102390+00:00",
     "expires_at": "2026-12-04T10:13:27.959856+00:00",
     "category_hint": "vietnam",
@@ -4605,7 +4608,8 @@
       ]
     },
     "research_ready_at": "2026-12-01T10:16:08.102412+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "hai-phong-vo-ich-mon-audition-tai-ai-hoi-the-thao-toan-quoc-lan-thu-x-89649ae5"
   },
   {
     "queue_id": "vietnam-airlines-va-cac-on-vi-thanh-vien-tim-giai-phap-thu-hut-nhan-luc--2feef062",
@@ -92014,7 +92018,7 @@
   },
   {
     "queue_id": "cong-cu-lap-trinh-cursor-chinh-thuc-oi-ten-thanh-grok-build-sau-thuong-v-5aba3efa",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-01T10:16:47.299361+00:00",
     "expires_at": "2026-12-02T10:16:47.299361+00:00",
     "source_urls": [
@@ -92030,7 +92034,7 @@
       "source_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
       "published_at": "2026-11-30T22:01:43+00:00",
       "fetched_at": "2026-12-01T10:16:50.606154+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-01T11:13:18.971790+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -92186,27 +92190,37 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-01T10:16:50.606967+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-01T11:13:18.971790+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 247,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1132
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "engadget.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1132,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "engadget.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-01 18:13"
+    },
+    "published_at": "2026-12-01T11:13:18.971790+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "james-anderson-ung-truoc-co-hoi-ra-mat-surrey-trong-tran-mo-man-county-c-d2828dac",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-01T10:16:47.299361+00:00",
     "expires_at": "2026-12-02T10:16:47.299361+00:00",
     "source_urls": [
@@ -92223,7 +92237,7 @@
       "source_url": "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
       "published_at": "2026-12-01T10:00:00+00:00",
       "fetched_at": "2026-12-01T10:16:55.654233+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-01T11:13:18.971790+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -92404,24 +92418,34 @@
         "44"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-01T10:16:55.655240+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-01T11:13:18.971790+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 343,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1638
-        },
-        "independent_domains": [
-          "skysports.com",
-          "sportingnews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1638,
+          "source_access": [
+            {
+              "url": "https://www.skysports.com/cricket/news/12040/13618324/county-championship-fixtures-2027-james-anderson-could-make-surrey-debut-against-glamorgan-on-april-2",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "skysports.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-01 18:13"
+    },
+    "published_at": "2026-12-01T11:13:18.971790+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "lich-thi-au-county-championship-2027-warwickshire-bao-ve-ngoi-vuong-f50440e1",
@@ -92613,6 +92637,727 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "tan-cong-nham-vao-cac-nha-tho-tai-bo-tay-trong-boi-canh-bao-luc-gia-tang-da009b9b",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-01T11:12:42.757104+00:00",
+    "expires_at": "2026-12-02T11:12:42.757104+00:00",
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+      "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
+      "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank"
+    ],
+    "article": {
+      "id": "tan-cong-nham-vao-cac-nha-tho-tai-bo-tay-trong-boi-canh-bao-luc-gia-tang-da009b9b",
+      "title": "Tấn công nhằm vào các nhà thờ tại Bờ Tây trong bối cảnh bạo lực gia tăng",
+      "summary": "Các cơ sở tôn giáo tại hai ngôi làng ở Bờ Tây đã bị tấn công bằng hình thức đốt phá và vẽ bậy trong đêm, làm dấy lên sự lên án từ giới chức tôn giáo và quốc tế.",
+      "category": "world",
+      "source_name": "Al Jazeera - All",
+      "source_url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+      "published_at": "2026-12-01T09:43:10+00:00",
+      "fetched_at": "2026-12-01T11:12:50.109681+00:00",
+      "appnho_published_at": "2026-12-01T11:13:18.971790+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Các nhà chức trách tôn giáo và quân sự xác nhận các phần tử định cư đã thực hiện những cuộc tấn công nhằm vào hai nhà thờ nằm tại các ngôi làng gần khu vực Ramallah thuộc vùng lãnh thổ Bờ Tây bị chiếm đóng. Sự việc diễn ra vào thời điểm đầu tuần khi các cơ sở tín ngưỡng trở thành mục tiêu của hành vi phá hoại và cố gắng phóng hỏa.",
+        "Tại ngôi làng Taybeh với cộng đồng theo đạo Thiên Chúa chiếm đa số, nhà thờ St George Melkite Greek Catholic hơn 300 năm tuổi đã bị phóng hỏa trước khi người dân kịp thời can thiệp và dập tắt ngọn lửa. Bên ngoài các bức tường xuất hiện những dòng chữ viết bằng tiếng Hebrew mang nội dung chiến tranh tôn giáo và các khẩu hiệu liên quan.",
+        "Trong một diễn biến tương tự tại ngôi làng lân cận Aboud, các đối tượng tấn công đã tìm cách châm lửa đốt nhà thờ giáo xứ Latinh, làm hư hại xe ô tô của linh mục và bôi bẩn tường bằng các hình vẽ graffiti. Theo các nguồn tin từ hãng thông tấn Palestine Wafa, các công trình này ghi nhận thiệt hại đáng kể về vật chất nhưng may mắn không có thương vong nào về người.",
+        "Lực lượng quân sự Israel cho biết đã tiến hành các cuộc truy lùng nghi phạm ở khu vực xung quanh nhưng các đối tượng đã tẩu thoát trước khi quân đội có mặt tại hiện trường. Quân đội cũng đưa ra tuyên bố lên án mạnh mẽ và coi các hành vi nhắm vào tổ chức tôn giáo là vấn đề rất nghiêm trọng.",
+        "Sự việc nhanh chóng vấp phải làn sóng chỉ trích gay gắt từ cộng đồng quốc tế và các nhà lãnh đạo tôn giáo. Đại sứ Mỹ tại Israel Mike Huckabee đã lên tiếng chỉ trích các cuộc tấn công và kêu gọi chính phủ Israel đưa những kẻ chịu trách nhiệm ra trước pháp luật, đối mặt với các bản án tù và bồi thường đầy đủ.",
+        "Về phía Tòa Thượng phụ Latinh ở Jerusalem, các cơ quan này mô tả những hành vi khủng bố này là một phần trong chuỗi bạo lực rộng lớn hơn của những người định cư nhằm vào các cộng đồng người Palestine trên khắp Bờ Tây. Các dữ liệu cho thấy căng thẳng và các cuộc tấn công tương tự đã gia tăng trong bối cảnh xung đột và các đợt bạo lực leo thang từ tháng 10 năm 2023."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Tấn công nhà thờ tại Bờ Tây giáp ranh Ramallah gây phẫn nộ",
+      "meta_description": "Các nhà thờ tại Taybeh và Aboud ở Bờ Tây bị tấn công bằng hỏa hoạn và bôi bẩn, gây lo ngại sâu sắc về làn sóng bạo lực định cư leo thang.",
+      "keywords": [
+        "Bờ Tây",
+        "tấn công nhà thờ",
+        "bạo lực định cư",
+        "Taybeh",
+        "Aboud"
+      ],
+      "slug": "tan-cong-nham-vao-cac-nha-tho-tai-bo-tay-trong-boi-canh-bao-luc-gia-tang-da009b9b",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 436,
+      "display_source": true,
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+        "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
+        "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+        "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
+        "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank"
+      ],
+      "source_references": [
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T09:43:10+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T06:12:20+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T21:57:37+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T09:26:03+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Các nhà định cư Israel nhắm vào hai nhà thờ tại các ngôi làng Aboud và Taybeh gần Ramallah ở Bờ Tây.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "“Attacks last nite on two churches in Taybeh and Aboud by Israeli terrorists cannot go unanswered,” Ambassador Mike Huckabee, who is also a Baptist minister, wrote in a post on X.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+              "snippet": "“Attacks last nite on two churches in Taybeh and Aboud by Israeli terrorists cannot go unanswered,” Ambassador Mike Huckabee, who is also a Baptist minister, wrote in a post on X.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+              "page_sha256": "088ab5a4c865a9b28fe9edab8bec23296335b80fc90035ad9cee2f0f4dbe4cb0",
+              "snippet_sha256": "ad14c8ae7cdac18ea47f73718ddef04d9a32fbe91d9cfe77cbf42c827b907992",
+              "verified_at": "2026-12-01T11:12:50.108823+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhà thờ St George Melkite Greek Catholic hơn 300 năm tuổi ở Taybeh bị phóng hỏa và vẽ bậy bằng chữ Hebrew.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Add Al Jazeera on GoogleA Palestinian man stands beside Hebrew graffiti reading \"religious war\" and depicting a Star of David outside the partially burned St George Greek Melkite Catholic Church after Israeli settlers damaged the property in the West Bank village of Taybeh [Leo Correa/AP Photo]ByAl Jazeera StaffPublished On 1 Dec 20261 Dec 2026",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+              "snippet": "Add Al Jazeera on GoogleA Palestinian man stands beside Hebrew graffiti reading \"religious war\" and depicting a Star of David outside the partially burned St George Greek Melkite Catholic Church after Israeli settlers damaged the property in the West Bank village of Taybeh [Leo Correa/AP Photo]ByAl Jazeera StaffPublished On 1 Dec 20261 Dec 2026",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+              "page_sha256": "088ab5a4c865a9b28fe9edab8bec23296335b80fc90035ad9cee2f0f4dbe4cb0",
+              "snippet_sha256": "a816316fa8dbabffd383307b02e199b7835530121e49cf9b73f7bc34fb0b1da4",
+              "verified_at": "2026-12-01T11:12:50.108823+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tại Aboud, những kẻ tấn công cố gắng đốt nhà thờ giáo xứ Latinh, vẽ bậy lên tường và đốt xe của linh mục.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "In the nearby village of Aboud, “attackers attempted to set fire to the Latin parish church, desecrated its walls with graffiti and set fire to the parish priest’s car,” the Latin Patriarchate said.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+              "snippet": "In the nearby village of Aboud, “attackers attempted to set fire to the Latin parish church, desecrated its walls with graffiti and set fire to the parish priest’s car,” the Latin Patriarchate said.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+              "page_sha256": "088ab5a4c865a9b28fe9edab8bec23296335b80fc90035ad9cee2f0f4dbe4cb0",
+              "snippet_sha256": "08fd0eecfbc74f95144aaa2cf445399fd2b982571e8247d19fb6d689a21b7383",
+              "verified_at": "2026-12-01T11:12:50.108823+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đại sứ Mỹ tại Israel Mike Huckabee lên án các cuộc tấn công và yêu cầu chính phủ Israel bắt giữ, trừng phạt những kẻ chịu trách nhiệm.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Israel has occupied the territory since 1967, and more than 500,000 settlers reside there in settlements that are illegal under international law.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+              "snippet": "Israel has occupied the territory since 1967, and more than 500,000 settlers reside there in settlements that are illegal under international law.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+              "page_sha256": "088ab5a4c865a9b28fe9edab8bec23296335b80fc90035ad9cee2f0f4dbe4cb0",
+              "snippet_sha256": "0104b826ef1d2f52c1efa2b4e8f76c7ec166e9dd671e86ded37604c7b8fadb42",
+              "verified_at": "2026-12-01T11:12:50.108823+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ chi tiết các vụ tấn công nhắm vào hai cơ sở tôn giáo cụ thể tại Bờ Tây, đồng thời đặt sự kiện vào bối cảnh rộng hơn của làn sóng bạo lực định cư và phản ứng từ giới chức ngoại giao.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-01T11:12:50.109813+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2023",
+        "300"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-01T11:13:18.971790+00:00",
+        "stats": {
+          "paragraphs": 6,
+          "words": 436,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1997,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "euronews.com",
+            "france24.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-01 18:13"
+    },
+    "published_at": "2026-12-01T11:13:18.971790+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "uc-va-y-canh-bao-ukraine-ve-nguy-co-mo-rong-xung-ot-ra-ngoai-bien-gioi-58e285e6",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-01T11:12:42.757104+00:00",
+    "expires_at": "2026-12-02T11:12:42.757104+00:00",
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+      "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"
+    ],
+    "article": {
+      "id": "uc-va-y-canh-bao-ukraine-ve-nguy-co-mo-rong-xung-ot-ra-ngoai-bien-gioi-58e285e6",
+      "title": "Đức và Ý cảnh báo Ukraine về nguy cơ mở rộng xung đột ra ngoài biên giới",
+      "summary": "Đức và Ý bày tỏ quan ngại về các cuộc tấn công của Ukraine nhằm vào tàu Nga tại Địa Trung Hải và biển Baltic, kêu gọi Kyiv thận trọng để tránh leo thang xung đột ra phạm vi quốc tế.",
+      "category": "world",
+      "source_name": "Al Jazeera - All",
+      "source_url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+      "published_at": "2026-11-30T19:50:30+00:00",
+      "fetched_at": "2026-12-01T11:13:05.413130+00:00",
+      "appnho_published_at": "2026-12-01T11:13:18.971790+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Đức và Ý vừa đưa ra những cảnh báo quan trọng đối với Ukraine sau khi Kyiv thực hiện các cuộc tấn công nhằm vào tàu Nga tại khu vực biển Baltic và Địa Trung Hải. Trong một cuộc họp báo tại Rome vào thứ Hai, Thủ tướng Ý Giorgia Meloni đã bày tỏ lo ngại sâu sắc về khả năng cuộc chiến lan rộng. Bà nhấn mạnh rằng việc đưa xung đột vào khu vực Địa Trung Hải là một sai lầm và kêu gọi sự phối hợp chặt chẽ hơn giữa Kyiv cùng các đồng minh châu Âu để duy trì sự thận trọng cần thiết.",
+        "Đồng quan điểm với phía Ý, Thủ tướng Đức Friedrich Merz khẳng định dù các cuộc tấn công của Ukraine có thể được coi là mục tiêu quân sự hợp pháp, nhưng Berlin không mong muốn xung đột lan rộng. Ông nhấn mạnh tầm quan trọng của việc bảo vệ tự do hàng hải và vận tải biển quốc tế. Theo ông Merz, mục tiêu của Đức khi hỗ trợ quân sự cho Ukraine là nhằm sớm kết thúc cuộc chiến, chứ không phải để kéo dài hay mở rộng phạm vi giao tranh.",
+        "Trước đó, Ukraine đã thực hiện các cuộc tấn công bằng thiết bị bay không người lái và tàu nhỏ nhằm vào các tàu Nga. Cụ thể, một tàu quân sự của Nga đã bị đánh chìm tại vùng biển Libya gần Benghazi vào ngày 22/11, trong khi một tàu hàng Nga khác cũng bị tấn công tại biển Baltic cùng thời điểm. Phía Ukraine bảo vệ các hành động này, cho rằng đây là những mục tiêu quân sự trực tiếp hỗ trợ năng lực tác chiến của Nga."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Đức và Ý cảnh báo Ukraine về nguy cơ mở rộng xung đột",
+      "meta_description": "Đức và Ý bày tỏ lo ngại về việc Ukraine tấn công tàu Nga tại Libya và Baltic, kêu gọi Kyiv thận trọng để tránh làm lan rộng cuộc chiến.",
+      "keywords": [
+        "Ukraine",
+        "Đức",
+        "Ý",
+        "xung đột Nga-Ukraine",
+        "Địa Trung Hải"
+      ],
+      "slug": "uc-va-y-canh-bao-ukraine-ve-nguy-co-mo-rong-xung-ot-ra-ngoai-bien-gioi-58e285e6",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 292,
+      "display_source": true,
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+        "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"
+      ],
+      "source_references": [
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T19:50:30+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T15:10:56+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Thủ tướng Ý Giorgia Meloni bày tỏ lo ngại về việc xung đột lan rộng sang Địa Trung Hải sau các cuộc tấn công của Ukraine.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "During a press conference in ⁠⁠Rome on Monday alongside German Chancellor Friedrich ⁠⁠Merz, Italian Prime ⁠⁠Minister ⁠⁠Giorgia Meloni said that she was concerned the war ⁠⁠could spread, and called for “prudence” and coordination between Kyiv and its European ‌‌allies.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+              "snippet": "During a press conference in ⁠⁠Rome on Monday alongside German Chancellor Friedrich ⁠⁠Merz, Italian Prime ⁠⁠Minister ⁠⁠Giorgia Meloni said that she was concerned the war ⁠⁠could spread, and called for “prudence” and coordination between Kyiv and its European ‌‌allies.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+              "page_sha256": "ff863814670e656a4b5c8f21f1c2b8070dca13f9e00c61bfd7230885a44fe67d",
+              "snippet_sha256": "21f974ef915207c6f83ec1c9da44e3a17ad27354ece2504595117c73d4b8caa2",
+              "verified_at": "2026-12-01T11:13:05.412576+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Thủ tướng Đức Friedrich Merz tuyên bố Đức không muốn xung đột lan rộng và nhấn mạnh tầm quan trọng của tự do hàng hải.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Merz reiterated that Ukraine’s fight against Russia’s full-scale invasion was justified, noting, “If Russia stops fighting, the war is over.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+              "snippet": "Merz reiterated that Ukraine’s fight against Russia’s full-scale invasion was justified, noting, “If Russia stops fighting, the war is over.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+              "page_sha256": "ff863814670e656a4b5c8f21f1c2b8070dca13f9e00c61bfd7230885a44fe67d",
+              "snippet_sha256": "89a7014c381193ea3b1fa549fdeeaa9bdc194672484279807e6881c93f42f543",
+              "verified_at": "2026-12-01T11:13:05.412576+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ukraine đã đánh chìm một tàu quân sự Nga tại Libya vào ngày 22/11 và tấn công một tàu hàng Nga tại biển Baltic.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Share Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes on social media",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+              "snippet": "Share Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes on social media",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+              "page_sha256": "ff863814670e656a4b5c8f21f1c2b8070dca13f9e00c61bfd7230885a44fe67d",
+              "snippet_sha256": "312568ff3229350d463fd50f0b4c8bc9512b359ab59f3f7f02ef3ae348003f84",
+              "verified_at": "2026-12-01T11:13:05.412576+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự khác biệt trong quan điểm giữa Ukraine và các đồng minh châu Âu về định nghĩa mục tiêu quân sự. Đồng thời, bài phân tích bối cảnh áp lực ngoại giao mà Kyiv đang đối mặt khi các đối tác phương Tây lo ngại về an ninh hàng hải quốc tế.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-01T11:13:05.413265+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-01T11:13:18.971790+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 292,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1326,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "france24.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-01 18:13"
+    },
+    "published_at": "2026-12-01T11:13:18.971790+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "hai-phong-vo-ich-mon-audition-tai-ai-hoi-the-thao-toan-quoc-lan-thu-x-89649ae5",
+    "status": "HOLD",
+    "prepared_at": "2026-12-01T11:12:42.757104+00:00",
+    "expires_at": "2026-12-02T11:12:42.757104+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm",
+      "https://tuoitre.vn/le-tu-chinh-tro-lai-duong-chay-o-dai-hoi-the-thao-toan-quoc-2026-100261201135316412.htm",
+      "https://dantri.com.vn/bat-dong-san/vinhomes-them-mot-lan-doi-ten-sieu-do-thi-the-thao-lon-nhat-nuoc-20261129153415759.htm"
+    ],
+    "article": {
+      "id": "hai-phong-vo-ich-mon-audition-tai-ai-hoi-the-thao-toan-quoc-lan-thu-x-89649ae5",
+      "title": "Hải Phòng vô địch môn Audition tại Đại hội Thể thao toàn quốc lần thứ X",
+      "summary": "Đội tuyển Hải Phòng đã giành huy chương vàng môn Audition PC tại Đại hội Thể thao toàn quốc lần thứ X năm 2026 sau khi vượt qua đội Công an Nhân dân trong trận chung kết.",
+      "category": "sports",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm",
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "fetched_at": "2026-12-01T11:13:16.106583+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Bộ môn thể thao điện tử Audition đã khép lại các trận tranh tài tại Đại hội Thể thao toàn quốc lần thứ X năm 2026 với chiến thắng thuộc về đội tuyển Hải Phòng. Đây là dấu mốc quan trọng khi thể thao điện tử lần đầu tiên được đưa vào chương trình thi đấu chính thức của kỳ đại hội cấp quốc gia này.",
+        "Giải đấu quy tụ 8 đội tuyển đại diện cho các địa phương và đơn vị gồm Hà Nội, Hải Phòng, Quảng Ninh, Đà Nẵng, Khánh Hòa, TP.HCM, Cần Thơ cùng đội tuyển Công an Nhân dân. Sau giai đoạn vòng bảng đầy cam go, bốn cái tên xuất sắc nhất bước vào vòng chung kết tranh huy chương gồm Hà Nội, Hải Phòng, Đà Nẵng và Công an Nhân dân.",
+        "Trận chung kết là màn đối đầu nghẹt thở giữa đội tuyển Hải Phòng và đội tuyển Công an Nhân dân. Dù vấp phải sự bám đuổi sát nút từ đối thủ, đại diện đến từ thành phố cảng đã thể hiện bản lĩnh để giành chiến thắng chung cuộc với tỷ số 4-2, chính thức bước lên bục cao nhất.",
+        "Với kết quả này, đội tuyển Công an Nhân dân nhận huy chương Bạc, trong khi hai đội Hà Nội và Đà Nẵng đồng giữ huy chương Đồng. Sự thành công của giải đấu cùng sự cổ vũ cuồng nhiệt từ cộng đồng game thủ đã minh chứng cho sức hút và bước tiến mới của bộ môn này sau hơn hai thập kỷ phát triển tại Việt Nam."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Hải Phòng vô địch Audition tại Đại hội Thể thao toàn quốc 2026",
+      "meta_description": "Cập nhật kết quả thi đấu bộ môn thể thao điện tử Audition tại Đại hội Thể thao toàn quốc lần thứ X năm 2026 với ngôi vương thuộc về đội tuyển Hải Phòng.",
+      "keywords": [
+        "Hải Phòng vô địch Audition",
+        "Đại hội Thể thao toàn quốc 2026",
+        "thể thao điện tử",
+        "Công an Nhân dân",
+        "Audition PC"
+      ],
+      "slug": "hai-phong-vo-ich-mon-audition-tai-ai-hoi-the-thao-toan-quoc-lan-thu-x-89649ae5",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 267,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm",
+        "https://tuoitre.vn/le-tu-chinh-tro-lai-duong-chay-o-dai-hoi-the-thao-toan-quoc-2026-100261201135316412.htm",
+        "https://dantri.com.vn/bat-dong-san/vinhomes-them-mot-lan-doi-ten-sieu-do-thi-the-thao-lon-nhat-nuoc-20261129153415759.htm"
+      ],
+      "source_links": [
+        "https://tuoitre.vn/le-tu-chinh-tro-lai-duong-chay-o-dai-hoi-the-thao-toan-quoc-2026-100261201135316412.htm",
+        "https://dantri.com.vn/bat-dong-san/vinhomes-them-mot-lan-doi-ten-sieu-do-thi-the-thao-lon-nhat-nuoc-20261129153415759.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T09:00:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/le-tu-chinh-tro-lai-duong-chay-o-dai-hoi-the-thao-toan-quoc-2026-100261201135316412.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T08:01:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/bat-dong-san/vinhomes-them-mot-lan-doi-ten-sieu-do-thi-the-thao-lon-nhat-nuoc-20261129153415759.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T09:29:29+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Môn thể thao điện tử Audition diễn ra tại Đại hội Thể thao toàn quốc lần thứ X năm 2026.",
+          "source_urls": [
+            "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Khép lại kỳ Đại hội thể thao toàn quốc lần thứ X năm 2026, Audition có thêm một bước tiến lớn trong hành trình phát triển thể thao điện tử tại Việt Nam.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm",
+              "snippet": "Khép lại kỳ Đại hội thể thao toàn quốc lần thứ X năm 2026, Audition có thêm một bước tiến lớn trong hành trình phát triển thể thao điện tử tại Việt Nam.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm",
+              "page_sha256": "71cb26e358c34a08fb07447efb64baa5110e995f764a23c344721b5e33a5361e",
+              "snippet_sha256": "34673a982f0fe35e9c5732e28ed50c29caadf04ecec5810f438cef662fbc0a05",
+              "verified_at": "2026-12-01T11:13:16.105943+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đội tuyển Hải Phòng giành chiến thắng chung cuộc với tỷ số 4-2 trước đội Công an Nhân dân để vô địch.",
+          "source_urls": [
+            "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Sau những trận đối đầu gay cấn tại vòng bảng, đội tuyển Hà Nội, Hải Phòng, Đà Nẵng và Công an Nhân dân xuất sắc tiến sâu vào các trận chiến tranh huy chương chung cuộc.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm",
+              "snippet": "Sau những trận đối đầu gay cấn tại vòng bảng, đội tuyển Hà Nội, Hải Phòng, Đà Nẵng và Công an Nhân dân xuất sắc tiến sâu vào các trận chiến tranh huy chương chung cuộc.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm",
+              "page_sha256": "71cb26e358c34a08fb07447efb64baa5110e995f764a23c344721b5e33a5361e",
+              "snippet_sha256": "cdc3c7aeb1333afb27200847843b58ef0330c3c8793545f9b7b96f84e8ecaeac",
+              "verified_at": "2026-12-01T11:13:16.105943+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đội tuyển Công an Nhân dân giành huy chương Bạc, còn Hà Nội và Đà Nẵng cùng giành huy chương Đồng.",
+          "source_urls": [
+            "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Đội tuyển Hà Nội và Đà Nẵng cùng giành huy chương Đồng với những màn rượt đuổi điểm số sát nút.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm",
+              "snippet": "Đội tuyển Hà Nội và Đà Nẵng cùng giành huy chương Đồng với những màn rượt đuổi điểm số sát nút.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm",
+              "page_sha256": "71cb26e358c34a08fb07447efb64baa5110e995f764a23c344721b5e33a5361e",
+              "snippet_sha256": "c51fd448f037352c90d4cffa3005ab133e75e0df643c39042718c5d0fb694e1d",
+              "verified_at": "2026-12-01T11:13:16.105943+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ hành trình thi đấu và kết quả chung cuộc của các đội tuyển tại bộ môn Audition trong lần đầu tiên đưa vào chương trình Đại hội Thể thao toàn quốc. Bối cảnh cạnh tranh giữa các địa phương và quy mô tổ chức được tổng hợp nhằm cung cấp góc nhìn toàn diện.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-01T11:13:16.106684+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2026",
+        "8"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-01T11:13:16.108315+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 267,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1197
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "tuoitre.vn"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ thanhnien.vn không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ thanhnien.vn không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-01T11:13:18.971790+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-01T11:13:18.971790+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ thanhnien.vn không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ thanhnien.vn không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 267,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1197,
+        "source_access": [
+          {
+            "url": "https://thanhnien.vn/hai-phong-vo-dich-audition-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-nam-2026-185261201153556313.htm",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "tuoitre.vn"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]
