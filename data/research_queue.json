@@ -1943,7 +1943,7 @@
   },
   {
     "queue_id": "e5da1acd0be1a3e61e51",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-02T06:12:54.439644+00:00",
     "expires_at": "2026-12-05T06:11:00.331461+00:00",
     "category_hint": "sports",
@@ -2700,11 +2700,12 @@
       ]
     },
     "research_ready_at": "2026-12-02T06:12:54.439666+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cleveland-browns-chinh-thuc-ua-deshaun-watson-vao-danh-sach-chan-thuong--23c68e22"
   },
   {
     "queue_id": "c31efa7eff797019674c",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-02T06:12:53.723365+00:00",
     "expires_at": "2026-12-05T06:11:00.331461+00:00",
     "category_hint": "vietnam",
@@ -3417,11 +3418,12 @@
       ]
     },
     "research_ready_at": "2026-12-02T06:12:53.723387+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "phao-tu-hanh-banh-xich-noi-ia-pth-01-lan-au-ra-mat-tai-trien-lam-quoc-ph-be147e4d"
   },
   {
     "queue_id": "1338e04f23103f4842db",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-02T06:12:36.747128+00:00",
     "expires_at": "2026-12-05T06:11:00.331461+00:00",
     "category_hint": "vietnam",
@@ -4701,7 +4703,8 @@
       ]
     },
     "research_ready_at": "2026-12-02T06:12:36.747149+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "mo-to-ien-honda-wn7-ra-mat-tai-thai-lan-voi-gia-hon-500-trieu-ong-e9c3049b"
   },
   {
     "queue_id": "best-buy-ua-phim-ia-vat-ly-tro-lai-cac-cua-hang-ban-le-e3f27e5b",
@@ -38673,7 +38676,7 @@
   },
   {
     "queue_id": "03a288281d1faafa79c5",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-11-29T17:13:38.282637+00:00",
     "expires_at": "2026-12-02T18:19:58.355781+00:00",
     "category_hint": "world",
@@ -39283,9 +39286,8 @@
     },
     "research_ready_at": "2026-11-29T17:13:38.282660+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.5-flash-lite: Quality gate failed: Đoạn 1 có số liệu/ngày tháng không tìm thấy trong fact ledger hoặc văn bản nguồn: 8 | Gemini/gemini-3.1-flash-lite: Gemini/gemini-3.1-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usu",
     "write_attempts": 1,
-    "next_write_after": "2026-11-29T22:19:58.355781+00:00"
+    "written_article_id": "ang-xanh-tai-victoria-co-the-tro-thanh-phe-oi-lap-chinh-thuc-aa0b3a1c"
   },
   {
     "queue_id": "cc9b9b1e3cfdeffeeef0",
@@ -89049,7 +89051,7 @@
   },
   {
     "queue_id": "neuralink-tien-mot-buoc-gan-hon-toi-thuong-mai-hoa-chip-nao-nho-cot-moc--ce7d8ef6",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-02T06:13:38.786575+00:00",
     "expires_at": "2026-12-03T06:13:38.786575+00:00",
     "source_urls": [
@@ -89067,7 +89069,7 @@
       "source_url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race",
       "published_at": "2026-12-01T20:42:45+00:00",
       "fetched_at": "2026-12-02T06:13:42.786587+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-02T07:18:44.553962+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -89289,29 +89291,39 @@
         "30"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-02T06:13:42.788006+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-02T07:18:44.553962+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 370,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1691
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "dantri.com.vn",
-          "engadget.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1691,
+          "source_access": [
+            {
+              "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "dantri.com.vn",
+            "engadget.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-02 14:18"
+    },
+    "published_at": "2026-12-02T07:18:44.553962+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "death-valley-ghi-nhan-luong-mua-trong-mot-ngay-vuot-muc-ca-nam-5e84293b",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-02T06:13:38.786575+00:00",
     "expires_at": "2026-12-03T06:13:38.786575+00:00",
     "source_urls": [
@@ -89329,7 +89341,7 @@
       "source_url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year",
       "published_at": "2026-12-02T01:15:44+00:00",
       "fetched_at": "2026-12-02T06:13:48.696600+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-02T07:18:44.553962+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -89529,25 +89541,35 @@
         "5"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-02T06:13:48.697815+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-02T07:18:44.553962+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 360,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1653
-        },
-        "independent_domains": [
-          "bbc.com",
-          "cnbc.com",
-          "theguardian.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1653,
+          "source_access": [
+            {
+              "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "cnbc.com",
+            "theguardian.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-02 14:18"
+    },
+    "published_at": "2026-12-02T07:18:44.553962+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "florida-sa-thai-ba-cau-thu-bong-ro-bao-gom-ngoi-sao-dan-au-danh-sach-ghi-0bec595f",
@@ -89748,6 +89770,928 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "cleveland-browns-chinh-thuc-ua-deshaun-watson-vao-danh-sach-chan-thuong--23c68e22",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-02T07:18:19.507106+00:00",
+    "expires_at": "2026-12-03T07:18:19.507106+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/nfl/cleveland-browns/news/browns-make-deshaun-watson-roster-move-season-ending-injury/9d0d2bdb3f712b757a6ef092",
+      "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss",
+      "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury"
+    ],
+    "article": {
+      "id": "cleveland-browns-chinh-thuc-ua-deshaun-watson-vao-danh-sach-chan-thuong--23c68e22",
+      "title": "Cleveland Browns chính thức đưa Deshaun Watson vào danh sách chấn thương sau mùa giải khép lại sớm",
+      "summary": "Câu lạc bộ Cleveland Browns đã chính thức chuyển quarterback Deshaun Watson vào danh sách cầu thủ chấn thương (injured reserve) sau khi anh gặp chấn thương đầu gối nghiêm trọng trong trận đấu gặp Las Vegas Raiders.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/nfl/cleveland-browns/news/browns-make-deshaun-watson-roster-move-season-ending-injury/9d0d2bdb3f712b757a6ef092",
+      "published_at": "2026-12-01T21:03:38+00:00",
+      "fetched_at": "2026-12-02T07:18:23.758996+00:00",
+      "appnho_published_at": "2026-12-02T07:18:44.553962+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Câu lạc bộ Cleveland Browns đã chính thức thực hiện thay đổi đội hình liên quan đến quarterback Deshaun Watson sau khi xác nhận cầu thủ này phải nghỉ thi đấu trong phần còn lại của mùa giải 2026 do chấn thương đầu gối nặng gặp phải vào cuối trận đấu hôm Chủ nhật trước Las Vegas Raiders.",
+        "Theo thông báo từ phía đội bóng vào chiều thứ Ba, Watson đã được chuyển thẳng vào danh sách cầu thủ chấn thương (injured reserve), đồng thời đội bóng tiến hành ký hợp đồng với wide receiver Dillon Bell. Việc đặt Watson vào danh sách này được xem là một thủ tục tất yếu khi mức độ tổn thương ở chân đòi hỏi phải trải qua nhiều ca phẫu thuật tiếp theo.",
+        "Chấn thương xảy ra trong những phút cuối trận thua 13-16 của Browns trên sân nhà, khi Watson bị ngã và gặp tổn thương cấu trúc xương chày phần trên cũng như tổn thương dây chằng sau một pha tranh chấp ở đường biên. Tiền vệ 31 tuổi này sẽ tiếp tục phải thực hiện thêm các cuộc phẫu thuật trong những tháng tới để điều trị dứt điểm các tổn thương còn lại.",
+        "Sự vắng mặt dài hạn của Watson đánh dấu một nốt trầm tiếp theo trong chuỗi năm năm đầy sóng gió tại Cleveland kể từ khi anh gia nhập từ Houston Texans vào năm 2022 theo bản hợp đồng năm năm trị giá 230 triệu USD. Trong khoảng thời gian này, anh liên tục vướng vào các vấn đề ngoài sân cỏ và các chấn thương nặng ở vai lẫn gót chân.",
+        "Trong bối cảnh Watson phải ngồi ngoài, ban huấn luyện Cleveland Browns quyết định trao trọng trách bắt chính cho quarterback trẻ Shedeur Sanders, người đã vào sân thay thế trong trận đấu hôm Chủ nhật. Đội bóng hiện giữ bộ ba quarterback gồm Sanders là người đá chính, Dillon Gabriel ở vị trí dự bị và Taylen Green là phương án dự phòng khẩn cấp, tiếp tục hành trình cạnh tranh tấm vé dự vòng play-off với thành tích hiện tại là 6 thắng và 5 thua."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Cleveland Browns đưa Deshaun Watson vào danh sách chấn thương",
+      "meta_description": "Cleveland Browns chính thức đưa Deshaun Watson vào danh sách chấn thương sau chấn thương đầu gối nghiêm trọng kết thúc sớm mùa giải 2026.",
+      "keywords": [
+        "Cleveland Browns",
+        "Deshaun Watson",
+        "NFL",
+        "Shedeur Sanders",
+        "injured reserve"
+      ],
+      "slug": "cleveland-browns-chinh-thuc-ua-deshaun-watson-vao-danh-sach-chan-thuong--23c68e22",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 364,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/nfl/cleveland-browns/news/browns-make-deshaun-watson-roster-move-season-ending-injury/9d0d2bdb3f712b757a6ef092",
+        "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss",
+        "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss",
+        "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nfl/cleveland-browns/news/browns-make-deshaun-watson-roster-move-season-ending-injury/9d0d2bdb3f712b757a6ef092",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T21:03:38+00:00"
+        },
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T21:44:15+00:00"
+        },
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T13:56:03+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Cleveland Browns chính thức đưa quarterback Deshaun Watson vào danh sách cầu thủ chấn thương (injured reserve) vào chiều thứ Ba.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/nfl/cleveland-browns/news/browns-make-deshaun-watson-roster-move-season-ending-injury/9d0d2bdb3f712b757a6ef092"
+          ],
+          "importance": "core",
+          "evidence_snippet": "\"We've placed QB Deshaun Watson on injured reserve and signed WR Dillon Bell,\" the Browns announced Tuesday afternoon.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/cleveland-browns/news/browns-make-deshaun-watson-roster-move-season-ending-injury/9d0d2bdb3f712b757a6ef092",
+              "snippet": "\"We've placed QB Deshaun Watson on injured reserve and signed WR Dillon Bell,\" the Browns announced Tuesday afternoon.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/cleveland-browns/news/browns-make-deshaun-watson-roster-move-season-ending-injury/9d0d2bdb3f712b757a6ef092",
+              "page_sha256": "b5c05a28972cec7e7d1e9f17ab86ca479c40da30dfc1115229c893058f417f7e",
+              "snippet_sha256": "211b188b9ea71e9469b533b3c88403dcdd73c7f08dda02c113f5d9fa1db0a71a",
+              "verified_at": "2026-12-02T07:18:23.758574+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Deshaun Watson gặp chấn thương đầu gối nghiêm trọng, bao gồm gãy phần trên xương chày và tổn thương dây chằng trong trận thua 16-13 trước Las Vegas Raiders.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The 31-year-old was carted off after being injured on his team's last drive in Sunday's16-13 home defeat by the Las Vegas Raiders.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss",
+              "snippet": "The 31-year-old was carted off after being injured on his team's last drive in Sunday's16-13 home defeat by the Las Vegas Raiders.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "184c00cb2b96189758ba2b21818e8d4f25dc2f56d81ff041b78d4c0b73803979",
+              "snippet_sha256": "2ae48b3139779381924d024ebbf27cdc3e3e402eb944b88433abe4d011cf838a",
+              "verified_at": "2026-12-02T07:18:23.758574+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Shedeur Sanders được xác định là quarterback đá chính thay thế cho Watson trong phần còn lại của mùa giải với mục tiêu duy trì vị trí tranh suất play-off của Browns.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/nfl/cleveland-browns/news/browns-make-deshaun-watson-roster-move-season-ending-injury/9d0d2bdb3f712b757a6ef092"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Watson is officially on IR after this roster move, and the Browns now look to try and keep their playoff spot with Sanders under center going forward.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/cleveland-browns/news/browns-make-deshaun-watson-roster-move-season-ending-injury/9d0d2bdb3f712b757a6ef092",
+              "snippet": "Watson is officially on IR after this roster move, and the Browns now look to try and keep their playoff spot with Sanders under center going forward.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/cleveland-browns/news/browns-make-deshaun-watson-roster-move-season-ending-injury/9d0d2bdb3f712b757a6ef092",
+              "page_sha256": "b5c05a28972cec7e7d1e9f17ab86ca479c40da30dfc1115229c893058f417f7e",
+              "snippet_sha256": "29934a6648547487b77eee1e4f4f27c06ddc7608a9abb673a4e958ff4599617f",
+              "verified_at": "2026-12-02T07:18:23.758574+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bước ngoặt nhân sự tại câu lạc bộ Cleveland Browns sau ca chấn thương nặng của Deshaun Watson. Đồng thời, nội dung phân tích phương án xử lý hàng công của đội bóng và bối cảnh hợp đồng của cầu thủ này.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-02T07:18:23.759070+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2022",
+        "2026",
+        "230",
+        "31",
+        "5",
+        "6"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-02T07:18:44.553962+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 364,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1767,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/nfl/cleveland-browns/news/browns-make-deshaun-watson-roster-move-season-ending-injury/9d0d2bdb3f712b757a6ef092",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "espn.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-02 14:18"
+    },
+    "published_at": "2026-12-02T07:18:44.553962+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "phao-tu-hanh-banh-xich-noi-ia-pth-01-lan-au-ra-mat-tai-trien-lam-quoc-ph-be147e4d",
+    "status": "HOLD",
+    "prepared_at": "2026-12-02T07:18:19.507106+00:00",
+    "expires_at": "2026-12-03T07:18:19.507106+00:00",
+    "source_urls": [
+      "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
+      "https://thanhnien.vn/trien-lam-my-thuat-va-huu-han-cuoc-doi-thoai-ve-thoi-gian-ky-uc-185261202102857091.htm",
+      "https://tuoitre.vn/cuoi-tuan-den-trung-tam-trien-lam-quy-hoach-kham-pha-tphcm-100-nam-sau-100261124165644978.htm"
+    ],
+    "article": {
+      "id": "phao-tu-hanh-banh-xich-noi-ia-pth-01-lan-au-ra-mat-tai-trien-lam-quoc-ph-be147e4d",
+      "title": "Pháo tự hành bánh xích nội địa PTH-01 lần đầu ra mắt tại triển lãm quốc phòng",
+      "summary": "Tại Triển lãm Quốc phòng quốc tế, Nhà máy Z189 lần đầu giới thiệu pháo tự hành bánh xích nội địa PTH-01. Khí tài này kết hợp pháo 122 mm với khung gầm bánh xích, phản ánh năng lực nghiên cứu và chế tạo vũ khí trang bị của công nghiệp quốc phòng Việt Nam.",
+      "category": "vietnam",
+      "source_name": "VnExpress - Thời sự",
+      "source_url": "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
+      "published_at": "2026-12-02T01:30:00+00:00",
+      "fetched_at": "2026-12-02T07:18:29.130014+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trở lại Triển lãm Quốc phòng quốc tế, Nhà máy Z189 lần đầu tiên công bố pháo tự hành bánh xích PTH-01 do đơn vị chủ trì sản xuất. Sản phẩm này đánh dấu một bước tiến mới về hỏa lực pháo binh cơ động, phản ánh năng lực nghiên cứu và chế tạo vũ khí trang bị cho Quân đội sau xe chiến đấu bộ binh XCB-01 từng trình làng trước đó.",
+        "Khí tài mới là sự kết hợp giữa pháo cỡ nòng 122 mm và hệ thống khung gầm bánh xích có khả năng di chuyển linh hoạt trên các dạng địa hình phức tạp, đồng thời hỗ trợ bơi nước. Tổ hợp PTH-01 có khối lượng chiến đấu 15,7 tấn, sử dụng động cơ diesel đạt công suất 330 mã lực và vận tốc tối đa lên tới 60 km/h.",
+        "Bên trong khí tài, khoang lái và khoang tháp pháo được trang bị hệ thống thông gió, điều hòa cùng thiết bị phòng chống tác nhân hóa học nhằm đảm bảo điều kiện làm việc cho kíp chiến đấu. Theo đánh giá, tổ hợp này sở hữu hệ thống điều khiển hỏa lực hiện đại với khả năng tự động điều khiển tầm và hướng, kèm theo máy tính tự động tính toán phần tử bắn.",
+        "Việc trưng bày sản phẩm khẳng định năng lực làm chủ toàn diện của đơn vị từ khâu thiết kế tổng thể, tính toán động lực học, kết cấu cơ khí chịu lực, hệ thống thủy lực cho đến việc tích hợp hệ thống điều khiển hỏa lực. Nhà máy kỳ vọng các ý kiến đánh giá từ những cơ quan chuyên môn sẽ tạo thêm căn cứ để hoàn thiện sản phẩm trước khi bước vào giai đoạn nghiệm thu và sản xuất loạt."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Pháo tự hành bánh xích nội địa PTH-01 ra mắt tại triển lãm quốc phòng",
+      "meta_description": "Nhà máy Z189 giới thiệu pháo tự hành bánh xích nội địa PTH-01 tại triển lãm quốc phòng với nhiều thông số kỹ thuật hiện đại.",
+      "keywords": [
+        "pháo tự hành PTH-01",
+        "Nhà máy Z189",
+        "triển lãm quốc phòng",
+        "công nghiệp quốc phòng Việt Nam"
+      ],
+      "slug": "phao-tu-hanh-banh-xich-noi-ia-pth-01-lan-au-ra-mat-tai-trien-lam-quoc-ph-be147e4d",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 304,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
+        "https://thanhnien.vn/trien-lam-my-thuat-va-huu-han-cuoc-doi-thoai-ve-thoi-gian-ky-uc-185261202102857091.htm",
+        "https://tuoitre.vn/cuoi-tuan-den-trung-tam-trien-lam-quy-hoach-kham-pha-tphcm-100-nam-sau-100261124165644978.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/trien-lam-my-thuat-va-huu-han-cuoc-doi-thoai-ve-thoi-gian-ky-uc-185261202102857091.htm",
+        "https://tuoitre.vn/cuoi-tuan-den-trung-tam-trien-lam-quy-hoach-kham-pha-tphcm-100-nam-sau-100261124165644978.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thời sự",
+          "url": "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T01:30:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/trien-lam-my-thuat-va-huu-han-cuoc-doi-thoai-ve-thoi-gian-ky-uc-185261202102857091.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T03:21:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/cuoi-tuan-den-trung-tam-trien-lam-quy-hoach-kham-pha-tphcm-100-nam-sau-100261124165644978.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-28T01:46:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Nhà máy Z189 lần đầu ra mắt pháo tự hành bánh xích PTH-01 tại Triển lãm Quốc phòng quốc tế.",
+          "source_urls": [
+            "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Trở lại Triển lãm Quốc phòng quốc tế năm nay, Nhà máy Z189 lần đầu tiên ra mắt pháo tự hành PTH- 01 do đơn vị chủ trì sản xuất - bước tiến mới về hỏa lực pháo binh cơ động.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
+              "snippet": "Trở lại Triển lãm Quốc phòng quốc tế năm nay, Nhà máy Z189 lần đầu tiên ra mắt pháo tự hành PTH- 01 do đơn vị chủ trì sản xuất - bước tiến mới về hỏa lực pháo binh cơ động.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
+              "page_sha256": "b6329982f17bd2071cec574c04bdf13c85199ce4e8813a1c0355a2ad0524932e",
+              "snippet_sha256": "871570a5a2fee49fb2053113b157ede6d2f4593c26b4d3ceecb31b6b7661fadb",
+              "verified_at": "2026-12-02T07:18:29.129617+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "PTH-01 kết hợp pháo cỡ nòng 122 mm và khung gầm bánh xích, khối lượng chiến đấu 15,7 tấn, động cơ diesel 330 mã lực, tốc độ tối đa 60 km/h.",
+          "source_urls": [
+            "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "PTH-01 có khối lượng chiến đấu 15,7 tấn, sử dụng động cơ diesel công suất 330 mã lực và vận tốc tối đa 60 km/h.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
+              "snippet": "PTH-01 có khối lượng chiến đấu 15,7 tấn, sử dụng động cơ diesel công suất 330 mã lực và vận tốc tối đa 60 km/h.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
+              "page_sha256": "b6329982f17bd2071cec574c04bdf13c85199ce4e8813a1c0355a2ad0524932e",
+              "snippet_sha256": "87679de93c7dca14b76d00b4fde5486a37ceb765a3762ad9bd6e8d4e58f982c2",
+              "verified_at": "2026-12-02T07:18:29.129617+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tổ hợp được trang bị hệ thống điều khiển hỏa lực hiện đại với máy tính tự động tính toán phần tử bắn và tự động điều khiển tầm hướng.",
+          "source_urls": [
+            "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Tổ hợp PTH-01 do Việt Nam tự chế tạo được trang bị hệ thống điều khiển hỏa lực hiện đại, kèm máy tính tự động tính toán phần tử bắn.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
+              "snippet": "Tổ hợp PTH-01 do Việt Nam tự chế tạo được trang bị hệ thống điều khiển hỏa lực hiện đại, kèm máy tính tự động tính toán phần tử bắn.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
+              "page_sha256": "b6329982f17bd2071cec574c04bdf13c85199ce4e8813a1c0355a2ad0524932e",
+              "snippet_sha256": "a498c0b788567aca4282f96664dae32455a93ae5f0fdfebe6e2a3351d59cca14",
+              "verified_at": "2026-12-02T07:18:29.129617+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết cung cấp bức tranh chi tiết về thông số kỹ thuật, năng lực chế tạo nội địa và bối cảnh phát triển của pháo tự hành PTH-01. Qua đó, làm rõ bước tiến công nghệ của công nghiệp quốc phòng Việt Nam khi chuyển từ xe chiến đấu bộ binh sang các tổ hợp pháo binh cơ động nặng hơn.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-02T07:18:29.130080+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "01",
+        "122",
+        "15,7",
+        "189",
+        "330",
+        "60"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-02T07:18:29.130934+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 304,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1363
+        },
+        "independent_domains": [
+          "thanhnien.vn",
+          "tuoitre.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-02T07:18:44.553962+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-02T07:18:44.553962+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 304,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1363,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "thanhnien.vn",
+          "tuoitre.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "mo-to-ien-honda-wn7-ra-mat-tai-thai-lan-voi-gia-hon-500-trieu-ong-e9c3049b",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-02T07:18:19.507106+00:00",
+    "expires_at": "2026-12-03T07:18:19.507106+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
+      "https://vnexpress.net/pnj-noi-chenh-lech-gia-mua-ban-vang-nhan-len-6-trieu-dong-5151372.html"
+    ],
+    "article": {
+      "id": "mo-to-ien-honda-wn7-ra-mat-tai-thai-lan-voi-gia-hon-500-trieu-ong-e9c3049b",
+      "title": "Mô tô điện Honda WN7 ra mắt tại Thái Lan với giá hơn 500 triệu đồng",
+      "summary": "Mẫu mô tô điện Honda WN7 chính thức ra mắt tại thị trường Thái Lan với mức giá quy đổi khoảng 505 triệu đồng, sở hữu công suất 67 mã lực và phạm vi hoạt động 150km mỗi lần sạc.",
+      "category": "technology",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
+      "published_at": "2026-12-02T03:39:08+00:00",
+      "fetched_at": "2026-12-02T07:18:33.986500+00:00",
+      "appnho_published_at": "2026-12-02T07:18:44.553962+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngày 1/12, tại triển lãm Motor Expo 2026, Honda Thái Lan chính thức giới thiệu dòng mô tô điện WN7. Sau châu Âu, Thái Lan là thị trường đầu tiên tại Đông Nam Á đón nhận mẫu xe này. Tại đây, xe được phân phối một phiên bản màu đen với giá 659.000 baht, tương đương khoảng 505 triệu đồng.",
+        "Honda WN7 phát triển từ mẫu concept Be The Wind, kết hợp công nghệ điện hóa và phong cách mô tô phân khối lớn. Xe sử dụng kết cấu khung không có khung chính, bộ pin đặt ở trung tâm giúp giảm trọng lượng. Trọng lượng tổng thể của xe đạt 217kg.",
+        "Động cơ điện trên WN7 sản sinh công suất 67 mã lực và mô-men xoắn 100Nm, mang lại khả năng vận hành tương đương xe xăng dung tích 1.000cc. Xe trang bị bộ pin 9,3kWh cho phạm vi tối đa khoảng 150km sau mỗi lần sạc đầy, hỗ trợ sạc AC Type 2 và sạc nhanh DC CCS2 từ 20% đến 80% trong khoảng 30 phút.",
+        "Xe tích hợp 4 chế độ lái gồm Sport, Standard, Rain và Econ, cùng các tính năng hỗ trợ như phanh tái sinh, chế độ kiểm soát tốc độ thấp Walking Speed Mode và nút hỗ trợ lùi xe. Trước đó, mẫu xe này từng được trưng bày tại Hà Nội và được cấp phép bản quyền kiểu dáng công nghiệp tại Việt Nam vào cuối năm 2025."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Mô tô điện Honda WN7 ra mắt tại Thái Lan: Giá hơn 500 triệu đồng",
+      "meta_description": "Honda WN7 ra mắt tại Thái Lan với giá 659.000 baht, công suất 67 mã lực, pin 9,3kWh và khả năng sạc nhanh từ 20% đến 80% trong 30 phút.",
+      "keywords": [
+        "Honda WN7",
+        "mô tô điện Honda",
+        "xe điện Thái Lan",
+        "Motor Expo 2026"
+      ],
+      "slug": "mo-to-ien-honda-wn7-ra-mat-tai-thai-lan-voi-gia-hon-500-trieu-ong-e9c3049b",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 246,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
+        "https://vnexpress.net/pnj-noi-chenh-lech-gia-mua-ban-vang-nhan-len-6-trieu-dong-5151372.html"
+      ],
+      "source_links": [
+        "https://vnexpress.net/pnj-noi-chenh-lech-gia-mua-ban-vang-nhan-len-6-trieu-dong-5151372.html"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T03:39:08+00:00"
+        },
+        {
+          "name": "VnExpress - Kinh doanh",
+          "url": "https://vnexpress.net/pnj-noi-chenh-lech-gia-mua-ban-vang-nhan-len-6-trieu-dong-5151372.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T04:32:53+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Honda WN7 ra mắt tại triển lãm Motor Expo 2026 ở Thái Lan vào ngày 1/12 với giá 659.000 baht (khoảng 505 triệu đồng).",
+          "source_urls": [
+            "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Ngày 1/12, tại triển lãm Motor Expo 2026, Honda Thái Lan đã chính thức giới thiệu dòng mô tô điện WN7.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
+              "snippet": "Ngày 1/12, tại triển lãm Motor Expo 2026, Honda Thái Lan đã chính thức giới thiệu dòng mô tô điện WN7.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
+              "page_sha256": "45c7f11d40600184795df835ec3f83b2fb7fc25a91744e8c84811ac8c1ade333",
+              "snippet_sha256": "4059ab7fd8bfb1cbcb94b1f0a8ca59c20895ffccc9e1e6771e84c6e2411c0be2",
+              "verified_at": "2026-12-02T07:18:33.986072+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Động cơ điện của xe sản sinh công suất 67 mã lực, mô-men xoắn 100Nm, dung lượng pin 9,3kWh cho tầm hoạt động khoảng 150km mỗi lần sạc.",
+          "source_urls": [
+            "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo công bố của nhàsản xuất, động cơ điện sản sinh công suất 67 mã lực và mô-men xoắn 100Nm, cho khả năng vận hành tương đương một số mẫu mô tô động cơ xăng dung tích 1.000cc.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
+              "snippet": "Theo công bố của nhàsản xuất, động cơ điện sản sinh công suất 67 mã lực và mô-men xoắn 100Nm, cho khả năng vận hành tương đương một số mẫu mô tô động cơ xăng dung tích 1.000cc.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
+              "page_sha256": "45c7f11d40600184795df835ec3f83b2fb7fc25a91744e8c84811ac8c1ade333",
+              "snippet_sha256": "a56e69fe7536b089d850ac1f77e79d8987751d87e197dcaba1e78c66018463d2",
+              "verified_at": "2026-12-02T07:18:33.986072+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Honda WN7 trang bị sạc AC Type 2 và sạc nhanh DC CCS2, sạc từ 20% đến 80% trong khoảng 30 phút và có trọng lượng 217kg.",
+          "source_urls": [
+            "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Theo công bố của nhà sản xuất, Honda WN7 có khả năng sạc pin từ 20% đến 80% trong khoảng 30 phút.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
+              "snippet": "Theo công bố của nhà sản xuất, Honda WN7 có khả năng sạc pin từ 20% đến 80% trong khoảng 30 phút.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
+              "page_sha256": "45c7f11d40600184795df835ec3f83b2fb7fc25a91744e8c84811ac8c1ade333",
+              "snippet_sha256": "9966b85a4ce011fef96099cd75364157ff8d29393ca7daececb1898cd9077b81",
+              "verified_at": "2026-12-02T07:18:33.986072+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết cung cấp thông tin chi tiết về thông số kỹ thuật, giá bán quy đổi và bối cảnh ra mắt của mô tô điện Honda WN7 tại Thái Lan. Đồng thời, văn bản làm rõ khả năng phân phối của mẫu xe này tại thị trường Việt Nam dựa trên các dấu hiệu đăng ký bản quyền trước đó.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-02T07:18:33.986560+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1.000",
+        "100",
+        "150",
+        "2",
+        "20",
+        "2025",
+        "2026",
+        "217",
+        "30",
+        "4",
+        "505",
+        "659.000",
+        "67",
+        "7",
+        "80",
+        "9,3"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-02T07:18:44.553962+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 246,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1132,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/o-to-xe-may/mo-to-dien-honda-wn7-ra-mat-tai-thai-lan-gia-quy-doi-hon-500-trieu-dong-20261201224031463.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "vnexpress.net"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-02 14:18"
+    },
+    "published_at": "2026-12-02T07:18:44.553962+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "ang-xanh-tai-victoria-co-the-tro-thanh-phe-oi-lap-chinh-thuc-aa0b3a1c",
+    "status": "HOLD",
+    "prepared_at": "2026-12-02T07:18:19.507106+00:00",
+    "expires_at": "2026-12-03T07:18:19.507106+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+      "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss"
+    ],
+    "article": {
+      "id": "ang-xanh-tai-victoria-co-the-tro-thanh-phe-oi-lap-chinh-thuc-aa0b3a1c",
+      "title": "Đảng Xanh tại Victoria có thể trở thành phe đối lập chính thức",
+      "summary": "Lãnh đạo Đảng Xanh tại bang Victoria Ellen Sandell cho biết đảng này có cơ hởi lỌh sử trở thành phe đối lập chính thở sau khi gi\\u00eành bước tiến mạnh mẽ trong cuớc bầu cử mới nhất.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+      "published_at": "2026-11-29T02:22:50+00:00",
+      "fetched_at": "2026-12-02T07:18:42.683006+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong bối cảnh các kết quả bầu cử tại bang Victoria (Australia) dần lộ diện, lãnh đạo Đảng Xanh (Greens) Ellen Sandell nhẪdn định đảng này đã xây dựng được vị thế lớn. Theo bà Sandell, kết quả này có thả giúp Đảng Xanh trở thành lực lượng đối lập chính thức đầu tiên trong lịch sử bang này, đồng thời gấp đôi số lượng ghế trong nghị viện.",
+        "Sự bứt phê của Đảng Xanh diễn ra khi Đảng Lao động (Labor) ghi nhận lượng phiếu bầu sơ bộ thấp nhất trong hơn một thế kỷ qua. Các số liệu ghi nhận sự chuyển dịch 15% lượng ủng hộ sang cho Đảng Xanh, giúp lực lượng này có khả năng giành tới tám ghế tại Melbourne. Tuy nhiên, việc phân định rạch ròi vị trí thứ hai sau Liên minh cầm quyền giữa Đảng Xanh và Đảng Lao động vẫn đang được theo dõi do còn một số ghế chưa ngô. Trả lời về khả năng hợp tác, bà Sandell khẳng định đảng không cần liên minh với Đảng Lao động và tự tin sở hữu đủ số ghế cần thiết để kiểm tra, giám sát chính phủ mới."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Đảng Xanh Victoria hướng tới vị trí phe đối lập chính thức",
+      "meta_description": "Lãnh đảng Đảng Xanh Ellen Sandell nhận định đảng có thể lập l\\u1eaᅵ kỷ lục mới tại nghị viện bang Victoria.",
+      "keywords": [
+        "Dang Xanh",
+        "Victoria",
+        "Ellen Sandell",
+        "bau cu Australia",
+        "phe doi lap"
+      ],
+      "slug": "ang-xanh-tai-victoria-co-the-tro-thanh-phe-oi-lap-chinh-thuc-aa0b3a1c",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 199,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+        "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T02:22:50+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T15:45:59+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Lãnh đạo Đảng Xanh tại Victoria Ellen Sandell cho biết đảng có thể trở thành phe đối lập chính thức đầu tiên trong lịch sử Australia.",
+          "source_urls": [
+            "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The leader of the Victorian Greens, Ellen Sandell, said it would be “absolutely historic” if the party became the first Greens opposition party in Australian history.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+              "snippet": "The leader of the Victorian Greens, Ellen Sandell, said it would be “absolutely historic” if the party became the first Greens opposition party in Australian history.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+              "page_sha256": "8f542bd00d77f638f5b1f47de83bb4e6f7d38dce716255b90b33cf51e9f2d1ea",
+              "snippet_sha256": "5ba6e05b044fe6d8f9a61fe7be3ba9f33dceed2255304b928ccbc89093d81872",
+              "verified_at": "2026-12-02T07:18:42.682614+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đảng Xanh đã thu hút mức chuyển dịch 15% phiếu bầu và có khả năng giành tới tám ghế tại Melbourne, trong khi Đảng Lao động ghi nhận mức phiếu bầu sơ bộ thấp nhất trong hơn một thế kỷ.",
+          "source_urls": [
+            "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The Greens have secured a 15% swing towards it and could claim as many as eight seats in Melbourne after Victorians abandoned the Labor party, which has securedits worst primary vote in more than a century.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+              "snippet": "The Greens have secured a 15% swing towards it and could claim as many as eight seats in Melbourne after Victorians abandoned the Labor party, which has securedits worst primary vote in more than a century.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+              "page_sha256": "8f542bd00d77f638f5b1f47de83bb4e6f7d38dce716255b90b33cf51e9f2d1ea",
+              "snippet_sha256": "4ca6ebc5c9f8232bd4ea0276b3c5fd9de26e7f028d04b9e6b3cac0fefd1dca55",
+              "verified_at": "2026-12-02T07:18:42.682614+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ellen Sandell khẳng định Đảng Xanh không cần liên minh với Đảng Lao động và có đủ ghế để trở thành một lực lượng đối lập mạnh mẽ.",
+          "source_urls": [
+            "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Victorian Greens leader Ellen Sandell says the party could become ‘the first Greens opposition in Australian history’.Photograph: Jay Kogler/AAPView image in fullscreenVictorian Greens leader Ellen Sandell says the party could become ‘the first Greens opposition in Australian history’.Photograph: Jay Kogler/AAP",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+              "snippet": "Victorian Greens leader Ellen Sandell says the party could become ‘the first Greens opposition in Australian history’.Photograph: Jay Kogler/AAPView image in fullscreenVictorian Greens leader Ellen Sandell says the party could become ‘the first Greens opposition in Australian history’.Photograph: Jay Kogler/AAP",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+              "page_sha256": "8f542bd00d77f638f5b1f47de83bb4e6f7d38dce716255b90b33cf51e9f2d1ea",
+              "snippet_sha256": "aceb877d1143efd753dbe6a44a9c50f25418a88c62dfb9b5bb896e3c390fca24",
+              "verified_at": "2026-12-02T07:18:42.682614+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết bóm tắt và xác thực diễn biỊn bầu cử tại Victoria dựa trên báo cáo của The Guardian. Nội dung làm rõ triển vọng lịch sử của Đảng Xanh và bối cảnh suy giảm phiếu bầu của Đảng Lao động mà không đưa ra bất kỳ dự đoán ngoại suy nào ngoài dữ liệu thực tế.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-02T07:18:42.683067+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "15"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-02T07:18:42.683714+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 2,
+          "words": 199,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 925
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-02T07:18:44.553962+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-02T07:18:44.553962+00:00",
+      "errors": [
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 2,
+        "words": 199,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 925,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]

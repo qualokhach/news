@@ -1573,5 +1573,25 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-02 14:18",
+    "slot_kind": "regular",
+    "checked_at": "2026-12-02T07:18:44.553962+00:00",
+    "prepared_candidates": 17,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "phao-tu-hanh-banh-xich-noi-ia-pth-01-lan-au-ra-mat-tai-trien-lam-quoc-ph-be147e4d",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      },
+      {
+        "id": "ang-xanh-tai-victoria-co-the-tro-thanh-phe-oi-lap-chinh-thuc-aa0b3a1c",
+        "status": "HOLD",
+        "reason": "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]
