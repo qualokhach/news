@@ -2958,7 +2958,7 @@
   },
   {
     "queue_id": "bdacfc180143099ab36a",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-03T21:15:13.398162+00:00",
     "expires_at": "2026-12-06T21:12:30.309084+00:00",
     "category_hint": "vietnam",
@@ -3633,11 +3633,12 @@
       ]
     },
     "research_ready_at": "2026-12-03T21:15:13.398187+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "sao-slna-lap-cu-up-an-tuong-gianh-ban-thang-ep-nhat-v-league-thang-11-022c864f"
   },
   {
     "queue_id": "be-boi-du-lieu-noi-bo-usaid-va-chien-dich-cua-nhan-vat-bao-thu-cuc-oan-ebfac2a3",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-03T10:44:49.939849+00:00",
     "expires_at": "2026-12-04T10:44:49.939849+00:00",
     "source_urls": [
@@ -3656,7 +3657,7 @@
       "source_url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
       "published_at": "2026-12-03T10:30:00+00:00",
       "fetched_at": "2026-12-03T10:45:35.941677+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-03T21:54:27.694439+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -3896,26 +3897,36 @@
         "250"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-03T10:45:35.943112+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-03T21:54:27.694439+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 377,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1688
-        },
-        "independent_domains": [
-          "arstechnica.com",
-          "cnbc.com",
-          "npr.org",
-          "theguardian.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1688,
+          "source_access": [
+            {
+              "url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "arstechnica.com",
+            "cnbc.com",
+            "npr.org",
+            "theguardian.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-04 04:54"
+    },
+    "published_at": "2026-12-03T21:54:27.694439+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "993f6bb3583e52411def",
@@ -10158,7 +10169,7 @@
     "queue_id": "cdaf83abf4117c131827",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-03T03:13:27.503082+00:00",
-    "expires_at": "2026-12-06T12:05:14.309830+00:00",
+    "expires_at": "2026-12-06T21:47:39.210025+00:00",
     "category_hint": "sports",
     "lead_title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
     "source_urls": [
@@ -10837,8 +10848,8 @@
     "research_ready_at": "2026-12-03T03:13:27.503103+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
     "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không c",
-    "write_attempts": 2,
-    "next_write_after": "2026-12-03T20:05:14.309830+00:00"
+    "write_attempts": 3,
+    "next_write_after": "2026-12-04T13:47:39.210025+00:00"
   },
   {
     "queue_id": "ba30b6c38d9ee4c1bce8",
@@ -83214,7 +83225,7 @@
   },
   {
     "queue_id": "cu-xoay-chuyen-chinh-tri-tai-israel-khi-cac-yeu-sach-cua-ong-bennett-pha-73a501c4",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-03T21:16:02.686746+00:00",
     "expires_at": "2026-12-04T21:16:02.686746+00:00",
     "source_urls": [
@@ -83231,7 +83242,7 @@
       "source_url": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt?traffic_source=rss",
       "published_at": "2026-12-03T15:53:12+00:00",
       "fetched_at": "2026-12-03T21:16:31.573972+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-03T21:54:27.694439+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -83409,28 +83420,38 @@
         "61"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-03T21:16:31.575381+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-03T21:54:27.694439+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 411,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1926
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "france24.com",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1926,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "france24.com",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-04 04:54"
+    },
+    "published_at": "2026-12-03T21:54:27.694439+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "google-ra-mat-cong-cu-thu-nghiem-pillowfort-ho-tro-nguoi-dung-tao-tro-ch-5d9f2241",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-03T21:16:02.686746+00:00",
     "expires_at": "2026-12-04T21:16:02.686746+00:00",
     "source_urls": [
@@ -83447,7 +83468,7 @@
       "source_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
       "published_at": "2026-12-03T21:08:06+00:00",
       "fetched_at": "2026-12-03T21:16:41.532522+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-03T21:54:27.694439+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -83652,28 +83673,38 @@
         "4"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-03T21:16:41.533466+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-03T21:54:27.694439+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 305,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1442
-        },
-        "independent_domains": [
-          "engadget.com",
-          "theguardian.com",
-          "theverge.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1442,
+          "source_access": [
+            {
+              "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "theguardian.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-04 04:54"
+    },
+    "published_at": "2026-12-03T21:54:27.694439+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "ceo-nvidia-jensen-huang-thua-nhan-chip-ai-bi-buon-lau-sang-trung-quoc-ta-bcc13952",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-03T21:16:02.686746+00:00",
     "expires_at": "2026-12-04T21:16:02.686746+00:00",
     "source_urls": [
@@ -83924,6 +83955,271 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-03T21:54:27.694439+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-03T21:54:27.694439+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 335,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1522,
+        "source_access": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "engadget.com",
+          "france24.com",
+          "techcrunch.com"
+        ],
+        "primary_source_present": false
+      }
     }
+  },
+  {
+    "queue_id": "sao-slna-lap-cu-up-an-tuong-gianh-ban-thang-ep-nhat-v-league-thang-11-022c864f",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-03T21:47:39.210025+00:00",
+    "expires_at": "2026-12-04T21:47:39.210025+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+      "https://dantri.com.vn/du-lich/tong-giam-doc-unesco-cheo-thuyen-an-tuong-ve-dep-hung-vi-cua-trang-an-20261202203555377.htm"
+    ],
+    "article": {
+      "id": "sao-slna-lap-cu-up-an-tuong-gianh-ban-thang-ep-nhat-v-league-thang-11-022c864f",
+      "title": "Sao SLNA lập cú đúp ấn tượng, giành bàn thắng đẹp nhất V-League tháng 11",
+      "summary": "Ngoại binh Luiz Guilherme của CLB SLNA đã xuất sắc giành cú đúp danh hiệu Cầu thủ xuất sắc nhất tháng và Bàn thắng đẹp nhất tháng 11 tại V-League 2026-2027.",
+      "category": "sports",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+      "published_at": "2026-12-03T11:59:00+00:00",
+      "fetched_at": "2026-12-03T21:47:51.403814+00:00",
+      "appnho_published_at": "2026-12-03T21:54:27.694439+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cuộc đua tại V-League mùa giải 2026-2027 vừa ghi nhận dấu ấn đậm nét của ngoại binh Luiz Guilherme trong màu áo CLB Sông Lam Nghệ An (SLNA). Chân sút người Brazil đã vượt qua nhiều ứng viên để trở thành tâm điểm trong các hạng mục bầu chọn tháng 11.",
+        "Điểm nhấn nổi bật nhất giúp Luiz Guilherme được vinh danh ở hạng mục Bàn thắng đẹp nhất chính là pha lập công ở phút 57 trong trận đấu gặp CLB Hải Phòng tại vòng 7 diễn ra vào ngày 7.11 trên sân Lạch Tray. Khoảnh khắc bùng nổ bắt nguồn từ pha đi bóng đột phá và kiến tạo của Abdel-Amine Trần Đức Vinh kết hợp cùng cú ra chân quyết đoán đã thuyết phục hoàn toàn giới chuyên môn.",
+        "Không dừng lại ở khoảnh khắc đơn lẻ ấy, màn trình diễn toàn diện trong suốt thời gian qua đã đem lại cho tiền đạo này danh hiệu Cầu thủ xuất sắc nhất tháng 11. Sự sắc bén trên hàng công cùng khả năng đóng góp vào lối chơi chung của anh đóng vai trò quan trọng giúp đội bóng xứ Nghệ duy trì chuỗi 9 trận bất bại từ đầu mùa.",
+        "Bên cạnh thành công cá nhân của ngôi sao SLNA, ban tổ chức cũng công bố các giải thưởng tập thể thuộc về CLB Nam Định với danh hiệu đội bóng xuất sắc nhất tháng. Đi đôi với thành công đó, ông Vũ Hồng Việt được vinh danh là huấn luyện viên xuất sắc nhất tháng 11 nhờ phong độ ổn định và dấu ấn chiến thuật rõ nét."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Sao SLNA Luiz Guilherme giành cú đúp giải thưởng V-League tháng 11",
+      "meta_description": "Ngoại binh Luiz Guilherme của SLNA giành cú đúp danh hiệu Cầu thủ và Bàn thắng đẹp nhất tháng 11 tại V-League 2026-2027.",
+      "keywords": [
+        "V-League",
+        "SLNA",
+        "Luiz Guilherme",
+        "bóng đá Việt Nam",
+        "giải thưởng tháng 11"
+      ],
+      "slug": "sao-slna-lap-cu-up-an-tuong-gianh-ban-thang-ep-nhat-v-league-thang-11-022c864f",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 273,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+        "https://dantri.com.vn/du-lich/tong-giam-doc-unesco-cheo-thuyen-an-tuong-ve-dep-hung-vi-cua-trang-an-20261202203555377.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/du-lich/tong-giam-doc-unesco-cheo-thuyen-an-tuong-ve-dep-hung-vi-cua-trang-an-20261202203555377.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T11:59:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/du-lich/tong-giam-doc-unesco-cheo-thuyen-an-tuong-ve-dep-hung-vi-cua-trang-an-20261202203555377.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T14:15:46+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ngoại binh Luiz Guilherme của SLNA giành cú đúp danh hiệu Bàn thắng đẹp nhất tháng và Cầu thủ xuất sắc nhất tháng 11 tại V-League 2026-2027.",
+          "source_urls": [
+            "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Nghi Thạo03/12/2026 18:59 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Khoảnh khắc tỏa sáng ở phút 57 để ghi bàn vào lưới CLB Hải Phòng đã giúp ngoại binh của SLNA - Luiz Guilherme giành danh hiệu Bàn thắng đẹp nhất V-League tháng 11.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+              "snippet": "Nghi Thạo03/12/2026 18:59 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Khoảnh khắc tỏa sáng ở phút 57 để ghi bàn vào lưới CLB Hải Phòng đã giúp ngoại binh của SLNA - Luiz Guilherme giành danh hiệu Bàn thắng đẹp nhất V-League tháng 11.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+              "page_sha256": "5f10f1e854bca2c7684a26813cb8ba1098046675ea0ccb93906075371052d7d3",
+              "snippet_sha256": "05f9d6fdcd2d9e9787f1430a1095a8426e1d3a34752e62df362aeb9c733563dd",
+              "verified_at": "2026-12-03T21:47:51.403039+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bàn thắng đẹp nhất tháng 11 được ghi ở phút 57 trong trận đấu giữa CLB Hải Phòng và SLNA thuộc vòng 7 diễn ra ngày 7.11 trên sân Lạch Tray, với pha kiến tạo của Abdel-Amine Trần Đức Vinh.",
+          "source_urls": [
+            "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Điểm nhấn giúp Luiz Guilherme được vinh danh chính là pha lập công ở phút 57, trong cuộc đối đầu giữa CLB Hải Phòng và SLNA thuộc khuôn khổ vòng 7 hôm 7.11.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+              "snippet": "Điểm nhấn giúp Luiz Guilherme được vinh danh chính là pha lập công ở phút 57, trong cuộc đối đầu giữa CLB Hải Phòng và SLNA thuộc khuôn khổ vòng 7 hôm 7.11.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+              "page_sha256": "5f10f1e854bca2c7684a26813cb8ba1098046675ea0ccb93906075371052d7d3",
+              "snippet_sha256": "3a65ccb24ecc186628ec551dc4c76e31c1b5fb577e01881e447eef07dd48caee",
+              "verified_at": "2026-12-03T21:47:51.403039+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "SLNA duy trì chuỗi 9 trận bất bại kể từ đầu mùa và là tập thể duy nhất tại V-League làm được điều này dưới sự dẫn dắt của HLV Văn Sỹ Sơn.",
+          "source_urls": [
+            "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Anh là nhân tố quan trọng giúp đội bóng xứ Nghệ duy trì chuỗi 9 trận bất bại kể từ đầu mùa.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+              "snippet": "Anh là nhân tố quan trọng giúp đội bóng xứ Nghệ duy trì chuỗi 9 trận bất bại kể từ đầu mùa.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+              "page_sha256": "5f10f1e854bca2c7684a26813cb8ba1098046675ea0ccb93906075371052d7d3",
+              "snippet_sha256": "dd42da75e397b76fa6db034a29388e161a7f2b6618b79d26f7fdb0ed6e7a4f17",
+              "verified_at": "2026-12-03T21:47:51.403039+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "CLB Nam Định giành danh hiệu CLB xuất sắc nhất tháng 11 và ông Vũ Hồng Việt nhận giải HLV xuất sắc nhất tháng.",
+          "source_urls": [
+            "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Chân sút người Brazil vừa trở thành tâm điểm của cuộc bầu chọn giải thưởng tháng 11 khi xuất sắc giành cú đúp danh hiệu:Bàn thắng đẹp nhất tháng vàCầu thủ xuất sắc nhất tháng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+              "snippet": "Chân sút người Brazil vừa trở thành tâm điểm của cuộc bầu chọn giải thưởng tháng 11 khi xuất sắc giành cú đúp danh hiệu:Bàn thắng đẹp nhất tháng vàCầu thủ xuất sắc nhất tháng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+              "page_sha256": "5f10f1e854bca2c7684a26813cb8ba1098046675ea0ccb93906075371052d7d3",
+              "snippet_sha256": "11984a8085a3618a30507afd8d60b5f8e5ae102fa6326361cbee6af3b06aa9b9",
+              "verified_at": "2026-12-03T21:47:51.403039+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm nổi bật màn trình diễn cá nhân xuất sắc của ngoại binh Luiz Guilherme trong tháng 11 tại V-League 2026-2027. Đồng thời, bài báo kết nối thành công này với chuỗi phong độ ổn định của CLB SLNA và các danh hiệu tập thể của CLB Nam Định.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-03T21:47:51.403892+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "11",
+        "2026",
+        "2027",
+        "57",
+        "7",
+        "9"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-03T21:54:27.694439+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 273,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1260,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/chiem-nguong-ban-thang-dep-nhat-v-league-thang-11-sao-slna-gianh-cu-dup-an-tuong-185261203183518725.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-04 04:54"
+    },
+    "published_at": "2026-12-03T21:54:27.694439+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
