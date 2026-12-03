@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "993f6bb3583e52411def",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-03T10:44:22.298482+00:00",
     "expires_at": "2026-12-06T10:42:37.225048+00:00",
     "category_hint": "world",
@@ -668,11 +668,12 @@
       ]
     },
     "research_ready_at": "2026-12-03T10:44:22.298502+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cac-hang-cong-nghe-lon-keu-goi-nang-cap-bao-mat-khan-cap-truoc-moi-e-doa-ef29080c"
   },
   {
     "queue_id": "9baeb9da12d4129d8a6f",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-03T10:44:21.845219+00:00",
     "expires_at": "2026-12-06T10:42:37.225048+00:00",
     "category_hint": "vietnam",
@@ -1751,11 +1752,12 @@
       ]
     },
     "research_ready_at": "2026-12-03T10:44:21.845239+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-chuyen-ve-thi-giac-may-t-47b92346"
   },
   {
     "queue_id": "ae5053063f13121ffcab",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-03T10:44:12.125860+00:00",
     "expires_at": "2026-12-06T10:42:37.225048+00:00",
     "category_hint": "technology",
@@ -2881,7 +2883,8 @@
       ]
     },
     "research_ready_at": "2026-12-03T10:44:12.125883+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "be-boi-du-lieu-noi-bo-usaid-va-chien-dich-cua-nhan-vat-bao-thu-cuc-oan-ebfac2a3"
   },
   {
     "queue_id": "e420556872c9be7e0e4c",
@@ -87258,5 +87261,741 @@
     },
     "published_at": "2026-11-29T13:49:04.922416+00:00",
     "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "cac-hang-cong-nghe-lon-keu-goi-nang-cap-bao-mat-khan-cap-truoc-moi-e-doa-ef29080c",
+    "status": "READY",
+    "prepared_at": "2026-12-03T10:44:49.939849+00:00",
+    "expires_at": "2026-12-03T22:44:49.939849+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat"
+    ],
+    "article": {
+      "id": "cac-hang-cong-nghe-lon-keu-goi-nang-cap-bao-mat-khan-cap-truoc-moi-e-doa-ef29080c",
+      "title": "Các hãng công nghệ lớn kêu gọi nâng cấp bảo mật khẩn cấp trước mối đe dọa từ trí tuệ nhân tạo",
+      "summary": "Nhiều tập đoàn công nghệ hàng đầu thế giới cùng các cơ quan an ninh Mỹ vừa đưa ra cảnh báo và kêu gọi các tổ chức nhanh chóng chuyển đổi sang tiêu chuẩn mã hóa tiên tiến nhằm đối phó với những rủi ro bảo mật mới từ trí tuệ nhân tạo.",
+      "category": "technology",
+      "source_name": "BBC News - World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T10:39:34+00:00",
+      "fetched_at": "2026-12-03T10:45:00.914038+00:00",
+      "appnho_published_at": "",
+      "content_type": "news_analysis",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Một liên minh gồm nhiều tập đoàn công nghệ lớn nhất thế giới vừa đưa ra lời kêu gọi các tổ chức và doanh nghiệp nhanh chóng cập nhật hệ thống bảo mật càng sớm càng tốt. Động thái này diễn ra sau khi Cơ quan An ninh Quốc gia Mỹ (NSA) cảnh báo rằng những phát hiện mới nhưng chưa được công bố chi tiết từ các công ty trí tuệ nhân tạo hàng đầu có thể tạo ra mối đe dọa đáng kể đối với hệ thống mã hóa bảo vệ thông tin nhạy cảm.",
+        "Danh sách các đơn vị ký tên vào tuyên bố chung bao gồm OpenAI, Anthropic, Microsoft, Google, Cloudflare, Amazon, Oracle và Apple. Các doanh nghiệp này khẳng định họ ủng hộ mạnh mẽ hướng dẫn từ chính phủ Mỹ, kêu gọi các tổ chức chuyển đổi sang thuật toán trong các tiêu chuẩn Mã hóa hậu lượng tử của Viện Tiêu chuẩn và Công nghệ Quốc gia (NIST) với tiến độ được đẩy nhanh hết mức có thể.",
+        "Trước đó, NSA cùng các cơ quan an ninh khác cho biết những khả năng giải quyết vấn đề toán học do các mô hình AI tiên tiến thể hiện có những tác động thực sự đối với hệ thống bảo mật kỹ thuật số. Tuy nhiên, các cơ quan chức năng và doanh nhân công nghệ đều làm rõ rằng những phát hiện này hiện chưa tạo ra mối đe dọa trực tiếp và lan rộng đối với các hệ thống bảo mật đang vận hành hàng ngày.",
+        "Dù vậy, giới chuyên gia và lãnh đạo doanh nghiệp nhấn mạnh rằng việc trì hoãn quá trình hiện đại hóa có thể làm lộ thông tin nhạy cảm, tăng chi phí và làm gián đoạn các hệ thống quan trọng. Từ trước đến nay, giới công nghệ chủ yếu chuẩn bị cho các siêu máy tính lượng tử trong tương lai có khả năng phá vỡ mã hóa hiện tại, nhưng sự bứt phá của AI đang thúc đẩy quá trình tìm kiếm điểm yếu diễn ra nhanh hơn dự kiến.",
+        "Tại Anh, giới chức chính phủ và các chuyên gia an ninh mạng cũng lên tiếng ghi nhận mức độ nghiêm trọng của vấn đề. Một bộ trưởng Anh khẳng định không có cơ quan nào đánh giá thấp rủi ro an ninh mạng này, trong khi các chuyên gia nhấn mạnh việc chuyển đổi hạ tầng mã hóa đòi hỏi nhiều năm chuẩn bị kỹ lưỡng nhằm bảo vệ dữ liệu trước các phương thức tấn công trong tương lai."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Các hãng công nghệ lớn kêu gọi nâng cấp bảo mật trước rủi ro AI",
+      "meta_description": "OpenAI, Anthropic, Microsoft, Google và nhiều hãng công nghệ lớn cùng cơ quan an ninh Mỹ kêu gọi nâng cấp hệ thống mã hóa do rủi ro từ AI.",
+      "keywords": [
+        "mã hóa",
+        "trí tuệ nhân tạo",
+        "an ninh mạng",
+        "NSA",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "slug": "cac-hang-cong-nghe-lon-keu-goi-nang-cap-bao-mat-khan-cap-truoc-moi-e-doa-ef29080c",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 437,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+        "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+        "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat"
+      ],
+      "source_links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+        "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T10:39:34+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T10:28:30+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T10:01:16+00:00"
+        },
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T08:32:47+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Một nhóm các tập đoàn công nghệ lớn nhất thế giới kêu gọi cập nhật hệ thống bảo mật càng sớm càng tốt.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Anthropic says it has found theoretical weaknesses in encryption technology",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+              "snippet": "Anthropic says it has found theoretical weaknesses in encryption technology",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "bfe3f68cfe622a6396dca89469329df49ac0acee8bb85321991fc0339b9ca6d8",
+              "snippet_sha256": "87b1cc1083fa6c7977119528079e5b20a12ab928d9675dd737ddeaaeed4a0a04",
+              "verified_at": "2026-12-03T10:45:00.913431+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "OpenAI, Anthropic, Microsoft, Google, Cloudflare, Amazon, Oracle và Apple là các hãng tham gia tuyên bố chung.",
+          "source_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Thejoint statement— issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle —follows a warningfrom the US National Security Agency (NSA) regarding unspecified “recent discoveries” that pose a “significant threat to cryptographic systems” that currently protect sensitive data and infrastructure.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+              "snippet": "Thejoint statement— issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle —follows a warningfrom the US National Security Agency (NSA) regarding unspecified “recent discoveries” that pose a “significant threat to cryptographic systems” that currently protect sensitive data and infrastructure.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+              "page_sha256": "e2ffbe4feed9e87d5fe40aaa7a351186879fc3065879f00ff3c7bcbc1b50460a",
+              "snippet_sha256": "54dafa6e6d5b8d64473543b8c25677503338c8b0b3efd1925cf36bddddcb1ba3",
+              "verified_at": "2026-12-03T10:45:00.913431+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Cơ quan An ninh Quốc gia Mỹ (NSA) cảnh báo các phát hiện mới từ AI có thể đe dọa hệ thống mã hóa thông tin nhạy cảm nhưng chưa gây đe dọa ngay lập tức và diện rộng.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "He said a lot of companies had been \"preparing for what was called Q day - the day when someone would invent this quantum computer, and planning how they were going to upgrade all of their cryptography to schemes that are actually resistant to these new techniques\".",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+              "snippet": "He said a lot of companies had been \"preparing for what was called Q day - the day when someone would invent this quantum computer, and planning how they were going to upgrade all of their cryptography to schemes that are actually resistant to these new techniques\".",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "bfe3f68cfe622a6396dca89469329df49ac0acee8bb85321991fc0339b9ca6d8",
+              "snippet_sha256": "42824af4ce85ebd6c6b21989c14c149448435cf74df2717b7f8f39a4ff0bfe4a",
+              "verified_at": "2026-12-03T10:45:00.913431+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các công ty ủng hộ hướng dẫn của chính phủ Mỹ về việc chuyển đổi sang tiêu chuẩn Mã hóa hậu lượng tử (PQC) của NIST.",
+          "source_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+              "snippet": "government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+              "page_sha256": "e2ffbe4feed9e87d5fe40aaa7a351186879fc3065879f00ff3c7bcbc1b50460a",
+              "snippet_sha256": "a9c22c2706fe3cf7591aed7c13a80753627644c2a2da3dbb8c727a9539a14902",
+              "verified_at": "2026-12-03T10:45:00.913431+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết phân tích sâu sắc tuyên bố chung của liên minh công nghệ lớn và cảnh báo từ NSA về rủi ro mã hóa do AI. Bối cảnh chuyển dịch sang mã hóa hậu lượng tử và phản ứng từ các cơ quan quản lý quốc tế được làm rõ mà không suy diễn.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-12-03T10:45:00.914128+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-12-03T10:45:00.915430+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 437,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1991
+        },
+        "independent_domains": [
+          "bbc.com",
+          "engadget.com",
+          "theguardian.com",
+          "theverge.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "ai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-chuyen-ve-thi-giac-may-t-47b92346",
+    "status": "READY",
+    "prepared_at": "2026-12-03T10:44:49.939849+00:00",
+    "expires_at": "2026-12-04T10:44:49.939849+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
+      "https://dantri.com.vn/phap-luat/cong-an-ha-noi-khoi-to-6-bi-can-lua-ban-oc-sen-giong-nhap-khau-20261203170756938.htm"
+    ],
+    "article": {
+      "id": "ai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-chuyen-ve-thi-giac-may-t-47b92346",
+      "title": "Đại học Quốc gia Hà Nội ra mắt công ty công nghệ chuyên về thị giác máy tính",
+      "summary": "Công viên Công nghệ cao và Đổi mới sáng tạo thuộc Đại học Quốc gia Hà Nội vừa tổ chức lễ ra mắt công ty startup M.Group cùng nền tảng thị giác máy tính COGI AI Vision.",
+      "category": "technology",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
+      "published_at": "2026-12-03T09:18:00+00:00",
+      "fetched_at": "2026-12-03T10:45:23.917807+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngày 3-12, Công viên Công nghệ cao và Đổi mới sáng tạo thuộc Đại học Quốc gia Hà Nội đã tổ chức lễ ra mắt công ty khởi nghiệp M.Group, đánh dấu bước tiến mới trong việc thương mại hóa các nghiên cứu khoa học công nghệ trong môi trường đại học.",
+        "Sản phẩm chủ lực được giới thiệu tại sự kiện là nền tảng thị giác máy tính COGI AI Vision. Đây là thành quả nghiên cứu nhiều năm của nhóm chuyên gia do TS Bùi Quang Anh dẫn dắt, có khả năng phân tích hình ảnh thông minh từ camera và tài liệu số để tùy biến theo từng bài toán quản lý.",
+        "Theo đại diện nhóm nghiên cứu, điểm khác biệt của COGI AI Vision là khả năng làm chủ công nghệ lõi, tự xây dựng và tinh chỉnh các mô hình AI từ đầu thay vì phụ thuộc vào giải pháp đóng gói sẵn hay mã nguồn mở trên mạng. Nền tảng này tích hợp trực tiếp trên hệ thống camera IP sẵn có của cơ quan, doanh nghiệp và người dân, giúp giảm áp lực đầu tư ban đầu.",
+        "Bên cạnh đó, dữ liệu thông tin được xử lý ngay trên hạ tầng nội bộ của khách hàng mà không cần đưa lên đám mây hay phụ thuộc internet, đáp ứng các tiêu chuẩn bảo mật. Sản phẩm được định hướng phục vụ trực tiếp cho sự phát triển của các địa phương và doanh nghiệp."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "ĐHQG Hà Nội ra mắt công ty công nghệ thị giác máy tính M.Group",
+      "meta_description": "Đại học Quốc gia Hà Nội tổ chức lễ ra mắt công ty startup M.Group và giới thiệu nền tảng công nghệ thị giác máy tính COGI AI Vision.",
+      "keywords": [
+        "Đại học Quốc gia Hà Nội",
+        "M.Group",
+        "COGI AI Vision",
+        "thị giác máy tính",
+        "startup công nghệ"
+      ],
+      "slug": "ai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-chuyen-ve-thi-giac-may-t-47b92346",
+      "images": [],
+      "content_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/01-006-00238-B%E1%BA%A2N_D%E1%BB%8ACH_GIA_PH%E1%BA%A2_PH%E1%BA%A0M%2C_x%C3%B3m_L%E1%BB%A5c_Thi%E1%BB%87n%2C_Ph%C6%B0%C6%A1ng_%C4%90%C3%B4ng_Kh%C6%B0%C6%A1ng%2C_-_H%C3%A0_N%E1%BB%99i_-_Kh%C6%B0%C6%A1ng_Th%C6%B0%E1%BB%A3ng.pdf/page1-960px-01-006-00238-B%E1%BA%A2N_D%E1%BB%8ACH_GIA_PH%E1%BA%A2_PH%E1%BA%A0M%2C_x%C3%B3m_L%E1%BB%A5c_Thi%E1%BB%87n%2C_Ph%C6%B0%C6%A1ng_%C4%90%C3%B4ng_Kh%C6%B0%C6%A1ng%2C_-_H%C3%A0_N%E1%BB%99i_-_Kh%C6%B0%C6%A1ng_Th%C6%B0%E1%BB%A3ng.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "content_image_alt": "Đại học Quốc gia Hà Nội ra mắt công ty công nghệ chuyên về thị giác máy tính",
+      "content_image_credit": "Hoanpmp0975926940 (CC BY-SA 4.0)",
+      "content_image_credit_url": "https://commons.wikimedia.org/wiki/File:01-006-00238-B%E1%BA%A2N_D%E1%BB%8ACH_GIA_PH%E1%BA%A2_PH%E1%BA%A0M,_x%C3%B3m_L%E1%BB%A5c_Thi%E1%BB%87n,_Ph%C6%B0%C6%A1ng_%C4%90%C3%B4ng_Kh%C6%B0%C6%A1ng,_-_H%C3%A0_N%E1%BB%99i_-_Kh%C6%B0%C6%A1ng_Th%C6%B0%E1%BB%A3ng.pdf",
+      "word_count": 251,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
+        "https://dantri.com.vn/phap-luat/cong-an-ha-noi-khoi-to-6-bi-can-lua-ban-oc-sen-giong-nhap-khau-20261203170756938.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/phap-luat/cong-an-ha-noi-khoi-to-6-bi-can-lua-ban-oc-sen-giong-nhap-khau-20261203170756938.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T09:18:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/phap-luat/cong-an-ha-noi-khoi-to-6-bi-can-lua-ban-oc-sen-giong-nhap-khau-20261203170756938.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T10:10:35+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ngày 3-12, Công viên Công nghệ cao và Đổi mới sáng tạo, Đại học Quốc gia Hà Nội tổ chức lễ ra mắt công ty startup M.Group.",
+          "source_urls": [
+            "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Ngày 3-12, Công viên Công nghệ cao và Đổi mới sáng tạo,Đại học Quốc gia Hà Nộitổ chức lễ ra mắt công ty Start-up M.Group.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
+              "snippet": "Ngày 3-12, Công viên Công nghệ cao và Đổi mới sáng tạo,Đại học Quốc gia Hà Nộitổ chức lễ ra mắt công ty Start-up M.Group.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
+              "page_sha256": "86e010ec52447e7aef4d8672b60c9975f30977c42e10ff2d493024ede6d091af",
+              "snippet_sha256": "0f4e41707e866cadcfd40e4b47f90b11af7184d120f29ed30f07b48f4a47b284",
+              "verified_at": "2026-12-03T10:45:23.917312+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sản phẩm chủ lực của công ty là COGI AI Vision, nền tảng thị giác máy tính phân tích hình ảnh thông minh từ camera và tài liệu số do nhóm của TS Bùi Quang Anh nghiên cứu.",
+          "source_urls": [
+            "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Sản phẩm chủ lực của công ty là COGI AI Vision, nền tảng thị giác máy tính phân tích hình ảnh thông minh từ camera và tài liệu số, tùy biến theo từng bài toán quản lý và vận hành - thành quả nhiều năm nghiên cứu của nhóm do TS Bùi Quang Anh dẫn dắt.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
+              "snippet": "Sản phẩm chủ lực của công ty là COGI AI Vision, nền tảng thị giác máy tính phân tích hình ảnh thông minh từ camera và tài liệu số, tùy biến theo từng bài toán quản lý và vận hành - thành quả nhiều năm nghiên cứu của nhóm do TS Bùi Quang Anh dẫn dắt.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
+              "page_sha256": "86e010ec52447e7aef4d8672b60c9975f30977c42e10ff2d493024ede6d091af",
+              "snippet_sha256": "34ba1bb4f0e230fcec7fb339d80bb4e2fbc1d58a57efed1ae8541d8714d7e026",
+              "verified_at": "2026-12-03T10:45:23.917312+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "COGI AI Vision tích hợp trực tiếp trên hệ thống camera IP sẵn có và xử lý dữ liệu trên hạ tầng nội bộ mà không cần đưa lên đám mây.",
+          "source_urls": [
+            "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Đáng chú ý, khách hàng sẽ không phải đầu tư lại toàn bộ hệ thống camera, COGI AI Vision phát triển theo hướng tích hợp ngay trên hệ thống camera IP sẵn có của người dân, cơ quan và doanh nghiệp, giúp giảm áp lực đầu tư ban đầu.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
+              "snippet": "Đáng chú ý, khách hàng sẽ không phải đầu tư lại toàn bộ hệ thống camera, COGI AI Vision phát triển theo hướng tích hợp ngay trên hệ thống camera IP sẵn có của người dân, cơ quan và doanh nghiệp, giúp giảm áp lực đầu tư ban đầu.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
+              "page_sha256": "86e010ec52447e7aef4d8672b60c9975f30977c42e10ff2d493024ede6d091af",
+              "snippet_sha256": "4488c2e364909831d6d5aa320662590fceae05ea02a31fa435da5d97fa5bea8a",
+              "verified_at": "2026-12-03T10:45:23.917312+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ mô hình ươm tạo doanh nghiệp công nghệ trực thuộc đại học và chi tiết kỹ thuật cốt lõi của nền tảng COGI AI Vision. Văn bản cung cấp góc nhìn toàn diện về năng lực tự chủ công nghệ lõi và giải pháp tối ưu hóa hạ tầng sẵn có cho người dùng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-03T10:45:23.917876+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-12-03T10:45:23.918568+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 251,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1145
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "tuoitre.vn"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto",
+      "content_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "queue_id": "be-boi-du-lieu-noi-bo-usaid-va-chien-dich-cua-nhan-vat-bao-thu-cuc-oan-ebfac2a3",
+    "status": "READY",
+    "prepared_at": "2026-12-03T10:44:49.939849+00:00",
+    "expires_at": "2026-12-04T10:44:49.939849+00:00",
+    "source_urls": [
+      "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+      "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+      "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science",
+      "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+      "https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far"
+    ],
+    "article": {
+      "id": "be-boi-du-lieu-noi-bo-usaid-va-chien-dich-cua-nhan-vat-bao-thu-cuc-oan-ebfac2a3",
+      "title": "Bê bối dữ liệu nội bộ USAID và chiến dịch của nhân vật bảo thủ cực đoan",
+      "summary": "Việc Cơ quan Phát triển Quốc tế Mỹ (USAID) bị chuyển giao và công bố các tài liệu nội bộ nhạy cảm đang gây ra nhiều tranh cãi lớn về nguy cơ bảo mật và tác động đối với các tổ chức dân sự toàn cầu.",
+      "category": "world",
+      "source_name": "Wired - All",
+      "source_url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+      "published_at": "2026-12-03T10:30:00+00:00",
+      "fetched_at": "2026-12-03T10:45:35.941677+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Vào cuối tháng 11, một trang web có tên \"The USAID Files Transparency Site\" đã chính thức đi vào hoạt động, công bố gần 250 tệp tài liệu và thông tin liên lạc nội bộ của Cơ quan Phát triển Quốc tế Mỹ (USAID). Động thái này là tâm điểm chú ý sau chiến dịch dài ngày của người có ảnh hưởng theo đường lối bảo thủ Mike Benz, người đã có thời gian tham gia làm việc ngầm bên trong tổ chức này nhằm thu thập tài liệu.",
+        "Bộ tài liệu bị rò rỉ chủ yếu xuất phát từ danh mục Dân chủ, Nhân quyền và Quản trị của USAID, nơi quản lý các nỗ lực toàn cầu chống thông tin sai lệch. Các tệp tin bao gồm đoạn chat nội bộ, bản ghi nhớ nhạy cảm, cùng tên chưa che mờ của công chức, đối tác công nghệ và các tổ chức quốc tế. Ngay sau khi ra mắt, trang web đã được lan truyền mạnh mẽ trên mạng xã hội X bởi Elon Musk và Giám đốc Văn phòng Quản lý và Ngân sách Russ Vought.",
+        "Trong khi phe bảo thủ coi đây là bằng chứng cho thấy cơ quan này dính líu đến mạng lưới kiểm duyệt thông tin toàn cầu, các chuyên gia và cựu nhân viên USAID lại đưa ra góc nhìn hoàn toàn trái ngược. Họ khẳng định tài liệu phản ánh đúng chức năng hỗ trợ dân chủ thông thường, đồng thời cảnh báo việc công bố danh tính chưa kiểm duyệt đặt các quan chức và thành viên xã hội dân sự vào tình thế nguy hiểm trước các chính quyền đàn áp.",
+        "Hệ quả từ vụ rò rỉ này đã bắt đầu lan rộng ra quốc tế. Đơn cử như tại Paraguay, một tờ báo bảo thủ đã sử dụng kho dữ liệu trên để nhắm mục tiêu vào các nhóm xã hội dân sự, tổ chức phi chính phủ và nhà báo độc lập do Mỹ tài trợ. Vụ việc diễn ra trong bối cảnh USAID đã bị chính quyền Trump thu hẹp tài trợ mạnh mẽ và chuyển giao quyền kiểm soát cho Bộ Ngoại giao dưới sự điều hành của Ngoại trưởng Marco Rubio."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Bê bối dữ liệu nội bộ USAID dưới thời chính quyền Trump",
+      "meta_description": "Tìm hiểu về chiến dịch công bố tài liệu nội bộ của USAID do nhân vật bảo thủ Mike Benz thúc đẩy dưới sự hậu thuẫn từ chính quyền Trump.",
+      "keywords": [
+        "USAID",
+        "Mike Benz",
+        "Chính quyền Trump",
+        "Elon Musk",
+        "DOGE"
+      ],
+      "slug": "be-boi-du-lieu-noi-bo-usaid-va-chien-dich-cua-nhan-vat-bao-thu-cuc-oan-ebfac2a3",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 377,
+      "display_source": true,
+      "source_urls": [
+        "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+        "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+        "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science",
+        "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+        "https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far"
+      ],
+      "source_links": [
+        "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+        "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science",
+        "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+        "https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far"
+      ],
+      "source_references": [
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T10:30:00+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T10:00:00+00:00"
+        },
+        {
+          "name": "Ars Technica - All",
+          "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science",
+          "domain": "arstechnica.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "arstechnica.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T15:14:44+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T00:39:07+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T15:27:38+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Mike Benz công bố trang web USAID Files Transparency Site chứa gần 250 tệp tài liệu nội bộ của USAID.",
+          "source_urls": [
+            "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Benz, whose viral campaign helped encourage the Trump administration’sshutteringof theUS Agency for International Development, was unveiling what he alleged to be a smoking gun: a dump of nearly 250 files posted to the agency’slong-dormant website, purporting to show that USAID functioned as part of a global censorship network.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+              "snippet": "Benz, whose viral campaign helped encourage the Trump administration’sshutteringof theUS Agency for International Development, was unveiling what he alleged to be a smoking gun: a dump of nearly 250 files posted to the agency’slong-dormant website, purporting to show that USAID functioned as part of a global censorship network.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+              "page_sha256": "ffba32e212407489920f71784ef38040f3df1fd73d387eed41d577c20fd79a25",
+              "snippet_sha256": "a99deaebbcefebb962c789b3e2c9d72c86030be1e3747b2e825a607551d77d59",
+              "verified_at": "2026-12-03T10:45:35.941071+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các tài liệu bao gồm thông tin liên lạc, bản ghi nhớ nhạy cảm chưa phân loại và tên chưa che mờ của nhân sự, đối tác.",
+          "source_urls": [
+            "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank"
+          ],
+          "importance": "core",
+          "evidence_snippet": "(Court cases surrounding this are ongoing.) In August 2025, Secretary of State Marco Rubiohanded over controlof the now-",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+              "snippet": "(Court cases surrounding this are ongoing.) In August 2025, Secretary of State Marco Rubiohanded over controlof the now-",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+              "page_sha256": "ffba32e212407489920f71784ef38040f3df1fd73d387eed41d577c20fd79a25",
+              "snippet_sha256": "884efd865ff0ae54655b1f34e290a70e84a45790ffa009b72b61ad5924625a71",
+              "verified_at": "2026-12-03T10:45:35.941071+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Elon Musk và Russ Vought đã lên mạng xã hội X để quảng bá và khuếch đại các tài liệu này.",
+          "source_urls": [
+            "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "(In the days following the release of the files, Musk hascontinued to promote them, falsely asserting that the agency “caused a lot of death.”) Former DOGE operativeEdward “Big Balls” Coristinealsopromoted the documentsas “showing how the agency actually operated behind the scenes.” The next morning, the relaunched site waspromoted on Xby Office of Management and Budget director Russ Vought, who is overseeing USAID’s final closeout.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+              "snippet": "(In the days following the release of the files, Musk hascontinued to promote them, falsely asserting that the agency “caused a lot of death.”) Former DOGE operativeEdward “Big Balls” Coristinealsopromoted the documentsas “showing how the agency actually operated behind the scenes.” The next morning, the relaunched site waspromoted on Xby Office of Management and Budget director Russ Vought, who is overseeing USAID’s final closeout.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+              "page_sha256": "ffba32e212407489920f71784ef38040f3df1fd73d387eed41d577c20fd79a25",
+              "snippet_sha256": "dde609671f4aa4db010d83db2b866d2e21a9e844a45b2ad97a7b9a2c80ac947e",
+              "verified_at": "2026-12-03T10:45:35.941071+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tờ La Nación ở Paraguay đã dùng kho lưu trữ này để nhắm vào các nhóm xã hội dân sự và nhà báo làm việc với USAID.",
+          "source_urls": [
+            "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "In a story featured under the banner #LNinvestiga, it featured the names and photographs of Paraguayans who worked with USAID, accusing them of participating in an effort coordinated by the US to undermine the country’s ruling Colorado Party.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+              "snippet": "In a story featured under the banner #LNinvestiga, it featured the names and photographs of Paraguayans who worked with USAID, accusing them of participating in an effort coordinated by the US to undermine the country’s ruling Colorado Party.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank",
+              "page_sha256": "ffba32e212407489920f71784ef38040f3df1fd73d387eed41d577c20fd79a25",
+              "snippet_sha256": "d752d3dd21cf4f387578ee35bf7c59c84d50d0eaa4c30bc5054eee02e42785db",
+              "verified_at": "2026-12-03T10:45:35.941071+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quá trình hình thành và công bố trang thông tin về USAID do Mike Benz thực hiện dưới sự hậu thuẫn từ các nhân vật trong chính quyền Trump. Đồng thời, bài phân tích mâu thuẫn cốt lõi giữa cáo buộc kiểm duyệt từ phía bảo thủ và những rủi ro bảo mật thực tế đối với các nhà hoạt động dân sự toàn cầu.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-03T10:45:35.941770+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "250"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-03T10:45:35.943112+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 377,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1688
+        },
+        "independent_domains": [
+          "arstechnica.com",
+          "cnbc.com",
+          "npr.org",
+          "theguardian.com",
+          "wired.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
