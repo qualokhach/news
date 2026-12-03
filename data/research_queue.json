@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "de9fd24b05eed7c9d9e5",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-03T03:13:28.400177+00:00",
     "expires_at": "2026-12-06T03:10:39.614836+00:00",
     "category_hint": "world",
@@ -687,13 +687,14 @@
       ]
     },
     "research_ready_at": "2026-12-03T03:13:28.400195+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "bao-luc-bung-phat-tai-khu-vuc-papua-cua-indonesia-khien-it-nhat-17-nguoi-2cc6f070"
   },
   {
     "queue_id": "cdaf83abf4117c131827",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-03T03:13:27.503082+00:00",
-    "expires_at": "2026-12-06T03:10:39.614836+00:00",
+    "expires_at": "2026-12-06T03:14:01.555277+00:00",
     "category_hint": "sports",
     "lead_title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
     "source_urls": [
@@ -1370,11 +1371,14 @@
       ]
     },
     "research_ready_at": "2026-12-03T03:13:27.503103+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_led",
+    "write_attempts": 1,
+    "next_write_after": "2026-12-03T07:14:01.555277+00:00"
   },
   {
     "queue_id": "ba30b6c38d9ee4c1bce8",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-03T03:13:25.384895+00:00",
     "expires_at": "2026-12-06T03:10:39.614836+00:00",
     "category_hint": "sports",
@@ -2173,7 +2177,8 @@
       ]
     },
     "research_ready_at": "2026-12-03T03:13:25.384914+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "mauricio-pochettino-chua-biet-thang-manchester-united-lun-sau-vao-khung--dd69fe29"
   },
   {
     "queue_id": "5fd72cc5bb13dc6db45b",
@@ -86746,6 +86751,415 @@
         ],
         "primary_source_present": false
       }
+    }
+  },
+  {
+    "queue_id": "bao-luc-bung-phat-tai-khu-vuc-papua-cua-indonesia-khien-it-nhat-17-nguoi-2cc6f070",
+    "status": "READY",
+    "prepared_at": "2026-12-03T03:14:01.555277+00:00",
+    "expires_at": "2026-12-04T03:14:01.555277+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+      "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss"
+    ],
+    "article": {
+      "id": "bao-luc-bung-phat-tai-khu-vuc-papua-cua-indonesia-khien-it-nhat-17-nguoi-2cc6f070",
+      "title": "Bạo lực bùng phát tại khu vực Papua của Indonesia khiến ít nhất 17 người thiệt mạng",
+      "summary": "Các cuộc biểu tình kỷ niệm ngày tuyên bố độc lập tại Papua, Indonesia đã biến thành bạo loạn chết người, khiến ít nhất 17 người thiệt mạng và nhiều công trình bị thiêu rụi.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+      "published_at": "2026-12-03T02:48:06+00:00",
+      "fetched_at": "2026-12-03T03:14:08.273265+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cảnh sát Indonesia cho biết ít nhất 17 người đã thiệt mạng trong đợt bạo lực lan rộng tại khu vực Papua, khi nhiều đám đông đốt phá nhà cửa, cửa hàng và xe cộ giữa lúc căng thẳng gia tăng nhân dịp kỷ niệm ngày tuyên bố độc lập của vùng lãnh thổ này.",
+        "Tại Jayapura, thủ phủ tỉnh Papua, các cuộc tấn công xảy ra ngay sau nửa đêm đã cướp đi sinh mạng của sáu người, gồm các dân quân bị kẹt trong đám cháy và một cảnh sát hy sinh khi làm nhiệm vụ sơ tán người dân. Trong khi đó, tại huyện Paniai thuộc tỉnh Trung Papua, lực lượng chức năng phát hiện thêm 11 thi thể, trong đó có sáu trẻ em, tại khu vực tàn tích của khoảng 40 cửa hàng bị thiêu rụi.",
+        "Bạo lực cũng bùng phát sau các cuộc biểu tình đánh dấu mốc tuyên bố độc lập năm 1961. Ngoài khu vực Papua, sự cố bạo lực tại thành phố Kendari trên đảo Sulawesi cũng làm một sinh viên tử vong và nhiều người bị thương sau khi một ký túc xá đại học bị đốt phá.",
+        "Quân đội Indonesia trước đó thông báo đã tiêu diệt năm chiến sỹ ly khai trong một cuộc đột kích. Tuy nhiên, đại diện lực lượng quân đội giải phóng Tây Papua đã bác bỏ thông tin này và tuyên bố các cuộc tấn công vừa qua là hành động đáp trả các vụ việc liên quan đến sinh viên."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Bạo loạn tại Papua Indonesia khiến 17 người thiệt mạng trong dịp kỷ ni",
+      "meta_description": "Ít nhất 17 người thiệt mạng trong các cuộc bạo loạn liên quan đến kỷ niệm ngày tuyên bố độc lập tại khu vực Papua của Indonesia.",
+      "keywords": [
+        "Papua",
+        "Indonesia",
+        "bạo loạn",
+        "biểu tình"
+      ],
+      "slug": "bao-luc-bung-phat-tai-khu-vuc-papua-cua-indonesia-khien-it-nhat-17-nguoi-2cc6f070",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 258,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+        "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T02:48:06+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T16:08:12+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ít nhất 17 người thiệt mạng trong các cuộc bạo loạn liên quan đến kỷ niệm ngày tuyên bố độc lập tại Papua",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Angry crowds in Indonesia’s Papua region have burned homes, shops and vehicles, leaving at least 17 people dead amid tensions around the anniversary of Papua’s independence declaration, according to officials.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+              "snippet": "Angry crowds in Indonesia’s Papua region have burned homes, shops and vehicles, leaving at least 17 people dead amid tensions around the anniversary of Papua’s independence declaration, according to officials.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+              "page_sha256": "dbcfa5d2badc76a2f979190142f22c9e57cf10360c4bcd5499ccb32188c927fe",
+              "snippet_sha256": "2a0feaf4141e4030f7cd680d0f5f397281b75c9f47da71f7b6767c9136dd9a3c",
+              "verified_at": "2026-12-03T03:14:08.272763+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sáu người thiệt mạng tại Jayapura, bao gồm dân thường và một cảnh sát",
+          "source_urls": [
+            "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Unidentified attackers set fire to buildings and vehicles in Jayapura, the capital of Papua province, shortly after midnight on Wednesday, killing six people, including civilians trapped in the flames and a police officer who died while helping evacuate residents and contain the fire, Papua police spokesperson Cahyo Sukarnito said.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+              "snippet": "Unidentified attackers set fire to buildings and vehicles in Jayapura, the capital of Papua province, shortly after midnight on Wednesday, killing six people, including civilians trapped in the flames and a police officer who died while helping evacuate residents and contain the fire, Papua police spokesperson Cahyo Sukarnito said.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+              "page_sha256": "1fd2704ec42a3631126bb2dd7977f64559bfe6e79d45ff24d145c558e2b2d8b3",
+              "snippet_sha256": "4fdf63fae29fddd955780f5cabc83a81b294acfef8f2b91889cfc660a5a9a2fb",
+              "verified_at": "2026-12-03T03:14:08.272763+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "11 thi thể được tìm thấy tại Paniai, Trung Papua, trong và quanh các cửa hàng bị thiêu rụi",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Police also said 11 more bodies, including six children, were found in and around the charred remains of about 40 shops in Paniai, central Papua.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+              "snippet": "Police also said 11 more bodies, including six children, were found in and around the charred remains of about 40 shops in Paniai, central Papua.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+              "page_sha256": "dbcfa5d2badc76a2f979190142f22c9e57cf10360c4bcd5499ccb32188c927fe",
+              "snippet_sha256": "0486dc4e7dd14beb0992580bdda7b0dbef2fc3ec18c0bbc96da52db584ef92f0",
+              "verified_at": "2026-12-03T03:14:08.272763+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ chi tiết thương vong tại nhiều địa điểm khác nhau và phản hồi từ phía lực lượng ly khai. Cung cấp bối cảnh về sự kiện kỷ niệm năm 1961 và các cuộc đụng độ liên quan.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-03T03:14:08.273335+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "11",
+        "17",
+        "1961",
+        "40"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-03T03:14:08.274174+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 258,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1176
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "mauricio-pochettino-chua-biet-thang-manchester-united-lun-sau-vao-khung--dd69fe29",
+    "status": "READY",
+    "prepared_at": "2026-12-03T03:14:01.555277+00:00",
+    "expires_at": "2026-12-04T03:14:01.555277+00:00",
+    "source_urls": [
+      "https://www.cbssports.com/soccer/news/mauricio-pochettino-winless-manchester-united-deeper-into-relegation-trouble",
+      "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+      "https://www.sportingnews.com/us/soccer/news/why-december-pivotal-month-man-united-season-relegation/f0a60dd495f209b43408b489"
+    ],
+    "article": {
+      "id": "mauricio-pochettino-chua-biet-thang-manchester-united-lun-sau-vao-khung--dd69fe29",
+      "title": "Mauricio Pochettino chưa biết thắng, Manchester United lún sâu vào khủng hoảng trụ hạng",
+      "summary": "Thất bại trước Newcastle United đánh dấu chuỗi trận khó khăn kéo dài của Manchester United dưới thời HLV Mauricio Pochettino, khiến đội bóng rơi xuống nhóm nguy hiểm tại Premier League.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+      "published_at": "2026-12-02T22:18:21+00:00",
+      "fetched_at": "2026-12-03T03:24:06.952669+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Huấn luyện viên Mauricio Pochettino vẫn chưa thể giành chiến thắng đầu tiên cùng Manchester United sau thất bại 1-2 trước Newcastle United. Trận thua này tiếp tục đẩy đội bóng chủ sân Old Trafford lún sâu hơn vào cuộc chiến trụ hạng khốc liệt tại Premier League mùa giải năm nay khi họ phải vật lộn ở nửa cuối bảng xếp hạng.",
+        "Trong chuyến làm khách trên sân của Newcastle, cú đúp bàn thắng của Harvey Barnes đã tận dụng triệt để những sơ hở trong hệ thống phòng ngự của đội khách. Bàn mở tỷ số ở hiệp một đến từ tình huống mất bóng nguy hiểm bên phía Manchester United, tạo điều kiện để đối phương triển khai lối chơi phản công nhanh và chuyển hóa thành công cơ hội ghi bàn.",
+        "Sau những kết quả không như kỳ vọng kể từ khi tiếp quản chiếc ghế nóng thay Michael Carrick, chiến lược gia người Argentina thừa nhận đội bóng cần thêm thời gian để thích nghi với triết lý mới. Sự thiếu ổn định trong khâu tổ chức tấn công và hàng thủ lỏng lẻo đang tạo ra áp lực lớn đối với ban huấn luyện trong giai đoạn lịch thi đấu tháng 12 dày đặc.",
+        "Thử thách tiếp theo của Manchester United sẽ là cuộc đối đầu với Coventry City vào thứ Bảy. Trong bối cảnh khoảng cách với nhóm an toàn bị thu hẹp và kỳ vọng từ người hâm mộ ngày càng lớn, việc tìm lại sự chắc chắn trong lối điều chỉnh nhân sự là nhiệm vụ cấp bách để đội bóng thoát khỏi khủng hoảng."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Mauricio Pochettino và chuỗi trận khó khăn tại Manchester United",
+      "meta_description": "Phân tích chuỗi trận chưa thắng của HLV Mauricio Pochettino tại Manchester United sau thất bại trước Newcastle United.",
+      "keywords": [
+        "Mauricio Pochettino",
+        "Manchester United",
+        "Premier League",
+        "Newcastle United",
+        "bóng đá Anh"
+      ],
+      "slug": "mauricio-pochettino-chua-biet-thang-manchester-united-lun-sau-vao-khung--dd69fe29",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 274,
+      "display_source": true,
+      "source_urls": [
+        "https://www.cbssports.com/soccer/news/mauricio-pochettino-winless-manchester-united-deeper-into-relegation-trouble",
+        "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+        "https://www.sportingnews.com/us/soccer/news/why-december-pivotal-month-man-united-season-relegation/f0a60dd495f209b43408b489"
+      ],
+      "source_links": [
+        "https://www.cbssports.com/soccer/news/mauricio-pochettino-winless-manchester-united-deeper-into-relegation-trouble",
+        "https://www.sportingnews.com/us/soccer/news/why-december-pivotal-month-man-united-season-relegation/f0a60dd495f209b43408b489"
+      ],
+      "source_references": [
+        {
+          "name": "CBS Sports - Soccer",
+          "url": "https://www.cbssports.com/soccer/news/mauricio-pochettino-winless-manchester-united-deeper-into-relegation-trouble",
+          "domain": "cbssports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cbssports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T00:50:38+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T22:18:21+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/soccer/news/why-december-pivotal-month-man-united-season-relegation/f0a60dd495f209b43408b489",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T15:00:01+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Mauricio Pochettino vẫn chưa có chiến thắng nào cùng Manchester United sau thất bại 1-2 trước Newcastle United.",
+          "source_urls": [
+            "https://www.cbssports.com/soccer/news/mauricio-pochettino-winless-manchester-united-deeper-into-relegation-trouble"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Four matches into hisManchester Unitedtenure, Mauricio Pochettino is still in search of his first win as the Red Devils after a 2-1 loss toNewcastle United.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/mauricio-pochettino-winless-manchester-united-deeper-into-relegation-trouble",
+              "snippet": "Four matches into hisManchester Unitedtenure, Mauricio Pochettino is still in search of his first win as the Red Devils after a 2-1 loss toNewcastle United.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/mauricio-pochettino-winless-manchester-united-deeper-into-relegation-trouble",
+              "page_sha256": "282fc312575ec086205b4734546d7c76e3fc6b538e81537fe1adb9c99dca48cf",
+              "snippet_sha256": "3c109eb0c5c2d92448fcd4f6a7d1814d12a0216e4988e30c426bf3b54b2d882c",
+              "verified_at": "2026-12-03T03:24:06.952280+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Harvey Barnes lập cú đúp bàn thắng giúp Newcastle United giành chiến thắng trước Manchester United.",
+          "source_urls": [
+            "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+              "snippet": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+              "page_sha256": "52fa8c5a55be98edace9396ea6b4ce3f1e76004edee23ebcf4812c0faab34c2e",
+              "snippet_sha256": "4796fbafe43979975f42b13d9d6bb61f143759984d514d4f1bb79d15ac186958",
+              "verified_at": "2026-12-03T03:24:06.952280+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Manchester United đối mặt với giai đoạn khó khăn tại Premier League và cần cải thiện phong độ trong tháng 12.",
+          "source_urls": [
+            "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win | Premier League | The GuardianSkip to main contentSkip to navigation",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+              "snippet": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win | Premier League | The GuardianSkip to main contentSkip to navigation",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+              "page_sha256": "52fa8c5a55be98edace9396ea6b4ce3f1e76004edee23ebcf4812c0faab34c2e",
+              "snippet_sha256": "f938e215e467d87340603750e969e679396af3b960c829cb7c2a0a05ae88b985",
+              "verified_at": "2026-12-03T03:24:06.952280+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh khó khăn của HLV Mauricio Pochettino tại Manchester United thông qua diễn biến trận đấu với Newcastle United. Phân tích nguyên nhân từ hệ thống phòng ngự và hàng công giúp độc giả hiểu rõ thách thức trụ hạng mà đội bóng đang đối mặt.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-03T03:24:06.952740+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-12-03T03:24:06.953530+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 274,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1324
+        },
+        "independent_domains": [
+          "cbssports.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
     }
   }
 ]
