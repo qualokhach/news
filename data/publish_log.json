@@ -1611,5 +1611,20 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-03 19:13",
+    "slot_kind": "regular",
+    "checked_at": "2026-12-03T12:13:37.031458+00:00",
+    "prepared_candidates": 19,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "cac-hang-cong-nghe-lon-keu-goi-nang-cap-bao-mat-khan-cap-truoc-moi-e-doa-ef29080c",
+        "status": "HOLD",
+        "reason": "fact_ledger[3] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]

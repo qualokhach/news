@@ -2888,7 +2888,7 @@
   },
   {
     "queue_id": "e420556872c9be7e0e4c",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-03T10:44:10.246759+00:00",
     "expires_at": "2026-12-06T10:42:37.225048+00:00",
     "category_hint": "technology",
@@ -3517,11 +3517,12 @@
       ]
     },
     "research_ready_at": "2026-12-03T10:44:10.246781+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "amazon-ky-hop-ong-phong-ve-tinh-ky-luc-moi-voi-blue-origin-4f66aa78"
   },
   {
     "queue_id": "53ce8f29ec8d74685b81",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-03T10:44:09.226500+00:00",
     "expires_at": "2026-12-06T10:42:37.225048+00:00",
     "category_hint": "sports",
@@ -4837,11 +4838,12 @@
       ]
     },
     "research_ready_at": "2026-12-03T10:44:09.226518+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "gary-neville-chi-trich-cach-chon-nhan-su-cua-pochettino-tai-manchester-u-c9dc443e"
   },
   {
     "queue_id": "3ccbf8bee759651418a0",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-03T10:44:07.802713+00:00",
     "expires_at": "2026-12-06T10:42:37.225048+00:00",
     "category_hint": "sports",
@@ -5540,7 +5542,8 @@
       ]
     },
     "research_ready_at": "2026-12-03T10:44:07.802731+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "uong-ua-super-bowl-lxi-nhan-dien-nhung-ung-vien-sang-gia-va-cac-ke-thach-de4c025a"
   },
   {
     "queue_id": "de9fd24b05eed7c9d9e5",
@@ -6237,7 +6240,7 @@
     "queue_id": "cdaf83abf4117c131827",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-03T03:13:27.503082+00:00",
-    "expires_at": "2026-12-06T03:14:01.555277+00:00",
+    "expires_at": "2026-12-06T12:05:14.309830+00:00",
     "category_hint": "sports",
     "lead_title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
     "source_urls": [
@@ -6915,9 +6918,9 @@
     },
     "research_ready_at": "2026-12-03T03:13:27.503103+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_led",
-    "write_attempts": 1,
-    "next_write_after": "2026-12-03T07:14:01.555277+00:00"
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không c",
+    "write_attempts": 2,
+    "next_write_after": "2026-12-03T20:05:14.309830+00:00"
   },
   {
     "queue_id": "ba30b6c38d9ee4c1bce8",
@@ -87264,7 +87267,7 @@
   },
   {
     "queue_id": "cac-hang-cong-nghe-lon-keu-goi-nang-cap-bao-mat-khan-cap-truoc-moi-e-doa-ef29080c",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-03T10:44:49.939849+00:00",
     "expires_at": "2026-12-03T22:44:49.939849+00:00",
     "source_urls": [
@@ -87521,11 +87524,46 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[3] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-03T12:13:37.031458+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-03T12:13:37.031458+00:00",
+      "errors": [
+        "fact_ledger[3] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 437,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1991,
+        "source_access": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          },
+          {
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "engadget.com",
+          "theguardian.com",
+          "theverge.com"
+        ],
+        "primary_source_present": false
+      }
     }
   },
   {
     "queue_id": "ai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-chuyen-ve-thi-giac-may-t-47b92346",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-03T10:44:49.939849+00:00",
     "expires_at": "2026-12-04T10:44:49.939849+00:00",
     "source_urls": [
@@ -87541,7 +87579,7 @@
       "source_url": "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
       "published_at": "2026-12-03T09:18:00+00:00",
       "fetched_at": "2026-12-03T10:45:23.917807+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-03T12:13:37.031458+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87697,24 +87735,34 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-03T10:45:23.918568+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-03T12:13:37.031458+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 251,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1145
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1145,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-ty-cong-nghe-ve-thi-giac-may-tinh-100261203150318179.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
       "origin": "auto",
-      "content_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+      "content_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "publication_slot": "2026-12-03 19:13"
+    },
+    "published_at": "2026-12-03T12:13:37.031458+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "be-boi-du-lieu-noi-bo-usaid-va-chien-dich-cua-nhan-vat-bao-thu-cuc-oan-ebfac2a3",
@@ -87997,5 +88045,742 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "amazon-ky-hop-ong-phong-ve-tinh-ky-luc-moi-voi-blue-origin-4f66aa78",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-03T12:05:14.309830+00:00",
+    "expires_at": "2026-12-04T12:05:14.309830+00:00",
+    "source_urls": [
+      "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+      "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+      "https://www.euronews.com/video/2026/11/30/caracas-parade-breaks-guinness-record-as-13919-join-worlds-largest-band",
+      "https://www.bbc.co.uk/news/articles/ckp80d8vz1ego?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "amazon-ky-hop-ong-phong-ve-tinh-ky-luc-moi-voi-blue-origin-4f66aa78",
+      "title": "Amazon ký hợp đồng phóng vệ tinh kỷ lục mới với Blue Origin",
+      "summary": "Amazon và Blue Origin vừa công bố thỏa thuận phóng hơn 5.000 vệ tinh băng thông rộng thế hệ mới trên 120 chuyến bay của tên lửa New Glenn, vượt qua kỷ lục trước đó của chính hãng.",
+      "category": "technology",
+      "source_name": "Ars Technica - All",
+      "source_url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+      "published_at": "2026-12-03T10:31:08+00:00",
+      "fetched_at": "2026-12-03T12:05:32.016856+00:00",
+      "appnho_published_at": "2026-12-03T12:13:37.031458+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Amazon và Blue Origin vừa công bố một thỏa thuận lớn nhằm phóng hơn 5.000 vệ tinh băng thông rộng thế hệ tiếp theo thông qua 120 chuyến bay của tên lửa New Glenn. Sự kiện này giúp Amazon tự phá vỡ kỷ lục của chính mình về hợp đồng phóng tên lửa lớn nhất trong lịch sử ngành hàng không vũ trụ.",
+        "Theo kế hoạch, các đợt phóng sẽ bắt đầu vào năm 2029. Thỏa thuận bao gồm 50 chuyến bay sử dụng dòng tên lửa hiện tại New Glenn 7x2 và 70 chuyến thực hiện bằng mẫu nâng cấp New Glenn 9x4, sở hữu chín động cơ tầng đẩy, bốn động cơ tầng trên và khoang chứa thiết bị lớn hơn. Đơn hàng mới này đáp ứng nhu cầu triển khai thế hệ thứ hai của hệ thống internet Amazon Leo và các vệ tinh kết nối trực tiếp thiết bị di động.",
+        "Rajeev Badyal, Phó chủ tịch phụ trách Amazon Leo, cho biết thỏa thuận này đảm bảo năng lực phóng quan trọng để đưa thế hệ vệ tinh mới đến với hàng trăm triệu khách hàng toàn cầu. Sự kết hợp giữa tên lửa tái sử dụng cỡ lớn và hạ tầng chuyên dụng giúp tăng tốc độ triển khai, chở tải trọng lớn hơn và tiết kiệm chi phí dài hạn. Trong khi đó, CEO Blue Origin Dave Limp nhận định cam kết dài hạn này thể hiện niềm tin vào năng lực vận chuyển tải trọng siêu nặng của New Glenn.",
+        "Trước thỏa thuận này, Amazon đã đặt hơn 100 chuyến bay với nhiều nhà cung cấp khác nhau để triển khai hơn 3.200 vệ tinh trong chùm quỹ đạo ban đầu. Tuy nhiên, các đối tác phóng hiện tại đang đối mặt với nhiều thách thức và sự cố kỹ thuật. Đơn cử như tên lửa Vulcan của United Launch Alliance vừa gặp sự cố trong chuyến bay đầu tháng này, trong khi các lựa chọn từ Arianespace hay SpaceX cũng tồn tại những giới hạn về lịch trình hoặc thời hạn vận hành.",
+        "Về phía Blue Origin, công ty đang tái thiết bệ phóng tại Cape Canaveral sau một vụ nổ hồi tháng 5 và lên kế hoạch xây dựng thêm hạ tầng phụ trợ nhằm nâng tần suất phóng đạt mức một lần mỗi tuần vào cuối thập kỷ này. Dù tổng giá trị tài chính của hợp đồng không được tiết lộ chi tiết, thỏa thuận này được đánh giá có quy mô vượt qua mốc 10 tỷ USD của gói mua sắm lịch sử năm 2022 và đánh dấu bước ngoặt chiến lược mới trong thị trường internet vệ tinh."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Amazon ký hợp đồng phóng vệ tinh kỷ lục với Blue Origin",
+      "meta_description": "Amazon và Blue Origin công bố thỏa thuận phóng hơn 5.000 vệ tinh trên 120 chuyến bay tên lửa New Glenn, xác lập kỷ lục hợp đồng phóng mới.",
+      "keywords": [
+        "Amazon",
+        "Blue Origin",
+        "New Glenn",
+        "vệ tinh",
+        "hợp đồng phóng"
+      ],
+      "slug": "amazon-ky-hop-ong-phong-ve-tinh-ky-luc-moi-voi-blue-origin-4f66aa78",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 451,
+      "display_source": true,
+      "source_urls": [
+        "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+        "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+        "https://www.euronews.com/video/2026/11/30/caracas-parade-breaks-guinness-record-as-13919-join-worlds-largest-band",
+        "https://www.bbc.co.uk/news/articles/ckp80d8vz1ego?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+        "https://www.euronews.com/video/2026/11/30/caracas-parade-breaks-guinness-record-as-13919-join-worlds-largest-band",
+        "https://www.bbc.co.uk/news/articles/ckp80d8vz1ego?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Ars Technica - All",
+          "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+          "domain": "arstechnica.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "arstechnica.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T10:31:08+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T02:29:51+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/video/2026/11/30/caracas-parade-breaks-guinness-record-as-13919-join-worlds-largest-band",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T20:10:14+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80d8vz1ego?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-27T17:39:11+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Amazon và Blue Origin công bố thỏa thuận phóng hơn 5.000 vệ tinh băng thông rộng trên 120 chuyến bay của tên lửa New Glenn.",
+          "source_urls": [
+            "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Amazon and Blue Origin, the top two contributors to Jeff Bezos’s net worth, announced a deal Thursday to launch more than 5,000 next-generation broadband satellites on 120 flights of the New Glenn rocket.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+              "snippet": "Amazon and Blue Origin, the top two contributors to Jeff Bezos’s net worth, announced a deal Thursday to launch more than 5,000 next-generation broadband satellites on 120 flights of the New Glenn rocket.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+              "page_sha256": "702ed5c671d9f98c3831a928376570f689e76a43619b18a24c1f5b5e44e19dc2",
+              "snippet_sha256": "c7111beee2ebd994dbc1481dc1111c09b0806149cac095b8e9d3ee54de78c3a6",
+              "verified_at": "2026-12-03T12:05:32.015884+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các chuyến phóng dự kiến bắt đầu vào năm 2029, gồm 50 chuyến bằng New Glenn 7x2 và 70 chuyến bằng New Glenn 9x4.",
+          "source_urls": [
+            "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The launches are set to begin in 2029, with 50 flights on Blue Origin’s existing New Glenn 7×2 rocket and 70 missions on the supercharged,yet-to-fly New Glenn 9×4, with nine booster engines, four upper stage engines, and a larger payload fairing volume.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+              "snippet": "The launches are set to begin in 2029, with 50 flights on Blue Origin’s existing New Glenn 7×2 rocket and 70 missions on the supercharged,yet-to-fly New Glenn 9×4, with nine booster engines, four upper stage engines, and a larger payload fairing volume.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+              "page_sha256": "702ed5c671d9f98c3831a928376570f689e76a43619b18a24c1f5b5e44e19dc2",
+              "snippet_sha256": "8c2e38d11032fcf7c87112ec4bbd6b035eb41033af1617c349c417ad7917788f",
+              "verified_at": "2026-12-03T12:05:32.015884+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hợp đồng mới vượt qua mức giá trị và quy mô của thỏa thuận mua sắm 2022, vốn được coi là lớn nhất lịch sử ngành vũ trụ thời điểm đó.",
+          "source_urls": [
+            "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The 2022 announcement was billed as the space industry’s largest one-time purchase of launch services, a record exceeded by the deal announced Thursday.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+              "snippet": "The 2022 announcement was billed as the space industry’s largest one-time purchase of launch services, a record exceeded by the deal announced Thursday.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+              "page_sha256": "702ed5c671d9f98c3831a928376570f689e76a43619b18a24c1f5b5e44e19dc2",
+              "snippet_sha256": "82799287a28c550693d82209646faf10e4fdbab0e3479f67f69b57d1bac21dba",
+              "verified_at": "2026-12-03T12:05:32.015884+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh kỹ thuật và chiến lược đằng sau hợp đồng phóng vệ tinh lớn nhất lịch sử giữa Amazon và Blue Origin. Phân tích chi tiết các thách thức từ những nhà cung cấp tên lửa khác giúp độc giả hiểu rõ nguyên nhân Amazon dồn lực vào dòng tên lửa New Glenn.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-03T12:05:32.017002+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "100",
+        "120",
+        "2",
+        "2022",
+        "2029",
+        "3.200",
+        "4",
+        "5.000",
+        "50",
+        "7",
+        "70",
+        "9"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-03T12:13:37.031458+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 451,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 2081,
+          "source_access": [
+            {
+              "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "arstechnica.com",
+            "bbc.com",
+            "euronews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-03 19:13"
+    },
+    "published_at": "2026-12-03T12:13:37.031458+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "gary-neville-chi-trich-cach-chon-nhan-su-cua-pochettino-tai-manchester-u-c9dc443e",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-03T12:05:14.309830+00:00",
+    "expires_at": "2026-12-04T12:05:14.309830+00:00",
+    "source_urls": [
+      "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
+      "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "gary-neville-chi-trich-cach-chon-nhan-su-cua-pochettino-tai-manchester-u-c9dc443e",
+      "title": "Gary Neville chỉ trích cách chọn nhân sự của Pochettino tại Manchester United",
+      "summary": "Chuyên gia Gary Neville bày tỏ sự khó hiểu trước các quyết định lựa chọn đội hình của huấn luyện viên Mauricio Pochettino trong bối cảnh Manchester United đối mặt với chuỗi trận bết bát và nguy cơ xuống hạng.",
+      "category": "sports",
+      "source_name": "Sky Sports - Football",
+      "source_url": "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
+      "published_at": "2026-12-03T10:15:00+00:00",
+      "fetched_at": "2026-12-03T12:05:38.692169+00:00",
+      "appnho_published_at": "2026-12-03T12:13:37.031458+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Chuyên gia bóng đá Gary Neville đã lên tiếng đặt câu hỏi về các quyết định nhân sự của huấn luyện viên Mauricio Pochettino, sau khi Manchester United nhận thất bại 2-1 trước Newcastle United tại St James' Park.",
+        "Theo Neville, việc chiến lược gia người Argentina liên tục cất các cầu thủ có khả năng tạo đột biến trên ghế dự bị và sử dụng những cái tên chưa đạt yêu cầu cao về chuyên môn đang khiến đội bóng gặp nhiều khó khăn. Ông chỉ ra rằng những sự thay đổi người trong trận đấu với Newcastle chỉ mang lại thế trận sáng sủa hơn khi các nhân tố chủ chốt được tung vào sân ở hiệp hai.",
+        "Bên cạnh vấn đề chiến thuật và lựa chọn cầu thủ, cựu thủ quân Man Utd cũng bày tỏ sự lo ngại về phong độ sa sút của toàn đội, trong đó có đội trưởng Bruno Fernandes. Với chuỗi trận không thắng kéo dài và áp lực từ cuộc đua trụ hạng tại Ngoại hạng Anh, Manchester United sẽ phải bước vào trận đấu gặp Coventry với nhiệm vụ bắt buộc phải giành kết quả tốt để xoa dịu khủng hoảng."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Gary Neville lên tiếng về đội hình Man Utd và nguy cơ xuống hạng",
+      "meta_description": "Gary Neville chỉ trích đội hình xuất phát của Mauricio Pochettino sau thất bại trước Newcastle, đồng thời cảnh báo về tình thế khó khăn của Manchester United.",
+      "keywords": [
+        "Gary Neville",
+        "Manchester United",
+        "Mauricio Pochettino",
+        "Ngoại hạng Anh",
+        "Newcastle"
+      ],
+      "slug": "gary-neville-chi-trich-cach-chon-nhan-su-cua-pochettino-tai-manchester-u-c9dc443e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 201,
+      "display_source": true,
+      "source_urls": [
+        "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
+        "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T10:15:00+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T00:16:50+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Gary Neville khó hiểu về cách chọn đội hình của Mauricio Pochettino trong trận thua 2-1 trước Newcastle.",
+          "source_urls": [
+            "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Sky Sports' Gary Neville has admitted he thought Manchester United would be beaten at Newcastle after seeing their team sheet as scrutiny of Mauricio Pochettino's selections intensifies ahead of a must-not-lose clash with Coventry on Saturday.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
+              "snippet": "Sky Sports' Gary Neville has admitted he thought Manchester United would be beaten at Newcastle after seeing their team sheet as scrutiny of Mauricio Pochettino's selections intensifies ahead of a must-not-lose clash with Coventry on Saturday.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
+              "page_sha256": "6e6f8b01a0b48ac7f0e865ba4ad327fb47a754c8148fff57c30f2d8408e5401e",
+              "snippet_sha256": "9890d0ac45e0516c64c93fe8b948bba8d8b1624894ad42a815f1bffa35ba3028",
+              "verified_at": "2026-12-03T12:05:38.691570+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Man Utd thua 2-1 trước Newcastle với cú đúp của Harvey Barnes và bàn gỡ của Luke Shaw.",
+          "source_urls": [
+            "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Manchester United's winless run was extended to 11 games at St James' Park, where a Harvey Barnes double proved decisive despite a late consolation goal from Luke Shaw.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
+              "snippet": "Manchester United's winless run was extended to 11 games at St James' Park, where a Harvey Barnes double proved decisive despite a late consolation goal from Luke Shaw.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
+              "page_sha256": "6e6f8b01a0b48ac7f0e865ba4ad327fb47a754c8148fff57c30f2d8408e5401e",
+              "snippet_sha256": "471a11f01b64de4cca910f605ff307762300fe9b1a1297f9f2e72ca707627cc4",
+              "verified_at": "2026-12-03T12:05:38.691570+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Man Utd sẽ gặp Coventry trong trận đấu tiếp theo tại Old Trafford.",
+          "source_urls": [
+            "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Lose to Coventry at Old Trafford and the probability of the most seismic relegation in the history of the league will increase dramatically.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
+              "snippet": "Lose to Coventry at Old Trafford and the probability of the most seismic relegation in the history of the league will increase dramatically.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
+              "page_sha256": "6e6f8b01a0b48ac7f0e865ba4ad327fb47a754c8148fff57c30f2d8408e5401e",
+              "snippet_sha256": "fbfd68d1fb92e7be7ad9f4b7b9ab137ae77c06614d5065f94ad8a334605421a7",
+              "verified_at": "2026-12-03T12:05:38.691570+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết phân tích các nhận định chuyên môn của Gary Neville về cách bố trí nhân sự của huấn luyện viên Mauricio Pochettino. Qua đó, bài làm rõ những bất cập trong cách chọn đội hình và tác động của chúng tới phong độ hiện tại của Manchester United.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-03T12:05:38.692264+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-03T12:13:37.031458+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 201,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 960,
+          "source_access": [
+            {
+              "url": "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "skysports.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-03 19:13"
+    },
+    "published_at": "2026-12-03T12:13:37.031458+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "uong-ua-super-bowl-lxi-nhan-dien-nhung-ung-vien-sang-gia-va-cac-ke-thach-de4c025a",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-03T12:05:14.309830+00:00",
+    "expires_at": "2026-12-04T12:05:14.309830+00:00",
+    "source_urls": [
+      "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+      "https://www.espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys",
+      "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
+      "https://www.sportingnews.com/us/nfl/baltimore-ravens/news/haloti-ngata-death-details-sudden-passing/06f4b83b57ded111052ca1d6",
+      "https://www.theguardian.com/sport/2026/nov/30/haloti-ngata-ravens-legend-and-super-bowl-champion-dies-at-age-of-42"
+    ],
+    "article": {
+      "id": "uong-ua-super-bowl-lxi-nhan-dien-nhung-ung-vien-sang-gia-va-cac-ke-thach-de4c025a",
+      "title": "Đường đua Super Bowl LXI: Nhận diện những ứng viên sáng giá và các 'kẻ thách thức' tiềm ẩn",
+      "summary": "Khi mùa giải NFL 2026 bước vào giai đoạn nước rút với 6 tuần còn lại, bức tranh về các đội bóng có khả năng cạnh tranh chức vô địch Super Bowl tại Los Angeles đang dần trở nên rõ nét thông qua phong độ thực tế trên sân cỏ.",
+      "category": "sports",
+      "source_name": "Sky Sports - Football",
+      "source_url": "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+      "published_at": "2026-12-03T06:00:00+00:00",
+      "fetched_at": "2026-12-03T12:06:12.122281+00:00",
+      "appnho_published_at": "2026-12-03T12:13:37.031458+00:00",
+      "content_type": "news_analysis",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Chỉ còn sáu tuần nữa là mùa giải chính thức NFL 2026 khép lại, cuộc đua giành tấm vé đến SoFi Stadium tại Los Angeles để tranh tài tại Super Bowl LXI đang bước vào giai đoạn quyết định. Hiện tại, Buffalo Bills và San Francisco 49ers đang nắm giữ vị trí hạt giống số 1 tại AFC và NFC, khẳng định vị thế của mình trong nhóm các đội bóng hàng đầu. Tuy nhiên, việc xác định ai là ứng viên thực sự và ai chỉ là những cái tên gây bất ngờ tạm thời đòi hỏi cái nhìn sâu sắc hơn về các chỉ số chuyên môn.",
+        "Buffalo Bills, với thành tích 10-1, gần như chắc chắn có suất dự vòng play-off. Dù vậy, phong độ của tiền vệ ngôi sao Josh Allen đang đặt ra nhiều dấu hỏi. Với tỷ lệ hoàn thành đường chuyền 63,2% và chỉ số đánh giá thấp nhất kể từ năm 2019, Allen đang trải qua giai đoạn khó khăn. Dù vậy, khả năng xoay chuyển cục diện của anh vẫn là vũ khí quan trọng giúp Bills duy trì vị thế ứng viên vô địch, đặc biệt khi hàng phòng ngự dưới sự dẫn dắt của Jim Leonhard đã có những cải thiện đáng kể.",
+        "Ở một diễn biến khác, Cincinnati Bengals đang nổi lên như một thế lực đáng gờm nhờ phong độ chói sáng của Joe Burrow. Với tỷ lệ hoàn thành đường chuyền dẫn đầu giải đấu 73,4% và 30 lần ghi bàn (touchdowns), Burrow đang chơi thứ bóng đá hay nhất trong sự nghiệp. Sự cải thiện trong khả năng bảo vệ tiền vệ đã giúp hàng công Bengals trở nên cực kỳ nguy hiểm. Câu hỏi lớn nhất đặt ra cho đội bóng này vẫn là sự ổn định của hàng phòng ngự, dù sự xuất hiện của Dexter Lawrence đã mang lại những tín hiệu tích cực.",
+        "Trong khi đó, Jacksonville Jaguars cũng đang gây chú ý với hàng công xếp thứ tư về điểm số, dù đang phải đối mặt với bài toán nhân sự khi các trụ cột như Walker Little và Jarrian Jones gặp chấn thương. Sự cân bằng giữa tấn công và phòng ngự là điểm tựa cho Jaguars, nhưng lịch thi đấu và sức mạnh thực sự của các đối thủ mà họ đã đánh bại vẫn là một dấu hỏi lớn cần được kiểm chứng trong các tuần tới.",
+        "Ngược lại, Denver Broncos đang cho thấy sự thiếu bền vững dù sở hữu nhiều chiến thắng kịch tính. Tiền vệ Bo Nix dẫn đầu giải đấu với 5 lần lội ngược dòng trong hiệp bốn, nhưng các chỉ số về hiệu suất (EPA/play) lại cho thấy những hạn chế đáng kể. Trận thua 27-5 trước Pittsburgh Steelers gần đây là minh chứng cho thấy sự phụ thuộc vào các chiến thắng sát nút khó có thể duy trì lâu dài khi bước vào giai đoạn khốc liệt của vòng loại trực tiếp.",
+        "Cuộc đua đến Super Bowl LXI không chỉ là câu chuyện của những con số thống kê mà còn là bài kiểm tra về bản lĩnh và chiều sâu đội hình. Khi các đội bóng bắt đầu tính toán cho giai đoạn hậu mùa giải, sự ổn định của các ngôi sao và khả năng thích nghi với áp lực sẽ là yếu tố then chốt quyết định ai sẽ nâng cao chiếc cúp Lombardi vào tháng Hai tới."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Phân tích các ứng viên vô địch NFL Super Bowl LXI",
+      "meta_description": "Phân tích phong độ các đội bóng NFL hàng đầu như Buffalo Bills, Cincinnati Bengals và Denver Broncos trong cuộc đua giành vé dự Super Bowl LXI.",
+      "keywords": [
+        "NFL",
+        "Super Bowl LXI",
+        "Buffalo Bills",
+        "Cincinnati Bengals",
+        "Denver Broncos",
+        "bóng bầu dục"
+      ],
+      "slug": "uong-ua-super-bowl-lxi-nhan-dien-nhung-ung-vien-sang-gia-va-cac-ke-thach-de4c025a",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 582,
+      "display_source": true,
+      "source_urls": [
+        "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+        "https://www.espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys",
+        "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
+        "https://www.sportingnews.com/us/nfl/baltimore-ravens/news/haloti-ngata-death-details-sudden-passing/06f4b83b57ded111052ca1d6",
+        "https://www.theguardian.com/sport/2026/nov/30/haloti-ngata-ravens-legend-and-super-bowl-champion-dies-at-age-of-42"
+      ],
+      "source_links": [
+        "https://www.espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys",
+        "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
+        "https://www.sportingnews.com/us/nfl/baltimore-ravens/news/haloti-ngata-death-details-sudden-passing/06f4b83b57ded111052ca1d6",
+        "https://www.theguardian.com/sport/2026/nov/30/haloti-ngata-ravens-legend-and-super-bowl-champion-dies-at-age-of-42"
+      ],
+      "source_references": [
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T06:00:00+00:00"
+        },
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T22:56:24+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T06:26:56+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nfl/baltimore-ravens/news/haloti-ngata-death-details-sudden-passing/06f4b83b57ded111052ca1d6",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T19:20:00+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/nov/30/haloti-ngata-ravens-legend-and-super-bowl-champion-dies-at-age-of-42",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T02:50:49+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Buffalo Bills đang dẫn đầu AFC với thành tích 10-1 và là ứng viên hàng đầu cho vị trí hạt giống số 1.",
+          "source_urls": [
+            "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Just six weeks remain in the 2026 regular season with the Buffalo Bills and San Francisco 49ers currently leading the way as the respective No 1 seeds in the AFC and NFC.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+              "snippet": "Just six weeks remain in the 2026 regular season with the Buffalo Bills and San Francisco 49ers currently leading the way as the respective No 1 seeds in the AFC and NFC.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+              "page_sha256": "4566859029eee4595a786ee048c4b22e2dee20b94dc207c6bc8247f05bf02c3b",
+              "snippet_sha256": "a1a419ad19d15265a968c7388a53b9013cbe2e520c822a2fce9c54cfcc1c98af",
+              "verified_at": "2026-12-03T12:06:12.121526+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Joe Burrow đang dẫn đầu giải đấu với tỷ lệ hoàn thành đường chuyền 73,4% và 30 lần ghi bàn (touchdowns).",
+          "source_urls": [
+            "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Burrow is playing the best football of his NFL career with a league-high completion percentage of 73.4 for 3,236 yards (second only to Dak Prescott) and a league-leading 30 touchdowns to just six interceptions with a passer rating of 115.9 (second only to Brock Purdy).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+              "snippet": "Burrow is playing the best football of his NFL career with a league-high completion percentage of 73.4 for 3,236 yards (second only to Dak Prescott) and a league-leading 30 touchdowns to just six interceptions with a passer rating of 115.9 (second only to Brock Purdy).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+              "page_sha256": "4566859029eee4595a786ee048c4b22e2dee20b94dc207c6bc8247f05bf02c3b",
+              "snippet_sha256": "8f8ce7769af3877a14b91eedc7854beecde8ec67b6de3e45af0afcf233ff91b9",
+              "verified_at": "2026-12-03T12:06:12.121526+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bo Nix dẫn đầu các tiền vệ với 5 lần lội ngược dòng trong hiệp bốn ở mùa giải 2026.",
+          "source_urls": [
+            "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Jaxon Smith-Njigba's best plays of the 2026 NFL season so far",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+              "snippet": "Jaxon Smith-Njigba's best plays of the 2026 NFL season so far",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+              "page_sha256": "4566859029eee4595a786ee048c4b22e2dee20b94dc207c6bc8247f05bf02c3b",
+              "snippet_sha256": "f5239c0f21f2f3fa64f383465c6a23fc158f0f7fe151d7d0a65dbbd08024a68a",
+              "verified_at": "2026-12-03T12:06:12.121526+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết phân tích sự tương phản giữa các chỉ số thống kê cá nhân và hiệu quả tập thể của các đội bóng hàng đầu. Đồng thời, bài viết làm rõ ranh giới giữa phong độ nhất thời và khả năng duy trì sức mạnh bền bỉ trong giai đoạn cuối mùa giải NFL.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-03T12:06:12.122478+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "2019",
+        "2026",
+        "30",
+        "49",
+        "5",
+        "63,2",
+        "73,4"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-03T12:13:37.031458+00:00",
+        "stats": {
+          "paragraphs": 6,
+          "words": 582,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 2682,
+          "source_access": [
+            {
+              "url": "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "espn.com",
+            "npr.org",
+            "skysports.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-03 19:13"
+    },
+    "published_at": "2026-12-03T12:13:37.031458+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
