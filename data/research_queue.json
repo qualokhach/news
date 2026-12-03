@@ -2182,7 +2182,7 @@
   },
   {
     "queue_id": "5fd72cc5bb13dc6db45b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-03T03:13:24.380946+00:00",
     "expires_at": "2026-12-06T03:10:39.614836+00:00",
     "category_hint": "vietnam",
@@ -3026,11 +3026,12 @@
       ]
     },
     "research_ready_at": "2026-12-03T03:13:24.380969+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "xay-dung-co-so-du-lieu-ten-uong-pho-va-cong-trinh-cong-cong-truoc-nam-20-b0c64a3f"
   },
   {
     "queue_id": "f32dccadd1b89fed331b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-03T03:13:08.875084+00:00",
     "expires_at": "2026-12-06T03:10:39.614836+00:00",
     "category_hint": "vietnam",
@@ -3790,7 +3791,8 @@
       ]
     },
     "research_ready_at": "2026-12-03T03:13:08.875105+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "khanh-hoa-ua-vao-hoat-ong-22-iem-nha-an-toan-bao-ve-phu-nu-va-tre-em-280928cc"
   },
   {
     "queue_id": "bong-chuyen-ai-hoi-the-thao-toan-quoc-2026-hap-dan-tu-vong-bang-7d660ce7",
@@ -86755,7 +86757,7 @@
   },
   {
     "queue_id": "bao-luc-bung-phat-tai-khu-vuc-papua-cua-indonesia-khien-it-nhat-17-nguoi-2cc6f070",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-03T03:14:01.555277+00:00",
     "expires_at": "2026-12-04T03:14:01.555277+00:00",
     "source_urls": [
@@ -86771,7 +86773,7 @@
       "source_url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
       "published_at": "2026-12-03T02:48:06+00:00",
       "fetched_at": "2026-12-03T03:14:08.273265+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-03T04:21:29.503508+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -86931,27 +86933,42 @@
         "40"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-03T03:14:08.274174+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-03T04:21:29.503508+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 258,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1176
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1176,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-03 11:21"
+    },
+    "published_at": "2026-12-03T04:21:29.503508+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "mauricio-pochettino-chua-biet-thang-manchester-united-lun-sau-vao-khung--dd69fe29",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-03T03:14:01.555277+00:00",
     "expires_at": "2026-12-04T03:14:01.555277+00:00",
     "source_urls": [
@@ -86968,7 +86985,7 @@
       "source_url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
       "published_at": "2026-12-02T22:18:21+00:00",
       "fetched_at": "2026-12-03T03:24:06.952669+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-03T04:21:29.503508+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -87143,23 +87160,444 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-03T03:24:06.953530+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-03T04:21:29.503508+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 274,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1324
-        },
-        "independent_domains": [
-          "cbssports.com",
-          "sportingnews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1324,
+          "source_access": [
+            {
+              "url": "https://www.cbssports.com/soccer/news/mauricio-pochettino-winless-manchester-united-deeper-into-relegation-trouble",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "cbssports.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-03 11:21"
+    },
+    "published_at": "2026-12-03T04:21:29.503508+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "xay-dung-co-so-du-lieu-ten-uong-pho-va-cong-trinh-cong-cong-truoc-nam-20-b0c64a3f",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-03T04:21:18.691512+00:00",
+    "expires_at": "2026-12-04T04:21:18.691512+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm",
+      "https://thanhnien.vn/de-xuat-chuyen-100-xe-om-cong-nghe-sang-xe-dien-tai-9-thanh-pho-lon-185261202203040814.htm"
+    ],
+    "article": {
+      "id": "xay-dung-co-so-du-lieu-ten-uong-pho-va-cong-trinh-cong-cong-truoc-nam-20-b0c64a3f",
+      "title": "Xây dựng Cơ sở dữ liệu tên đường phố và công trình công cộng trước năm 2028",
+      "summary": "Bộ Văn hóa, Thể thao và Du lịch được đề xuất chủ trì xây dựng và công bố Cơ sở dữ liệu tên đường phố, công trình công cộng trước ngày 31/12/2028 nhằm tạo nền tảng tham khảo cho các địa phương.",
+      "category": "vietnam",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm",
+      "published_at": "2026-12-03T02:41:25+00:00",
+      "fetched_at": "2026-12-03T04:21:22.282294+00:00",
+      "appnho_published_at": "2026-12-03T04:21:29.503508+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Bộ Văn hóa, Thể thao và Du lịch sẽ chủ trì xây dựng và công bố Cơ sở dữ liệu tên đường phố, công trình công cộng trước ngày 31/12/2028. Thông tin này xuất hiện trong dự thảo Nghị định ban hành quy chế đặt tên, đổi tên đường phố và công trình công cộng, hiện đang được Bộ Tư pháp thẩm định.",
+        "Theo dự thảo, cơ quan soạn thảo sẽ phối hợp cùng nhiều cơ quan khác để quản lý và cập nhật cơ sở dữ liệu bao gồm tên danh nhân Việt Nam, danh nhân nước ngoài, phong trào cách mạng, sự kiện lịch sử, chiến thắng tiêu biểu, cũng như tên địa danh và các tên gọi có giá trị ở phạm vi quốc gia hoặc phổ biến tại địa phương. Dữ liệu này được dùng để các tỉnh, thành phố tham khảo khi xây dựng ngân hàng tên đường của riêng mình.",
+        "Bên cạnh đó, ngân hàng tên tại các địa phương do UBND cấp tỉnh chỉ đạo xây dựng, phải được số hóa và công khai. Dự thảo cũng nêu rõ việc khai thác thông tin từ cơ sở dữ liệu quốc gia không bắt buộc các địa phương phải sao chép hoặc đồng bộ toàn bộ dữ liệu vào ngân hàng tên địa phương."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Công bố cơ sở dữ liệu tên đường phố công trình công cộng trước 2028",
+      "meta_description": "Bộ Văn hóa, Thể thao và Du lịch chủ trì xây dựng cơ sở dữ liệu tên đường phố và công trình công cộng trước ngày 31/12/2028 theo dự thảo nghị định.",
+      "keywords": [
+        "cơ sở dữ liệu tên đường",
+        "đặt tên đường phố",
+        "Bộ Văn hóa Thể thao và Du lịch",
+        "ngân hàng tên đường"
+      ],
+      "slug": "xay-dung-co-so-du-lieu-ten-uong-pho-va-cong-trinh-cong-cong-truoc-nam-20-b0c64a3f",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 220,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm",
+        "https://thanhnien.vn/de-xuat-chuyen-100-xe-om-cong-nghe-sang-xe-dien-tai-9-thanh-pho-lon-185261202203040814.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/de-xuat-chuyen-100-xe-om-cong-nghe-sang-xe-dien-tai-9-thanh-pho-lon-185261202203040814.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T02:41:25+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/de-xuat-chuyen-100-xe-om-cong-nghe-sang-xe-dien-tai-9-thanh-pho-lon-185261202203040814.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T14:22:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Bộ Văn hóa, Thể thao và Du lịch chủ trì xây dựng và công bố Cơ sở dữ liệu tên đường phố, công trình công cộng trước ngày 31/12/2028.",
+          "source_urls": [
+            "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Bộ Văn hóa, Thể thao và Du lịch chủ trì xây dựng và công bố Cơ sở dữ liệu tên đường phố, công trình công cộng trước ngày 31/12/2028.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm",
+              "snippet": "Bộ Văn hóa, Thể thao và Du lịch chủ trì xây dựng và công bố Cơ sở dữ liệu tên đường phố, công trình công cộng trước ngày 31/12/2028.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm",
+              "page_sha256": "4a98afe792dc59d7cc7fe0e1464a1665055f2e2a79b9104f15447f1fc03a5fd7",
+              "snippet_sha256": "d27ae64ad817034b29ad0f6401f99f1e4d29e2cda0049582774190bd6b6a0fad",
+              "verified_at": "2026-12-03T04:21:22.281750+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Thông tin được nêu tại dự thảo Nghị định ban hành quy chế đặt tên, đổi tên đường phố, công trình công cộng đang được Bộ Tư pháp thẩm định.",
+          "source_urls": [
+            "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Thông tin được nêu tại dự thảo Nghị định ban hành quy chếđặt tên, đổi tên đường phố, công trình công cộng đang được Bộ Tư pháp thẩm định.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm",
+              "snippet": "Thông tin được nêu tại dự thảo Nghị định ban hành quy chếđặt tên, đổi tên đường phố, công trình công cộng đang được Bộ Tư pháp thẩm định.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm",
+              "page_sha256": "4a98afe792dc59d7cc7fe0e1464a1665055f2e2a79b9104f15447f1fc03a5fd7",
+              "snippet_sha256": "f6f3a386fb6d0d170a7952f2710dabbe8ecc617b2dc05f5fe705c1f0955860ee",
+              "verified_at": "2026-12-03T04:21:22.281750+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Việc khai thác, sử dụng thông tin từ Cơ sở dữ liệu tên đường phố, công trình công cộng không bắt buộc địa phương phải sao chép hoặc đồng bộ toàn bộ dữ liệu.",
+          "source_urls": [
+            "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "“Việc khai thác, sử dụng thông tin từ Cơ sở dữ liệu tên đường phố, công trình công cộng không bắt buộc địa phương phải sao chép hoặc đồng bộ toàn bộ dữ liệu vào ngân hàng tên của địa phương”, dự thảo nhấn mạnh.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm",
+              "snippet": "“Việc khai thác, sử dụng thông tin từ Cơ sở dữ liệu tên đường phố, công trình công cộng không bắt buộc địa phương phải sao chép hoặc đồng bộ toàn bộ dữ liệu vào ngân hàng tên của địa phương”, dự thảo nhấn mạnh.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm",
+              "page_sha256": "4a98afe792dc59d7cc7fe0e1464a1665055f2e2a79b9104f15447f1fc03a5fd7",
+              "snippet_sha256": "854f451140180c608d42f77986f4b83ae3c26b68b3d9aa0352b6dc45f0cb977b",
+              "verified_at": "2026-12-03T04:21:22.281750+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ mốc thời gian hoàn thành cơ sở dữ liệu quốc gia về tên đường phố và trách nhiệm phối hợp giữa các cơ quan. Đồng thời, văn bản phản ánh quy định về tính linh hoạt của các địa phương trong việc khai thác dữ liệu mà không bắt buộc đồng bộ toàn bộ.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-03T04:21:22.282358+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-03T04:21:29.503508+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 220,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 995,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/thoi-su/cong-bo-co-so-du-lieu-ten-duong-pho-cong-trinh-cong-cong-truoc-122028-20261203092752557.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-03 11:21"
+    },
+    "published_at": "2026-12-03T04:21:29.503508+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "khanh-hoa-ua-vao-hoat-ong-22-iem-nha-an-toan-bao-ve-phu-nu-va-tre-em-280928cc",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-03T04:21:18.691512+00:00",
+    "expires_at": "2026-12-04T04:21:18.691512+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm",
+      "https://thanhnien.vn/toan-canh-17h-cuu-chu-tich-cong-ty-bmc-bi-truy-to-noi-dien-mien-phep-xay-nha-duoi-7-tang-18526120116445926.htm"
+    ],
+    "article": {
+      "id": "khanh-hoa-ua-vao-hoat-ong-22-iem-nha-an-toan-bao-ve-phu-nu-va-tre-em-280928cc",
+      "title": "Khánh Hòa đưa vào hoạt động 22 điểm “nhà an toàn” bảo vệ phụ nữ và trẻ em",
+      "summary": "Tỉnh Khánh Hòa đã triển khai 22 điểm “nhà an toàn” tại các xã, phường nhằm tăng cường phòng ngừa, ứng phó bạo lực trên cơ sở giới và bảo vệ phụ nữ, trẻ em tại cộng đồng.",
+      "category": "vietnam",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm",
+      "published_at": "2026-12-03T02:46:00+00:00",
+      "fetched_at": "2026-12-03T04:21:27.066863+00:00",
+      "appnho_published_at": "2026-12-03T04:21:29.503508+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Nhằm tăng cường công tác phòng ngừa và ứng phó với bạo lực trên cơ sở giới, Hội Liên hiệp Phụ nữ các cấp tại tỉnh Khánh Hòa đã phối hợp với chính quyền địa phương xây dựng thành công 22 điểm “nhà an toàn” tại nhiều xã, phường trên địa bàn.",
+        "Mô hình này đóng vai trò là địa chỉ tin cậy tại cộng đồng, giúp tiếp nhận kịp thời thông tin và hỗ trợ những phụ nữ, trẻ em gặp nguy cơ hoặc đối mặt với tình trạng bị bạo lực, xâm hại.",
+        "Tại xã Xuân Hải, địa phương đã xây dựng và đưa vào hoạt động 3 điểm “nhà an toàn” đặt tại trụ sở Ban quản lý thôn An Xuân 1, trụ sở thôn Hội Diêm và văn phòng Hội Liên hiệp Phụ nữ xã. Theo đại diện lãnh đạo địa phương, khi phát sinh vụ việc, các lực lượng chức năng sẽ phối hợp chặt chẽ với lực lượng công an và các đoàn thể để đánh giá tình hình, từ đó xây dựng phương án can thiệp và hỗ trợ phù hợp cho người dân.",
+        "Việc mở rộng mạng lưới các điểm hỗ trợ cơ sở này được kỳ vọng sẽ tạo thêm điểm tựa vững chắc, giúp những người gặp khó khăn có thêm sự đồng hành, tự tin tìm kiếm sự giúp đỡ khi cần thiết trong đời sống hằng ngày."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Khánh Hòa triển khai 22 điểm nhà an toàn bảo vệ phụ nữ và trẻ em",
+      "meta_description": "Tỉnh Khánh Hòa xây dựng 22 điểm nhà an toàn nhằm hỗ trợ, bảo vệ phụ nữ và trẻ em, phòng ngừa bạo lực gia đình ngay tại cơ sở.",
+      "keywords": [
+        "nhà an toàn",
+        "Khánh Hòa",
+        "bảo vệ phụ nữ và trẻ em",
+        "bạo lực gia đình",
+        "Hội Liên hiệp Phụ nữ"
+      ],
+      "slug": "khanh-hoa-ua-vao-hoat-ong-22-iem-nha-an-toan-bao-ve-phu-nu-va-tre-em-280928cc",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 239,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm",
+        "https://thanhnien.vn/toan-canh-17h-cuu-chu-tich-cong-ty-bmc-bi-truy-to-noi-dien-mien-phep-xay-nha-duoi-7-tang-18526120116445926.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/toan-canh-17h-cuu-chu-tich-cong-ty-bmc-bi-truy-to-noi-dien-mien-phep-xay-nha-duoi-7-tang-18526120116445926.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T02:46:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/toan-canh-17h-cuu-chu-tich-cong-ty-bmc-bi-truy-to-noi-dien-mien-phep-xay-nha-duoi-7-tang-18526120116445926.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T10:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Khánh Hòa đã triển khai 22 điểm nhà an toàn tại các xã, phường nhằm tăng cường phòng ngừa, ứng phó với bạo lực trên cơ sở giới, hỗ trợ và bảo vệ phụ nữ, trẻ em tại cộng đồng.",
+          "source_urls": [
+            "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "(Dân trí) - Khánh Hòa đã triển khai 22 điểm “nhà an toàn” tại các xã, phường nhằm tăng cường phòng ngừa, ứng phó với bạo lực trên cơ sở giới, hỗ trợ và bảo vệ phụ nữ, trẻ em tại cộng đồng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm",
+              "snippet": "(Dân trí) - Khánh Hòa đã triển khai 22 điểm “nhà an toàn” tại các xã, phường nhằm tăng cường phòng ngừa, ứng phó với bạo lực trên cơ sở giới, hỗ trợ và bảo vệ phụ nữ, trẻ em tại cộng đồng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm",
+              "page_sha256": "6f62136ea1ff67b407f16b3d5a8a39b4dccc374745cd5d8a40955d3d3ec0bbe8",
+              "snippet_sha256": "dd13aa602f335e3442359884ffd302d62b7f1fb63bad80b198180be29f6e08cf",
+              "verified_at": "2026-12-03T04:21:27.066388+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tại xã Xuân Hải, Hội Liên hiệp Phụ nữ xã xây dựng và đưa vào hoạt động 3 điểm nhà an toàn tại trụ sở Ban quản lý thôn An Xuân 1, trụ sở thôn Hội Diêm và văn phòng Hội Liên hiệp Phụ nữ xã.",
+          "source_urls": [
+            "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Tại xã Xuân Hải, Hội Liên hiệp Phụ nữ xã đã xây dựng và đưa vào hoạt động 3 điểm “nhà an toàn” tại trụ sở Ban quản lý thôn An Xuân 1, trụ sở thôn Hội Diêm và văn phòng Hội Liên hiệp Phụ nữ xã.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm",
+              "snippet": "Tại xã Xuân Hải, Hội Liên hiệp Phụ nữ xã đã xây dựng và đưa vào hoạt động 3 điểm “nhà an toàn” tại trụ sở Ban quản lý thôn An Xuân 1, trụ sở thôn Hội Diêm và văn phòng Hội Liên hiệp Phụ nữ xã.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm",
+              "page_sha256": "6f62136ea1ff67b407f16b3d5a8a39b4dccc374745cd5d8a40955d3d3ec0bbe8",
+              "snippet_sha256": "789e93e2642d6d4d724231964d1636afc21cb00043ebfc5b262bbaf3ae05fe6d",
+              "verified_at": "2026-12-03T04:21:27.066388+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hội phụ nữ chủ động phối hợp với lực lượng công an, các ban ngành đoàn thể ở thôn để tìm hiểu, đánh giá tình hình và trực tiếp đến gia đình nắm bắt sự việc khi tiếp nhận thông tin về bạo lực gia đình, xâm hại.",
+          "source_urls": [
+            "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Theo bà Hà, khi tiếp nhận thông tin về các vụ việc liên quan đến bạo lực gia đình, xâm hại phụ nữ và trẻ em, Hội chủ động phối hợp với lực lượng công an, các ban, ngành, đoàn thể ở thôn để tìm hiểu, đánh giá tình hình.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm",
+              "snippet": "Theo bà Hà, khi tiếp nhận thông tin về các vụ việc liên quan đến bạo lực gia đình, xâm hại phụ nữ và trẻ em, Hội chủ động phối hợp với lực lượng công an, các ban, ngành, đoàn thể ở thôn để tìm hiểu, đánh giá tình hình.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm",
+              "page_sha256": "6f62136ea1ff67b407f16b3d5a8a39b4dccc374745cd5d8a40955d3d3ec0bbe8",
+              "snippet_sha256": "0a261f16049a0f0e2ceb82f1ce64b203e558fb4b21188f809d061bb72deb78fe",
+              "verified_at": "2026-12-03T04:21:27.066388+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô triển khai mô hình nhà an toàn tại Khánh Hòa với 22 điểm. Đồng thời, phản ánh cách thức phối hợp xử lý tình huống thực tế tại cơ sở dựa trên chia sẻ từ đại diện hội phụ nữ và người dân địa phương.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-03T04:21:27.066927+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "22",
+        "3"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-03T04:21:29.503508+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 239,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1050,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/noi-vu/trien-khai-nhieu-nha-an-toan-bao-ve-phu-nu-va-tre-em-20261202141158824.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-03 11:21"
+    },
+    "published_at": "2026-12-03T04:21:29.503508+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
