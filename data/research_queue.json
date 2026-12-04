@@ -1823,7 +1823,7 @@
   },
   {
     "queue_id": "7e39fda8004eb0d25e46",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-04T10:51:52.491774+00:00",
     "expires_at": "2026-12-07T10:50:18.313235+00:00",
     "category_hint": "technology",
@@ -2387,11 +2387,12 @@
       ]
     },
     "research_ready_at": "2026-12-04T10:51:52.491796+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "chinh-phu-yeu-cau-nganh-game-tang-cuong-bao-ve-tre-em-truoc-te-nan-tu-lo-b7d59f0a"
   },
   {
     "queue_id": "ab65ba91f571ad14af29",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-04T10:51:52.103306+00:00",
     "expires_at": "2026-12-07T10:50:18.313235+00:00",
     "category_hint": "technology",
@@ -3580,13 +3581,14 @@
       ]
     },
     "research_ready_at": "2026-12-04T10:51:52.103329+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ceo-nvidia-jensen-huang-tung-so-huu-chung-nhan-an-ninh-cap-cao-cua-my-8dd4956a"
   },
   {
     "queue_id": "bbed8d26f0055f44cb37",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-04T10:51:48.442363+00:00",
-    "expires_at": "2026-12-07T10:50:18.313235+00:00",
+    "expires_at": "2026-12-07T11:16:05.072988+00:00",
     "category_hint": "world",
     "lead_title": "Five dead in serious incident at Russian nuclear centre, officials say",
     "source_urls": [
@@ -4343,11 +4345,14 @@
       ]
     },
     "research_ready_at": "2026-12-04T10:51:48.442389+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: Quality gate failed: Đóng góp biên tập phải nêu ít nhất hai nội dung cụ thể, không chỉ là một câu khẩu hiệu | Gemini/gemini-3.5-flash-lite: Quality gate failed: Đoạn 1 có số liệu/ngày tháng không tìm thấy trong fact ledger hoặc văn bản nguồn: 5 | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger",
+    "write_attempts": 1,
+    "next_write_after": "2026-12-04T15:16:05.072988+00:00"
   },
   {
     "queue_id": "60fd1df112ee77b41b20",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-04T10:51:48.139978+00:00",
     "expires_at": "2026-12-07T10:50:18.313235+00:00",
     "category_hint": "world",
@@ -4941,7 +4946,8 @@
       ]
     },
     "research_ready_at": "2026-12-04T10:51:48.140001+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nepal-chinh-thuc-tuyen-bo-hang-nghin-nguoi-mat-tich-trong-lu-lut-thang-t-8d911ec4"
   },
   {
     "queue_id": "lich-thi-au-va-kenh-phat-song-bong-chuyen-nu-nebraska-2026-3fd6af37",
@@ -85137,7 +85143,7 @@
   },
   {
     "queue_id": "o-to-ien-honda-alpha-ra-mat-thiet-ke-tuong-lai-mot-tuy-chon-ong-co-12527e89",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-04T10:52:30.827972+00:00",
     "expires_at": "2026-12-05T10:52:30.827972+00:00",
     "source_urls": [
@@ -85153,7 +85159,7 @@
       "source_url": "https://dantri.com.vn/o-to-xe-may/o-to-dien-honda-alpha-ra-mat-thiet-ke-tuong-lai-mot-tuy-chon-dong-co-20261203231425247.htm",
       "published_at": "2026-12-04T03:51:19+00:00",
       "fetched_at": "2026-12-04T10:52:41.189821+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-04T11:29:07.494164+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -85334,23 +85340,33 @@
         "90"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-04T10:52:41.191060+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-04T11:29:07.494164+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 405,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1847
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1847,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/o-to-xe-may/o-to-dien-honda-alpha-ra-mat-thiet-ke-tuong-lai-mot-tuy-chon-dong-co-20261203231425247.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-04 18:29"
+    },
+    "published_at": "2026-12-04T11:29:07.494164+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "vi-sao-su-sa-sut-cua-nikola-jokic-lai-gay-tranh-cai-d2d7dcee",
@@ -85792,5 +85808,717 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "chinh-phu-yeu-cau-nganh-game-tang-cuong-bao-ve-tre-em-truoc-te-nan-tu-lo-b7d59f0a",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-04T11:16:05.072988+00:00",
+    "expires_at": "2026-12-05T11:16:05.072988+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+      "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html"
+    ],
+    "article": {
+      "id": "chinh-phu-yeu-cau-nganh-game-tang-cuong-bao-ve-tre-em-truoc-te-nan-tu-lo-b7d59f0a",
+      "title": "Chính phủ yêu cầu ngành game tăng cường bảo vệ trẻ em trước tệ nạn từ loot box",
+      "summary": "Chính phủ yêu cầu các hãng game thực hiện các biện pháp mạnh mẽ hơn nhằm bảo vệ trẻ em khỏi loot box, trong bối cảnh các biện pháp hiện hành chưa mang lại hiệu quả toàn diện.",
+      "category": "technology",
+      "source_name": "BBC - Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T10:31:29+00:00",
+      "fetched_at": "2026-12-04T11:16:11.576168+00:00",
+      "appnho_published_at": "2026-12-04T11:29:07.494164+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Chính phủ vừa yêu cầu ngành công nghiệp trò chơi điện tử triển khai thêm các biện pháp nhằm bảo vệ trẻ em trước các hòm vật phẩm ngẫu nhiên hay còn gọi là loot box. Quyết định này được đưa ra sau đánh giá cho thấy các quy định bảo vệ hiện tại trong ngành vẫn chưa đạt hiệu quả toàn diện.",
+        "Theo thỏa thuận bốn điểm được thống nhất giữa chính phủ và hiệp hội thương mại game Ukie, các công ty phát hành cần theo dõi và báo cáo về hoạt động bán loot box, cải tiến quy trình xác thực độ tuổi, minh bạch hóa thông tin cũng như nâng cao nhận thức về rủi ro tiềm ẩn. Động thái này diễn ra sau khi một khảo sát độc lập do chính phủ ủy quyền cho thấy có tới 45% trẻ em từng chi tiền cho các hòm vật phẩm này.",
+        "Dù vậy, một số tổ chức bảo vệ quyền lợi trẻ em vẫn cho rằng các cam kết tự nguyện từ phía ngành game là chưa đủ và cần có các quy định pháp lý ràng buộc nghiêm ngặt hơn. Tổ chức từ thiện Ygam đề xuất cấm hoàn toàn việc bán loot box cho bất kỳ ai dưới 18 tuổi, trong khi các cơ quan quản lý tại châu Âu cũng đã đưa ra các tiêu chuẩn xếp hạng độ tuổi từ 16 trở lên đối với những tựa game có chứa tính năng này nhằm hạn chế rủi ro tài chính và tâm lý cho giới trẻ."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Ngành game bị yêu cầu bảo vệ trẻ em trước loot box",
+      "meta_description": "Chính phủ yêu cầu các công ty trò chơi điện tử nâng cao tiêu chuẩn bảo vệ trẻ em khỏi loot box sau khi nghiên cứu cho thấy tỷ lệ trẻ từng chi tiền rất cao.",
+      "keywords": [
+        "loot box",
+        "ngành game",
+        "trẻ em",
+        "chính phủ",
+        "bảo vệ trẻ em"
+      ],
+      "slug": "chinh-phu-yeu-cau-nganh-game-tang-cuong-bao-ve-tre-em-truoc-te-nan-tu-lo-b7d59f0a",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 264,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+        "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html"
+      ],
+      "source_links": [
+        "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html"
+      ],
+      "source_references": [
+        {
+          "name": "BBC - Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T10:31:29+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T13:00:01+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Chính phủ yêu cầu ngành game tăng cường bảo vệ trẻ em khỏi loot box vì các biện pháp hiện tại chưa hiệu quả.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Games with loot boxes to get minimum 16 age rating across Europe",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+              "snippet": "Games with loot boxes to get minimum 16 age rating across Europe",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "7240f4a85e9b9a8c2bc3c5a4bbe6d77a8de7bf80524ced695de86c62f681d359",
+              "snippet_sha256": "9676b5bba197c2428ccc4dbaf209265a2328946b1638fc01412b74762b1a7ba5",
+              "verified_at": "2026-12-04T11:16:11.575646+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chính phủ đã thống nhất kế hoạch bốn điểm với hiệp hội thương mại game Ukie sau khi khảo sát cho thấy 45% trẻ em từng chi tiền mua loot box.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The government has agreed a four-point plan with the gaming trade association Ukie after research it commissioned found 45% of children have spent money on loot boxes.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+              "snippet": "The government has agreed a four-point plan with the gaming trade association Ukie after research it commissioned found 45% of children have spent money on loot boxes.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "7240f4a85e9b9a8c2bc3c5a4bbe6d77a8de7bf80524ced695de86c62f681d359",
+              "snippet_sha256": "0f391e49ed28cb9de4b3721c0c6141931e35d26b3f36b5e0df499ca854300209",
+              "verified_at": "2026-12-04T11:16:11.575646+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tổ chức Ygam kêu gọi giới chức thiết lập các biện pháp bảo vệ bắt buộc và cấm bán loot box cho người dưới 18 tuổi.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "\"Loot boxes should not be sold to anyone under the age of 18,\" she said.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+              "snippet": "\"Loot boxes should not be sold to anyone under the age of 18,\" she said.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "7240f4a85e9b9a8c2bc3c5a4bbe6d77a8de7bf80524ced695de86c62f681d359",
+              "snippet_sha256": "35a2f8413cf6789b8300d7cf572649f72c2b565de37b8d8d5cfcf4ffde98e026",
+              "verified_at": "2026-12-04T11:16:11.575646+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết phân tích yêu cầu mới của chính phủ đối với ngành công nghiệp game liên quan đến loot box và rủi ro đối với trẻ em. Nội dung làm rõ bối cảnh khảo sát tỷ lệ trẻ em chi tiền cho hòm vật phẩm cùng các đề xuất siết chặt quản lý từ phía các tổ chức độc lập.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-04T11:16:11.576248+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "16",
+        "18",
+        "45"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-04T11:29:07.494164+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 264,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1158,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "cnbc.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-04 18:29"
+    },
+    "published_at": "2026-12-04T11:29:07.494164+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "ceo-nvidia-jensen-huang-tung-so-huu-chung-nhan-an-ninh-cap-cao-cua-my-8dd4956a",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-04T11:16:05.072988+00:00",
+    "expires_at": "2026-12-05T11:16:05.072988+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance",
+      "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
+      "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+      "https://www.wired.com/story/jensen-huangs-story-keeps-changing",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+      "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+    ],
+    "article": {
+      "id": "ceo-nvidia-jensen-huang-tung-so-huu-chung-nhan-an-ninh-cap-cao-cua-my-8dd4956a",
+      "title": "CEO Nvidia Jensen Huang từng sở hữu chứng nhận an ninh cấp cao của Mỹ",
+      "summary": "Các thông tin tiết lộ mới đây cho thấy CEO Nvidia Jensen Huang từng nắm giữ chứng nhận an ninh cấp Q do Bộ Năng lượng Mỹ cấp, trước khi xuất hiện tại phiên điều trần căng thẳng trước Thượng viện về vấn đề an ninh quốc gia.",
+      "category": "technology",
+      "source_name": "Engadget - All",
+      "source_url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance",
+      "published_at": "2026-12-04T10:31:34+00:00",
+      "fetched_at": "2026-12-04T11:16:17.353563+00:00",
+      "appnho_published_at": "2026-12-04T11:29:07.494164+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong phiên điều trần trước Ủy ban Ngân hàng Thượng viện Mỹ, CEO Nvidia Jensen Huang đã đối mặt với nhiều câu hỏi gay gắt liên quan đến an ninh quốc gia và các vấn đề tuân thủ xuất khẩu. Giữa lúc tranh cãi bùng nổ, các nguồn tin cho biết ông từng được cấp một chứng nhận an ninh cấp \"Q\" có mức độ hạn chế cao, cho phép tiếp cận các bí mật hạt nhân của Mỹ.",
+        "Theo thông tin được ghi nhận, chứng nhận này do Bộ Năng lượng cấp tại Phòng thí nghiệm Quốc gia Los Alamos và duy trì trong giai đoạn từ năm 2019 đến 2025 trước khi bị thu hồi gần đây. Phòng thí nghiệm này từng hợp tác chặt chẽ với Nvidia để phát triển các siêu máy tính phục vụ mô phỏng thử nghiệm vũ khí hạt nhân. Việc sở hữu cấp độ an ninh này đặt ra câu hỏi lớn khi ông Huang tỏ ra thận trọng hoặc hạn chế đề cập đến các vấn đề liên quan đến an ninh quốc gia.",
+        "Sự việc càng trở nên phức tạp hơn khi các thượng nghị sĩ liên tục chất vấn ông về mối liên hệ cá nhân với Alice Huang - người bị tình báo Mỹ cáo buộc là gián điệp Trung Quốc - cũng như những lo ngại về việc các máy tính chứa chip Nvidia bị tuồn ra nước ngoài. Dù ông Huang phủ nhận việc cung cấp thông tin nhạy cảm hay mật thiết với tình báo nước ngoài, vụ việc đã làm nổi bật những thách thức trong việc quản lý chuỗi cung ứng công nghệ cao.",
+        "Việc hé lộ lịch sử chứng nhận an ninh cấp cao này cung cấp thêm bối cảnh cho mối quan hệ phức tạp giữa các tập đoàn công nghệ hàng đầu và giới chức lập pháp Mỹ. Trong bối cảnh áp lực kiểm soát xuất khẩu ngày càng thắt chặt, những diễn biến từ các phiên điều trần tiếp tục đặt ra bài toán khó về trách nhiệm bảo vệ lợi ích chiến lược quốc gia đối với các lãnh đạo doanh nghiệp công nghệ."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "CEO Nvidia Jensen Huang từng sở hữu chứng nhận an ninh cấp Q của Mỹ",
+      "meta_description": "Khám phá chi tiết về việc CEO Nvidia Jensen Huang từng giữ chứng nhận an ninh cấp Q của Mỹ và những diễn biến đáng chú ý tại phiên điều trần Thượng viện.",
+      "keywords": [
+        "Jensen Huang",
+        "Nvidia",
+        "chứng nhận an ninh",
+        "Thượng viện Mỹ",
+        "an ninh quốc gia"
+      ],
+      "slug": "ceo-nvidia-jensen-huang-tung-so-huu-chung-nhan-an-ninh-cap-cao-cua-my-8dd4956a",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 366,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance",
+        "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
+        "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+        "https://www.wired.com/story/jensen-huangs-story-keeps-changing",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+        "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+      ],
+      "source_links": [
+        "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
+        "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+        "https://www.wired.com/story/jensen-huangs-story-keeps-changing",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+        "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T10:31:34+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T06:31:36+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T22:57:43+00:00"
+        },
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T22:13:08+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T22:12:15+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T21:59:43+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "CEO Nvidia Jensen Huang từng được cấp chứng nhận an ninh cấp Q, cho phép tiếp cận bí mật hạt nhân Mỹ.",
+          "source_urls": [
+            "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance"
+          ],
+          "importance": "core",
+          "evidence_snippet": "At his hearing before the Senate Banking Committee, NVIDIA CEO Jensen Huangprofessed ignoranceon a number of sensitive matters, like his company'simportanceto US national security.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance",
+              "snippet": "At his hearing before the Senate Banking Committee, NVIDIA CEO Jensen Huangprofessed ignoranceon a number of sensitive matters, like his company'simportanceto US national security.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance",
+              "page_sha256": "d2f33cfbb2f491ab9849fa385421ba18f9f4b38f9949ffef226f5e2085d9fdd9",
+              "snippet_sha256": "7ac73f63ddfe11713b6b73cc354254dcc9b05407b8b80e6f800a3e54d423476d",
+              "verified_at": "2026-12-04T11:16:17.353132+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chứng nhận an ninh cấp Q của Jensen Huang do Bộ Năng lượng cấp tại Phòng thí nghiệm Quốc gia Los Alamos và kéo dài từ 2019 đến 2025.",
+          "source_urls": [
+            "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Huang supposedly had the clearance between 2019 and 2025, but it was revoked recently and is no longer active, according to CNN's sources and two people familiar with the matter.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance",
+              "snippet": "Huang supposedly had the clearance between 2019 and 2025, but it was revoked recently and is no longer active, according to CNN's sources and two people familiar with the matter.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance",
+              "page_sha256": "d2f33cfbb2f491ab9849fa385421ba18f9f4b38f9949ffef226f5e2085d9fdd9",
+              "snippet_sha256": "3d862b4a696b37f764b44ff67a0575fef7a19519416f8b48e03c987a9c094001",
+              "verified_at": "2026-12-04T11:16:17.353132+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Jensen Huang đối mặt với các nghị sĩ Thượng viện Mỹ trong phiên điều trần về các vấn đề liên quan đến Trung Quốc, kiểm soát xuất khẩu và an ninh quốc gia.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
+              "snippet": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
+              "page_sha256": "ab7636bdae5c65f339c5ed976fff926f2e6bf47f6af6ec294e8bebeb76a2d98b",
+              "snippet_sha256": "1e2c6a548703f942b6633872dc3a0c333a19a143a4c54433dac6176142e55680",
+              "verified_at": "2026-12-04T11:16:17.353132+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết giải thích rõ bối cảnh chứng nhận an ninh cấp Q của CEO Nvidia Jensen Huang và mối liên hệ với các phòng thí nghiệm hạt nhân Mỹ. Nội dung phân tích sự mâu thuẫn giữa quy chế bảo mật quá khứ và những chất vấn căng thẳng tại Thượng viện.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-04T11:16:17.353660+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2019",
+        "2025"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-04T11:29:07.494164+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 366,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1646,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "engadget.com",
+            "euronews.com",
+            "theverge.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-04 18:29"
+    },
+    "published_at": "2026-12-04T11:29:07.494164+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "nepal-chinh-thuc-tuyen-bo-hang-nghin-nguoi-mat-tich-trong-lu-lut-thang-t-8d911ec4",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-04T11:16:05.072988+00:00",
+    "expires_at": "2026-12-05T11:16:05.072988+00:00",
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
+      "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "nepal-chinh-thuc-tuyen-bo-hang-nghin-nguoi-mat-tich-trong-lu-lut-thang-t-8d911ec4",
+      "title": "Nepal chính thức tuyên bố hàng nghìn người mất tích trong lũ lụt tháng Tám đã tử vong",
+      "summary": "Cơ quan quản lý thảm họa Nepal đã chính thức xác nhận 3.915 người mất tích sau trận lũ lụt tàn khốc hồi tháng Tám đã tử vong, giúp các gia đình giải quyết các thủ tục pháp lý, quyền thừa kế và nhận bồi thường.",
+      "category": "world",
+      "source_name": "Al Jazeera - All",
+      "source_url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
+      "published_at": "2026-12-03T10:20:11+00:00",
+      "fetched_at": "2026-12-04T11:29:04.547469+00:00",
+      "appnho_published_at": "2026-12-04T11:29:07.494164+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cơ quan quản lý thảm họa Nepal vừa chính thức công bố 3.915 người từng được báo cáo mất tích trong trận lũ lụt lịch sử hồi tháng Tám đã tử vong. Động thái này giúp nâng tổng số người thiệt mạng trong thảm họa thiên tai này lên 5.366 trường hợp, trở thành một trong những thảm họa nghiêm trọng nhất tại quốc gia vùng Himalaya.",
+        "Theo người đứng đầu cơ quan quản lý thảm họa Dharam Raj Uprety, trong số những người được tuyên bố tử vong có 623 công dân nước ngoài đến từ 19 quốc gia khác nhau. Các nạn nhân quốc tế bao gồm 213 người từ Ấn Độ, 85 người từ Trung Quốc, 69 người từ Mỹ cùng nhiều du khách và lao động di cư khác.",
+        "Quyết định trên được đưa ra sau khi chính quyền Nepal sửa đổi luật pháp vào tháng Mười, rút ngắn thời gian chờ đợi để tuyên bố một nạn nhân mất tích do thiên tai qua đời từ 12 năm xuống còn khoảng sáu tuần. Thay đổi này nhằm tháo gỡ khó khăn cho các gia đình nạn nhân.",
+        "Trước đó, nhiều gia đình đã gặp vướng mắc pháp lý kéo dài khi không thể xin giấy chứng tử, dẫn đến việc không thể chuyển nhượng tài sản, giải quyết thừa kế hay nhận các khoản thanh toán bảo hiểm và hỗ trợ bồi thường từ nhà nước.",
+        "Trận lũ lụt tàn khốc bắt nguồn từ vụ sập vách đá và băng ở khu vực biên giới Nepal - Trung Quốc do các chuyên gia ghi nhận. Thủ tướng Balendra Shah trước đó đã dừng các hoạt động tìm kiếm cứu nạn vào tháng Mười để chuyển trọng tâm sang công tác tái thiết với ước tính chi phí khoảng 4,8 tỷ USD."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Nepal tuyên bố tử vong hàng nghìn người mất tích sau lũ lụt tháng Tám",
+      "meta_description": "Nepal xác nhận 3.915 người mất tích trong trận lũ lụt tháng 8 đã tử vong, nâng tổng số người chết lên 5.366 và tạo điều kiện cho các gia đình nhận hỗ trợ.",
+      "keywords": [
+        "Nepal",
+        "lũ lụt tháng Tám",
+        "người mất tích",
+        "thảm họa thiên tai",
+        "chính quyền Nepal"
+      ],
+      "slug": "nepal-chinh-thuc-tuyen-bo-hang-nghin-nguoi-mat-tich-trong-lu-lut-thang-t-8d911ec4",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 306,
+      "display_source": true,
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T10:20:11+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T09:28:18+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Nepal đã chính thức tuyên bố 3.915 người mất tích sau trận lũ lụt tháng Tám là đã tử vong.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "\"In total, 3,915 missing people have been declared dead with endorsement of the government,\" Uprety said.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+              "snippet": "\"In total, 3,915 missing people have been declared dead with endorsement of the government,\" Uprety said.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "57fbc39ed8524716506848f699bbb37c3cf1be4c7f84dc9db45f56cdba183370",
+              "snippet_sha256": "1681615a5470c9c1c4c1fe43240b04cb6055edbc266a3f47f06d61139f8b7c46",
+              "verified_at": "2026-12-04T11:29:04.547037+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trong số những người được tuyên bố tử vong có 623 người nước ngoài đến từ 19 quốc gia.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "\"Of them 623 are foreigners from 19 countries,\" he added.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+              "snippet": "\"Of them 623 are foreigners from 19 countries,\" he added.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "57fbc39ed8524716506848f699bbb37c3cf1be4c7f84dc9db45f56cdba183370",
+              "snippet_sha256": "f07bd11f8a7344983f602ca007b11c7bb1ee9773ed994d5b1ada7ae8ea09c92e",
+              "verified_at": "2026-12-04T11:29:04.547037+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chính quyền Nepal đã cắt giảm thời gian chờ đợi để tuyên bố nạn nhân mất tích qua đời từ 12 năm xuống còn khoảng sáu tuần trong tháng Mười.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "In October, the Nepalese government cut the waiting period from 12 years to six weeks for a missing person to be declared deceased.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+              "snippet": "In October, the Nepalese government cut the waiting period from 12 years to six weeks for a missing person to be declared deceased.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "57fbc39ed8524716506848f699bbb37c3cf1be4c7f84dc9db45f56cdba183370",
+              "snippet_sha256": "ea7e1fc81c2242d8d24909d82a3cfafb1d586c038b6d5930c05a8a52ca376b27",
+              "verified_at": "2026-12-04T11:29:04.547037+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp số liệu chính thức từ cơ quan quản lý thảm họa Nepal và làm rõ tác động trực tiếp của việc thay đổi thời hạn pháp lý đối với các gia đình nạn nhân. Đồng thời, văn bản cung cấp bức tranh toàn cảnh về quy mô thiệt hại quốc tế và chi phí tái thiết kinh tế sau thảm họa.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-04T11:29:04.547554+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "12",
+        "19",
+        "213",
+        "3.915",
+        "4,8",
+        "5.366",
+        "623",
+        "69",
+        "85"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-04T11:29:07.494164+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 306,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1410,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-04 18:29"
+    },
+    "published_at": "2026-12-04T11:29:07.494164+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
