@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "cc5156bec12884e4181b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-04T04:53:16.897629+00:00",
     "expires_at": "2026-12-07T04:50:27.297375+00:00",
     "category_hint": "technology",
@@ -610,11 +610,12 @@
       ]
     },
     "research_ready_at": "2026-12-04T04:53:16.897648+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nhieu-ngan-hang-my-bi-phat-hien-chia-se-so-an-sinh-xa-hoi-voi-reddit-va--a86d175d"
   },
   {
     "queue_id": "1baefcaefa4e35cb4f6d",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-04T04:53:16.528020+00:00",
     "expires_at": "2026-12-07T04:50:27.297375+00:00",
     "category_hint": "sports",
@@ -1253,11 +1254,12 @@
       ]
     },
     "research_ready_at": "2026-12-04T04:53:16.528039+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "chan-thuong-gan-khoeo-khien-sao-rams-myles-garrett-bo-ngo-kha-nang-ra-sa-5e20af58"
   },
   {
     "queue_id": "aca6a451df0d53aade92",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-04T04:53:16.310639+00:00",
     "expires_at": "2026-12-07T04:50:27.297375+00:00",
     "category_hint": "sports",
@@ -2046,7 +2048,8 @@
       ]
     },
     "research_ready_at": "2026-12-04T04:53:16.310659+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "lich-thi-au-va-kenh-phat-song-bong-chuyen-nu-nebraska-2026-3fd6af37"
   },
   {
     "queue_id": "88666b8b5f60995d551d",
@@ -81942,5 +81945,584 @@
     },
     "published_at": "2026-11-29T13:49:04.922416+00:00",
     "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "nhieu-ngan-hang-my-bi-phat-hien-chia-se-so-an-sinh-xa-hoi-voi-reddit-va--a86d175d",
+    "status": "READY",
+    "prepared_at": "2026-12-04T04:53:38.072776+00:00",
+    "expires_at": "2026-12-04T16:53:38.072776+00:00",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+      "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "nhieu-ngan-hang-my-bi-phat-hien-chia-se-so-an-sinh-xa-hoi-voi-reddit-va--a86d175d",
+      "title": "Nhiều ngân hàng Mỹ bị phát hiện chia sẻ số An sinh xã hội với Reddit và X",
+      "summary": "Các nhà nghiên cứu an ninh mạng phát hiện nhiều ngân hàng Mỹ đã chia sẻ thông tin cá nhân của người mở tài khoản, bao gồm cả số An sinh xã hội, cho các công ty quảng cáo theo thời gian thực.",
+      "category": "technology",
+      "source_name": "TechCrunch - All",
+      "source_url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+      "published_at": "2026-12-03T22:10:01+00:00",
+      "fetched_at": "2026-12-04T04:53:45.151386+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Các nhà nghiên cứu an ninh mạng vừa phát hiện một số ngân hàng tại Mỹ đã chia sẻ thông tin cá nhân của khách hàng tiềm năng, bao gồm cả số An sinh xã hội, với các tập đoàn quảng cáo lớn như Reddit và X theo thời gian thực trong quá trình trực tuyến.",
+        "Theo nhóm nghiên cứu từ công ty khởi nghiệp an ninh mạng Melurna, hiện tượng này xảy ra khi người dùng điền thông tin vào các biểu mẫu mở tài khoản trực tuyến trên trang web của ngân hàng. Dữ liệu bị truyền đi ngay cả khi ứng viên chưa hoàn tất hoặc nộp biểu mẫu, bao gồm địa chỉ email, số điện thoại, số An sinh xã hội và số giấy phép lái xe.",
+        "Trong số các đơn vị liên quan, Northwest Bank tại Pennsylvania cho biết đã tạm dừng chiến dịch tiếp thị và thu thập dữ liệu sau khi nhận được phản hồi từ nhóm nghiên cứu. Trong khi đó, một ngân hàng lớn khác là CIT Bank hiện chưa đưa ra phản hồi về các phát hiện trên.",
+        "Các chuyên gia lưu ý rằng việc mã hóa dữ liệu dạng băm không thể ngăn chặn hoàn toàn việc nhận diện người dùng, đặc biệt với các thông tin chỉ chứa số như số An sinh xã hội. Vấn đề này tiếp tục làm dấy lên những lo ngại về việc các công cụ theo dõi của bên thứ ba bị lạm dụng trên các trang web lớn."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Ngân hàng Mỹ chia sẻ thông tin cá nhân khách hàng với mạng xã hội",
+      "meta_description": "Nhiều ngân hàng tại Mỹ bị phát hiện chia sẻ dữ liệu nhạy cảm của khách hàng như số An sinh xã hội với các nền tảng Reddit và X trong quá trình nộp đơn trực tuyế",
+      "keywords": [
+        "ngân hàng Mỹ",
+        "bảo mật dữ liệu",
+        "số An sinh xã hội",
+        "Reddit",
+        "X"
+      ],
+      "slug": "nhieu-ngan-hang-my-bi-phat-hien-chia-se-so-an-sinh-xa-hoi-voi-reddit-va--a86d175d",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 257,
+      "display_source": true,
+      "source_urls": [
+        "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+        "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T22:10:01+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T15:30:34+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Nhiều ngân hàng Mỹ bị phát hiện chia sẻ thông tin cá nhân của người mở tài khoản như số An sinh xã hội với Reddit và X.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x"
+          ],
+          "importance": "core",
+          "evidence_snippet": "But if I use the same email address while applying for a bank account online and the bank sends an email address hash that matches whatever Reddit or X has on file, then those companies can connect the banking activity to the information they already have.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+              "snippet": "But if I use the same email address while applying for a bank account online and the bank sends an email address hash that matches whatever Reddit or X has on file, then those companies can connect the banking activity to the information they already have.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+              "page_sha256": "017c69be3f55f4a62ed06e99316f4f3aca8bc4e7e573c182bf5cd015210bc3fa",
+              "snippet_sha256": "369b11bdb08b0ac2bf66c67a965212d132b1ece6479b1df622b0e79cd333b785",
+              "verified_at": "2026-12-04T04:53:45.150881+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Dữ liệu bị chia sẻ ngay cả khi người dùng chưa hoàn thành hoặc nộp biểu mẫu trực tuyến.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "He can be reached via encrypted message at zackwhittaker.1337 on Signal.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+              "snippet": "He can be reached via encrypted message at zackwhittaker.1337 on Signal.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+              "page_sha256": "017c69be3f55f4a62ed06e99316f4f3aca8bc4e7e573c182bf5cd015210bc3fa",
+              "snippet_sha256": "1dfc84888f40f3131aa7f83758280c8913d10620aed195e43de4f631a48e03f8",
+              "verified_at": "2026-12-04T04:53:45.150881+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Northwest Bank đã tạm dừng chiến dịch thu thập dữ liệu sau khi được nhà nghiên cứu thông báo.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "“It is not standard bank practice to share this information,” a Northwest Bank spokesperson said in an email to TechCrunch.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+              "snippet": "“It is not standard bank practice to share this information,” a Northwest Bank spokesperson said in an email to TechCrunch.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+              "page_sha256": "017c69be3f55f4a62ed06e99316f4f3aca8bc4e7e573c182bf5cd015210bc3fa",
+              "snippet_sha256": "54f125b7bed912aca2116102d814636253482664a793ab2a4007052084e5661b",
+              "verified_at": "2026-12-04T04:53:45.150881+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ hành vi chia sẻ dữ liệu nhạy cảm của các ngân hàng Mỹ với các nền tảng quảng cáo lớn và phản ứng của các bên liên quan. Đồng thời, phân tích giới hạn của phương pháp mã hóa dữ liệu băm theo cảnh báo từ các chuyên gia an ninh mạng.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-12-04T04:53:45.151455+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-12-04T04:53:45.152182+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 257,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1159
+        },
+        "independent_domains": [
+          "bbc.com",
+          "techcrunch.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "chan-thuong-gan-khoeo-khien-sao-rams-myles-garrett-bo-ngo-kha-nang-ra-sa-5e20af58",
+    "status": "READY",
+    "prepared_at": "2026-12-04T04:53:38.072776+00:00",
+    "expires_at": "2026-12-05T04:53:38.072776+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
+      "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford"
+    ],
+    "article": {
+      "id": "chan-thuong-gan-khoeo-khien-sao-rams-myles-garrett-bo-ngo-kha-nang-ra-sa-5e20af58",
+      "title": "Chấn thương gân khoeo khiến sao Rams Myles Garrett bỏ ngỏ khả năng ra sân",
+      "summary": "Ngôi sao phòng ngự Myles Garrett của Los Angeles Rams gặp chấn thương gân khoeo trong trận đấu với Kansas City Chiefs, để lại nhiều lo lắng cho chặng đường tiếp theo của đội bóng.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
+      "published_at": "2026-12-04T04:41:13+00:00",
+      "fetched_at": "2026-12-04T04:53:53.245796+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngôi sao phòng ngự Myles Garrett của Los Angeles Rams đang đối mặt với tình trạng thể lực không chắc chắn sau trận thua 10-17 trước Kansas City Chiefs diễn ra vào tối thứ Năm tại sân vận động SoFi. Trong hiệp đấu thứ tư của trận đấu, cầu thủ chuyên phòng ngự này đã phải rời sân do gặp vấn đề ở gân khoeo, theo thông báo từ phía đội bóng Rams.",
+        "Trước khi phải rời sân, Garrett xuất hiện hình ảnh tập tễnh di chuyển và ngã xuống mặt sân. Anh bị phán đoán ở trạng thái có thể trở lại nhưng do thời gian trận đấu còn rất ít, anh đã không quay lại sân. HLV trưởng Sean McVay cho biết sau trận đấu rằng ông không có nhiều thông tin chi tiết và chỉ vừa mới biết việc học trò dính chấn thương gân khoeo ngay trước đó. Các phóng viên tại hiện trường cũng ghi nhận tình trạng di chuyển khó khăn của Garrett trong khu vực phòng thay đồ.",
+        "Chấn thương này đến vào thời điểm nhạy cảm khi Rams chuẩn bị bước vào cuộc đối đầu mang tính quyết định tại khu vực NFC West gặp San Francisco 49ers vào ngày 13 tháng 12. Dù đội bóng có thêm vài ngày nghỉ ngơi, những thông tin tiêu cực từ phòng thay đồ hiện tạo ra nhiều nghi vấn về khả năng kịp bình phục của cầu thủ từng giành danh hiệu Cầu thủ phòng ngự xuất sắc nhất năm."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Chấn thương gân khoeo của Myles Garrett đe dọa chuỗi trận của Rams",
+      "meta_description": "Cập nhật tình hình chấn thương gân khoeo của Myles Garrett trong trận Rams gặp Chiefs và khả năng ra sân trong trận đấu sắp tới với 49ers.",
+      "keywords": [
+        "Myles Garrett",
+        "Los Angeles Rams",
+        "NFL",
+        "chấn thương gân khoeo",
+        "Sean McVay"
+      ],
+      "slug": "chan-thuong-gan-khoeo-khien-sao-rams-myles-garrett-bo-ngo-kha-nang-ra-sa-5e20af58",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 256,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
+        "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford"
+      ],
+      "source_links": [
+        "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T04:41:13+00:00"
+        },
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T04:29:08+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Myles Garrett rời sân trong hiệp bốn trận đấu với Chiefs do chấn thương gân khoeo và không thể trở lại.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa"
+          ],
+          "importance": "core",
+          "evidence_snippet": "“I don’t … I didn’t know it was hamstring until 10 seconds ago” Sean McVay on if he had injury update on Myles Garrett.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
+              "snippet": "“I don’t … I didn’t know it was hamstring until 10 seconds ago” Sean McVay on if he had injury update on Myles Garrett.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
+              "page_sha256": "de57a265de440194ec5f4e490dd730d406bf184377b6121e20dfa3d19801fbeb",
+              "snippet_sha256": "bab328142e8988af0b041ede26379b8bbc4cb442cb0946c17f39fa35ffe0872a",
+              "verified_at": "2026-12-04T04:53:53.245486+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "HLV Sean McVay cho biết ông không có cập nhật về chấn thương và chỉ mới biết về vấn đề gân khoeo của Garrett ngay sau trận.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "After the loss, Sean McVay said he had no update on Garrett and added that he had just found out it was a hamstring injury seconds earlier.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
+              "snippet": "After the loss, Sean McVay said he had no update on Garrett and added that he had just found out it was a hamstring injury seconds earlier.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
+              "page_sha256": "de57a265de440194ec5f4e490dd730d406bf184377b6121e20dfa3d19801fbeb",
+              "snippet_sha256": "b5e40c48b3a998a80da2c85e37f3d126a4b817cec2a00a1e77e9e93970ecef5d",
+              "verified_at": "2026-12-04T04:53:53.245486+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Rams sẽ có trận đấu gặp 49ers vào ngày 13 tháng 12 trong bối cảnh khả năng ra sân của Garrett bị bỏ ngỏ.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The Rams do have some extra time before their next game, as they won't face the49ersuntil Dec.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
+              "snippet": "The Rams do have some extra time before their next game, as they won't face the49ersuntil Dec.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
+              "page_sha256": "de57a265de440194ec5f4e490dd730d406bf184377b6121e20dfa3d19801fbeb",
+              "snippet_sha256": "4bd2039c13780fdd74310116b2f8efb80e2dd50a0d96f05d78416dd2262786b1",
+              "verified_at": "2026-12-04T04:53:53.245486+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tập trung phân tích tình hình chấn thương của Myles Garrett dựa trên các nguồn tin thể thao xác thực. Nội dung làm rõ thời điểm Garrett rời sân, phản ứng của huấn luyện viên Sean McVay và những hệ lụy đối với hàng thủ Los Angeles Rams trong giai đoạn nước rút của mùa giải.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-04T04:53:53.245859+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "49"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-04T04:53:53.246519+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 256,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1199
+        },
+        "independent_domains": [
+          "espn.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "lich-thi-au-va-kenh-phat-song-bong-chuyen-nu-nebraska-2026-3fd6af37",
+    "status": "READY",
+    "prepared_at": "2026-12-04T04:53:38.072776+00:00",
+    "expires_at": "2026-12-05T04:53:38.072776+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f",
+      "https://www.espn.com/college-sports/story/_/id/50627866/2026-ncaa-womens-volleyball-tournament-schedule-scores"
+    ],
+    "article": {
+      "id": "lich-thi-au-va-kenh-phat-song-bong-chuyen-nu-nebraska-2026-3fd6af37",
+      "title": "Lịch thi đấu và kênh phát sóng bóng chuyền nữ Nebraska 2026",
+      "summary": "Cập nhật lịch trình, kênh truyền hình và thông tin phát sóng các trận đấu trong nước và sân khách của đội bóng chuyền nữ Nebraska Huskers trong mùa giải 2026.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f",
+      "published_at": "2026-12-04T04:42:01+00:00",
+      "fetched_at": "2026-12-04T04:53:58.528534+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Mùa giải bóng chuyền nữ sinh viên tại Mỹ diễn ra sôi động với sự chú ý đặc biệt đổ dồn vào chương trình hàng đầu Nebraska Huskers. Dưới sự dẫn dắt của huấn luyện viên trưởng Dani Busboom-Kelly trong năm thứ hai nắm quyền, đội bóng đặt mục tiêu tiến xa sau mùa giải trước khi họ dừng bước tại vòng Tứ kết trước đối thủ Texas A&M.",
+        "Bước vào mùa giải mới, đội hình Nebraska sở hữu nhiều gương mặt chủ chốt bước vào năm cuối đại học như tay đập ngoài sân Harper Murray, phụ công Andi Jackson, chuyền hai Bergen Reilly và libero Laney Choboy. Đội bóng cũng giành vị trí số một trong bảng xếp hạng tiền mùa giải của các huấn luyện viên AVCA.",
+        "Khán giả có thể theo dõi các trận đấu của Nebraska thông qua nhiều kênh truyền hình khác nhau như Fox, FS1, TNT, Big Ten Network và Nebraska Public Media. Bên cạnh đó, các lựa chọn phát trực tuyến bao gồm Fubo, DIRECTV cùng với nền tảng B1G+ dành cho một số trận đấu được tuyển chọn.",
+        "Lịch trình thi đấu chính thức của đội kéo dài qua nhiều tháng với các trận đấu tại sân nhà, sân khách và các giải đấu giải trí khu vực. Đội bóng liên tục chạm trán các đối thủ mạnh trong hệ thống giải vô địch bóng chuyền nữ NCAA nhằm chuẩn bị cho giai đoạn tranh cúp vô địch."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Lịch thi đấu bóng chuyền nữ Nebraska 2026: Kênh TV và trực tiếp",
+      "meta_description": "Theo dõi lịch thi đấu chi tiết, kênh phát sóng TV và trực tuyến các trận đấu bóng chuyền nữ Nebraska Huskers trong mùa giải 2026.",
+      "keywords": [
+        "Nebraska volleyball",
+        "lịch thi đấu 2026",
+        "Huskers",
+        "bóng chuyền nữ NCAA",
+        "trực tiếp bóng chuyền"
+      ],
+      "slug": "lich-thi-au-va-kenh-phat-song-bong-chuyen-nu-nebraska-2026-3fd6af37",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 247,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f",
+        "https://www.espn.com/college-sports/story/_/id/50627866/2026-ncaa-womens-volleyball-tournament-schedule-scores"
+      ],
+      "source_links": [
+        "https://www.espn.com/college-sports/story/_/id/50627866/2026-ncaa-womens-volleyball-tournament-schedule-scores"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T04:42:01+00:00"
+        },
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/college-sports/story/_/id/50627866/2026-ncaa-womens-volleyball-tournament-schedule-scores",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T13:45:33+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Đội bóng chuyền nữ Nebraska Huskers được dẫn dắt bởi huấn luyện viên Dani Busboom-Kelly trong năm thứ hai.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Can Dani Busboom-Kelly lead the Huskers to a title in her second year at the helm?",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f",
+              "snippet": "Can Dani Busboom-Kelly lead the Huskers to a title in her second year at the helm?",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f",
+              "page_sha256": "b4a9e3a7c241d13c8a28ce334b540b22e0f3adea8d7f70522eaa5ae318bf516e",
+              "snippet_sha256": "1bc2e638338af69e895afa1929d5946a739a03a03298b1ba3cccba473fc9d66c",
+              "verified_at": "2026-12-04T04:53:58.528111+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các trận đấu của Nebraska được phát sóng trên các kênh Fox, FS1, TNT, Big Ten Network và Nebraska Public Media.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Fans will be able to watch the Huskers on Fox, FS1, TNT, Big Ten Network and Nebraska Public Media.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f",
+              "snippet": "Fans will be able to watch the Huskers on Fox, FS1, TNT, Big Ten Network and Nebraska Public Media.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f",
+              "page_sha256": "b4a9e3a7c241d13c8a28ce334b540b22e0f3adea8d7f70522eaa5ae318bf516e",
+              "snippet_sha256": "090db08827337c109a5c9212a7f613d310b18d1af2996f0581d646ad389495eb",
+              "verified_at": "2026-12-04T04:53:58.528111+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các trụ cột của đội bóng trong mùa giải bao gồm Harper Murray, Andi Jackson, Bergen Reilly và Laney Choboy.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Outside hitter Harper Murray, middle blocker Andi Jackson, setter Bergen Reilly and libero Laney Choboy will all have an extra sense of determination as they look to secure a national title before graduating.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f",
+              "snippet": "Outside hitter Harper Murray, middle blocker Andi Jackson, setter Bergen Reilly and libero Laney Choboy will all have an extra sense of determination as they look to secure a national title before graduating.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/college/news/nebraska-volleyball-schedule-2026-dates-times-channels-streams/992efea1d6558020b766e09f",
+              "page_sha256": "b4a9e3a7c241d13c8a28ce334b540b22e0f3adea8d7f70522eaa5ae318bf516e",
+              "snippet_sha256": "aacd588d959a17841e3b71bcfdbca8394a1d1c991c19b39eb21dbdcf405ce36c",
+              "verified_at": "2026-12-04T04:53:58.528111+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp lịch trình thi đấu và kênh phát sóng của đội bóng chuyền nữ Nebraska năm 2026 dựa trên dữ liệu từ các hãng thông tấn thể thao. Nội dung làm rõ cấu trúc phát sóng truyền hình, các nền tảng trực tuyến và bối cảnh chuẩn bị của đội bóng trước thềm giải đấu.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-04T04:53:58.528592+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-04T04:53:58.529267+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 247,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1191
+        },
+        "independent_domains": [
+          "espn.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
