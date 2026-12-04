@@ -2053,7 +2053,7 @@
   },
   {
     "queue_id": "88666b8b5f60995d551d",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-04T04:53:16.042483+00:00",
     "expires_at": "2026-12-07T04:50:27.297375+00:00",
     "category_hint": "vietnam",
@@ -3178,11 +3178,12 @@
       ]
     },
     "research_ready_at": "2026-12-04T04:53:16.042519+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "thu-khoa-nganh-khoa-hoc-may-tinh-tot-nghiep-voi-9-60-iem-va-3-cong-bo-qu-355ad6ab"
   },
   {
     "queue_id": "f00f26427fc506b64d4c",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-04T04:52:54.146084+00:00",
     "expires_at": "2026-12-07T04:50:27.297375+00:00",
     "category_hint": "vietnam",
@@ -4231,7 +4232,8 @@
       ]
     },
     "research_ready_at": "2026-12-04T04:52:54.146109+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "vi-sao-bo-y-te-khong-quy-inh-chinh-sach-ho-tro-rieng-cho-gia-inh-sinh-ha-0f88972b"
   },
   {
     "queue_id": "3847f6dfca4ec17fd76f",
@@ -81948,7 +81950,7 @@
   },
   {
     "queue_id": "nhieu-ngan-hang-my-bi-phat-hien-chia-se-so-an-sinh-xa-hoi-voi-reddit-va--a86d175d",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-04T04:53:38.072776+00:00",
     "expires_at": "2026-12-04T16:53:38.072776+00:00",
     "source_urls": [
@@ -81964,7 +81966,7 @@
       "source_url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
       "published_at": "2026-12-03T22:10:01+00:00",
       "fetched_at": "2026-12-04T04:53:45.151386+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-04T05:35:55.917498+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -82120,27 +82122,37 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-04T04:53:45.152182+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-04T05:35:55.917498+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 257,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1159
-        },
-        "independent_domains": [
-          "bbc.com",
-          "techcrunch.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1159,
+          "source_access": [
+            {
+              "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "techcrunch.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-04 12:35"
+    },
+    "published_at": "2026-12-04T05:35:55.917498+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "chan-thuong-gan-khoeo-khien-sao-rams-myles-garrett-bo-ngo-kha-nang-ra-sa-5e20af58",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-04T04:53:38.072776+00:00",
     "expires_at": "2026-12-05T04:53:38.072776+00:00",
     "source_urls": [
@@ -82156,7 +82168,7 @@
       "source_url": "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
       "published_at": "2026-12-04T04:41:13+00:00",
       "fetched_at": "2026-12-04T04:53:53.245796+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-04T05:35:55.917498+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -82313,23 +82325,33 @@
         "49"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-04T04:53:53.246519+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-04T05:35:55.917498+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 256,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1199
-        },
-        "independent_domains": [
-          "espn.com",
-          "sportingnews.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1199,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/nfl/los-angeles-rams/news/myles-garrett-injury-update-rams-hamstring/60dac51e09577448fd574afa",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "espn.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-04 12:35"
+    },
+    "published_at": "2026-12-04T05:35:55.917498+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "lich-thi-au-va-kenh-phat-song-bong-chuyen-nu-nebraska-2026-3fd6af37",
@@ -82524,5 +82546,470 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "thu-khoa-nganh-khoa-hoc-may-tinh-tot-nghiep-voi-9-60-iem-va-3-cong-bo-qu-355ad6ab",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-04T05:35:39.137971+00:00",
+    "expires_at": "2026-12-05T05:35:39.137971+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm",
+      "https://thanhnien.vn/da-nang-yeu-cau-cong-an-vao-cuoc-xac-minh-phan-anh-ve-thu-tuc-hanh-chinh-185261204101926564.htm"
+    ],
+    "article": {
+      "id": "thu-khoa-nganh-khoa-hoc-may-tinh-tot-nghiep-voi-9-60-iem-va-3-cong-bo-qu-355ad6ab",
+      "title": "Thủ khoa ngành khoa học máy tính tốt nghiệp với 9,60 điểm và 3 công bố quốc tế",
+      "summary": "Nguyễn Hoàng Phúc, tân cử nhân chương trình tiên tiến ngành khoa học máy tính Trường ĐH Khoa học tự nhiên (ĐHQG TP.HCM), vừa tốt nghiệp thủ khoa trường với điểm trung bình 9,60/10 và là tác giả chính của 3 công trình nghiên cứu quốc tế.",
+      "category": "vietnam",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm",
+      "published_at": "2026-12-04T03:00:00+00:00",
+      "fetched_at": "2026-12-04T05:35:45.955647+00:00",
+      "appnho_published_at": "2026-12-04T05:35:55.917498+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tại lễ tốt nghiệp đợt 2 năm 2026 của Trường Đại học Khoa học tự nhiên thuộc Đại học Quốc gia TP.HCM, tân cử nhân Nguyễn Hoàng Phúc đã xuất sắc giành danh hiệu thủ khoa trường. Cụ thể, anh tốt nghiệp loại xuất sắc ngành khoa học máy tính chương trình tiên tiến với mức điểm trung bình ấn tượng 9,60 trên thang điểm 10. Trong suốt bốn năm ngồi trên ghế nhà trường, Phúc không chỉ đạt kết quả học tập vượt trội mà còn nhận học bổng khuyến khích trong 4 học kỳ, học bổng Vallet năm học 2023-2024 cùng vinh danh tại Bảng vàng thành tích khoa công nghệ thông tin hai năm liền.",
+        "Bên cạnh thành tích học tập, tân thủ khoa còn ghi dấu ấn đậm nét trong lĩnh vực nghiên cứu khoa học với tư cách tác giả chính của ba công trình công bố tại các hội nghị quốc tế. Các nghiên cứu này bao gồm đề tài về Gaussian Splatting động trong hình ảnh phẫu thuật tại hội nghị ICONIP 2026, nghiên cứu điều chuẩn điểm neo thời gian tại CBMI 2026 và công trình về ước lượng tư thế tại SOICT 2025. Ở các sân chơi học thuật, Phúc từng giành giải ba ICPC khu vực châu Á, vô địch Olympic AI sinh viên Việt Nam khu vực miền Nam năm 2025 và nhiều giải thưởng công nghệ khác."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Thủ khoa Khoa học tự nhiên tốt nghiệp 9,60 điểm, có 3 bài báo quốc tế",
+      "meta_description": "Nguyễn Hoàng Phúc đạt điểm trung bình 9,60/10, tốt nghiệp thủ khoa Trường ĐH Khoa học tự nhiên và sở hữu 3 công trình nghiên cứu quốc tế.",
+      "keywords": [
+        "Thủ khoa Khoa học tự nhiên",
+        "Nguyễn Hoàng Phúc",
+        "Khoa học máy tính",
+        "ĐHQG TP.HCM"
+      ],
+      "slug": "thu-khoa-nganh-khoa-hoc-may-tinh-tot-nghiep-voi-9-60-iem-va-3-cong-bo-qu-355ad6ab",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 239,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm",
+        "https://thanhnien.vn/da-nang-yeu-cau-cong-an-vao-cuoc-xac-minh-phan-anh-ve-thu-tuc-hanh-chinh-185261204101926564.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/da-nang-yeu-cau-cong-an-vao-cuoc-xac-minh-phan-anh-ve-thu-tuc-hanh-chinh-185261204101926564.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T03:00:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/da-nang-yeu-cau-cong-an-vao-cuoc-xac-minh-phan-anh-ve-thu-tuc-hanh-chinh-185261204101926564.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T03:40:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Nguyễn Hoàng Phúc tốt nghiệp thủ khoa Trường Đại học Khoa học tự nhiên với điểm trung bình 9,60/10 và là tác giả chính của 3 công trình nghiên cứu quốc tế.",
+          "source_urls": [
+            "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Nguyễn Hoàng Phúc, tân cử nhân ngành khoa học máy tính, Trường đại học Khoa học tự nhiên (Đại học Quốc gia TP.HCM), tốt nghiệp loại xuất sắc với điểm trung bình 9,60/10, và là tác giả chính của 3 công trình nghiên cứu được công bố tại các hội nghị khoa học quốc tế.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm",
+              "snippet": "Nguyễn Hoàng Phúc, tân cử nhân ngành khoa học máy tính, Trường đại học Khoa học tự nhiên (Đại học Quốc gia TP.HCM), tốt nghiệp loại xuất sắc với điểm trung bình 9,60/10, và là tác giả chính của 3 công trình nghiên cứu được công bố tại các hội nghị khoa học quốc tế.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm",
+              "page_sha256": "f7900f0af239f56ee517d3677c134038bc80cff82d7c3a9dc663bee531e4ef6a",
+              "snippet_sha256": "8e392b6d2f8da56d25c0c909c7bb982fbc9c41f55e40810ce9107a390ceb1c64",
+              "verified_at": "2026-12-04T05:35:45.954875+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các nghiên cứu của Phúc gồm công trình đăng tại ICONIP 2026, CBMI 2026 và SOICT 2025.",
+          "source_urls": [
+            "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Nghiên cứu về điều chuẩn điểm neo thời gian cho Gaussian Splatting biến dạng (\"Temporal Anchor Regularization for Deformable Gaussian Splatting in Surgical Scenes\" - CBMI 2026 - C rank); và công trình đánh giá khả năng khái quát hóa trong ước lượng tư thế không phụ thuộc danh mục (\"Generalizability Evaluation and Anchor - Guided Approach for Category - Agnostic Pose Estimation\"- SOICT 2025 - Scopus).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm",
+              "snippet": "Nghiên cứu về điều chuẩn điểm neo thời gian cho Gaussian Splatting biến dạng (\"Temporal Anchor Regularization for Deformable Gaussian Splatting in Surgical Scenes\" - CBMI 2026 - C rank); và công trình đánh giá khả năng khái quát hóa trong ước lượng tư thế không phụ thuộc danh mục (\"Generalizability Evaluation and Anchor - Guided Approach for Category - Agnostic Pose Estimation\"- SOICT 2025 - Scopus).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm",
+              "page_sha256": "f7900f0af239f56ee517d3677c134038bc80cff82d7c3a9dc663bee531e4ef6a",
+              "snippet_sha256": "1590f1f197774eaf07123cda4484b6de4b351d16e9e577772d08beca9363f77f",
+              "verified_at": "2026-12-04T05:35:45.954875+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Phúc đạt giải ba ICPC khu vực châu Á và vô địch Olympic AI sinh viên Việt Nam khu vực miền Nam năm 2025.",
+          "source_urls": [
+            "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Năm 2025, anh vô địch Olympic AI sinh viên Việt Nam khu vực miền Nam, sau đó đoạt giải ba vòng chung kết toàn quốc.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm",
+              "snippet": "Năm 2025, anh vô địch Olympic AI sinh viên Việt Nam khu vực miền Nam, sau đó đoạt giải ba vòng chung kết toàn quốc.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm",
+              "page_sha256": "f7900f0af239f56ee517d3677c134038bc80cff82d7c3a9dc663bee531e4ef6a",
+              "snippet_sha256": "0997a8697931b5e85a849c68cf37c5261217afcf6143b646dfe908783d5e3f45",
+              "verified_at": "2026-12-04T05:35:45.954875+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ thành tích học tập và nghiên cứu xuất sắc của tân thủ khoa Nguyễn Hoàng Phúc. Nội dung cung cấp góc nhìn toàn diện về hành trình học thuật, các công trình quốc tế và giải thưởng chuyên môn.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-04T05:35:45.955717+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "2",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "4",
+        "9,60"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-04T05:35:55.917498+00:00",
+        "stats": {
+          "paragraphs": 2,
+          "words": 239,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1137,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/thu-khoa-truong-dh-khoa-hoc-tu-nhien-tot-nghiep-khoa-hoc-may-tinh-voi-960-diem-co-3-cong-bo-quoc-te-100261204094030437.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-04 12:35"
+    },
+    "published_at": "2026-12-04T05:35:55.917498+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "vi-sao-bo-y-te-khong-quy-inh-chinh-sach-ho-tro-rieng-cho-gia-inh-sinh-ha-0f88972b",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-04T05:35:39.137971+00:00",
+    "expires_at": "2026-12-05T05:35:39.137971+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+      "https://dantri.com.vn/giai-tri/gan-20-nam-hop-tan-nhung-khong-cuoi-ta-dinh-phong-noi-gi-ve-vuong-phi-20261204084908135.htm",
+      "https://thanhnien.vn/du-lich-mao-hiem-o-khanh-hoa-co-so-khong-du-dieu-kien-se-bi-dinh-chi-185261202151647707.htm"
+    ],
+    "article": {
+      "id": "vi-sao-bo-y-te-khong-quy-inh-chinh-sach-ho-tro-rieng-cho-gia-inh-sinh-ha-0f88972b",
+      "title": "Vì sao Bộ Y tế không quy định chính sách hỗ trợ riêng cho gia đình sinh hai con gái?",
+      "summary": "Thông tư 57/2026/TT-BYT do Bộ Y tế ban hành không còn nội dung hỗ trợ, khen thưởng riêng đối với gia đình sinh hai con gái dưới 16 tuổi. Cơ quan soạn thảo giải thích rõ quyết định này nhằm bảo đảm bình đẳng giới và tránh chồng chéo với hệ thống pháp luật hiện hành.",
+      "category": "vietnam",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+      "published_at": "2026-12-04T03:06:00+00:00",
+      "fetched_at": "2026-12-04T05:35:52.705262+00:00",
+      "appnho_published_at": "2026-12-04T05:35:55.917498+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Bộ Y tế vừa ban hành Thông tư số 57/2026/TT-BYT nhằm hướng dẫn một số nội dung chính sách khuyến khích và hỗ trợ đối với tập thể, cá nhân thực hiện tốt công tác dân số, có hiệu lực từ ngày 15-1-2027. Điểm đáng chú ý trong văn bản chính thức này là không còn nội dung hỗ trợ và khen thưởng đối với hộ gia đình sinh hai con gái dưới 16 tuổi, một nội dung từng xuất hiện trong giai đoạn dự thảo trước đó.",
+        "Lý giải về sự thay đổi này, Bộ Y tế cho biết văn bản không nhằm quy định tổng thể các chính sách an sinh xã hội mà tập trung hướng dẫn công tác dân số. Một trong những nguyên nhân trọng tâm là tránh tạo ra cách hiểu rằng việc sinh con gái là một bất lợi cần được bù đắp. Mục tiêu cốt lõi của chính sách dân số hiện nay là bảo đảm mọi trẻ em, không phân biệt giới tính, đều được tôn trọng, chăm sóc và phát triển trong môi trường bình đẳng.",
+        "Bên cạnh đó, cơ quan quản lý nhấn mạnh rằng việc không áp dụng khoản hỗ trợ riêng này không làm thay đổi mục tiêu giảm thiểu tình trạng mất cân bằng giới tính khi sinh. Thay vào đó, thông tư bổ sung tiêu chí khuyến khích đối với các xã có năm năm liên tục không có cơ sở y tế vi phạm quy định về chẩn đoán xác định và lựa chọn giới tính thai nhi, qua đó tăng cường trách nhiệm quản lý nhà nước ngay tại cơ sở.",
+        "Về các quyền lợi tài chính và an sinh liên quan đến việc sinh con, nuôi con nhỏ, Bộ Y tế cho biết các nội dung này đã được điều chỉnh tại các văn bản pháp luật có hiệu lực như Điều 7 Luật Dân số số 113/2025/QH15 và Nghị định số 168/2026/NĐ-CP của Chính phủ. Việc không lặp lại các quy định cũ nhằm tránh chồng chéo văn bản pháp luật, bảo đảm tính thống nhất trong triển khai thực thi chính sách và sử dụng hiệu quả nguồn ngân sách."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Bộ Y tế lý giải việc không hỗ trợ riêng gia đình sinh hai con gái",
+      "meta_description": "Tìm hiểu lý do Bộ Y tế không đưa chính sách hỗ trợ riêng cho hộ gia đình sinh hai con gái vào Thông tư 57/2026/TT-BYT nhằm bảo đảm bình đẳng giới.",
+      "keywords": [
+        "Bộ Y tế",
+        "Thông tư 57/2026/TT-BYT",
+        "chính sách dân số",
+        "hai con gái",
+        "mức sinh thay thế"
+      ],
+      "slug": "vi-sao-bo-y-te-khong-quy-inh-chinh-sach-ho-tro-rieng-cho-gia-inh-sinh-ha-0f88972b",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 370,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+        "https://dantri.com.vn/giai-tri/gan-20-nam-hop-tan-nhung-khong-cuoi-ta-dinh-phong-noi-gi-ve-vuong-phi-20261204084908135.htm",
+        "https://thanhnien.vn/du-lich-mao-hiem-o-khanh-hoa-co-so-khong-du-dieu-kien-se-bi-dinh-chi-185261202151647707.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/giai-tri/gan-20-nam-hop-tan-nhung-khong-cuoi-ta-dinh-phong-noi-gi-ve-vuong-phi-20261204084908135.htm",
+        "https://thanhnien.vn/du-lich-mao-hiem-o-khanh-hoa-co-so-khong-du-dieu-kien-se-bi-dinh-chi-185261202151647707.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T03:06:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/giai-tri/gan-20-nam-hop-tan-nhung-khong-cuoi-ta-dinh-phong-noi-gi-ve-vuong-phi-20261204084908135.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T02:03:10+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/du-lich-mao-hiem-o-khanh-hoa-co-so-khong-du-dieu-kien-se-bi-dinh-chi-185261202151647707.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T10:13:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Bộ Y tế ban hành Thông tư 57/2026/TT-BYT hướng dẫn chính sách công tác dân số, có hiệu lực từ ngày 15-1-2027.",
+          "source_urls": [
+            "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Bộ Y tế vừa ban hành Thông tư 57/2026/TT-BYT hướng dẫn một số nội dung chính sách khuyến khích, hỗ trợ đối với tập thể, cá nhân thực hiện tốt công tác dân số.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+              "snippet": "Bộ Y tế vừa ban hành Thông tư 57/2026/TT-BYT hướng dẫn một số nội dung chính sách khuyến khích, hỗ trợ đối với tập thể, cá nhân thực hiện tốt công tác dân số.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+              "page_sha256": "3da294d28bd40a427365a4c2e54b663db84224ab96cfc09da4fc9b26ad1c685c",
+              "snippet_sha256": "ad618ee0231dd63e3ef383d35e0448e479c064c42ed9fb401150291a1bbffb68",
+              "verified_at": "2026-12-04T05:35:52.704444+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Thông tư không quy định chính sách hỗ trợ trực tiếp cá nhân, cặp vợ chồng sinh hai con gái dưới 16 tuổi như dự thảo trước đó.",
+          "source_urls": [
+            "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Lý giải về việc thông tư không quy định chính sách hỗ trợ riêng đối với hộ gia đình có hai con gái dưới 16 tuổi, Bộ Y tế cho biết việc không đưa chính sách hỗ trợ riêng vào thông tư không đồng nghĩa với việc cắt giảm hay thu hẹp các chính sách an sinh xã hội dành cho trẻ em và gia đình.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+              "snippet": "Lý giải về việc thông tư không quy định chính sách hỗ trợ riêng đối với hộ gia đình có hai con gái dưới 16 tuổi, Bộ Y tế cho biết việc không đưa chính sách hỗ trợ riêng vào thông tư không đồng nghĩa với việc cắt giảm hay thu hẹp các chính sách an sinh xã hội dành cho trẻ em và gia đình.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+              "page_sha256": "3da294d28bd40a427365a4c2e54b663db84224ab96cfc09da4fc9b26ad1c685c",
+              "snippet_sha256": "e49bc924c3293aa2a2b3c6992befe6953a63deb4ab9e9ee1d1a8c9579f16d0c1",
+              "verified_at": "2026-12-04T05:35:52.704444+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bộ Y tế lý giải việc không đưa hỗ trợ riêng nhằm tránh tạo cách hiểu sinh con gái là bất lợi cần bù đắp và bảo đảm mọi trẻ em phát triển bình đẳng.",
+          "source_urls": [
+            "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Một trong những lý do không quy định hỗ trợ riêng gia đình sinh hai con gái là cần tránh tạo ra cách hiểu rằng việc sinh con gái là một bất lợi cần được bù đắp.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+              "snippet": "Một trong những lý do không quy định hỗ trợ riêng gia đình sinh hai con gái là cần tránh tạo ra cách hiểu rằng việc sinh con gái là một bất lợi cần được bù đắp.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+              "page_sha256": "3da294d28bd40a427365a4c2e54b663db84224ab96cfc09da4fc9b26ad1c685c",
+              "snippet_sha256": "590b551071de45331b32d333c9b0d3e1306e5493f2833d6578d3d06ef4c49949",
+              "verified_at": "2026-12-04T05:35:52.704444+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các chính sách hỗ trợ tài chính sinh con và nuôi con đã được quy định tại Luật Dân số số 113/2025/QH15 và Nghị định số 168/2026/NĐ-CP.",
+          "source_urls": [
+            "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Các chính sách về thời gian nghỉ thai sản, hỗ trợ tài chính khi sinh con, nhà ở xã hội và các quyền lợi liên quan đến phụ nữ sinh con, nuôi con nhỏ đã được quy định tại Điều 7 Luật Dân số số 113/2025/QH15 và Nghị định số 168/2026/NĐ-CP.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+              "snippet": "Các chính sách về thời gian nghỉ thai sản, hỗ trợ tài chính khi sinh con, nhà ở xã hội và các quyền lợi liên quan đến phụ nữ sinh con, nuôi con nhỏ đã được quy định tại Điều 7 Luật Dân số số 113/2025/QH15 và Nghị định số 168/2026/NĐ-CP.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+              "page_sha256": "3da294d28bd40a427365a4c2e54b663db84224ab96cfc09da4fc9b26ad1c685c",
+              "snippet_sha256": "681464c70915d8f3fa3b9121a5753d8816fbbb591d38c0e8175b5c04f2a861e4",
+              "verified_at": "2026-12-04T05:35:52.704444+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ cơ sở pháp lý và bối cảnh thay đổi chính sách của Bộ Y tế liên quan đến quy định khen thưởng gia đình sinh hai con gái. Tác phẩm phân tích nguyên nhân tránh tạo định kiến bất bình đẳng giới và sự đồng bộ với Luật Dân số.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-04T05:35:52.705351+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "113",
+        "15",
+        "16",
+        "168",
+        "2025",
+        "2026",
+        "57",
+        "7"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-04T05:35:55.917498+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 370,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1680,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/bo-y-te-ly-giai-vi-sao-khong-quy-dinh-chinh-sach-ho-tro-rieng-gia-dinh-co-2-con-gai-100261203094500602.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-04 12:35"
+    },
+    "published_at": "2026-12-04T05:35:55.917498+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
