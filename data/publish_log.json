@@ -1659,5 +1659,20 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-05 01:26",
+    "slot_kind": "regular",
+    "checked_at": "2026-12-04T18:26:44.835878+00:00",
+    "prepared_candidates": 23,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "no-lon-tai-trung-tam-hat-nhan-sarov-cua-nga-khien-5-nhan-vien-thiet-mang-a6d17f6c",
+        "status": "HOLD",
+        "reason": "fact_ledger[1] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]
