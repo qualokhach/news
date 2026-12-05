@@ -3533,7 +3533,7 @@
   },
   {
     "queue_id": "a9f91b1ca8ee08eb218d",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-05T17:33:34.073887+00:00",
     "expires_at": "2026-12-08T17:31:31.267878+00:00",
     "category_hint": "world",
@@ -4112,11 +4112,12 @@
       ]
     },
     "research_ready_at": "2026-12-05T17:33:34.073913+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "my-thong-qua-luat-cai-cach-cap-phep-nang-luong-tac-ong-a-chieu-en-doanh--4c1240d9"
   },
   {
     "queue_id": "e79187ea22fd6b128349",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-05T17:33:33.768898+00:00",
     "expires_at": "2026-12-08T17:31:31.267878+00:00",
     "category_hint": "world",
@@ -4895,11 +4896,12 @@
       ]
     },
     "research_ready_at": "2026-12-05T17:33:33.768919+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tong-thong-trump-oi-ten-rung-quoc-gia-california-theo-ten-tai-tu-john-wa-aa7185e2"
   },
   {
     "queue_id": "19f4e867b54cf75a42df",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-05T17:33:33.096414+00:00",
     "expires_at": "2026-12-08T17:31:31.267878+00:00",
     "category_hint": "sports",
@@ -5563,11 +5565,12 @@
       ]
     },
     "research_ready_at": "2026-12-05T17:33:33.096439+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "lucy-bronze-cham-moc-150-lan-khoac-ao-tuyen-anh-trong-tran-gap-ukraine-41baf7a1"
   },
   {
     "queue_id": "75e371b09a0da45511d9",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-05T17:33:31.730446+00:00",
     "expires_at": "2026-12-08T17:31:31.267878+00:00",
     "category_hint": "sports",
@@ -6550,7 +6553,8 @@
       ]
     },
     "research_ready_at": "2026-12-05T17:33:31.730469+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tran-au-giua-man-united-va-coventry-bi-hoan-do-cuoc-bieu-tinh-cua-nguoi--0c6c0977"
   },
   {
     "queue_id": "tan-cong-am-mau-tai-khu-mo-balochistan-nam-nguoi-thiet-mang-va-nhieu-con-64072e92",
@@ -83798,7 +83802,7 @@
   },
   {
     "queue_id": "chu-tich-quoc-hoi-singapore-seah-kian-peng-bat-au-chuyen-tham-chinh-thuc-94705225",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-05T17:34:24.558574+00:00",
     "expires_at": "2026-12-06T17:34:24.558574+00:00",
     "source_urls": [
@@ -83814,7 +83818,7 @@
       "source_url": "https://dantri.com.vn/thoi-su/chu-tich-quoc-hoi-singapore-seah-kian-peng-den-ha-noi-tham-chinh-thuc-viet-nam-20261205214133523.htm",
       "published_at": "2026-12-05T14:41:41+00:00",
       "fetched_at": "2026-12-05T17:34:29.395043+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-05T18:28:02.911295+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -83969,27 +83973,37 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-05T17:34:29.395860+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-05T18:28:02.911295+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 187,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 868
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 868,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/thoi-su/chu-tich-quoc-hoi-singapore-seah-kian-peng-den-ha-noi-tham-chinh-thuc-viet-nam-20261205214133523.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-06 01:28"
+    },
+    "published_at": "2026-12-05T18:28:02.911295+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "he-sinh-thai-ung-dung-man-hinh-gap-iphone-duo-tiep-tuc-mo-rong-voi-nhieu-beba9d3e",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-05T17:34:24.558574+00:00",
     "expires_at": "2026-12-06T17:34:24.558574+00:00",
     "source_urls": [
@@ -84006,7 +84020,7 @@
       "source_url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use",
       "published_at": "2026-12-05T15:18:36+00:00",
       "fetched_at": "2026-12-05T17:34:35.372978+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-05T18:28:02.911295+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -84235,24 +84249,34 @@
         "400.000"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-05T17:34:35.373989+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-05T18:28:02.911295+00:00",
         "stats": {
           "paragraphs": 6,
           "words": 339,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1578
-        },
-        "independent_domains": [
-          "engadget.com",
-          "techcrunch.com",
-          "theverge.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1578,
+          "source_access": [
+            {
+              "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "techcrunch.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-06 01:28"
+    },
+    "published_at": "2026-12-05T18:28:02.911295+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "ceo-nvidia-jensen-huang-gay-tranh-cai-voi-hang-tram-lan-khong-nho-tai-ph-22bedfd8",
@@ -84512,5 +84536,1042 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "my-thong-qua-luat-cai-cach-cap-phep-nang-luong-tac-ong-a-chieu-en-doanh--4c1240d9",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-05T18:26:32.833971+00:00",
+    "expires_at": "2026-12-06T18:26:32.833971+00:00",
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law"
+    ],
+    "article": {
+      "id": "my-thong-qua-luat-cai-cach-cap-phep-nang-luong-tac-ong-a-chieu-en-doanh--4c1240d9",
+      "title": "Mỹ thông qua luật cải cách cấp phép năng lượng: Tác động đa chiều đến doanh nghiệp và người tiêu dùng",
+      "summary": "Tổng thống Mỹ Donald Trump đã ký ban hành Đạo luật Khả năng chi trả và Việc làm Mỹ (BAAJA), đánh giá là cuộc đại tu lớn đối với quy trình cấp phép liên bang nhằm đẩy nhanh các dự án năng lượng và cơ sở hạ tầng.",
+      "category": "world",
+      "source_name": "CNBC - Top News",
+      "source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "published_at": "2026-12-05T16:58:33+00:00",
+      "fetched_at": "2026-12-05T18:26:37.337217+00:00",
+      "appnho_published_at": "2026-12-05T18:28:02.911295+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tổng thống Mỹ Donald Trump đã chính thức ký ban hành Đạo luật Khả năng chi trả và Việc làm Mỹ (BAAJA). Văn bản này đánh giá là bước cải cách quy định cấp phép liên bang sâu rộng nhất trong nhiều thập kỷ, với mục tiêu đẩy nhanh tiến độ thẩm định môi trường, hạn chế khả năng thu hồi giấy phép đã cấp và thu hẹp thời gian khởi kiện nhằm ngăn chặn dự án.",
+        "Động thái này diễn ra trong bối cảnh nhu cầu tiêu thụ điện tại Mỹ đang gia tăng mạnh mẽ do sự phát triển của trí tuệ nhân tạo, quá trình điện khí hóa và xu hướng đưa cơ sở sản xuất về nước. Các hiệp hội ngành năng lượng như Viện Dầu khí Mỹ đánh giá đạo luật sẽ thúc đẩy đầu tư trên toàn chuỗi giá trị. Tuy nhiên, giới quan sát và các tổ chức bảo vệ môi trường bày tỏ lo ngại về nguy cơ suy yếu các tiêu chuẩn bảo vệ thiên nhiên cũng như ảnh hưởng đến chủ quyền của người bản địa.",
+        "Liên quan đến lợi ích kinh tế, Nhà Trắng ước tính hóa đơn tiền điện của các hộ gia đình trung bình có thể giảm tới 251 USD mỗi năm. Trong khi đó, dự báo từ Rhodium Group cho rằng mức giảm thực tế sẽ khiêm tốn hơn, từ 50 đến 78 USD mỗi năm và chỉ xuất hiện vào khoảng năm 2040. Ở chiều ngược lại, các nhà phát triển dự án kỳ vọng luật mới sẽ giúp giảm thiểu tình trạng chậm trễ và chi phí phát sinh ngoài dự kiến do vướng mắc thủ tục pháp lý."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Mỹ thông qua đạo luật BAAJA tăng tốc dự án năng lượng",
+      "meta_description": "Tổng thống Donald Trump ký ban hành Đạo luật BAAJA nhằm cải cách quy trình cấp phép liên bang cho các dự án năng lượng và hạ tầng tại Mỹ.",
+      "keywords": [
+        "BAAJA",
+        "năng lượng",
+        "Mỹ",
+        "cấp phép",
+        "Donald Trump"
+      ],
+      "slug": "my-thong-qua-luat-cai-cach-cap-phep-nang-luong-tac-ong-a-chieu-en-doanh--4c1240d9",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 286,
+      "display_source": true,
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+        "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law"
+      ],
+      "source_references": [
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T16:58:33+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-03T20:33:32+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tổng thống Donald Trump đã ký ban hành Đạo luật Khả năng chi trả và Việc làm Mỹ (BAAJA) nhằm tăng tốc thời gian cấp phép liên bang.",
+          "source_urls": [
+            "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "President Donald Trump (C) poses for photos with members of Congress and his Cabinet after signing the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law at the U.S.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+              "snippet": "President Donald Trump (C) poses for photos with members of Congress and his Cabinet after signing the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law at the U.S.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+              "page_sha256": "041492d6a630bb343aff3ec1b69cce97a14f6edb14d7731d496f63906875357f",
+              "snippet_sha256": "b911c62381a5c47bd56060cd2610381134e3644d6270afd8f498017452f49936",
+              "verified_at": "2026-12-05T18:26:37.336435+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhà Trắng ước tính hóa đơn tiền điện có thể giảm đến 251 USD mỗi năm cho hộ gia đình trung bình.",
+          "source_urls": [
+            "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "TheWhite Housesaid in October BAAJA would reduce electricity bills by $178 to $251 annually for the average household.Rhodium Groupsays the savings won't be as large and will take longer to show — reducing electricity bills by $50 to $78 annually by 2040.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+              "snippet": "TheWhite Housesaid in October BAAJA would reduce electricity bills by $178 to $251 annually for the average household.Rhodium Groupsays the savings won't be as large and will take longer to show — reducing electricity bills by $50 to $78 annually by 2040.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+              "page_sha256": "041492d6a630bb343aff3ec1b69cce97a14f6edb14d7731d496f63906875357f",
+              "snippet_sha256": "3bc54d3fd70f2cae6ce64e682279f2711938333ffdc4dc017eabb261408c07db",
+              "verified_at": "2026-12-05T18:26:37.336435+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Rhodium Group dự báo người tiêu dùng có thể giảm hóa đơn tiền điện từ 50 đến 78 USD mỗi năm vào năm 2040.",
+          "source_urls": [
+            "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "However, Rhodium Group says consumers may see electric bills come down by $50 to $78 annually by 2040.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+              "snippet": "However, Rhodium Group says consumers may see electric bills come down by $50 to $78 annually by 2040.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+              "page_sha256": "041492d6a630bb343aff3ec1b69cce97a14f6edb14d7731d496f63906875357f",
+              "snippet_sha256": "b2387b55f306169dcc9db602934de54f3bbffa96385f9cc1b81250ee1c0af034",
+              "verified_at": "2026-12-05T18:26:37.336435+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ nội dung cốt lõi của đạo luật BAAJA vừa được ban hành tại Mỹ. Đồng thời, bài đối chiếu trực tiếp các dự báo kinh tế khác nhau giữa Nhà Trắng và tổ chức nghiên cứu độc lập về hóa đơn tiền điện.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-05T18:26:37.337312+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2040",
+        "251",
+        "50",
+        "78"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-05T18:28:02.911295+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 286,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1271,
+          "source_access": [
+            {
+              "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "cnbc.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-06 01:28"
+    },
+    "published_at": "2026-12-05T18:28:02.911295+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "tong-thong-trump-oi-ten-rung-quoc-gia-california-theo-ten-tai-tu-john-wa-aa7185e2",
+    "status": "HOLD",
+    "prepared_at": "2026-12-05T18:26:32.833971+00:00",
+    "expires_at": "2026-12-06T18:26:32.833971+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "https://www.france24.com/en/donald-trump-s-former-security-advisor-john-bolton-sentenced-to-six-months-in-prison",
+      "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+      "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county"
+    ],
+    "article": {
+      "id": "tong-thong-trump-oi-ten-rung-quoc-gia-california-theo-ten-tai-tu-john-wa-aa7185e2",
+      "title": "Tổng thống Trump đổi tên rừng quốc gia California theo tên tài tử John Wayne",
+      "summary": "Tổng thống Mỹ Donald Trump vừa ký sắc lệnh đổi tên Rừng Quốc gia San Bernardino và một đỉnh núi tại California thành tên cố diễn viên John Wayne, chỉ vài ngày sau khi chính quyền địa phương gỡ tên ông khỏi một sân bay do tranh cãi về phát ngôn quá khứ.",
+      "category": "world",
+      "source_name": "BBC News - World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T16:59:38+00:00",
+      "fetched_at": "2026-12-05T18:26:41.723776+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tổng thống Mỹ Donald Trump vừa ký một sắc lệnh hành pháp đổi tên Rừng Quốc gia San Bernardino tại miền Nam California thành Rừng Quốc gia John Wayne, đồng thời đổi tên đỉnh núi Santiago Peak lân cận theo tên cố diễn viên nổi tiếng này.",
+        "Sự việc diễn ra chỉ vài ngày sau khi giới chức hạt Orange County tại California quyết định bỏ tên John Wayne khỏi sân bay địa phương do những tranh cãi xoay quanh một bài phỏng vấn từ thập niên 1970, trong đó tài tử này có những phát ngôn phân biệt chủng tộc.",
+        "Trong một bài phát biểu tại Thư viện Tổng thống Ronald Reagan, ông Trump đã chỉ trích quyết định đổi tên sân bay của giới chức địa phương và ký sắc lệnh đổi tên các địa danh thiên nhiên nói trên khi có mặt một số thành viên trong gia đình cố diễn viên.",
+        "Việc đổi tên các địa danh này tiếp nối chuỗi động thái điều chỉnh tên gọi các khu vực địa lý mà ông Trump thực hiện từ khi nhậm chức, trong bối cảnh vấp phải nhiều ý kiến trái chiều từ các bên liên quan tại địa phương về di sản của cố tài tử John Wayne."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Trump đổi tên rừng quốc gia California theo diễn viên John Wayne",
+      "meta_description": "Tổng thống Donald Trump ký sắc lệnh đổi tên Rừng Quốc gia San Bernardino thành Rừng Quốc gia John Wayne sau khi sân bay địa phương bỏ tên cố tài tử.",
+      "keywords": [
+        "Donald Trump",
+        "John Wayne",
+        "California",
+        "Rừng Quốc gia San Bernardino",
+        "Sân bay Orange County"
+      ],
+      "slug": "tong-thong-trump-oi-ten-rung-quoc-gia-california-theo-ten-tai-tu-john-wa-aa7185e2",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 212,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+        "https://www.france24.com/en/donald-trump-s-former-security-advisor-john-bolton-sentenced-to-six-months-in-prison",
+        "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+        "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/donald-trump-s-former-security-advisor-john-bolton-sentenced-to-six-months-in-prison",
+        "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+        "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T16:59:38+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/donald-trump-s-former-security-advisor-john-bolton-sentenced-to-six-months-in-prison",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T11:56:56+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T17:09:23+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T05:03:35+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T01:37:51+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tổng thống Mỹ Donald Trump ký sắc lệnh đổi tên Rừng Quốc gia San Bernardino thành Rừng Quốc gia John Wayne.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "In an executive order signed on Friday, Trump declared that the San Bernardino National Forest, located east of the newly renamed Orange County Airport, will now be called John Wayne National Forest.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+              "snippet": "In an executive order signed on Friday, Trump declared that the San Bernardino National Forest, located east of the newly renamed Orange County Airport, will now be called John Wayne National Forest.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "10cb155aaa26eab7153c9fb0423738ddda7dde815e2ff51273a751c41a2fbc13",
+              "snippet_sha256": "afa90f142bcc89c384b72c08cf969c70518324a3b982ae32828d57ade790025f",
+              "verified_at": "2026-12-05T18:26:41.723360+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ông Trump cũng đổi tên đỉnh núi Santiago Peak theo tên cố diễn viên John Wayne.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "US President Donald Trump has renamed a Southern California forest after John Wayne days after the Santa Ana airport removed the late actor's name over past racist comments.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+              "snippet": "US President Donald Trump has renamed a Southern California forest after John Wayne days after the Santa Ana airport removed the late actor's name over past racist comments.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "10cb155aaa26eab7153c9fb0423738ddda7dde815e2ff51273a751c41a2fbc13",
+              "snippet_sha256": "13650f354f83dd6241d5b3c97deef1d2d07384955cc3f744a56f4ec462b19258",
+              "verified_at": "2026-12-05T18:26:41.723360+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chính quyền hạt Orange County trước đó đã bỏ tên John Wayne khỏi sân bay địa phương do những phát ngôn trong bài phỏng vấn năm 1971.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The controversy relates to a 1971 interview Wayne gave to Playboy magazine in which he made racist comments about black people and Native Americans, and used a homophobic slur to disparage the gay community.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+              "snippet": "The controversy relates to a 1971 interview Wayne gave to Playboy magazine in which he made racist comments about black people and Native Americans, and used a homophobic slur to disparage the gay community.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "10cb155aaa26eab7153c9fb0423738ddda7dde815e2ff51273a751c41a2fbc13",
+              "snippet_sha256": "2b9928df03747dcc09687f3779fc2fc2bc7dc6420b58c23315393a717b1a79a0",
+              "verified_at": "2026-12-05T18:26:41.723360+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết giải thích rõ bối cảnh Tổng thống Trump đổi tên các địa danh thiên nhiên tại California để vinh danh John Wayne ngay sau tranh cãi tại sân bay địa phương. Nội dung làm nổi bật phản ứng của chính quyền liên bang và địa phương trước những tranh cãi về phát ngôn trong quá khứ của cố tài tử.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-05T18:26:41.723870+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1970"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-05T18:26:41.724927+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 212,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 999
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "cnbc.com",
+          "france24.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-05T18:28:02.911295+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-05T18:28:02.911295+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 212,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 999,
+        "source_access": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "cnbc.com",
+          "france24.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "lucy-bronze-cham-moc-150-lan-khoac-ao-tuyen-anh-trong-tran-gap-ukraine-41baf7a1",
+    "status": "HOLD",
+    "prepared_at": "2026-12-05T18:26:32.833971+00:00",
+    "expires_at": "2026-12-06T18:26:32.833971+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+      "https://www.skysports.com/football/england-women-vs-ukraine-women/live/578867",
+      "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "lucy-bronze-cham-moc-150-lan-khoac-ao-tuyen-anh-trong-tran-gap-ukraine-41baf7a1",
+      "title": "Lucy Bronze chạm mốc 150 lần khoác áo tuyển Anh trong trận gặp Ukraine",
+      "summary": "Hậu vệ Lucy Bronze đánh dấu cột mốc 150 lần ra sân cho đội tuyển nữ Anh trong trận lượt về vòng loại World Cup gặp Ukraine tại Wembley, nơi đội chủ nhà nắm lợi thế lớn sau chiến thắng 4-0 ở lượt đi.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+      "published_at": "2026-12-05T17:13:30+00:00",
+      "fetched_at": "2026-12-05T18:26:56.598559+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Đội tuyển nữ Anh bước vào trận lượt về vòng loại World Cup 2027 gặp Ukraine tại sân vận động Wembley với tâm thế thoải mái. Sau chiến thắng thuyết phục 4-0 ở trận lượt đi diễn ra vào thứ Ba, thầy trò huấn luyện viên Sarina Wiegman đang nắm giữ lợi thế cực lớn để giành tấm vé tham dự giải đấu. Trước giờ bóng lăn, huấn luyện viên Wiegman khẳng định đội bóng cần duy trì sự tập trung và trưởng thành để hoàn tất mục tiêu cuối cùng.",
+        "Tâm điểm của trận đấu này là hậu vệ Lucy Bronze, người chính thức đạt cột mốc 150 lần khoác áo đội tuyển quốc gia. Ở tuổi 35, cầu thủ đang khoác áo Chelsea trở thành người thứ ba trong lịch sử bóng đá nữ Anh đạt được thành tích này, sau Fara Williams (172 trận) và Jill Scott (161 trận). Để kỷ niệm sự kiện đặc biệt, Bronze đã được trao tặng chiếc áo đấu có khung và mũ lưu niệm trước sự chứng kiến của người hâm mộ tại Wembley. Chia sẻ về phong độ bền bỉ của mình, Bronze cho biết cô luôn chú trọng vào việc phục hồi cơ thể thông qua các phương pháp hiện đại như tắm đá và buồng oxy.",
+        "Bên cạnh cột mốc của Bronze, trận đấu còn là dịp để tri ân Millie Bright, cựu cầu thủ vừa giải nghệ trong năm nay. Dù không khí tại Wembley có phần trầm lắng hơn dự kiến với khoảng 30.000 khán giả, sự kiện vẫn mang ý nghĩa quan trọng đối với thế hệ Lionesses hiện tại. Trong khi đó, cục diện vòng loại World Cup nữ cũng đang dần ngã ngũ khi Iceland đã chính thức giành vé sau khi đánh bại Bồ Đào Nha với tổng tỷ số 5-2.",
+        "Huấn luyện viên Sarina Wiegman giữ nguyên đội hình xuất phát so với trận thắng 4-0 hồi giữa tuần. Với lợi thế dẫn trước bốn bàn, tuyển Anh được kỳ vọng sẽ kiểm soát thế trận và khép lại hành trình vòng loại một cách trọn vẹn. Ngược lại, Ukraine buộc phải thực hiện năm sự thay đổi nhân sự nhằm tìm kiếm hy vọng mong manh trong một trận đấu mang tính chất quyết định."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Lucy Bronze đạt 150 lần khoác áo tuyển Anh tại vòng loại World Cup",
+      "meta_description": "Lucy Bronze trở thành cầu thủ thứ ba đạt cột mốc 150 lần khoác áo đội tuyển nữ Anh trong trận đấu với Ukraine tại vòng loại World Cup 2027.",
+      "keywords": [
+        "Lucy Bronze",
+        "đội tuyển nữ Anh",
+        "World Cup nữ 2027",
+        "bóng đá nữ",
+        "Wembley"
+      ],
+      "slug": "lucy-bronze-cham-moc-150-lan-khoac-ao-tuyen-anh-trong-tran-gap-ukraine-41baf7a1",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 385,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+        "https://www.skysports.com/football/england-women-vs-ukraine-women/live/578867",
+        "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.skysports.com/football/england-women-vs-ukraine-women/live/578867",
+        "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T17:13:30+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/england-women-vs-ukraine-women/live/578867",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T16:30:00+00:00"
+        },
+        {
+          "name": "BBC Sport - Football",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T11:34:05+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Lucy Bronze đạt cột mốc 150 lần khoác áo đội tuyển nữ Anh trong trận gặp Ukraine.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Lucy Bronze will captain England in her 150th capfor her country at Wembley.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "snippet": "Lucy Bronze will captain England in her 150th capfor her country at Wembley.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "page_sha256": "f50cbb9e5ed701bb4c489e2988e853fc9955a86e3f80a7df8227a89dbe490094",
+              "snippet_sha256": "4a4eacd4f80148d13b3458dfbed6879480aead479c8b000f44470596d1b7830d",
+              "verified_at": "2026-12-05T18:26:56.598004+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tuyển nữ Anh dẫn trước Ukraine 4-0 sau trận lượt đi vòng loại World Cup.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "England close on Women’s World Cup after Stanway double in Ukraine playoffRead more",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "snippet": "England close on Women’s World Cup after Stanway double in Ukraine playoffRead more",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "page_sha256": "f50cbb9e5ed701bb4c489e2988e853fc9955a86e3f80a7df8227a89dbe490094",
+              "snippet_sha256": "d4fcd5c8e21b5fb433a79281dcdbb5c9819c29d9630af8a21845b80e4c9b21e7",
+              "verified_at": "2026-12-05T18:26:56.598004+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Iceland đã giành quyền tham dự World Cup nữ 2027 sau khi thắng Bồ Đào Nha với tổng tỷ số 5-2.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live | Women's World Cup 2027 | The GuardianSkip to main contentSkip to navigationSkip to key events",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "snippet": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live | Women's World Cup 2027 | The GuardianSkip to main contentSkip to navigationSkip to key events",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "page_sha256": "f50cbb9e5ed701bb4c489e2988e853fc9955a86e3f80a7df8227a89dbe490094",
+              "snippet_sha256": "0cb892494f1903cdbf46e91c06cecb541eb14d3475c9a70517bf162583c6f799",
+              "verified_at": "2026-12-05T18:26:56.598004+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh trận đấu lượt về trong khuôn khổ vòng loại World Cup nữ, đồng thời kết nối sự kiện với cột mốc lịch sử của cá nhân Lucy Bronze. Nội dung cũng cung cấp cái nhìn tổng quan về tình hình các trận đấu vòng loại khác để độc giả có cái nhìn toàn diện về giải đấu.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-05T18:26:56.598667+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "150",
+        "161",
+        "172",
+        "2027",
+        "30.000",
+        "35"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-05T18:26:56.599793+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 385,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1799
+        },
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-05T18:28:02.911295+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-05T18:28:02.911295+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 385,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1799,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "tran-au-giua-man-united-va-coventry-bi-hoan-do-cuoc-bieu-tinh-cua-nguoi--0c6c0977",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-05T18:26:32.833971+00:00",
+    "expires_at": "2026-12-06T18:26:32.833971+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4",
+      "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+      "https://www.cbssports.com/soccer/news/manchester-united-fans-block-team-bus-training-ground-match-coventry-delayed",
+      "https://dantri.com.vn/the-thao/man-utd-3-0-coventry-hiep-1-fernandes-dat-dau-an-20261205225916344.htm",
+      "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss"
+    ],
+    "article": {
+      "id": "tran-au-giua-man-united-va-coventry-bi-hoan-do-cuoc-bieu-tinh-cua-nguoi--0c6c0977",
+      "title": "Trận đấu giữa Man United và Coventry bị hoãn do cuộc biểu tình của người hâm mộ",
+      "summary": "Trận đấu giữa Man United và Coventry tại Premier League đã bị hoãn do cuộc biểu tình của người hâm mộ bên ngoài sân tập Carrington. Người hâm mộ đã ngăn chặn xe buýt của đội bóng, khiến trận đấu không thể diễn ra đúng giờ.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4",
+      "published_at": "2026-12-05T17:29:01+00:00",
+      "fetched_at": "2026-12-05T18:28:01.296727+00:00",
+      "appnho_published_at": "2026-12-05T18:28:02.911295+00:00",
+      "content_type": "news_analysis",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trận đấu giữa Man United và Coventry tại Premier League đã bị hoãn do cuộc biểu tình của người hâm mộ bên ngoài sân tập Carrington. Người hâm mộ đã ngăn chặn xe buýt của đội bóng, khiến trận đấu không thể diễn ra đúng giờ.",
+        "Cuộc biểu tình này là một phần của sự phản đối của người hâm mộ đối với ban lãnh đạo của Man United, bao gồm cả gia đình Glazer và Sir Jim Ratcliffe. Người hâm mộ đã thể hiện sự không hài lòng với tình hình hiện tại của đội bóng và yêu cầu có sự thay đổi.",
+        "HLV Mauricio Pochettino của Man United đã cố gắng đàm phán với người hâm mộ để giải quyết tình hình, nhưng không thành công. Cuối cùng, trận đấu đã được hoãn lại và sẽ diễn ra vào lúc 16:35 GMT.",
+        "Trận đấu này có ý nghĩa quan trọng đối với cả hai đội, khi Man United đang cố gắng thoát khỏi vị trí cuối bảng và Coventry đang cố gắng duy trì vị trí của mình trong top nửa bảng. Người hâm mộ của cả hai đội đang chờ đợi một trận đấu hấp dẫn và cạnh tranh.",
+        "Tuy nhiên, cuộc biểu tình của người hâm mộ đã làm cho tình hình trở nên phức tạp hơn. Người hâm mộ của Man United đã thể hiện sự không hài lòng với ban lãnh đạo của đội bóng, và cuộc biểu tình này có thể là một bước ngoặt quan trọng trong việc thay đổi tình hình hiện tại của đội bóng.",
+        "Trong bối cảnh này, HLV Pochettino và các cầu thủ của Man United cần phải tập trung vào việc chuẩn bị cho trận đấu và cố gắng đạt được kết quả tốt nhất có thể. Người hâm mộ của đội bóng cũng cần phải tiếp tục ủng hộ và khuyến khích đội bóng, đồng thời yêu cầu ban lãnh đạo có sự thay đổi và cải thiện tình hình hiện tại.",
+        "Tóm lại, trận đấu giữa Man United và Coventry đã bị hoãn do cuộc biểu tình của người hâm mộ, và tình hình này có thể là một bước ngoặt quan trọng trong việc thay đổi tình hình hiện tại của đội bóng. Người hâm mộ và ban lãnh đạo của Man United cần phải tiếp tục đàm phán và tìm ra giải pháp để cải thiện tình hình hiện tại của đội bóng."
+      ],
+      "generation_provider": "Cloudflare Workers AI:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "seo_title": "Trận đấu giữa Man United và Coventry bị hoãn do cuộc biểu tình của ngư",
+      "meta_description": "Trận đấu giữa Man United và Coventry tại Premier League đã bị hoãn do cuộc biểu tình của người hâm mộ bên ngoài sân tập Carrington.",
+      "keywords": [
+        "Man United",
+        "Coventry",
+        "Premier League",
+        "biểu tình",
+        "người hâm mộ"
+      ],
+      "slug": "tran-au-giua-man-united-va-coventry-bi-hoan-do-cuoc-bieu-tinh-cua-nguoi--0c6c0977",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 410,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4",
+        "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+        "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+        "https://www.cbssports.com/soccer/news/manchester-united-fans-block-team-bus-training-ground-match-coventry-delayed",
+        "https://dantri.com.vn/the-thao/man-utd-3-0-coventry-hiep-1-fernandes-dat-dau-an-20261205225916344.htm",
+        "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+        "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+        "https://www.cbssports.com/soccer/news/manchester-united-fans-block-team-bus-training-ground-match-coventry-delayed",
+        "https://dantri.com.vn/the-thao/man-utd-3-0-coventry-hiep-1-fernandes-dat-dau-an-20261205225916344.htm",
+        "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T17:29:01+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T17:13:51+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T16:38:39+00:00"
+        },
+        {
+          "name": "CBS Sports - Soccer",
+          "url": "https://www.cbssports.com/soccer/news/manchester-united-fans-block-team-bus-training-ground-match-coventry-delayed",
+          "domain": "cbssports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cbssports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T16:11:13+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-thao/man-utd-3-0-coventry-hiep-1-fernandes-dat-dau-an-20261205225916344.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T15:59:58+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T14:00:29+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Trận đấu giữa Man United và Coventry tại Premier League đã bị hoãn do cuộc biểu tình của người hâm mộ bên ngoài sân tập Carrington.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Both United and Coventry had already handed in their chosen starting line-ups, with both XIs published on the Premier League website.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4",
+              "snippet": "Both United and Coventry had already handed in their chosen starting line-ups, with both XIs published on the Premier League website.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4",
+              "page_sha256": "31f63df029cfac7fd8cfdd6ab0e51b0520492b818154aaf359cdb9cc4f2f618c",
+              "snippet_sha256": "21dd45d08577bf11887d7da1f4dd936f758170234123594dfcb63850d0f8df88",
+              "verified_at": "2026-12-05T18:28:01.296108+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Người hâm mộ đã ngăn chặn xe buýt của đội bóng, khiến trận đấu không thể diễn ra đúng giờ.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4"
+          ],
+          "importance": "core",
+          "evidence_snippet": "BBC Radio 5Live announced that United's team bus was en route to Old Trafford.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4",
+              "snippet": "BBC Radio 5Live announced that United's team bus was en route to Old Trafford.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4",
+              "page_sha256": "31f63df029cfac7fd8cfdd6ab0e51b0520492b818154aaf359cdb9cc4f2f618c",
+              "snippet_sha256": "f07092ff911fd887ec3e1c74a2d5a0b4f26855dc970025ea3e32b09874031de4",
+              "verified_at": "2026-12-05T18:28:01.296108+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Cuộc biểu tình này là một phần của sự phản đối của người hâm mộ đối với ban lãnh đạo của Man United, bao gồm cả gia đình Glazer và Sir Jim Ratcliffe.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The fans gathered chanted against the Glazer family and co-owner Sir Jim Ratcliffe, and called for the departure of chief executive Omar Berrada.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4",
+              "snippet": "The fans gathered chanted against the Glazer family and co-owner Sir Jim Ratcliffe, and called for the departure of chief executive Omar Berrada.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4",
+              "page_sha256": "31f63df029cfac7fd8cfdd6ab0e51b0520492b818154aaf359cdb9cc4f2f618c",
+              "snippet_sha256": "ab2600ea2abf0cede9d690752222d12ec6c205774a2b1fd4cfb5af9b22d82c47",
+              "verified_at": "2026-12-05T18:28:01.296108+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết này cung cấp một phân tích chi tiết về tình hình hiện tại của Man United và cuộc biểu tình của người hâm mộ. Nó cũng cung cấp một cái nhìn sâu sắc về bối cảnh và diễn biến của sự kiện, giúp người đọc hiểu rõ hơn về tình hình hiện tại của đội bóng. Ngoài ra, bài viết cũng đưa ra một số giải pháp và khuyến nghị để cải thiện tình hình hiện tại của đội bóng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-05T18:28:01.296849+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "16",
+        "35"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-05T18:28:02.911295+00:00",
+        "stats": {
+          "paragraphs": 7,
+          "words": 410,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1867,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/soccer/news/man-united-training-ground-protest-coventry-premier-league/09b49834006e3b4c4b81e1a4",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "cbssports.com",
+            "dantri.com.vn",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-06 01:28"
+    },
+    "published_at": "2026-12-05T18:28:02.911295+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
