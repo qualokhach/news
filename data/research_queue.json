@@ -3038,7 +3038,7 @@
   },
   {
     "queue_id": "8aadb888cfacc8040d6f",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-05T03:09:12.621783+00:00",
     "expires_at": "2026-12-08T03:07:35.945538+00:00",
     "category_hint": "technology",
@@ -3722,11 +3722,12 @@
       ]
     },
     "research_ready_at": "2026-12-05T03:09:12.621804+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "phat-hien-quy-luat-hoa-hoc-moi-giup-che-tao-pin-nhien-lieu-re-hon-5bc39f48"
   },
   {
     "queue_id": "9ac329ff8b18c4360c71",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-05T03:09:12.337474+00:00",
     "expires_at": "2026-12-08T03:07:35.945538+00:00",
     "category_hint": "technology",
@@ -4379,11 +4380,12 @@
       ]
     },
     "research_ready_at": "2026-12-05T03:09:12.337495+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nvidia-hoan-nop-bao-cao-quy-va-chi-trich-noi-bo-trong-ho-so-sec-moi-74d4d505"
   },
   {
     "queue_id": "b9fd9b92ce219e2e5847",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-05T03:09:07.683105+00:00",
     "expires_at": "2026-12-08T03:07:35.945538+00:00",
     "category_hint": "sports",
@@ -5117,11 +5119,12 @@
       ]
     },
     "research_ready_at": "2026-12-05T03:09:07.683124+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cau-thu-moriah-murray-xac-nhan-bi-tan-cong-the-chat-trong-su-viec-tai-oi-ab1a620f"
   },
   {
     "queue_id": "6fa25364d7850b7521a6",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-05T03:09:06.504186+00:00",
     "expires_at": "2026-12-08T03:07:35.945538+00:00",
     "category_hint": "sports",
@@ -5785,7 +5788,8 @@
       ]
     },
     "research_ready_at": "2026-12-05T03:09:06.504208+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cuu-huan-luyen-vien-jim-mora-kien-ai-hoc-colorado-state-sau-khi-bi-sa-th-d1da0974"
   },
   {
     "queue_id": "buc-tranh-chuyen-nhuong-soi-ong-truoc-them-lenh-inh-chi-hoat-ong-tai-gia-bac985fc",
@@ -80564,7 +80568,7 @@
   },
   {
     "queue_id": "tong-thong-trump-kien-quyet-bao-ve-cuoc-xung-ot-voi-iran-giua-luc-ap-luc-217bc71b",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-05T03:09:53.533627+00:00",
     "expires_at": "2026-12-06T03:09:53.533627+00:00",
     "source_urls": [
@@ -80581,7 +80585,7 @@
       "source_url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
       "published_at": "2026-12-05T02:37:29+00:00",
       "fetched_at": "2026-12-05T03:10:05.081105+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-05T03:50:42.790331+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -80759,24 +80763,39 @@
         "16"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-05T03:10:05.082288+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-05T03:50:42.790331+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 451,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 2046
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "euronews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 2046,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "euronews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-05 10:50"
+    },
+    "published_at": "2026-12-05T03:50:42.790331+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "mam-co-5-trieu-ong-gianh-giai-vang-lien-hoan-am-thuc-quang-ninh-9a07eec9",
@@ -81218,6 +81237,1000 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "phat-hien-quy-luat-hoa-hoc-moi-giup-che-tao-pin-nhien-lieu-re-hon-5bc39f48",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-05T03:49:44.343243+00:00",
+    "expires_at": "2026-12-06T03:49:44.343243+00:00",
+    "source_urls": [
+      "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps"
+    ],
+    "article": {
+      "id": "phat-hien-quy-luat-hoa-hoc-moi-giup-che-tao-pin-nhien-lieu-re-hon-5bc39f48",
+      "title": "Phát hiện quy luật hóa học mới giúp chế tạo pin nhiên liệu rẻ hơn",
+      "summary": "Các nhà khoa học vừa tìm ra một nguyên lý hóa học mang tên 'dual-Sabatier optima', giải thích vì sao các cặp nguyên tử hoạt động hiệu quả hơn trong pin nhiên liệu.",
+      "category": "technology",
+      "source_name": "ScienceDaily - All",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "published_at": "2026-12-04T23:09:11+00:00",
+      "fetched_at": "2026-12-05T03:50:06.892235+00:00",
+      "appnho_published_at": "2026-12-05T03:50:42.790331+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Một nhóm nghiên cứu do Đại học Tohoku dẫn đầu vừa phát hiện ra một nguyên lý hóa học chưa từng được biết đến trước đây, có tiềm năng hỗ trợ phát triển các loại pin nhiên liệu hydro hiệu quả và kinh tế hơn.",
+        "Theo kết quả nghiên cứu, các chất xúc tác cấu thành từ các cặp nguyên tử hoạt động khác biệt so với dự đoán của các mô hình khoa học thông thường. Hiện tượng này được gọi là 'dual-Sabatier optima', qua đó thách thức những quan niệm lâu nay về cách các chất xúc tác đạt hiệu suất tối ưu.",
+        "Thông qua việc phân tích dữ liệu từ Nền tảng Xúc tác Số kết hợp cùng mô phỏng lý thuyết và học máy trên hơn 200 chất xúc tác nguyên tử kép, nhóm tác giả nhận ra các chất xúc tác này tuân theo cơ chế phản ứng phân ly, khác với cơ chế liên hợp thường thấy ở xúc tác đơn nguyên tử.",
+        "Sự thay đổi trong con đường phản ứng tạo ra hai đỉnh hiệu suất riêng biệt thay vì một vùng hoạt động đơn lẻ. Phát hiện này có thể giúp định hướng thiết kế vật liệu cho các công nghệ chuyển đổi năng lượng trong tương lai."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Phat hien quy luat hoa hoc moi giup che tao pin nhien lieu re hon",
+      "meta_description": "Nghiên cứu mới từ Đại học Tohoku phát hiện nguyên lý hóa học 'dual-Sabatier optima' mở ra hướng đi mới cho pin nhiên liệu sạch và tiết kiệm chi phí.",
+      "keywords": [
+        "pin nhiên liệu",
+        "xúc tác nguyên tử kép",
+        "hóa học",
+        "Đại học Tohoku"
+      ],
+      "slug": "phat-hien-quy-luat-hoa-hoc-moi-giup-che-tao-pin-nhien-lieu-re-hon-5bc39f48",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 216,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+        "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps"
+      ],
+      "source_references": [
+        {
+          "name": "ScienceDaily - All",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sciencedaily.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T23:09:11+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T18:16:11+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Nhóm nghiên cứu do Đại học Tohoku dẫn đầu phát hiện quy luật hóa học mới mang tên dual-Sabatier optima.",
+          "source_urls": [
+            "https://www.sciencedaily.com/releases/2026/11/261130075031.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Jin Liu, Hao Li, Haoxiang Xu, Daojian Cheng.Dual‐Sabatier Optima: How Reaction Mechanism Determines Activity Volcano Map of Dual‐Atom Catalysts for Oxygen Reduction Reaction.Angewandte Chemie International Edition, 2026; 65 (24) DOI:10.1002/anie.8386838",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+              "snippet": "Jin Liu, Hao Li, Haoxiang Xu, Daojian Cheng.Dual‐Sabatier Optima: How Reaction Mechanism Determines Activity Volcano Map of Dual‐Atom Catalysts for Oxygen Reduction Reaction.Angewandte Chemie International Edition, 2026; 65 (24) DOI:10.1002/anie.8386838",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+              "page_sha256": "9189c0546e7f28726dd56ab4ffdf015932f13a95f562fc825e659be9c10e1ff6",
+              "snippet_sha256": "816c2319cfeeb59aecd287eb24e7ec06ed3faeaf9a58993fd96608a0dbffdabb",
+              "verified_at": "2026-12-05T03:50:06.891720+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nghiên cứu khảo sát hơn 200 chất xúc tác nguyên tử kép thông qua mô phỏng lý thuyết, mô hình hóa vi động học và học máy.",
+          "source_urls": [
+            "https://www.sciencedaily.com/releases/2026/11/261130075031.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Seeking an explanation, the researchers examined more than 200 dual-atom catalysts through a combination of advanced theoretical simulations, microkinetic modeling, and machine learning.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+              "snippet": "Seeking an explanation, the researchers examined more than 200 dual-atom catalysts through a combination of advanced theoretical simulations, microkinetic modeling, and machine learning.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+              "page_sha256": "9189c0546e7f28726dd56ab4ffdf015932f13a95f562fc825e659be9c10e1ff6",
+              "snippet_sha256": "f5c48b7c9a52cb72f04b0de7897ecd26d575812f1bd5eb703d6e003548d5c76c",
+              "verified_at": "2026-12-05T03:50:06.891720+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Khám phá này có thể giúp mở đường cho việc phát triển pin nhiên liệu hydro có chi phí thấp hơn và hiệu suất cao hơn.",
+          "source_urls": [
+            "https://www.sciencedaily.com/releases/2026/11/261130075031.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The implications of the discovery could reach well beyond hydrogen fuel cells.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+              "snippet": "The implications of the discovery could reach well beyond hydrogen fuel cells.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+              "page_sha256": "9189c0546e7f28726dd56ab4ffdf015932f13a95f562fc825e659be9c10e1ff6",
+              "snippet_sha256": "3f543ae4c6296c4817691e1107d3bf77946d60b3c2aa44c93d4a27f044f70d60",
+              "verified_at": "2026-12-05T03:50:06.891720+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài báo làm rõ cơ chế phản ứng phân ly và khái niệm dual-Sabatier optima. Nội dung phân tích cách nhóm nghiên cứu ứng dụng trí tuệ nhân tạo và mô hình hóa để giải thích hiệu suất của xúc tác nguyên tử kép.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-05T03:50:06.892297+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "200"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-05T03:50:42.790331+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 216,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 989,
+          "source_access": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "sciencedaily.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-05 10:50"
+    },
+    "published_at": "2026-12-05T03:50:42.790331+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "nvidia-hoan-nop-bao-cao-quy-va-chi-trich-noi-bo-trong-ho-so-sec-moi-74d4d505",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-05T03:49:44.343243+00:00",
+    "expires_at": "2026-12-06T03:49:44.343243+00:00",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+      "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
+    ],
+    "article": {
+      "id": "nvidia-hoan-nop-bao-cao-quy-va-chi-trich-noi-bo-trong-ho-so-sec-moi-74d4d505",
+      "title": "Nvidia hoãn nộp báo cáo quý và chỉ trích nội bộ trong hồ sơ SEC mới",
+      "summary": "Nvidia chính thức hoãn nộp báo cáo tài chính quý 10-Q, đồng thời công bố hồ sơ SEC với những đánh giá thẳng thắn về yếu kém trong quản lý nội bộ giữa lúc cuộc điều tra nhắm vào CEO Jensen Huang tiếp diễn.",
+      "category": "technology",
+      "source_name": "TechCrunch - All",
+      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "published_at": "2026-12-05T01:29:08+00:00",
+      "fetched_at": "2026-12-05T03:50:18.085158+00:00",
+      "appnho_published_at": "2026-12-05T03:50:42.790331+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tập đoàn công nghệ Nvidia vừa chính thức lỡ hạn nộp báo cáo tài chính quý 10-Q lên Ủy ban Chứng khoán và Giao dịch Mỹ (SEC). Thay vì nộp đúng hạn, Giám đốc tài chính Colette Kress đã nộp thông báo xin hoãn để có thêm thời gian hoàn tất thủ tục.",
+        "Điểm đáng chú ý trong thông báo gửi SEC không chỉ dừng lại ở việc chậm trễ thời gian mà còn nằm ở những đánh giá thẳng thắn về đội ngũ lãnh đạo cấp cao. Nvidia thừa nhận công ty gặp các điểm yếu trọng yếu trong hệ thống kiểm soát nội bộ đối với báo cáo tài chính. Nguyên nhân được chỉ ra là do ban lãnh đạo cấp cao không thiết lập và duy trì một môi trường kiểm soát hiệu quả, cũng như không tạo ra định hướng chuẩn mực đúng đắn từ cấp trên.",
+        "Theo nội dung hồ sơ, ban lãnh đạo đã không báo cáo các mối quan hệ cá nhân theo yêu cầu của chính sách công ty nhằm ngăn ngừa xung đột lợi ích. Bên cạnh đó, các báo cáo gửi qua đường dây nóng nội bộ liên quan đến cựu lãnh đạo cũng không được chuyển tiếp cho các bộ phận thẩm quyền phù hợp để xử lý kịp thời.",
+        "Thông báo mới cũng xác nhận hội đồng quản trị vẫn đang tiếp tục điều tra CEO Jensen Huang liên quan đến mối quan hệ cá nhân, cùng với cuộc rà soát cựu giám đốc bán hàng Ajay Puri. Ngoài ra, hãng chip AI đang xem xét lại một số lô hàng sản phẩm kiểm soát tại Đài Loan nhằm đảm bảo tuân thủ các quy định xuất khẩu của Mỹ.",
+        "Dù khẳng định các yếu kém này chưa gây ra sai sót trong các báo cáo tài chính đã công bố trước đó, Nvidia lưu ý các nhà đầu tư không nên tiếp tục dựa vào kết luận kiểm soát trước đây. Công ty dự kiến sẽ hoàn tất việc nộp báo cáo 10-Q trong thời gian gia hạn năm ngày."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Nvidia hoãn nộp báo cáo quý, chỉ trích quản lý nội bộ trong hồ sơ SEC",
+      "meta_description": "Nvidia hoãn nộp báo cáo tài chính quý 10-Q lên SEC, thừa nhận yếu kém trong kiểm soát nội bộ và quản lý cấp cao trong bối cảnh cuộc điều tra CEO Jensen Huang.",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "SEC",
+        "báo cáo 10-Q",
+        "kiểm soát nội bộ"
+      ],
+      "slug": "nvidia-hoan-nop-bao-cao-quy-va-chi-trich-noi-bo-trong-ho-so-sec-moi-74d4d505",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 353,
+      "display_source": true,
+      "source_urls": [
+        "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+        "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+        "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+        "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
+      ],
+      "source_references": [
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T01:29:08+00:00"
+        },
+        {
+          "name": "The Guardian - Business",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T22:58:14+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T13:39:52+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Nvidia chính thức lỡ hạn nộp báo cáo tài chính quý 10-Q và CFO Colette Kress đã nộp thông báo xin hoãn.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues"
+          ],
+          "importance": "core",
+          "evidence_snippet": "On Friday, Nvidia officially missed the routine deadline to file its 10-Q, the quarterly financial report that public companies submit to the SEC.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+              "snippet": "On Friday, Nvidia officially missed the routine deadline to file its 10-Q, the quarterly financial report that public companies submit to the SEC.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+              "page_sha256": "bfcd8a2ad77fc3bc6ad45e0acbfd17dcf0ac4edf7e3ccbbb23632f4d5d34c715",
+              "snippet_sha256": "beb62fdf03a7132a9ce0f9a9d3ade25396f5e7be7f83f77ec36cf0fa4ced8e54",
+              "verified_at": "2026-12-05T03:50:18.084741+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nvidia thừa nhận điểm yếu trọng yếu trong kiểm soát nội bộ do ban lãnh đạo cấp cao không thiết lập môi trường kiểm soát hiệu quả.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+              "snippet": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+              "page_sha256": "bfcd8a2ad77fc3bc6ad45e0acbfd17dcf0ac4edf7e3ccbbb23632f4d5d34c715",
+              "snippet_sha256": "cf7d219e7f486745fa35a4396577c71d1db2539e497abdad830b6ff7a14ea892",
+              "verified_at": "2026-12-05T03:50:18.084741+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Cuộc điều tra nội bộ tiếp tục xem xét CEO Jensen Huang và cựu giám đốc bán hàng Ajay Puri liên quan đến các mối quan hệ cá nhân và quy định tuân thủ.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Then it said it’s also looking Nvidia’s former head of sales, Ajay Puri, over his “relationship with a former sales leader at Super Micro Computer, Inc.” One of Super Micro’s co-founders, along with others associated with that company, have also earlier this yearbeen accused of smuggling chips to China.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+              "snippet": "Then it said it’s also looking Nvidia’s former head of sales, Ajay Puri, over his “relationship with a former sales leader at Super Micro Computer, Inc.” One of Super Micro’s co-founders, along with others associated with that company, have also earlier this yearbeen accused of smuggling chips to China.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+              "page_sha256": "bfcd8a2ad77fc3bc6ad45e0acbfd17dcf0ac4edf7e3ccbbb23632f4d5d34c715",
+              "snippet_sha256": "b6d03190648ccb1b2f289468c09455cc457b07a9799dfe714a551e7186aea317",
+              "verified_at": "2026-12-05T03:50:18.084741+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh pháp lý và tài chính đằng sau quyết định hoãn nộp báo cáo 10-Q của Nvidia. Nội dung phân tích các điểm yếu trong kiểm soát nội bộ và mối liên hệ với cuộc điều tra nội bộ đang diễn ra.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-05T03:50:18.085243+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-05T03:50:42.790331+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 353,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1578,
+          "source_access": [
+            {
+              "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "cnbc.com",
+            "techcrunch.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-05 10:50"
+    },
+    "published_at": "2026-12-05T03:50:42.790331+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "cau-thu-moriah-murray-xac-nhan-bi-tan-cong-the-chat-trong-su-viec-tai-oi-ab1a620f",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-05T03:49:44.343243+00:00",
+    "expires_at": "2026-12-06T03:49:44.343243+00:00",
+    "source_urls": [
+      "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+      "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt",
+      "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss"
+    ],
+    "article": {
+      "id": "cau-thu-moriah-murray-xac-nhan-bi-tan-cong-the-chat-trong-su-viec-tai-oi-ab1a620f",
+      "title": "Cầu thủ Moriah Murray xác nhận bị tấn công thể chất trong sự việc tại đội bóng rổ Florida",
+      "summary": "Hậu vệ Moriah Murray của đội bóng rổ nữ Florida đã đăng bài viết chi tiết trên mạng xã hội xác nhận cô bị tấn công thể chất trong một vụ việc liên quan đến đồng đội, đồng thời phủ nhận các tin đồn vô căn cứ.",
+      "category": "sports",
+      "source_name": "ESPN - Top News",
+      "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+      "published_at": "2026-12-05T02:46:23+00:00",
+      "fetched_at": "2026-12-05T03:50:29.771622+00:00",
+      "appnho_published_at": "2026-12-05T03:50:42.790331+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Hậu vệ Moriah Murray của đội bóng rổ nữ Đại học Florida vừa chính thức lên tiếng trên mạng xã hội, xác nhận rằng cô đã bị \"tấn công thể chất\" trong một sự việc xảy ra với các đồng đội vào tuần này. Trong tuyên bố của mình, Murray cho biết cô muốn làm rõ các thông tin đồn đoán xung quanh vụ việc, đồng thời bác bỏ những giả thuyết cho rằng nguyên nhân bắt nguồn từ các mối quan hệ tình cảm hay vấn đề phân biệt chủng tộc.",
+        "Sự việc này diễn ra sau khi huấn luyện viên trưởng Tammi Reiss quyết định sa thải ba cầu thủ khỏi đội hình, bao gồm cây ghi điểm hàng đầu của SEC Kiyomi McMiller, cầu thủ bắt bóng bật bảng tốt nhất của Florida Jade Weathersby và Jordan Jones. Huấn luyện viên Reiss đưa ra quyết định với lý do những cái tên này đã không duy trì được các tiêu chuẩn, kỳ vọng và văn hóa của chương trình thể thao.",
+        "Liên quan đến vụ việc, Sở Cảnh sát Gainesville xác nhận đang tiến hành điều tra sự việc xảy ra từ ngày 30 tháng 11 và đã chuyển hồ sơ khiếu nại có tuyên thệ lên văn phòng luật sư tiểu bang để quyết định việc có truy tố hay không. Trong khi đó, cả Weathersby và Jones đều đưa ra các phát biểu trên mạng xã hội phủ nhận việc tham gia vào vụ ẩu đả thể chất, khẳng định họ chỉ có mặt tại hiện trường và có ý định can ngăn.",
+        "Về phần mình, Murray tuyên bố sẽ không đưa ra thêm bình luận nào về vụ việc hoặc quá trình điều tra, đồng thời chuyển mọi thắc mắc tiếp theo cho đội ngũ pháp lý. Cô cũng bày tỏ sự tin tưởng vào định hướng xây dựng chương trình dựa trên kỷ luật và tiêu chuẩn đạo đức của huấn luyện viên Reiss, nhấn mạnh tầm quan trọng của sự đoàn kết trong nội bộ đội bóng qua giai đoạn khó khăn này."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Moriah Murray xác nhận bị tấn công thể chất trong vụ việc tại đội bóng",
+      "meta_description": "Hậu vệ Moriah Murray của đội bóng rổ nữ Florida lên tiếng xác nhận bị tấn công thể chất trong vụ việc nội bộ đang được cảnh sát và nhà trường điều tra.",
+      "keywords": [
+        "Moriah Murray",
+        "Florida Gators",
+        "bóng rổ nữ",
+        "Tammi Reiss",
+        "Gainesville"
+      ],
+      "slug": "cau-thu-moriah-murray-xac-nhan-bi-tan-cong-the-chat-trong-su-viec-tai-oi-ab1a620f",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 351,
+      "display_source": true,
+      "source_urls": [
+        "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+        "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+        "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt",
+        "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+        "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt",
+        "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T02:46:23+00:00"
+        },
+        {
+          "name": "BBC - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T00:14:54+00:00"
+        },
+        {
+          "name": "Ars Technica - All",
+          "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt",
+          "domain": "arstechnica.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "arstechnica.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T22:14:15+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T12:15:52+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Hậu vệ Moriah Murray của đội Florida đăng bài viết trên mạng xã hội xác nhận cô bị tấn công thể chất trong một sự việc liên quan đến đồng đội.",
+          "source_urls": [
+            "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked"
+          ],
+          "importance": "core",
+          "evidence_snippet": "FloridaguardMoriah Murray, in a statement posted to social media, said that she was \"physically attacked\" during an incident involving teammates this week.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+              "snippet": "FloridaguardMoriah Murray, in a statement posted to social media, said that she was \"physically attacked\" during an incident involving teammates this week.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+              "page_sha256": "09471efa6d455f063b1b1056ae2d18298b1044cff0e4266d3bb325c5a25be187",
+              "snippet_sha256": "6b169c677820025dd728db1e4ae10d92aee79bef8b270b7441fa706008ce5b50",
+              "verified_at": "2026-12-05T03:50:29.771023+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Murray phủ nhận các đồn đoán về nguyên nhân liên quan đến quan hệ tình cảm hoặc phân biệt chủng tộc.",
+          "source_urls": [
+            "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "\"Coach Reiss is building this program on standards, expectations and character, and moments like this are exactly why that matters,\" Murray wrote.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+              "snippet": "\"Coach Reiss is building this program on standards, expectations and character, and moments like this are exactly why that matters,\" Murray wrote.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+              "page_sha256": "09471efa6d455f063b1b1056ae2d18298b1044cff0e4266d3bb325c5a25be187",
+              "snippet_sha256": "fd96bc051a5225699c21c33280acdd0f098dfcfc68573003b8cbe77c479e2073",
+              "verified_at": "2026-12-05T03:50:29.771023+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Huấn luyện viên Tammi Reiss sa thải Kiyomi McMiller, Jade Weathersby và Jordan Jones vì không giữ vững tiêu chuẩn, kỳ vọng và văn hóa đội bóng.",
+          "source_urls": [
+            "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Kiyomi McMiller, the SEC's leading scorer;Jade Weathersby, Florida's top rebounder; andJordan Joneswere dismissed from the team by coach Tammi Reiss, who said \"expectations, standards and culture\" were not upheld.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+              "snippet": "Kiyomi McMiller, the SEC's leading scorer;Jade Weathersby, Florida's top rebounder; andJordan Joneswere dismissed from the team by coach Tammi Reiss, who said \"expectations, standards and culture\" were not upheld.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+              "page_sha256": "09471efa6d455f063b1b1056ae2d18298b1044cff0e4266d3bb325c5a25be187",
+              "snippet_sha256": "265d50f4e77009451daaa8dfa256667c7a7f5573857c985715a4ca6bd1245e16",
+              "verified_at": "2026-12-05T03:50:29.771023+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sở Cảnh sát Gainesville xác nhận điều tra sự việc ngày 30/11 và chuyển hồ sơ sang cơ quan công tố tiểu bang.",
+          "source_urls": [
+            "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The Gainesville Police Department previously confirmed that it was investigating an incident on Nov.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+              "snippet": "The Gainesville Police Department previously confirmed that it was investigating an incident on Nov.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+              "page_sha256": "09471efa6d455f063b1b1056ae2d18298b1044cff0e4266d3bb325c5a25be187",
+              "snippet_sha256": "4794354abec4a724755f83801f95db8f8abdd93513d61c76269aff303bf2b2df",
+              "verified_at": "2026-12-05T03:50:29.771023+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Weathersby và Jones ra tuyên bố phủ nhận tham gia ẩu đả, khẳng định có mặt tại hiện trường để can ngăn.",
+          "source_urls": [
+            "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Weathersby and Jones issued statements on social media Wednesday denying that they had participated in a physical altercation but acknowledging that they were present.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+              "snippet": "Weathersby and Jones issued statements on social media Wednesday denying that they had participated in a physical altercation but acknowledging that they were present.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+              "page_sha256": "09471efa6d455f063b1b1056ae2d18298b1044cff0e4266d3bb325c5a25be187",
+              "snippet_sha256": "e70a538a10aac005299b83bc5787876b7735aff27648b5518277fefa1f549cf0",
+              "verified_at": "2026-12-05T03:50:29.771023+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ tuyên bố chính thức của hậu vệ Moriah Murray về vụ tấn công thể chất và lập trường phản hồi từ các bên liên quan. Đồng thời, văn bản tổng hợp bối cảnh quyết định sa thải nhân sự của huấn luyện viên trưởng và tiến trình xử lý pháp lý từ cơ quan cảnh sát địa phương.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-05T03:50:29.771706+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-05T03:50:42.790331+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 351,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1616,
+          "source_access": [
+            {
+              "url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "arstechnica.com",
+            "bbc.com",
+            "espn.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-05 10:50"
+    },
+    "published_at": "2026-12-05T03:50:42.790331+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "cuu-huan-luyen-vien-jim-mora-kien-ai-hoc-colorado-state-sau-khi-bi-sa-th-d1da0974",
+    "status": "HOLD",
+    "prepared_at": "2026-12-05T03:49:44.343243+00:00",
+    "expires_at": "2026-12-06T03:49:44.343243+00:00",
+    "source_urls": [
+      "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+      "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+      "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "cuu-huan-luyen-vien-jim-mora-kien-ai-hoc-colorado-state-sau-khi-bi-sa-th-d1da0974",
+      "title": "Cựu huấn luyện viên Jim Mora kiện Đại học Colorado State sau khi bị sa thải",
+      "summary": "Ông Jim Mora đã chính thức đệ đơn kiện ban lãnh đạo Đại học Colorado State với cáo buộc trường bịa đặt lý do để sa thải nhằm né khoản tiền bồi thường hợp đồng trị giá khoảng 8 triệu USD.",
+      "category": "sports",
+      "source_name": "ESPN - Top News",
+      "source_url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+      "published_at": "2026-12-05T02:46:23+00:00",
+      "fetched_at": "2026-12-05T03:50:40.132155+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cựu huấn luyện viên bóng đá của Đại học Colorado State, ông Jim Mora, đã đệ đơn kiện hệ thống trường đại học này cùng hiệu trưởng Tony Frank và hội đồng thống đốc tại Tòa án Quận Larimer. Động thái pháp lý diễn ra chỉ vài ngày sau khi ông bị sa thải vì lý do kỷ luật sau một mùa giải dẫn dắt đội bóng.",
+        "Trong đơn kiện, ông Mora cáo buộc nhà trường đã cố ý dựng lên các lý do không có thực nhằm sa thải ông để né tránh việc chi trả khoản tiền bồi thường hợp đồng ước tính khoảng 8 triệu USD. Các luật sư đại diện cho ông cho biết họ dự định sẽ theo đuổi mức bồi thường thiệt hại hơn 25 triệu USD từ các cáo buộc vi phạm hợp đồng và quyền lợi tố tụng.",
+        "Bên cạnh đó, đội ngũ pháp lý của cựu huấn luyện viên cũng gửi thông báo tới tiểu bang Colorado về khả năng theo đuổi các khiếu nại bổ sung bao gồm phỉ báng, trả đũa người tố giác và chấm dứt hợp đồng sai trái với tổng mức yêu cầu bồi thường có thể vượt qua 50 triệu USD. Phía nguyên đơn cho rằng các quyết định từ nhà trường thiếu khách quan và vi phạm các thỏa thuận ban đầu.",
+        "Về phía Đại học Colorado State, trường ra thông báo khẳng định hoàn toàn giữ nguyên quyết định sa thải dựa trên các kết quả rà soát độc lập từ các đơn vị bên ngoài như hãng luật Husch Blackwell và Hội đồng Y tế Vận động viên Hoa Kỳ. Lãnh đạo nhà trường nhấn mạnh quyết định này xuất phát từ các lo ngại về cách ứng xử đối với nhân viên và sự can thiệp vào công tác chăm sóc y tế cho vận động viên."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Jim Mora kiện Đại học Colorado State vì tranh chấp hợp đồng và tiền bồ",
+      "meta_description": "Cựu huấn luyện viên bóng đá Jim Mora kiện Đại học Colorado State, cho rằng nhà trường ngụy tạo lý do sa thải để trốn khoản đền bù khoảng 8 triệu USD.",
+      "keywords": [
+        "Jim Mora",
+        "Colorado State",
+        "bóng đá đại học",
+        "vụ kiện",
+        "hợp đồng"
+      ],
+      "slug": "cuu-huan-luyen-vien-jim-mora-kien-ai-hoc-colorado-state-sau-khi-bi-sa-th-d1da0974",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 316,
+      "display_source": true,
+      "source_urls": [
+        "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+        "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+        "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+        "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T02:46:23+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-30T15:52:50+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T20:59:29+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Jim Mora kiện hệ thống Colorado State, hiệu trưởng Tony Frank và hội đồng thống đốc, cáo buộc nhà trường ngụy tạo lý do sa thải để né khoản bồi thường khoảng 8 triệu USD.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Days after being fired for cause as the football coach atColorado State, Jim Mora sued CSU system chancellor Tony Frank and the system's board of governors Friday, alleging the school manufactured reasons to fire him to avoid paying a roughly $8 million buyout.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+              "snippet": "Days after being fired for cause as the football coach atColorado State, Jim Mora sued CSU system chancellor Tony Frank and the system's board of governors Friday, alleging the school manufactured reasons to fire him to avoid paying a roughly $8 million buyout.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+              "page_sha256": "460fd266b3d0c23af08c0b6f0bad4a44502b88b1ed8b5f0fa5268f59d63effca",
+              "snippet_sha256": "635dd3e869cdf9fe3a678c26859fc5e884e14a222e89570fec6f79d1cb14e348",
+              "verified_at": "2026-12-05T03:50:40.131508+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Vụ kiện được nộp tại Tòa án Quận Larimer với các cáo buộc vi phạm hợp đồng, vi phạm nghĩa vụ thiện chí, và tước đoạt thủ tục tố tụng công bằng.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The lawsuit, filed in Larimer County District Court, alleges breach of contract, breach of the implied covenant of good faith and fair dealing, promissory estoppel and deprivation of procedural due process.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+              "snippet": "The lawsuit, filed in Larimer County District Court, alleges breach of contract, breach of the implied covenant of good faith and fair dealing, promissory estoppel and deprivation of procedural due process.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+              "page_sha256": "460fd266b3d0c23af08c0b6f0bad4a44502b88b1ed8b5f0fa5268f59d63effca",
+              "snippet_sha256": "b098d6fe0fd3858f1ee71cde8d9812ad2ddeb5cb3b15e54f77868c67b29a51c2",
+              "verified_at": "2026-12-05T03:50:40.131508+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Luật sư của Mora dự tính tìm kiếm hơn 25 triệu USD tiền bồi thường và thông báo khả năng theo đuổi các khiếu nại khác với số tiền vượt quá 50 triệu USD.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Will Wake get revenge on Miami?Georgia Bulldogs16hBill ConnellyThe next Indiana might be across the field at the Big Ten title gameUCLA Bruins16hAdam RittenbergAn ode to conference title games and the 35 bestWestern Kentucky Hilltoppers2dBill ConnellyGame Day Kickoff: Wake Forest is a true Cinderella in Champ WeekUtah Utes2dDavid HaleKiper updates his 2027 Big Board: Ranking the top 25 NFL draft prospectsOhio State Buckeyes16hMel Kiper Jr.Reid's 2027 NFL draft prospect rankings: Reports on the top 50 players in the classOhio State Buckeyes2dJordan ReidTwenty teams to watch in a 'weird' QB transfer portal marketLSU Tigers2dMax OlsonOhio State holds on, FSU rebounds, A&M and Bama slip and more signing day takeawaysNotre Dame Fighting Irish2dEli Lederman, +2 MoreHow a rooster named Compa Jr.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+              "snippet": "Will Wake get revenge on Miami?Georgia Bulldogs16hBill ConnellyThe next Indiana might be across the field at the Big Ten title gameUCLA Bruins16hAdam RittenbergAn ode to conference title games and the 35 bestWestern Kentucky Hilltoppers2dBill ConnellyGame Day Kickoff: Wake Forest is a true Cinderella in Champ WeekUtah Utes2dDavid HaleKiper updates his 2027 Big Board: Ranking the top 25 NFL draft prospectsOhio State Buckeyes16hMel Kiper Jr.Reid's 2027 NFL draft prospect rankings: Reports on the top 50 players in the classOhio State Buckeyes2dJordan ReidTwenty teams to watch in a 'weird' QB transfer portal marketLSU Tigers2dMax OlsonOhio State holds on, FSU rebounds, A&M and Bama slip and more signing day takeawaysNotre Dame Fighting Irish2dEli Lederman, +2 MoreHow a rooster named Compa Jr.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+              "page_sha256": "460fd266b3d0c23af08c0b6f0bad4a44502b88b1ed8b5f0fa5268f59d63effca",
+              "snippet_sha256": "939d281d92cb59a95535ceba11a57df0edf0db0bf0e44bd8cb4d3c1c6ed29423",
+              "verified_at": "2026-12-05T03:50:40.131508+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đại học Colorado State tuyên bố đứng vững sau quyết định sa thải dựa trên các đánh giá độc lập liên quan đến cách ứng xử và việc can thiệp vào chăm sóc y tế cầu thủ.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout"
+          ],
+          "importance": "core",
+          "evidence_snippet": "According to the lawsuit, Mora encouraged the university to engage USCAH to evaluate the quality of medical care provided to Colorado State athletes, and he participated in interviews with the organization.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+              "snippet": "According to the lawsuit, Mora encouraged the university to engage USCAH to evaluate the quality of medical care provided to Colorado State athletes, and he participated in interviews with the organization.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+              "page_sha256": "460fd266b3d0c23af08c0b6f0bad4a44502b88b1ed8b5f0fa5268f59d63effca",
+              "snippet_sha256": "1e0918f60d2242a5762a2a67ef913c994e3b36c6545b5971261b03cd0bde88f9",
+              "verified_at": "2026-12-05T03:50:40.131508+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ các chi tiết pháp lý và khoản tiền bồi thường trong vụ kiện giữa Jim Mora và Colorado State. Đồng thời, văn bản đối chiếu rõ quan điểm từ phía nguyên đơn và phản hồi chính thức của nhà trường.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-05T03:50:40.132232+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "25",
+        "50",
+        "8"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-05T03:50:40.133212+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 316,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1420
+        },
+        "independent_domains": [
+          "bbc.com",
+          "espn.com",
+          "npr.org"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[3] trích đoạn từ espn.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-05T03:50:42.790331+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-05T03:50:42.790331+00:00",
+      "errors": [
+        "fact_ledger[3] trích đoạn từ espn.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 316,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1420,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "espn.com",
+          "npr.org"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]
