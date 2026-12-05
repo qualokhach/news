@@ -1904,7 +1904,7 @@
   },
   {
     "queue_id": "f41ecdc3bfb442593512",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-05T12:41:17.946838+00:00",
     "expires_at": "2026-12-08T12:38:52.435012+00:00",
     "category_hint": "sports",
@@ -2538,11 +2538,12 @@
       ]
     },
     "research_ready_at": "2026-12-05T12:41:17.946857+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "toan-canh-le-boc-tham-vong-loai-euro-2028-tai-belfast-va-nhung-ieu-can-b-3d598868"
   },
   {
     "queue_id": "604291e5bd12b19e3396",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-05T12:41:15.091587+00:00",
     "expires_at": "2026-12-08T12:38:52.435012+00:00",
     "category_hint": "vietnam",
@@ -4020,11 +4021,12 @@
       ]
     },
     "research_ready_at": "2026-12-05T12:41:15.091610+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ra-mat-3-nen-tang-giao-dich-du-lieu-va-truy-xuat-nguon-goc-hang-hoa-08723677"
   },
   {
     "queue_id": "0ef522d6857b37d5728c",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-05T12:41:02.362573+00:00",
     "expires_at": "2026-12-08T12:38:52.435012+00:00",
     "category_hint": "vietnam",
@@ -5592,7 +5594,8 @@
       ]
     },
     "research_ready_at": "2026-12-05T12:41:02.362596+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-iem-vnuid-75ef4efb"
   },
   {
     "queue_id": "mam-co-5-trieu-ong-gianh-giai-vang-lien-hoan-am-thuc-quang-ninh-9a07eec9",
@@ -35798,7 +35801,7 @@
   },
   {
     "queue_id": "cdaf83abf4117c131827",
-    "status": "WRITING_PENDING",
+    "status": "REJECT",
     "staged_at": "2026-12-03T03:13:27.503082+00:00",
     "expires_at": "2026-12-06T21:47:39.210025+00:00",
     "category_hint": "sports",
@@ -36478,9 +36481,9 @@
     },
     "research_ready_at": "2026-12-03T03:13:27.503103+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không c",
-    "write_attempts": 3,
-    "next_write_after": "2026-12-04T13:47:39.210025+00:00"
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_led",
+    "write_attempts": 4,
+    "editorial_reason": "Không viết được sau 4 lần thử: All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu k"
   },
   {
     "queue_id": "ba30b6c38d9ee4c1bce8",
@@ -84811,7 +84814,7 @@
   },
   {
     "queue_id": "iem-tin-cong-nghe-motorola-signature-27-va-loat-thiet-bi-moi-c2fbcf3c",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-05T12:41:46.853783+00:00",
     "expires_at": "2026-12-06T12:41:46.853783+00:00",
     "source_urls": [
@@ -84827,7 +84830,7 @@
       "source_url": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more",
       "published_at": "2026-12-05T12:30:00+00:00",
       "fetched_at": "2026-12-05T12:42:09.468803+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-05T13:58:19.488895+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -85017,23 +85020,38 @@
         "8"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-05T12:42:09.470017+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-05T13:58:19.488895+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 306,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1432
-        },
-        "independent_domains": [
-          "engadget.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1432,
+          "source_access": [
+            {
+              "url": "https://www.wired.com/review/motorola-signature-27",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-05 20:58"
+    },
+    "published_at": "2026-12-05T13:58:19.488895+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "tan-cong-am-mau-tai-khu-mo-balochistan-nam-nguoi-thiet-mang-va-nhieu-con-64072e92",
@@ -85469,5 +85487,715 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "toan-canh-le-boc-tham-vong-loai-euro-2028-tai-belfast-va-nhung-ieu-can-b-3d598868",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-05T13:47:08.624645+00:00",
+    "expires_at": "2026-12-06T13:47:08.624645+00:00",
+    "source_urls": [
+      "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+      "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
+      "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying"
+    ],
+    "article": {
+      "id": "toan-canh-le-boc-tham-vong-loai-euro-2028-tai-belfast-va-nhung-ieu-can-b-3d598868",
+      "title": "Toàn cảnh lễ bốc thăm vòng loại Euro 2028 tại Belfast và những điều cần biết",
+      "summary": "Lễ bốc thăm chia bảng vòng loại Euro 2028 diễn ra tại Belfast với sự góp mặt của 54 hiệp hội thành viên, xác định lộ trình tranh tài cho giải đấu được tổ chức tại Vương quốc Anh và Cộng hòa Ireland.",
+      "category": "sports",
+      "source_name": "Sky Sports - Football",
+      "source_url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+      "published_at": "2026-12-05T11:05:00+00:00",
+      "fetched_at": "2026-12-05T13:47:14.408747+00:00",
+      "appnho_published_at": "2026-12-05T13:58:19.488895+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Lễ bốc thăm vòng loại Giải vô địch bóng đá châu Âu Euro 2028 được tổ chức tại Trung tâm Hội nghị Quốc tế ở Belfast vào ngày 6 tháng 12. Sự kiện này thu hút sự quan tâm lớn từ người hâm mộ khi 54 hiệp hội thành viên bước vào giai đoạn phân nhóm để tìm kiếm vé tham dự vòng chung kết diễn ra tại Vương quốc Anh và Cộng hòa Ireland từ ngày 9 tháng 6 đến ngày 9 tháng 7 năm 2028.",
+        "Khác với các kỳ đại hội trước đây áp dụng cơ chế đặc cách, cả bốn quốc gia chủ nhà gồm Anh, Scotland, Wales và Cộng hòa Ireland đều không được đặc cách vào thẳng vòng chung kết. Thay vào đó, bộ tứ này sẽ phải tham gia chiến dịch vòng loại cùng Bắc Ireland, với quy định từ UEFA là các đội chủ nhà cùng Bắc Ireland sẽ không nằm chung một bảng đấu.",
+        "Theo cơ cấu phân nhóm hạt giống, đội tuyển Anh nằm ở nhóm số một bên cạnh các đối thủ mạnh như Pháp, Đức, Tây Ban Nha và Bồ Đào Nha. Trong khi đó, Wales, Bắc Ireland và Cộng hòa Ireland được xếp vào nhóm hai, còn Scotland nằm ở nhóm ba. Các đội tuyển sẽ được chia thành sáu bảng bốn đội và sáu bảng năm đội tùy thuộc vào kết quả và lịch trình thi đấu.",
+        "Do ảnh hưởng từ lịch thi đấu vòng chung kết Nations League diễn ra vào tháng 6, các đội lọt vào tứ kết giải đấu đó như Anh sẽ phải chờ đến tháng 3 năm sau mới hoàn thiện cục diện bảng đấu. Các trận đấu play-off vòng loại cũng sẽ được lên lịch diễn ra vào tháng 3 năm 2028 nhằm hoàn thiện danh sách các đội tuyển giành quyền tham dự ngày hội bóng đá lớn nhất châu Âu."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Vòng loại Euro 2028: Lịch bốc thăm, phân nhóm hạt giống và thể thức",
+      "meta_description": "Khám phá chi tiết về lễ bốc thăm vòng loại Euro 2028 diễn ra tại Belfast, quy định phân nhóm hạt giống và cách thức thi đấu của các đội tuyển.",
+      "keywords": [
+        "Euro 2028",
+        "vòng loại Euro 2028",
+        "bốc thăm vòng loại",
+        "bóng đá châu Âu",
+        "Belfast"
+      ],
+      "slug": "toan-canh-le-boc-tham-vong-loai-euro-2028-tai-belfast-va-nhung-ieu-can-b-3d598868",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 321,
+      "display_source": true,
+      "source_urls": [
+        "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+        "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
+        "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
+        "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying"
+      ],
+      "source_references": [
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T11:05:00+00:00"
+        },
+        {
+          "name": "BBC Sport - Football",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T10:17:27+00:00"
+        },
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-11-29T23:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Lễ bốc thăm vòng loại Euro 2028 diễn ra vào ngày 6 tháng 12 tại Trung tâm Hội nghị Quốc tế ở Belfast.",
+          "source_urls": [
+            "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The draw for the 2028 European Championship qualifying campaign takes place at the International Convention Centre in Belfast, on December 6.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+              "snippet": "The draw for the 2028 European Championship qualifying campaign takes place at the International Convention Centre in Belfast, on December 6.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+              "page_sha256": "0f2ca54522e043cab99509e34564835ed7e427a66b6c63f0fd94e8314d203e99",
+              "snippet_sha256": "fe36f775a237c48b2528bb20f54f49b5025764a76ab2b3916fc3e55405ca7e1f",
+              "verified_at": "2026-12-05T13:47:14.407793+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Vòng chung kết Euro 2028 diễn ra từ ngày 9 tháng 6 đến ngày 9 tháng 7 năm 2028 tại Anh, Ireland, Scotland và Wales.",
+          "source_urls": [
+            "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The next European Championship is being held in England, Ireland, Scotland and Wales from June 9 to July 9, 2028 and the teams eyeing qualification are set to find out their respective groups.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+              "snippet": "The next European Championship is being held in England, Ireland, Scotland and Wales from June 9 to July 9, 2028 and the teams eyeing qualification are set to find out their respective groups.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+              "page_sha256": "0f2ca54522e043cab99509e34564835ed7e427a66b6c63f0fd94e8314d203e99",
+              "snippet_sha256": "7c545d625e5e896ef1836b8a2a359647375b34a467eea91cfdf3b1188f0070e1",
+              "verified_at": "2026-12-05T13:47:14.407793+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "54 hiệp hội tham gia vòng loại được chia thành sáu bảng bốn đội và sáu bảng năm đội.",
+          "source_urls": [
+            "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The 54 nations taking part will be split into six groups of four and six groups of five.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+              "snippet": "The 54 nations taking part will be split into six groups of four and six groups of five.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+              "page_sha256": "0f2ca54522e043cab99509e34564835ed7e427a66b6c63f0fd94e8314d203e99",
+              "snippet_sha256": "1e1cb4f22cf4d41f2294deb7ce6ec2f135e133abec6c527c759bce4aba1b6387",
+              "verified_at": "2026-12-05T13:47:14.407793+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các quốc gia chủ nhà gồm Anh, Scotland, Wales và Cộng hòa Ireland không được tự động qualify mà phải qua vòng loại.",
+          "source_urls": [
+            "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The draw for Euro 2028 qualifying will be made on Sunday December 6 in Belfast; the tournament is being held in the UK and Republic of Ireland, but none of the host nations - England, Scotland, Wales and Ireland - will automatically qualify; Euro 2028 begins in Cardiff on June 9, 2028",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+              "snippet": "The draw for Euro 2028 qualifying will be made on Sunday December 6 in Belfast; the tournament is being held in the UK and Republic of Ireland, but none of the host nations - England, Scotland, Wales and Ireland - will automatically qualify; Euro 2028 begins in Cardiff on June 9, 2028",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+              "page_sha256": "0f2ca54522e043cab99509e34564835ed7e427a66b6c63f0fd94e8314d203e99",
+              "snippet_sha256": "8b1ba18f607c7cbb95ef86f1d24db84337d6961978523f72c5dfb1203ec21b7f",
+              "verified_at": "2026-12-05T13:47:14.407793+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Anh nằm ở nhóm một, Bắc Ireland, Cộng hòa Ireland và Wales ở nhóm hai, Scotland ở nhóm ba.",
+          "source_urls": [
+            "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "If all five nations are qualified by the time of the finals draw late next year, they will occupy positions B1 (England), D1 (Northern Ireland), E1 (Republic), F1 (Scotland) and A1 (Wales) in that draw, so they will know the dates and venues of their finals matches heading into it.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+              "snippet": "If all five nations are qualified by the time of the finals draw late next year, they will occupy positions B1 (England), D1 (Northern Ireland), E1 (Republic), F1 (Scotland) and A1 (Wales) in that draw, so they will know the dates and venues of their finals matches heading into it.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+              "page_sha256": "0f2ca54522e043cab99509e34564835ed7e427a66b6c63f0fd94e8314d203e99",
+              "snippet_sha256": "6a0a77a3fad1dd72b4dd8887af4da7b22117bd4798895c62a588ad89f5ab27fa",
+              "verified_at": "2026-12-05T13:47:14.407793+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết giải thích chi tiết cơ chế phân nhóm hạt giống và ảnh hưởng của lịch trình Nations League đối với các bảng đấu vòng loại Euro 2028. Phân tích này giúp độc giả hiểu rõ vì sao các đội chủ nhà không có vé vào thẳng và cách thức vận hành của hệ thống play-off sắp tới.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-05T13:47:14.408836+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2028",
+        "54"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-05T13:58:19.488895+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 321,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1438,
+          "source_access": [
+            {
+              "url": "https://www.skysports.com/football/news/12040/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "engadget.com",
+            "skysports.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-05 20:58"
+    },
+    "published_at": "2026-12-05T13:58:19.488895+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "ra-mat-3-nen-tang-giao-dich-du-lieu-va-truy-xuat-nguon-goc-hang-hoa-08723677",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-05T13:47:08.624645+00:00",
+    "expires_at": "2026-12-06T13:47:08.624645+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+      "https://tuoitre.vn/ngay-hoi-thanh-nien-tham-gia-bao-ton-phat-huy-ban-sac-van-hoa-dan-toc-100261205172259697.htm"
+    ],
+    "article": {
+      "id": "ra-mat-3-nen-tang-giao-dich-du-lieu-va-truy-xuat-nguon-goc-hang-hoa-08723677",
+      "title": "Ra mắt 3 nền tảng giao dịch dữ liệu và truy xuất nguồn gốc hàng hóa",
+      "summary": "Sàn dữ liệu quốc gia, nền tảng chuỗi khối NDAChain và nền tảng VnUID chính thức được công bố nhằm thúc đẩy kinh tế dữ liệu và phòng chống hàng giả.",
+      "category": "technology",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+      "published_at": "2026-12-05T10:07:07+00:00",
+      "fetched_at": "2026-12-05T13:47:18.964158+00:00",
+      "appnho_published_at": "2026-12-05T13:58:19.488895+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Chiều 5/12 tại Hà Nội, Lễ công bố vận hành Sàn dữ liệu quốc gia, Nền tảng chuỗi khối NDAChain và vận hành thử nghiệm Nền tảng quốc gia về định danh, xác thực và truy xuất nguồn gốc sản phẩm, hàng hóa (VnUID) đã diễn ra với sự tham dự của Thủ tướng Chính phủ Lê Minh Hưng.",
+        "Theo báo cáo tại buổi lễ, sau 17 tháng nghiên cứu và phát triển, ba nền tảng này được xây dựng nhằm thúc đẩy kinh tế dữ liệu, phòng chống hàng giả và gian lận thương mại. Cụ thể, Sàn dữ liệu quốc gia tạo môi trường giao dịch dữ liệu, sản phẩm và dịch vụ dữ liệu cho các cơ quan, tổ chức, doanh nghiệp và cá nhân. Trong khi đó, nền tảng VnUID cung cấp mã định danh duy nhất cho mỗi sản phẩm từ khâu nguyên liệu đến lưu thông, cho phép người dân quét mã QR kiểm tra nguồn gốc trước khi mua.",
+        "Dữ liệu truy xuất được lưu vết trên NDAChain do kỹ sư trong nước xây dựng, hỗ trợ lực lượng chức năng phát hiện và truy vết các hành vi vi phạm. Phát biểu chỉ đạo, Thủ tướng Lê Minh Hưng giao Bộ Công an chủ trì tổ chức vận hành thử nghiệm có kiểm soát, bảo đảm an ninh, an toàn và tiến độ của các nền tảng.",
+        "Thủ tướng cũng yêu cầu Bộ Tài chính hướng dẫn phương pháp định giá dữ liệu khi đủ điều kiện, đồng thời các bộ ngành xác định nhóm hàng rủi ro cao để triển khai truy xuất nguồn gốc theo quy định. Lãnh đạo Bộ Công an cho biết sẽ tập trung thực hiện các nhiệm vụ trọng tâm, phấn đấu triển khai dịch vụ đấu giá dữ liệu vào quý III/2027."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Ra mắt 3 nền tảng giao dịch dữ liệu và truy xuất nguồn gốc hàng hóa",
+      "meta_description": "Sàn dữ liệu quốc gia, nền tảng chuỗi khối và truy xuất nguồn gốc hàng hóa vừa được ra mắt nhằm thúc đẩy kinh tế dữ liệu và phòng chống gian lận thương mại.",
+      "keywords": [
+        "Sàn dữ liệu quốc gia",
+        "chuỗi khối",
+        "truy xuất nguồn gốc",
+        "VnUID",
+        "NDAChain"
+      ],
+      "slug": "ra-mat-3-nen-tang-giao-dich-du-lieu-va-truy-xuat-nguon-goc-hang-hoa-08723677",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 307,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+        "https://tuoitre.vn/ngay-hoi-thanh-nien-tham-gia-bao-ton-phat-huy-ban-sac-van-hoa-dan-toc-100261205172259697.htm"
+      ],
+      "source_links": [
+        "https://tuoitre.vn/ngay-hoi-thanh-nien-tham-gia-bao-ton-phat-huy-ban-sac-van-hoa-dan-toc-100261205172259697.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T10:07:07+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/ngay-hoi-thanh-nien-tham-gia-bao-ton-phat-huy-ban-sac-van-hoa-dan-toc-100261205172259697.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T12:11:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Chiều 5/12 tại Hà Nội, Thủ tướng Lê Minh Hưng dự lễ công bố Sàn dữ liệu quốc gia, Nền tảng chuỗi khối NDAChain và vận hành thử nghiệm VnUID.",
+          "source_urls": [
+            "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Chiều 5/12, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng dự và phát biểu chỉ đạo tại lễ công bố vận hành Sàn dữ liệu quốc gia, Nền tảng chuỗi khối của Trung tâm Dữ liệu quốc gia (NDAChain) và vận hành thử nghiệm Nền tảng quốc gia về định danh, xác thực và truy xuất nguồn gốc sản phẩm, hàng hóa (VnUID).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+              "snippet": "Chiều 5/12, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng dự và phát biểu chỉ đạo tại lễ công bố vận hành Sàn dữ liệu quốc gia, Nền tảng chuỗi khối của Trung tâm Dữ liệu quốc gia (NDAChain) và vận hành thử nghiệm Nền tảng quốc gia về định danh, xác thực và truy xuất nguồn gốc sản phẩm, hàng hóa (VnUID).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+              "page_sha256": "9c38760e93078a87ccea45ac87f3f221a6f941ba57700f68e0790070d1bd11b6",
+              "snippet_sha256": "8d3ab936b263ec583e34751a6897bf81925c65bdf25e4261b4084976c487309d",
+              "verified_at": "2026-12-05T13:47:18.963374+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Quá trình nghiên cứu và phát triển 3 nền tảng kéo dài 17 tháng dưới sự phối hợp của các chuyên gia, cơ quan nhà nước và doanh nghiệp.",
+          "source_urls": [
+            "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Báo cáo tại buổi lễ, Thiếu tướng Nguyễn Ngọc Cương, Giám đốc Trung tâm Dữ liệu quốc gia, cho biết sau 17 tháng nghiên cứu, phát triển và thử nghiệm, việc huy động đội ngũ chuyên gia, kết hợp nguồn lực của Nhà nước và doanh nghiệp đã giúp rút ngắn quá trình làm chủ công nghệ chuỗi khối, hạn chế đầu tư trùng lặp, tiết kiệm ngân sách nhà nước.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+              "snippet": "Báo cáo tại buổi lễ, Thiếu tướng Nguyễn Ngọc Cương, Giám đốc Trung tâm Dữ liệu quốc gia, cho biết sau 17 tháng nghiên cứu, phát triển và thử nghiệm, việc huy động đội ngũ chuyên gia, kết hợp nguồn lực của Nhà nước và doanh nghiệp đã giúp rút ngắn quá trình làm chủ công nghệ chuỗi khối, hạn chế đầu tư trùng lặp, tiết kiệm ngân sách nhà nước.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+              "page_sha256": "9c38760e93078a87ccea45ac87f3f221a6f941ba57700f68e0790070d1bd11b6",
+              "snippet_sha256": "b4727212df4539c74796be91d51df9d0692c641a4b55201bdc22d7660e26e957",
+              "verified_at": "2026-12-05T13:47:18.963374+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nền tảng VnUID gắn mã định danh duy nhất cho sản phẩm, cho phép người dân quét mã QR kiểm tra nguồn gốc trước khi mua.",
+          "source_urls": [
+            "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Với nền tảng VnUID, mỗi sản phẩm được gắn một mã định danh duy nhất, liên kết thông tin từ khâu nguyên liệu, sản xuất, kiểm định đến lưu thông.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+              "snippet": "Với nền tảng VnUID, mỗi sản phẩm được gắn một mã định danh duy nhất, liên kết thông tin từ khâu nguyên liệu, sản xuất, kiểm định đến lưu thông.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+              "page_sha256": "9c38760e93078a87ccea45ac87f3f221a6f941ba57700f68e0790070d1bd11b6",
+              "snippet_sha256": "1b12a518beee1c2ade718e1c29964ac178df7b99169e11447ea5fac3585d2abc",
+              "verified_at": "2026-12-05T13:47:18.963374+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bộ Công an phấn đấu triển khai dịch vụ đấu giá dữ liệu trên Sàn dữ liệu quốc gia vào quý III/2027 khi đủ điều kiện.",
+          "source_urls": [
+            "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Bộ Công an sẽ tổ chức vận hành Sàn dữ liệu quốc gia công khai, minh bạch, bảo đảm cạnh tranh bình đẳng, kiểm soát xung đột lợi ích, chất lượng, nguồn gốc và quyền khai thác dữ liệu; phấn đấu triển khai dịch vụ đấu giá dữ liệu trong quý III/2027 khi đủ điều kiện.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+              "snippet": "Bộ Công an sẽ tổ chức vận hành Sàn dữ liệu quốc gia công khai, minh bạch, bảo đảm cạnh tranh bình đẳng, kiểm soát xung đột lợi ích, chất lượng, nguồn gốc và quyền khai thác dữ liệu; phấn đấu triển khai dịch vụ đấu giá dữ liệu trong quý III/2027 khi đủ điều kiện.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+              "page_sha256": "9c38760e93078a87ccea45ac87f3f221a6f941ba57700f68e0790070d1bd11b6",
+              "snippet_sha256": "44aea7d264219ea80399c8584834db82c8f721a691ae6b7766c62194bb3e0844",
+              "verified_at": "2026-12-05T13:47:18.963374+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ vai trò bổ trợ lẫn nhau của ba nền tảng công nghệ mới gồm Sàn dữ liệu quốc gia, NDAChain và VnUID. Đồng thời, văn bản tổng hợp các chỉ đạo cụ thể của Thủ tướng Chính phủ và Bộ Công an về lộ trình vận hành, định giá dữ liệu và truy xuất nguồn gốc hàng hóa.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-05T13:47:18.964240+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "17",
+        "2027"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-05T13:58:19.488895+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 307,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1397,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/thoi-su/ra-mat-3-nen-tang-cho-phep-nguoi-dan-giao-dich-du-lieu-truy-nguon-hang-hoa-20261205163741112.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-05 20:58"
+    },
+    "published_at": "2026-12-05T13:58:19.488895+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-iem-vnuid-75ef4efb",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-05T13:47:08.624645+00:00",
+    "expires_at": "2026-12-06T13:47:08.624645+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm",
+      "https://tuoitre.vn/duong-ray-toc-hanh-dua-nguoi-tieu-dung-trung-quoc-cham-toi-tu-do-sau-rieng-10026120518513585.htm"
+    ],
+    "article": {
+      "id": "chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-iem-vnuid-75ef4efb",
+      "title": "Chính thức vận hành Sàn dữ liệu quốc gia, NDAChain và thí điểm VNUID",
+      "summary": "Thủ tướng Lê Minh Hưng đã dự lễ công bố vận hành Sàn dữ liệu quốc gia, nền tảng Chuỗi khối quốc gia NDAChain và thí điểm Nền tảng VNUID nhằm tạo hệ sinh thái dữ liệu thống nhất.",
+      "category": "vietnam",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm",
+      "published_at": "2026-12-05T10:53:00+00:00",
+      "fetched_at": "2026-12-05T13:47:24.102065+00:00",
+      "appnho_published_at": "2026-12-05T13:58:19.488895+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Chiều 5.12, Thủ tướng Lê Minh Hưng đã dự lễ công bố vận hành Sàn dữ liệu quốc gia, nền tảng Chuỗi khối quốc gia NDAChain của Trung tâm Dữ liệu quốc gia, đồng thời công bố vận hành thử nghiệm Nền tảng quốc gia về định danh, xác thực và truy xuất nguồn gốc sản phẩm, hàng hóa VNUID. Theo Bộ Công an, việc đưa ba nền tảng này vào hoạt động đồng thời sẽ hình thành nên một hệ sinh thái dữ liệu quốc gia mang tính thống nhất cao.",
+        "Trong hệ thống này, Sàn dữ liệu quốc gia đóng vai trò là nơi giao dịch, NDAChain hoạt động như hạ tầng củng cố niềm tin và tính toàn vẹn, trong khi VNUID trực tiếp phục vụ người dân cùng doanh nghiệp trong công tác truy xuất nguồn gốc hàng hóa. Phát biểu chỉ đạo tại buổi lễ, Thủ tướng giao Bộ Công an chủ trì công tác vận hành thử nghiệm có kiểm soát, chịu trách nhiệm toàn diện về tiến độ, chất lượng cùng yếu tố an ninh, an toàn của các nền tảng.",
+        "Thủ tướng yêu cầu kiểm soát chặt chẽ từ điều kiện tham gia, nguồn gốc, quyền khai thác dữ liệu cho đến chất lượng sản phẩm và quy trình giải quyết tranh chấp trên Sàn dữ liệu quốc gia. Đối với nền tảng VNUID, các bộ chuyên ngành cần xác định rõ những nhóm hàng hóa có rủi ro cao cùng lộ trình truy xuất bắt buộc. Ngay trong tháng 12.2026, các bộ, ngành và địa phương phải gửi kế hoạch phối hợp cụ thể về Bộ Công an."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Chính thức vận hành Sàn dữ liệu quốc gia, NDAChain và thí điểm VNUID",
+      "meta_description": "Thủ tướng Lê Minh Hưng dự lễ công bố vận hành Sàn dữ liệu quốc gia, NDAChain và thí điểm VNUID chiều 5.12.",
+      "keywords": [
+        "Sàn dữ liệu quốc gia",
+        "NDAChain",
+        "VNUID",
+        "Thủ tướng Lê Minh Hưng",
+        "Bộ Công an"
+      ],
+      "slug": "chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-iem-vnuid-75ef4efb",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 277,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm",
+        "https://tuoitre.vn/duong-ray-toc-hanh-dua-nguoi-tieu-dung-trung-quoc-cham-toi-tu-do-sau-rieng-10026120518513585.htm"
+      ],
+      "source_links": [
+        "https://tuoitre.vn/duong-ray-toc-hanh-dua-nguoi-tieu-dung-trung-quoc-cham-toi-tu-do-sau-rieng-10026120518513585.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T10:53:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/duong-ray-toc-hanh-dua-nguoi-tieu-dung-trung-quoc-cham-toi-tu-do-sau-rieng-10026120518513585.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T12:13:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Chiều 5.12, Thủ tướng Lê Minh Hưng dự lễ công bố vận hành Sàn dữ liệu quốc gia, nền tảng Chuỗi khối quốc gia NDAChain và vận hành thử nghiệm Nền tảng quốc gia về định danh, xác thực và truy xuất nguồn gốc sản phẩm, hàng hóa VNUID.",
+          "source_urls": [
+            "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Chiều 5.12,Thủ tướng Lê Minh Hưngdự lễ công bố vận hành Sàn dữ liệu quốc gia; nền tảng Chuỗi khối quốc gia (NDAChain) của Trung tâm Dữ liệu quốc gia; và công bố vận hành thử nghiệm Nền tảng quốc gia về định danh, xác thực và truy xuất nguồn gốc sản phẩm, hàng hóa (VNUID).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm",
+              "snippet": "Chiều 5.12,Thủ tướng Lê Minh Hưngdự lễ công bố vận hành Sàn dữ liệu quốc gia; nền tảng Chuỗi khối quốc gia (NDAChain) của Trung tâm Dữ liệu quốc gia; và công bố vận hành thử nghiệm Nền tảng quốc gia về định danh, xác thực và truy xuất nguồn gốc sản phẩm, hàng hóa (VNUID).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm",
+              "page_sha256": "d12b072d85c654d1f8b612ae9f432c874c7d76872e3a4520c95466bde16de1ff",
+              "snippet_sha256": "cd0dd33c9684d9509d5a4a39f54d55686190d132bedf281d30529f816e21ac28",
+              "verified_at": "2026-12-05T13:47:24.101510+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Thủ tướng giao Bộ Công an chủ trì vận hành thử nghiệm có kiểm soát, chịu trách nhiệm về tiến độ, chất lượng và an ninh, an toàn các nền tảng.",
+          "source_urls": [
+            "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Thủ tướng giao Bộ Công an chủ trì vận hành thử nghiệm có kiểm soát, chịu trách nhiệm về tiến độ, chất lượng và an ninh, an toàn các nền tảng được giao quản lý.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm",
+              "snippet": "Thủ tướng giao Bộ Công an chủ trì vận hành thử nghiệm có kiểm soát, chịu trách nhiệm về tiến độ, chất lượng và an ninh, an toàn các nền tảng được giao quản lý.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm",
+              "page_sha256": "d12b072d85c654d1f8b612ae9f432c874c7d76872e3a4520c95466bde16de1ff",
+              "snippet_sha256": "6f4733bc7ecbd4af8f87397c0be7dfb07d26733140d6325762e887effb036066",
+              "verified_at": "2026-12-05T13:47:24.101510+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trong tháng 12.2026, các bộ, ngành, địa phương gửi kế hoạch phối hợp về Bộ Công an, nêu rõ nhu cầu, nội dung dự kiến tham gia và khó khăn cần tháo gỡ.",
+          "source_urls": [
+            "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Ngay trong tháng 12.2026, các bộ, ngành, địa phương gửi kế hoạch phối hợp về Bộ Công an, nêu rõ nhu cầu, nội dung dự kiến tham gia và khó khăn cần tháo gỡ.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm",
+              "snippet": "Ngay trong tháng 12.2026, các bộ, ngành, địa phương gửi kế hoạch phối hợp về Bộ Công an, nêu rõ nhu cầu, nội dung dự kiến tham gia và khó khăn cần tháo gỡ.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm",
+              "page_sha256": "d12b072d85c654d1f8b612ae9f432c874c7d76872e3a4520c95466bde16de1ff",
+              "snippet_sha256": "3c44f0c8a746cc9bc72d530b80c8eb9e9f6638e5604ca35004bcca619d809ffb",
+              "verified_at": "2026-12-05T13:47:24.101510+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài báo tổng hợp đầy đủ các mốc thời gian, quyết định chỉ đạo của Thủ tướng và cấu trúc ba nền tảng dữ liệu lớn. Nội dung làm rõ các nhiệm vụ cụ thể được phân công cho từng bộ ngành và địa phương.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-05T13:47:24.102155+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2026",
+        "5.12"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-05T13:58:19.488895+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 277,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1288,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/chinh-thuc-van-hanh-san-du-lieu-quoc-gia-ndachain-va-thi-diem-vnuid-185261205161730461.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-05 20:58"
+    },
+    "published_at": "2026-12-05T13:58:19.488895+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
