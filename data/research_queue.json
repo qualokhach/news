@@ -2531,7 +2531,7 @@
   },
   {
     "queue_id": "6cb29710237a850888fd",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-06T02:49:11.376721+00:00",
     "expires_at": "2026-12-09T02:47:22.829707+00:00",
     "category_hint": "sports",
@@ -3307,11 +3307,12 @@
       ]
     },
     "research_ready_at": "2026-12-06T02:49:11.376740+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "huan-luyen-vien-steve-sarkisian-yeu-cau-texas-gac-lai-that-bai-tai-chung-8f7117b7"
   },
   {
     "queue_id": "96201338172d7c9b11ce",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-06T02:49:11.137562+00:00",
     "expires_at": "2026-12-09T02:47:22.829707+00:00",
     "category_hint": "technology",
@@ -3985,11 +3986,12 @@
       ]
     },
     "research_ready_at": "2026-12-06T02:49:11.137584+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "trung-quoc-thu-nghiem-vu-khi-khong-gian-moi-thach-thuc-lon-oi-voi-chien--125e4f79"
   },
   {
     "queue_id": "ceo-nvidia-jensen-huang-gay-tranh-cai-voi-hang-tram-lan-khong-nho-tai-ph-22bedfd8",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-05T17:34:24.558574+00:00",
     "expires_at": "2026-12-06T17:34:24.558574+00:00",
     "source_urls": [
@@ -4008,7 +4010,7 @@
       "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
       "published_at": "2026-12-05T16:45:11+00:00",
       "fetched_at": "2026-12-05T17:34:48.222710+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-06T03:29:46.908161+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -4225,26 +4227,36 @@
         "138"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-05T17:34:48.224089+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-06T03:29:46.908161+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 398,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1791
-        },
-        "independent_domains": [
-          "arstechnica.com",
-          "bbc.com",
-          "cnbc.com",
-          "npr.org",
-          "techcrunch.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1791,
+          "source_access": [
+            {
+              "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "arstechnica.com",
+            "bbc.com",
+            "cnbc.com",
+            "npr.org",
+            "techcrunch.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-06 10:29"
+    },
+    "published_at": "2026-12-06T03:29:46.908161+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "796b97cbd43419c03fa7",
@@ -82271,7 +82283,7 @@
   },
   {
     "queue_id": "dien-vien-gao-coi-lee-ho-jae-qua-oi-o-tuoi-85-602edab0",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-06T02:50:16.545553+00:00",
     "expires_at": "2026-12-07T02:50:16.545553+00:00",
     "source_urls": [
@@ -82288,7 +82300,7 @@
       "source_url": "https://tuoitre.vn/dien-vien-lee-ho-jae-cua-mr-sunshine-hometown-cha-cha-cha-qua-doi-100261206083324637.htm",
       "published_at": "2026-12-06T02:05:00+00:00",
       "fetched_at": "2026-12-06T02:50:21.241164+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-06T03:29:46.908161+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -82496,28 +82508,38 @@
         "85"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-06T02:50:21.242468+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-06T03:29:46.908161+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 330,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1541
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1541,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/dien-vien-lee-ho-jae-cua-mr-sunshine-hometown-cha-cha-cha-qua-doi-100261206083324637.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-06 10:29"
+    },
+    "published_at": "2026-12-06T03:29:46.908161+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "khi-tri-tue-nhan-tao-phu-bong-san-choi-sang-tao-truyen-thieu-nhi-d71c0773",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-06T02:50:16.545553+00:00",
     "expires_at": "2026-12-07T02:50:16.545553+00:00",
     "source_urls": [
@@ -82534,7 +82556,7 @@
       "source_url": "https://tuoitre.vn/ai-phu-bong-cuoc-thi-sang-tac-truyen-thieu-nhi-doa-hoa-dong-thoai-100261206005636482.htm",
       "published_at": "2026-12-06T02:09:00+00:00",
       "fetched_at": "2026-12-06T02:50:29.985538+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-06T03:29:46.908161+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -82738,28 +82760,38 @@
         "9"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-06T02:50:29.986617+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-06T03:29:46.908161+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 361,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1617
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1617,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/ai-phu-bong-cuoc-thi-sang-tac-truyen-thieu-nhi-doa-hoa-dong-thoai-100261206005636482.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-06 10:29"
+    },
+    "published_at": "2026-12-06T03:29:46.908161+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "cuc-dien-va-cac-du-oan-ang-chu-y-tai-tuan-13-nfl-mua-giai-2026-2f36f493",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-06T02:50:16.545553+00:00",
     "expires_at": "2026-12-07T02:50:16.545553+00:00",
     "source_urls": [
@@ -82991,6 +83023,508 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: espn.com (HTTP 202)",
+    "checked_at": "2026-12-06T03:29:46.908161+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-06T03:29:46.908161+00:00",
+      "errors": [
+        "Nguồn không truy cập được: espn.com (HTTP 202)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 365,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1688,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
+            "ok": false,
+            "reason": "HTTP 202"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "espn.com",
+          "skysports.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      }
     }
+  },
+  {
+    "queue_id": "huan-luyen-vien-steve-sarkisian-yeu-cau-texas-gac-lai-that-bai-tai-chung-8f7117b7",
+    "status": "HOLD",
+    "prepared_at": "2026-12-06T03:29:33.516523+00:00",
+    "expires_at": "2026-12-07T03:29:33.516523+00:00",
+    "source_urls": [
+      "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+      "https://www.sportingnews.com/us/ncaa-football/news/final-sec-title-game-exactly-what-texas-georgia-needed-cfp/819a9215b270e41955954604"
+    ],
+    "article": {
+      "id": "huan-luyen-vien-steve-sarkisian-yeu-cau-texas-gac-lai-that-bai-tai-chung-8f7117b7",
+      "title": "Huấn luyện viên Steve Sarkisian yêu cầu Texas gác lại thất bại tại chung kết SEC",
+      "summary": "Sau thất bại 17-34 trước Georgia ở trận chung kết SEC, huấn luyện viên Steve Sarkisian kêu gọi các cầu thủ Texas nhanh chóng quên đi nỗi buồn để hướng tới vòng Playoff bóng đá đại học (CFP).",
+      "category": "sports",
+      "source_name": "ESPN - Top News",
+      "source_url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+      "published_at": "2026-12-06T02:34:59+00:00",
+      "fetched_at": "2026-12-06T03:29:40.775556+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Phát biểu sau thất bại 17-34 trước Georgia trong trận chung kết giải vô địch miền Đông Nam (SEC) tại Atlanta, huấn luyện viên trưởng Steve Sarkisian đã đưa ra thông điệp rõ ràng cho các học trò. Ông yêu cầu toàn đội nhanh chóng gác lại trận thua đầy thất vọng này để chuyển hướng sự tập trung hoàn toàn sang vòng chung kết College Football Playoff (CFP).",
+        "Dù thừa nhận toàn đội đều cảm thấy tức giận và thất vọng sau một trận đấu mà Texas chỉ giành được 298 tổng số yards và mắc hai sai lầm mất bóng dẫn đến 10 điểm cho đối thủ, chiến lược gia này nhấn mạnh rằng cảm giác tiêu cực đó không thể kéo dài. Theo ông, Longhorns vẫn còn cơ hội lớn tại giải đấu toàn quốc sắp tới.",
+        "Trong trận đấu này, Texas từng bị dẫn trước 3-24 ở đầu hiệp hai nhưng đã nỗ lực thu hẹp khoảng cách xuống còn một tỷ số cách biệt trong hiệp bốn trước khi để đối phương bứt phá. Tiền vệ trẻ Arch Manning, người hoàn thành 20 trong số 36 đường chuyền với 194 yards, một pha lập công qua không khí và một lần bị bắt bài, thừa nhận đội bóng cần phải chơi tốt hơn nữa khi đối đầu với các đối thủ hàng đầu.",
+        "Sarkisian nhấn mạnh tầm thiết yếu của việc khắc phục những vấn đề về bọc lót và phối hợp để có màn trình diễn hoàn thiện hơn trong chặng đường sắp tới tại vòng play-off."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Steve Sarkisian thúc giục Texas gác thất bại SEC hướng tới CFP",
+      "meta_description": "Huấn luyện viên Steve Sarkisian động viên toàn đội Texas gác lại trận thua Georgia tại chung kết SEC để tập trung chuẩn bị cho College Football Playoff.",
+      "keywords": [
+        "Steve Sarkisian",
+        "Texas Longhorns",
+        "SEC Championship",
+        "College Football Playoff",
+        "Arch Manning"
+      ],
+      "slug": "huan-luyen-vien-steve-sarkisian-yeu-cau-texas-gac-lai-that-bai-tai-chung-8f7117b7",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 263,
+      "display_source": true,
+      "source_urls": [
+        "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+        "https://www.sportingnews.com/us/ncaa-football/news/final-sec-title-game-exactly-what-texas-georgia-needed-cfp/819a9215b270e41955954604"
+      ],
+      "source_links": [
+        "https://www.sportingnews.com/us/ncaa-football/news/final-sec-title-game-exactly-what-texas-georgia-needed-cfp/819a9215b270e41955954604"
+      ],
+      "source_references": [
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T02:34:59+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/ncaa-football/news/final-sec-title-game-exactly-what-texas-georgia-needed-cfp/819a9215b270e41955954604",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T02:39:18+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Texas thua Georgia 17-34 trong trận chung kết SEC tại Atlanta.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia"
+          ],
+          "importance": "core",
+          "evidence_snippet": "ATLANTA -- As frustrated asTexascoach Steve Sarkisian was following the Longhorns' 34-17 loss toGeorgiain the SEC championship game Saturday, his message to his team was clear: They need to \"flush\" the loss and turn their attention to the College Football Playoff.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+              "snippet": "ATLANTA -- As frustrated asTexascoach Steve Sarkisian was following the Longhorns' 34-17 loss toGeorgiain the SEC championship game Saturday, his message to his team was clear: They need to \"flush\" the loss and turn their attention to the College Football Playoff.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+              "page_sha256": "ad363d7c8f2e6cc5d5273d9422cd3ce4f8514ac9cac926644fee40a9da02ba9b",
+              "snippet_sha256": "8379cc3b1e977c5558b876c9a4ede35317207d31a1664212d192a9cafb37456e",
+              "verified_at": "2026-12-06T03:29:40.774886+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Huấn luyện viên Steve Sarkisian yêu cầu đội bóng flush thất bại và hướng tới CFP.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Steve Sarkisian urges Texas to 'flush' SEC title loss to Georgia - ESPNSkip to main contentSkip to navigation",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+              "snippet": "Steve Sarkisian urges Texas to 'flush' SEC title loss to Georgia - ESPNSkip to main contentSkip to navigation",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+              "page_sha256": "ad363d7c8f2e6cc5d5273d9422cd3ce4f8514ac9cac926644fee40a9da02ba9b",
+              "snippet_sha256": "69f45a2aa9f803c8311567ab88cb7db63f19ba4b0ddefedf83f5156557dbbd7a",
+              "verified_at": "2026-12-06T03:29:40.774886+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Arch Manning chuyền 20/36 lần được 194 yards, 1 touchdown và 1 interception.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "He completed 20 of 36 passes for 194 yards with one touchdown and one interception.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+              "snippet": "He completed 20 of 36 passes for 194 yards with one touchdown and one interception.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+              "page_sha256": "ad363d7c8f2e6cc5d5273d9422cd3ce4f8514ac9cac926644fee40a9da02ba9b",
+              "snippet_sha256": "5a873596e50de1a97ba2cef62a4e79c627409e18a33cedfb241d447fbdaf4afe",
+              "verified_at": "2026-12-06T03:29:40.774886+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ thông điệp tinh thần của huấn luyện viên trưởng sau trận thua quyết định và phân tích những hạn chế chuyên môn của đội bóng. Góc nhìn tập trung vào quá trình chuẩn bị tâm lý và chiến thuật của Texas trước thềm vòng đấu loại trực tiếp.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-06T03:29:40.775646+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "194",
+        "20",
+        "298",
+        "36"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-06T03:29:40.776832+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 263,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1240
+        },
+        "independent_domains": [
+          "espn.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: espn.com (HTTP 202)",
+    "checked_at": "2026-12-06T03:29:46.908161+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-06T03:29:46.908161+00:00",
+      "errors": [
+        "Nguồn không truy cập được: espn.com (HTTP 202)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 263,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1240,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+            "ok": false,
+            "reason": "HTTP 202"
+          }
+        ],
+        "independent_domains": [
+          "espn.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "trung-quoc-thu-nghiem-vu-khi-khong-gian-moi-thach-thuc-lon-oi-voi-chien--125e4f79",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-06T03:29:33.516523+00:00",
+    "expires_at": "2026-12-07T03:29:33.516523+00:00",
+    "source_urls": [
+      "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+      "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
+      "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss"
+    ],
+    "article": {
+      "id": "trung-quoc-thu-nghiem-vu-khi-khong-gian-moi-thach-thuc-lon-oi-voi-chien--125e4f79",
+      "title": "Trung Quốc thử nghiệm vũ khí không gian mới: Thách thức lớn đối với chiến lược phòng thủ của Mỹ",
+      "summary": "Giới chức quân sự Mỹ xác nhận Trung Quốc đã tiến hành thử nghiệm vũ khí không gian mới dùng cho phòng thủ tên lửa, làm gia tăng lo ngại về tốc độ quân sự hóa quỹ đạo thấp của Bắc Kinh.",
+      "category": "world",
+      "source_name": "Ars Technica - All",
+      "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+      "published_at": "2026-12-05T20:24:32+00:00",
+      "fetched_at": "2026-12-06T03:29:45.316329+00:00",
+      "appnho_published_at": "2026-12-06T03:29:46.908161+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Bộ Tư lệnh Thái Bình Dương của Mỹ vừa xác nhận quân đội Trung Quốc đã thực hiện một cuộc thử nghiệm vũ khí không gian chưa từng có. Đô đốc Samuel Paparo, Tư lệnh Bộ Tư lệnh Thái Bình Dương, cho biết trong các phát biểu tại diễn đàn quốc phòng rằng ông bất ngờ trước sự táo bạo của Trung Quốc khi triển khai một loại vũ khí từ không gian phục vụ cho phòng thủ tên lửa tích hợp.",
+        "Theo các thông tin từ giới chức quân sự và các nguồn tin quen thuộc với sự việc, một vệ tinh của Trung Quốc mang tên Shiyan-33 đã phóng vũ khí từ quỹ đạo Trái Đất thấp để đánh chặn một tên lửa phóng từ mặt đất giữa chuyến bay. Cuộc thử nghiệm diễn ra vào tháng 10 và được che đậy bằng một vụ phóng từ mặt đất lên không trung diễn ra cùng thời điểm nhằm làm mờ mắt các cơ quan theo dõi.",
+        "Sự kiện này đánh dấu lần thử nghiệm công khai đầu tiên đối với một hệ thống phòng thủ tên lửa đặt trong không gian, làm nổi bật tốc độ phát triển công nghệ quân sự đáng kể của Bắc Kinh. Các quan chức quốc phòng Mỹ thừa nhận năng lực này không hoàn toàn bất ngờ, nhưng tốc độ đưa vào thực tế của Trung Quốc đã vượt qua dự đoán của Washington.",
+        "Trong khi đó, phía Trung Quốc tuyên bố nước này luôn phản đối việc vũ khí hóa không gian và duy trì lập trường sử dụng không gian vì mục đích hòa bình. Phản ứng trước diễn biến này, Washington đang thúc đẩy các chương trình phòng thủ tên lửa như lá chắn Golden Dome, đồng thời đối mặt với áp lực lớn trong việc thu hẹp khoảng cách công nghệ trong kỷ nguyên cạnh tranh chiến lược mới trên quỹ đạo."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Trung Quốc thử nghiệm vũ khí không gian mới khiến Mỹ lo ngại",
+      "meta_description": "Đô đốc Samuel Paparo xác nhận Trung Quốc thử nghiệm vũ khí không gian tích hợp phòng thủ tên lửa, đẩy nhanh cuộc đua quân sự hóa không gian.",
+      "keywords": [
+        "Trung Quốc",
+        "vũ khí không gian",
+        "Lầu Năm Góc",
+        "Samuel Paparo",
+        "quỹ đạo"
+      ],
+      "slug": "trung-quoc-thu-nghiem-vu-khi-khong-gian-moi-thach-thuc-lon-oi-voi-chien--125e4f79",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 324,
+      "display_source": true,
+      "source_urls": [
+        "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+        "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+        "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
+        "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+        "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
+        "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Ars Technica - All",
+          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+          "domain": "arstechnica.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "arstechnica.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T20:24:32+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T11:10:28+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T10:44:02+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T16:01:06+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Đô đốc Samuel Paparo xác nhận cuộc thử nghiệm vũ khí không gian chưa từng có của Trung Quốc tại diễn đàn quốc phòng.",
+          "source_urls": [
+            "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Samuel Paparo, third from left, attending a 2025 ceremony in Indonesia.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+              "snippet": "Samuel Paparo, third from left, attending a 2025 ceremony in Indonesia.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+              "page_sha256": "9805a53dce7c03537d333ed11ecd6abcf844c6badc9e254005b063d5e36ee227",
+              "snippet_sha256": "8c24a7782df2967b485e35283b4b35237d96ca3cb3c9a6a3f2d5fed02fc70041",
+              "verified_at": "2026-12-06T03:29:45.315716+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Vệ tinh Shiyan-33 của Trung Quốc đã phóng vũ khí từ quỹ đạo Trái Đất thấp vào tháng 10 để đánh chặn tên lửa phóng từ mặt đất.",
+          "source_urls": [
+            "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Shiyan-33 on August 23, 2026.VantorShiyan-33 on August 23, 2026.VantorShiyan-33 on August 23, 2026.VantorShiyan-33 on August 23, 2026.VantorShiyan-33 on November 10, 2026.VantorShiyan-33 on November 10, 2026.VantorShiyan-33 on August 23, 2026.VantorShiyan-33 on November 10, 2026.Vantor",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+              "snippet": "Shiyan-33 on August 23, 2026.VantorShiyan-33 on August 23, 2026.VantorShiyan-33 on August 23, 2026.VantorShiyan-33 on August 23, 2026.VantorShiyan-33 on November 10, 2026.VantorShiyan-33 on November 10, 2026.VantorShiyan-33 on August 23, 2026.VantorShiyan-33 on November 10, 2026.Vantor",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+              "page_sha256": "9805a53dce7c03537d333ed11ecd6abcf844c6badc9e254005b063d5e36ee227",
+              "snippet_sha256": "1e567b21c203b2791810ea2c3a30bb3838874783e7a01a4e6aa1dd6f0242eb2c",
+              "verified_at": "2026-12-06T03:29:45.315716+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Phát ngôn viên Bộ Ngoại giao Trung Quốc tuyên bố nước này phản đối việc vũ khí hóa không gian và luôn duy trì mục đích hòa bình.",
+          "source_urls": [
+            "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "“China is moving fast in space, and we need to move faster,” said Dan Smoot, Vantor’s CEO, in a statement., “Knowing where a satellite is in orbit is no longer enough.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+              "snippet": "“China is moving fast in space, and we need to move faster,” said Dan Smoot, Vantor’s CEO, in a statement., “Knowing where a satellite is in orbit is no longer enough.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+              "page_sha256": "9805a53dce7c03537d333ed11ecd6abcf844c6badc9e254005b063d5e36ee227",
+              "snippet_sha256": "6b012831c9dacc23d6a236344be7a7543dbc05cd212811b6177dd6de0de20b11",
+              "verified_at": "2026-12-06T03:29:45.315716+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài báo làm rõ bản chất kỹ thuật và ý nghĩa chiến lược của vụ thử nghiệm vệ tinh Shiyan-33 từ quỹ đạo thấp. Đồng thời, bài phân tích đối chiếu phản ứng của giới chức quân sự Mỹ với lập trường chính thức từ phía Bắc Kinh mà các bản tin ngắn chưaâu kết nối đầy đủ.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-06T03:29:45.316425+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "33"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-06T03:29:46.908161+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 324,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1498,
+          "source_access": [
+            {
+              "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "arstechnica.com",
+            "bbc.com",
+            "euronews.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-06 10:29"
+    },
+    "published_at": "2026-12-06T03:29:46.908161+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
