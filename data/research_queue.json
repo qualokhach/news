@@ -1763,7 +1763,7 @@
   },
   {
     "queue_id": "f38b19b55f6a83f2cd7d",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-06T12:41:52.109859+00:00",
     "expires_at": "2026-12-09T12:39:37.893741+00:00",
     "category_hint": "sports",
@@ -2497,11 +2497,12 @@
       ]
     },
     "research_ready_at": "2026-12-06T12:41:52.109885+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "chang-cuoi-f1-abu-dhabi-grand-prix-2026-isack-hadjar-gianh-pole-lich-su--b4d19d64"
   },
   {
     "queue_id": "afcbc84883980399a32e",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-06T12:41:50.798950+00:00",
     "expires_at": "2026-12-09T12:39:37.893741+00:00",
     "category_hint": "sports",
@@ -3105,7 +3106,8 @@
       ]
     },
     "research_ready_at": "2026-12-06T12:41:50.798975+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tam-iem-ngoai-hang-anh-tran-derby-bac-luan-on-va-suc-nong-tu-cac-cuoc-oi-bfd6e47d"
   },
   {
     "queue_id": "6ed1734c6e675d01cd34",
@@ -81860,7 +81862,7 @@
   },
   {
     "queue_id": "ban-o-moi-he-lo-khong-gian-giua-cac-vi-sao-phuc-tap-hon-tuong-tuong-b14c089a",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-06T12:42:24.910940+00:00",
     "expires_at": "2026-12-07T12:42:24.910940+00:00",
     "source_urls": [
@@ -81877,7 +81879,7 @@
       "source_url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed",
       "published_at": "2026-12-06T10:30:00+00:00",
       "fetched_at": "2026-12-06T12:42:29.532223+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-06T13:58:19.765755+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -82059,28 +82061,38 @@
         "3"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-06T12:42:29.534298+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-06T13:58:19.765755+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 383,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1744
-        },
-        "independent_domains": [
-          "cnbc.com",
-          "theguardian.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1744,
+          "source_access": [
+            {
+              "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "cnbc.com",
+            "theguardian.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-06 20:58"
+    },
+    "published_at": "2026-12-06T13:58:19.765755+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "ohio-ang-dan-chu-lat-nguoc-ket-qua-bau-cu-sau-khi-phat-hien-hang-nghin-p-10065b7e",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-06T12:42:24.910940+00:00",
     "expires_at": "2026-12-07T12:42:24.910940+00:00",
     "source_urls": [
@@ -82096,7 +82108,7 @@
       "source_url": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots",
       "published_at": "2026-12-05T16:42:30+00:00",
       "fetched_at": "2026-12-06T12:43:03.093347+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-06T13:58:19.765755+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -82257,27 +82269,37 @@
         "44"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-06T12:43:03.094460+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-06T13:58:19.765755+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 276,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1242
-        },
-        "independent_domains": [
-          "sportingnews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1242,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-06 20:58"
+    },
+    "published_at": "2026-12-06T13:58:19.765755+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "phap-cat-giam-mot-nua-so-thi-thuc-du-lich-cap-cho-cong-dan-nga-vao-nam-2-d46d805f",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-06T12:42:24.910940+00:00",
     "expires_at": "2026-12-07T12:42:24.910940+00:00",
     "source_urls": [
@@ -82293,7 +82315,7 @@
       "source_url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
       "published_at": "2026-12-06T01:31:54+00:00",
       "fetched_at": "2026-12-06T12:43:07.894932+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-06T13:58:19.765755+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -82480,22 +82502,524 @@
         "2027"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-06T12:43:07.896226+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-06T13:58:19.765755+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 335,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1557
+          "body_chars": 1557,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "france24.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-06 20:58"
+    },
+    "published_at": "2026-12-06T13:58:19.765755+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "chang-cuoi-f1-abu-dhabi-grand-prix-2026-isack-hadjar-gianh-pole-lich-su--b4d19d64",
+    "status": "HOLD",
+    "prepared_at": "2026-12-06T13:58:08.372865+00:00",
+    "expires_at": "2026-12-07T13:58:08.372865+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+      "https://www.skysports.com/f1/live-blog/12040/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
+      "https://www.sportingnews.com/us/formula-1/news/f1-abu-dhabi-grand-prix-race-start-tv-channel-live-stream-2026/636d7ab5358ce3504882e247",
+      "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "chang-cuoi-f1-abu-dhabi-grand-prix-2026-isack-hadjar-gianh-pole-lich-su--b4d19d64",
+      "title": "Chặng cuối F1 Abu Dhabi Grand Prix 2026: Isack Hadjar giành pole lịch sử, Max Verstappen gặp trở ngại",
+      "summary": "Isack Hadjar xuất sắc giành pole F1 đầu tiên trong sự nghiệp tại chặng Abu Dhabi Grand Prix 2026 sau khi vượt qua đồng đội Max Verstappen, trong khi Alex Dunne đăng quang giải Formula Two.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+      "published_at": "2026-12-06T12:10:23+00:00",
+      "fetched_at": "2026-12-06T13:58:12.967441+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Mùa giải Formula One 2026 bước vào chặng đua cuối cùng tại trường đua Yas Marina với nhiều diễn biến đáng chú ý tại vòng phân hạng. Điểm nhấn lớn nhất là việc tay đua trẻ Isack Hadjar đã thể hiện phong độ ấn tượng để giành quyền xuất phát ở vị trí pole đầu tiên trong sự nghiệp tại giải đua Công thức 1.",
+        "Trên chiếc xe của đội Red Bull, Hadjar hoàn thành các phần thi phân hạng với thành tích vượt trội, qua đó xếp trên chính người đồng đội kỳ cựu Max Verstappen. Kết quả này đánh dấu một cột mốc quan trọng đối với tay đua người Pháp trong mùa giải đầu tiên thi đấu cho đội đua chính thức của Red Bull sau chuỗi ngày tháng tiến bộ vượt bậc.",
+        "Về phần Max Verstappen, nhà vô địch thế giới đối mặt với một buổi phân hạng không mấy suôn sẻ khi chỉ đứng thứ tư trên vạch xuất phát. Trước đó, tay đua người Hà Lan cũng gặp một số vấn đề kỹ thuật liên quan đến bộ nguồn và hệ thống trợ lực trong quá trình chuẩn bị cho chặng đua cuối tuần này.",
+        "Bên cạnh giải đấu chính F1, cuối tuần tại Abu Dhabi cũng ghi nhận dấu mốc lịch sử ở hạng mục Formula Two khi Alex Dunne chính thức đăng quang ngôi vô địch. Tay đua người Ireland giành danh hiệu cao quý sau khi đối thủ cạnh tranh trực tiếp là Nikola Tsolov phải bỏ cuộc ngay ở vòng mở màn của chặng đua cuối mùa.",
+        "Chặng đua cuối cùng của mùa giải 2026 không chỉ khép lại một năm thi đấu đầy biến động của làng mốc tốc độ thế giới mà còn mở ra triển vọng cạnh tranh mới cho mùa giải sắp tới. Sự vươn lên mạnh mẽ của các tài năng trẻ như Isack Hadjar đang mang lại nguồn năng lượng mới cho cục diện các đội đua hàng đầu."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Abu Dhabi Grand Prix 2026: Isack Hadjar giành pole đầu tiên",
+      "meta_description": "Cập nhật thông tin về chặng đua cuối mùa giải Formula One 2026 tại trường đua Yas Marina với pole thuộc về Isack Hadjar.",
+      "keywords": [
+        "Abu Dhabi Grand Prix",
+        "Formula One 2026",
+        "Isack Hadjar",
+        "Max Verstappen",
+        "Yas Marina Circuit"
+      ],
+      "slug": "chang-cuoi-f1-abu-dhabi-grand-prix-2026-isack-hadjar-gianh-pole-lich-su--b4d19d64",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 335,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+        "https://www.skysports.com/f1/live-blog/12040/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
+        "https://www.sportingnews.com/us/formula-1/news/f1-abu-dhabi-grand-prix-race-start-tv-channel-live-stream-2026/636d7ab5358ce3504882e247",
+        "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.skysports.com/f1/live-blog/12040/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
+        "https://www.sportingnews.com/us/formula-1/news/f1-abu-dhabi-grand-prix-race-start-tv-channel-live-stream-2026/636d7ab5358ce3504882e247",
+        "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T12:10:23+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/f1/live-blog/12040/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T11:25:00+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/formula-1/news/f1-abu-dhabi-grand-prix-race-start-tv-channel-live-stream-2026/636d7ab5358ce3504882e247",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T01:00:01+00:00"
+        },
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T18:09:12+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Isack Hadjar giành vị trí pole đầu tiên trong sự nghiệp F1 tại Abu Dhabi Grand Prix sau khi vượt qua đồng đội Max Verstappen.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Isack Hadjar claimed the first pole of his F1 career after outperforming his Red Bull teammate Max Verstappen in qualifying.Photograph: Bryn Lennon/Formula 1/Getty ImagesView image in fullscreenIsack Hadjar claimed the first pole of his F1 career after outperforming his Red Bull teammate Max Verstappen in qualifying.Photograph: Bryn Lennon/Formula 1/Getty ImagesKey events",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+              "snippet": "Isack Hadjar claimed the first pole of his F1 career after outperforming his Red Bull teammate Max Verstappen in qualifying.Photograph: Bryn Lennon/Formula 1/Getty ImagesView image in fullscreenIsack Hadjar claimed the first pole of his F1 career after outperforming his Red Bull teammate Max Verstappen in qualifying.Photograph: Bryn Lennon/Formula 1/Getty ImagesKey events",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+              "page_sha256": "265226db745e4d73ede5f9be4bbe824331502bdc751d36d34dc16ad86c11d6da",
+              "snippet_sha256": "48d04c1fdf8f3aa1e3f3f21f8a60b37c60d9940c5a8eb48253beb6fb90e3e754",
+              "verified_at": "2026-12-06T13:58:12.966849+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Max Verstappen chỉ đứng thứ tư trên vạch xuất phát tại chặng đua phân hạng và gặp một số vấn đề về hệ thống truyền động.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "If Max Verstappen and Red Bull expect to be stronger next season, the qualifying performance of Isack Hadjar on pole suggests as much.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+              "snippet": "If Max Verstappen and Red Bull expect to be stronger next season, the qualifying performance of Isack Hadjar on pole suggests as much.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+              "page_sha256": "265226db745e4d73ede5f9be4bbe824331502bdc751d36d34dc16ad86c11d6da",
+              "snippet_sha256": "0eb95f56798191f0cf39fce6411ff7b0ab991aa75c491a46e7d6cd5c0b207090",
+              "verified_at": "2026-12-06T13:58:12.966849+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Alex Dunne trở thành nhà vô địch Formula Two sau khi đối thủ Nikola Tsolov bỏ cuộc ngay vòng mở màn chặng đua cuối ở Abu Dhabi.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Alex Dunne was crowned Ireland’s first Formula Two championafter sole rival Nikola Tsolov retired ⁠on the opening lap of the season-ending race in Abu Dhabi on Sunday.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+              "snippet": "Alex Dunne was crowned Ireland’s first Formula Two championafter sole rival Nikola Tsolov retired ⁠on the opening lap of the season-ending race in Abu Dhabi on Sunday.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+              "page_sha256": "265226db745e4d73ede5f9be4bbe824331502bdc751d36d34dc16ad86c11d6da",
+              "snippet_sha256": "e744d8c13c075f7bf03c292687135a93308fb5f7f86eaf9b4edc7a04d2205311",
+              "verified_at": "2026-12-06T13:58:12.966849+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bước ngoặt tại vòng phân hạng chặng cuối F1 2026 khi tay đua trẻ Isack Hadjar giành pole đầu tiên trước đồng đội Max Verstappen. Đồng thời, văn bản tổng hợp bối cảnh kết quả giải Formula Two và những khó khăn kỹ thuật của đội Red Bull.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-06T13:58:12.967533+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "2026"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-06T13:58:12.968939+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 335,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1548
         },
         "independent_domains": [
-          "aljazeera.com",
-          "france24.com"
+          "bbc.com",
+          "skysports.com",
+          "sportingnews.com",
+          "theguardian.com"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-06T13:58:19.765755+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-06T13:58:19.765755+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 335,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1548,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
+  },
+  {
+    "queue_id": "tam-iem-ngoai-hang-anh-tran-derby-bac-luan-on-va-suc-nong-tu-cac-cuoc-oi-bfd6e47d",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-06T13:58:08.372865+00:00",
+    "expires_at": "2026-12-07T13:58:08.372865+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+      "https://www.skysports.com/football/newcastle-united-vs-sunderland/live/559581",
+      "https://www.cbssports.com/soccer/news/arsenal-fifpro-player-workload-report-north-london-derby-tottenham"
+    ],
+    "article": {
+      "id": "tam-iem-ngoai-hang-anh-tran-derby-bac-luan-on-va-suc-nong-tu-cac-cuoc-oi-bfd6e47d",
+      "title": "Tâm điểm Ngoại hạng Anh: Trận derby Bắc Luân Đôn và sức nóng từ các cuộc đối đầu cuối tuần",
+      "summary": "Cuối tuần này, làng túc cầu Anh hướng sự chú ý về các trận đấu lớn tại Ngoại hạng Anh, nổi bật là màn so tài trong trận derby Bắc Luân Đôn giữa Arsenal và Tottenham cùng những diễn biến đáng chú ý khác.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+      "published_at": "2026-12-06T12:25:59+00:00",
+      "fetched_at": "2026-12-06T13:58:18.134743+00:00",
+      "appnho_published_at": "2026-12-06T13:58:19.765755+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Làng bóng đá Anh bước vào cuối tuần với nhiều trận đấu tâm điểm tại giải Ngoại hạng, trong đó sự chú ý lớn nhất dồn về trận derby Bắc Luân Đôn giữa Arsenal và Tottenham. Trước thềm trận đấu này, giới mộ điệu nhắc lại việc Tottenham đã không thể giành chiến thắng trước Arsenal trong suốt bốn năm qua, tạo thêm áp lực lớn cho đoàn quân của huấn luyện viên khi họ đặt mục tiêu tạo ra bước ngoặt trước đối thủ cùng thành phố.",
+        "Phía Arsenal, huấn luyện viên Mikel Arteta đã có những chia sẻ về tình hình đội bóng sau chuỗi ba trận hòa liên quan đến các kết quả gần đây tại đấu trường quốc nội. Chiến lược gia này cho rằng các cầu thủ của ông luôn cảm nhận rõ độ khốc liệt của từng đối thủ mỗi tuần và hiểu rằng họ phải nỗ lực duy trì sự xuất sắc một cách ổn định để cạnh tranh ngôi vương. Trận đấu sắp tới không chỉ mang ý nghĩa danh dự truyền thống mà còn đóng vai trò quan trọng trong cuộc đua ở nhóm đầu bảng xếp hạng.",
+        "Bên cạnh trận derby Bắc Luân Đôn, người hâm mộ cũng theo dõi sát sao tình hình của các đội bóng khác như Sunderland chuẩn bị cho cuộc đối đầu với Newcastle. Trong khi đó, tại nhóm cuối bảng, Manchester United vẫn đang ngập chìm trong khu vực xuống hạng dù vừa có chiến thắng gần nhất. Những diễn biến dồn dập ở cả đầu lẫn cuối bảng xếp hạng tiếp tục làm nổi bật tính cạnh tranh khốc liệt của bóng đá xứ sở sương mù trong giai đoạn này."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Tâm điểm Ngoại hạng Anh: Derby Bắc Luân Đôn và các trận đấu lớn cuối t",
+      "meta_description": "Cập nhật thông tin trước các trận đấu lớn tại Ngoại hạng Anh cuối tuần, bao gồm derby Bắc Luân Đôn giữa Arsenal và Tottenham cùng tình hình lực lượng các đội bó",
+      "keywords": [
+        "Ngoại hạng Anh",
+        "derby Bắc Luân Đôn",
+        "Arsenal",
+        "Tottenham",
+        "bóng đá Anh"
+      ],
+      "slug": "tam-iem-ngoai-hang-anh-tran-derby-bac-luan-on-va-suc-nong-tu-cac-cuoc-oi-bfd6e47d",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 288,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+        "https://www.skysports.com/football/newcastle-united-vs-sunderland/live/559581",
+        "https://www.cbssports.com/soccer/news/arsenal-fifpro-player-workload-report-north-london-derby-tottenham"
+      ],
+      "source_links": [
+        "https://www.skysports.com/football/newcastle-united-vs-sunderland/live/559581",
+        "https://www.cbssports.com/soccer/news/arsenal-fifpro-player-workload-report-north-london-derby-tottenham"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T12:25:59+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/newcastle-united-vs-sunderland/live/559581",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T12:20:00+00:00"
+        },
+        {
+          "name": "CBS Sports - Soccer",
+          "url": "https://www.cbssports.com/soccer/news/arsenal-fifpro-player-workload-report-north-london-derby-tottenham",
+          "domain": "cbssports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cbssports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T19:50:21+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tottenham chưa từng đánh bại Arsenal trong khoảng thời gian bốn năm trước trận derby Bắc Luân Đôn.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The North London derby never fails to thrill supportersand Tottenham will be doing everything in their power to try and dent their rivals’ bid to defend theirPremier Leaguetitle.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+              "snippet": "The North London derby never fails to thrill supportersand Tottenham will be doing everything in their power to try and dent their rivals’ bid to defend theirPremier Leaguetitle.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+              "page_sha256": "52cd8f53997f8782a644ba8db002df0a0a480ce91631ebe9bf119d899f5b8db7",
+              "snippet_sha256": "944d517017794080e1693d28696f645721da577bc35e786e215700d50a4b9fba",
+              "verified_at": "2026-12-06T13:58:18.134172+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Huấn luyện viên Mikel Arteta chia sẻ về việc các cầu thủ Arsenal phải nỗ lực giành chiến thắng trong từng trận đấu và duy trì sự ổn định.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal testRead moreView image in fullscreenSpurs’ Roberto De Zerbi (right, centre) will hope James Maddison and Dominic Solanke can get the better of Arsenal’s Mikel Arteta, Declan Rice and Noni Madueke on Sunday.Composite: Guardian Design, Getty Images",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+              "snippet": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal testRead moreView image in fullscreenSpurs’ Roberto De Zerbi (right, centre) will hope James Maddison and Dominic Solanke can get the better of Arsenal’s Mikel Arteta, Declan Rice and Noni Madueke on Sunday.Composite: Guardian Design, Getty Images",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+              "page_sha256": "52cd8f53997f8782a644ba8db002df0a0a480ce91631ebe9bf119d899f5b8db7",
+              "snippet_sha256": "8b9c98a154dd2c07f27cbabec6bfb7f0e727f66f88bcc008aaadcb1f43adc962",
+              "verified_at": "2026-12-06T13:58:18.134172+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Manchester United vẫn nằm trong nhóm xuống hạng dù vừa giành chiến thắng đưa họ lên vị trí thứ 18.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Manchester United may have won yesterdayto take them to 18th but they are very much still in the relegation zone.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+              "snippet": "Manchester United may have won yesterdayto take them to 18th but they are very much still in the relegation zone.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+              "page_sha256": "52cd8f53997f8782a644ba8db002df0a0a480ce91631ebe9bf119d899f5b8db7",
+              "snippet_sha256": "33c32fe4dc8aeae05624a762ff1a6eca48c5eab209b6acfa760fac59b96f216f",
+              "verified_at": "2026-12-06T13:58:18.134172+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh và tâm thế chuẩn bị của các đội bóng lớn trước thềm loạt trận cuối tuần tại Ngoại hạng Anh. Thông qua việc đối chiếu phát biểu của các huấn luyện viên và vị thế hiện tại trên bảng xếp hạng, tác phẩm cung cấp góc nhìn tổng quan giúp độc giả nắm bắt bức tranh toàn cảnh mà không cần lan man.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-06T13:58:18.134826+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-06T13:58:19.765755+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 288,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1350,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "cbssports.com",
+            "skysports.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-06 20:58"
+    },
+    "published_at": "2026-12-06T13:58:19.765755+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
