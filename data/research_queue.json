@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "6c8bf181f100c98366ca",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-06T17:31:39.747813+00:00",
     "expires_at": "2026-12-09T17:29:04.629570+00:00",
     "category_hint": "technology",
@@ -595,11 +595,12 @@
       ]
     },
     "research_ready_at": "2026-12-06T17:31:39.747837+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ceo-pangram-thua-nhan-cong-cu-phat-hien-ai-khong-the-tuyet-oi-chinh-xac-9c772a99"
   },
   {
     "queue_id": "c628b09fe3c78249ece0",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-06T17:31:37.770448+00:00",
     "expires_at": "2026-12-09T17:29:04.629570+00:00",
     "category_hint": "sports",
@@ -1035,11 +1036,12 @@
       ]
     },
     "research_ready_at": "2026-12-06T17:31:37.770472+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "david-puig-vo-ich-nedbank-golf-challenge-sau-khi-vuot-qua-justin-rose-55f83fec"
   },
   {
     "queue_id": "d48c5eeebd070b154c32",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-06T17:31:36.875442+00:00",
     "expires_at": "2026-12-09T17:29:04.629570+00:00",
     "category_hint": "sports",
@@ -1603,7 +1605,8 @@
       ]
     },
     "research_ready_at": "2026-12-06T17:31:36.875467+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "bang-xep-hang-tay-ua-cong-thuc-1-mua-giai-2026-dau-an-antonelli-va-nhung-78083d84"
   },
   {
     "queue_id": "cd87ec9869bcbe3ebb00",
@@ -85728,5 +85731,617 @@
     },
     "published_at": "2026-12-03T21:54:27.694439+00:00",
     "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "ceo-pangram-thua-nhan-cong-cu-phat-hien-ai-khong-the-tuyet-oi-chinh-xac-9c772a99",
+    "status": "READY",
+    "prepared_at": "2026-12-06T17:32:08.804747+00:00",
+    "expires_at": "2026-12-07T17:32:08.804747+00:00",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "https://www.france24.com/en/tv-shows/a-propos/20261201-china-espionage-whether-not-nvidia-was-aware-it-must-be-held-accountable-expert-says"
+    ],
+    "article": {
+      "id": "ceo-pangram-thua-nhan-cong-cu-phat-hien-ai-khong-the-tuyet-oi-chinh-xac-9c772a99",
+      "title": "CEO Pangram thừa nhận công cụ phát hiện AI không thể tuyệt đối chính xác",
+      "summary": "Max Spero, CEO của startup phát hiện AI Pangram, thừa nhận công cụ của hãng vẫn có thể xảy ra sai sót, đặc biệt đối với các văn bản có sự kết hợp giữa con người và trí tuệ nhân tạo.",
+      "category": "technology",
+      "source_name": "TechCrunch - All",
+      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "published_at": "2026-12-06T16:32:36+00:00",
+      "fetched_at": "2026-12-06T17:32:12.579117+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Max Spero, Giám đốc điều hành của startup phát hiện AI Pangram, vừa lên tiếng chia sẻ rằng mọi người không nên xem công cụ của hãng là hoàn toàn không thể sai sót. Theo Spero, dù công ty tự tin vào khả năng nhận diện văn bản hoàn toàn do con người viết, vẫn tồn tại những trường hợp kết quả kiểm tra kém tin cậy hơn.",
+        "Phát biểu này được đưa ra sau khi lập trình viên kiêm tác giả Eric S. Raymond chỉ trích gay gắt công cụ này, khi blog của ông bị hệ thống lọc của Pangram gắn cờ nhầm lẫn là có sự tham gia của AI. Phản hồi về sự việc, Spero giải thích rằng lỗi có thể xuất phát từ việc hệ thống nhầm lẫn các tín hiệu trong phần ghi chú nghiên cứu, dẫn đến đánh giá quá mức hàm lượng AI trong tài liệu.",
+        "Bên cạnh đó, vị CEO cho biết việc xử lý các văn bản hỗn hợp, gồm cả câu do AI tạo ra lẫn câu do con người biên tập, hiện là lĩnh vực cần nhiều thời gian để cải thiện. Công ty đang tích cực ghi nhận các phản hồi từ người dùng để nâng cao độ chính xác của hệ thống trong thời gian tới."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "CEO Pangram: Công cụ phát hiện AI không hoàn hảo",
+      "meta_description": "CEO Pangram Max Spero phát biểu rằng công cụ phát hiện AI của hãng không hoàn hảo và việc xử lý các văn bản hỗn hợp vẫn là thách thức lớn.",
+      "keywords": [
+        "Pangram",
+        "AI detector",
+        "Max Spero",
+        "Trí tuệ nhân tạo",
+        "Công nghệ"
+      ],
+      "slug": "ceo-pangram-thua-nhan-cong-cu-phat-hien-ai-khong-the-tuyet-oi-chinh-xac-9c772a99",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 220,
+      "display_source": true,
+      "source_urls": [
+        "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+        "https://www.france24.com/en/tv-shows/a-propos/20261201-china-espionage-whether-not-nvidia-was-aware-it-must-be-held-accountable-expert-says"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/tv-shows/a-propos/20261201-china-espionage-whether-not-nvidia-was-aware-it-must-be-held-accountable-expert-says"
+      ],
+      "source_references": [
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T16:32:36+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/tv-shows/a-propos/20261201-china-espionage-whether-not-nvidia-was-aware-it-must-be-held-accountable-expert-says",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-01T22:11:15+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "CEO Pangram Max Spero cho rằng việc coi công cụ phát hiện AI của hãng là hoàn toàn không thể sai sót là một điều sai lầm.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Inhis reply to Raymond, Spero suggested this may have been a case of Pangram “seeing some AI signals in the bullet points and overestimating the amount of AI in the doc.” In other words, this could be the mixed text use case where Spero said the company is working to do better.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+              "snippet": "Inhis reply to Raymond, Spero suggested this may have been a case of Pangram “seeing some AI signals in the bullet points and overestimating the amount of AI in the doc.” In other words, this could be the mixed text use case where Spero said the company is working to do better.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+              "page_sha256": "82bf34e43121f48e22de29752d884122d3821064431a981ba435c1902e015e54",
+              "snippet_sha256": "1f76a3c301ecce5ad96b3238828235c20ae84ce160e8635ecb923200bad8f161",
+              "verified_at": "2026-12-06T17:32:12.578595+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Spero thừa nhận công ty có sự tự tin lớn với các văn bản hoàn toàn viết bằng tay nhưng các trường hợp văn bản hỗn hợp giữa người và AI vẫn còn nhiều khoảng trống để cải thiện.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Spero’s post was in response toa commentfrom programmer and “The Cathedral and the Bazaar” author Eric S.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+              "snippet": "Spero’s post was in response toa commentfrom programmer and “The Cathedral and the Bazaar” author Eric S.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+              "page_sha256": "82bf34e43121f48e22de29752d884122d3821064431a981ba435c1902e015e54",
+              "snippet_sha256": "f4a37b763a74bb5c163b475d137bd1f9a821a032424f32b7b7e6e073ce3a491f",
+              "verified_at": "2026-12-06T17:32:12.578595+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tác giả Eric S. Raymond đã chỉ trích công cụ này sau khi bài viết của ông trên LessWrong bị hệ thống Pangram gắn cờ là có chứa phần do AI viết.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Apparently Raymond had written a post for the blog LessWrong, which runs posts through Pangram as a filter, and Pangram had suggested that “parts” of the post may have been written by AI.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+              "snippet": "Apparently Raymond had written a post for the blog LessWrong, which runs posts through Pangram as a filter, and Pangram had suggested that “parts” of the post may have been written by AI.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+              "page_sha256": "82bf34e43121f48e22de29752d884122d3821064431a981ba435c1902e015e54",
+              "snippet_sha256": "2567bfe6f606d164a05af0f3d3c069a13605eb6fb1b10d6f93439fa1baa963e1",
+              "verified_at": "2026-12-06T17:32:12.578595+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quan điểm chính thức từ lãnh đạo startup Pangram về giới hạn kỹ thuật của công cụ nhận diện AI. Đồng thời, văn bản đặt phát biểu này trong bối cảnh tranh cãi thực tế với người dùng để phân tích những thách thức đối với các văn bản có nội dung hỗn hợp giữa người và máy.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-06T17:32:12.579194+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-12-06T17:32:12.579918+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 220,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 982
+        },
+        "independent_domains": [
+          "france24.com",
+          "techcrunch.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "david-puig-vo-ich-nedbank-golf-challenge-sau-khi-vuot-qua-justin-rose-55f83fec",
+    "status": "READY",
+    "prepared_at": "2026-12-06T17:32:08.804747+00:00",
+    "expires_at": "2026-12-07T17:32:08.804747+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/watch/video/13620860/nedbank-golf-challenge-day-four-highlights"
+    ],
+    "article": {
+      "id": "david-puig-vo-ich-nedbank-golf-challenge-sau-khi-vuot-qua-justin-rose-55f83fec",
+      "title": "David Puig vô địch Nedbank Golf Challenge sau khi vượt qua Justin Rose",
+      "summary": "Tay golf người Tây Ban Nha David Puig đã giành chức vô địch giải đấu thuộc hệ thống DP World Tour tại Nam Phi với cách biệt một gậy trước Justin Rose.",
+      "category": "sports",
+      "source_name": "BBC Sport - All",
+      "source_url": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T16:56:54+00:00",
+      "fetched_at": "2026-12-06T17:32:17.494362+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Golfer người Tây Ban Nha David Puig đã vượt qua đối thủ kỳ cựu Justin Rose để giành chức vô địch giải Nedbank Golf Challenge diễn ra tại Sun City, Nam Phi, với cách biệt vỏn vẹn một gậy sau vòng đấu cuối cùng.",
+        "Bước vào ngày thi đấu cuối cùng, Puig hoàn thành vòng đấu với 69 gậy để khép lại giải đấu với tổng điểm tám gậy dưới chuẩn. Thành tích này giúp anh đứng đầu bảng xếp hạng chung cuộc, dù trước đó từng gặp khó khăn với điểm triple bogey trong vòng đấu thứ ba.",
+        "Trong khi đó, Justin Rose cần một điểm birdie ở hố cuối cùng để bước vào vòng đấu play-off nhưng chỉ giành điểm par, qua đó chấp nhận vị trí á quân với thành tích bảy gậy dưới chuẩn sau vòng đấu 71 gậy. Chức vô địch này đánh dấu danh hiệu thứ hai trên hệ thống DP World Tour của tay golf chuẩn bị bước sang tuổi 25.",
+        "Xếp ở các vị trí tiếp theo trên bảng xếp hạng, Joost Luiten giành vị trí thứ ba với sáu gậy dưới chuẩn, trong khi người dẫn đầu sau vòng ba là Davis Bryant đứng thứ tư. Giải đấu cũng ghi nhận sự góp mặt của Bryson DeChambeau khi tay golf này kết thúc ở top đầu nhóm đồng hạng năm."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "David Puig vô địch Nedbank Golf Challenge 2026",
+      "meta_description": "David Puig giành danh hiệu DP World Tour thứ hai trong sự nghiệp sau khi đánh bại Justin Rose với khoảng cách một gậy tại Nam Phi.",
+      "keywords": [
+        "David Puig",
+        "Justin Rose",
+        "Nedbank Golf Challenge",
+        "DP World Tour",
+        "golf"
+      ],
+      "slug": "david-puig-vo-ich-nedbank-golf-challenge-sau-khi-vuot-qua-justin-rose-55f83fec",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 229,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/watch/video/13620860/nedbank-golf-challenge-day-four-highlights"
+      ],
+      "source_links": [
+        "https://www.skysports.com/watch/video/13620860/nedbank-golf-challenge-day-four-highlights"
+      ],
+      "source_references": [
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T16:56:54+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/watch/video/13620860/nedbank-golf-challenge-day-four-highlights",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T16:10:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "David Puig vô địch Nedbank Golf Challenge với khoảng cách một gậy trước Justin Rose.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "England's Justin Rose missed out on the Nedbank Golf Challenge as David Puig took the title by one shot.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+              "snippet": "England's Justin Rose missed out on the Nedbank Golf Challenge as David Puig took the title by one shot.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "712c087b1ce92bbd51cc17ffa5145a39c423a7842171a0412770f5f860d2132f",
+              "snippet_sha256": "45de20f16fdcaa7b20fc2be62d8ddacef4168bd5442581344372ed70e295c59e",
+              "verified_at": "2026-12-06T17:32:17.493996+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Justin Rose cần birdie ở hố cuối để đưa trận đấu vào play-off nhưng chỉ ghi điểm par.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Needing a birdie on the final hole to force a play-off at Sun City in South Africa, Rose had to settle for par as the Spaniard claimed his second title on the DP World Tour following success at last year's BMW PGA Championship.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+              "snippet": "Needing a birdie on the final hole to force a play-off at Sun City in South Africa, Rose had to settle for par as the Spaniard claimed his second title on the DP World Tour following success at last year's BMW PGA Championship.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "712c087b1ce92bbd51cc17ffa5145a39c423a7842171a0412770f5f860d2132f",
+              "snippet_sha256": "16215e6df0278ba14b9a73a563e9fa73ce7997db715b46493d3398c79ff5d6cf",
+              "verified_at": "2026-12-06T17:32:17.493996+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "David Puig đạt tổng điểm tám gậy dưới chuẩn sau vòng đấu cuối hoàn thành với 69 gậy.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Puig carded a final-round 69 to finish on eight-under, having recovered well from a triple bogey in his third round with five birdies on Sunday to rise to the top of the leaderboard.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+              "snippet": "Puig carded a final-round 69 to finish on eight-under, having recovered well from a triple bogey in his third round with five birdies on Sunday to rise to the top of the leaderboard.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "712c087b1ce92bbd51cc17ffa5145a39c423a7842171a0412770f5f860d2132f",
+              "snippet_sha256": "87a79c4262f930dcdf67861255557e940626ba710fca6aba4fa3ed8a327d7e94",
+              "verified_at": "2026-12-06T17:32:17.493996+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Joost Luiten đứng thứ ba với sáu gậy dưới chuẩn và Davis Bryant đứng thứ tư.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Dutchman Joost Luiten came third on six-under, while overnight leader, American Davis Bryant, was a shot further back in fourth place.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+              "snippet": "Dutchman Joost Luiten came third on six-under, while overnight leader, American Davis Bryant, was a shot further back in fourth place.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "712c087b1ce92bbd51cc17ffa5145a39c423a7842171a0412770f5f860d2132f",
+              "snippet_sha256": "c1011208d12eff9ed157edb56a7776f17c4cddaf42faefd7d8b2039d90a11fdb",
+              "verified_at": "2026-12-06T17:32:17.493996+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ diễn biến sát sao ở những hố đấu cuối cùng tại giải Nedbank Golf Challenge và cung cấp chi tiết thành tích cụ thể của top đầu bảng xếp hạng. Bối cảnh cạnh tranh giữa các golfer tại sự kiện thuộc DP World Tour cũng được tường thuật đầy đủ dựa trên dữ liệu nguồn.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-06T17:32:17.494425+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "25",
+        "69",
+        "71"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-06T17:32:17.494951+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 229,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1061
+        },
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "bang-xep-hang-tay-ua-cong-thuc-1-mua-giai-2026-dau-an-antonelli-va-nhung-78083d84",
+    "status": "READY",
+    "prepared_at": "2026-12-06T17:32:08.804747+00:00",
+    "expires_at": "2026-12-07T17:32:08.804747+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+      "https://www.engadget.com/2333660/think-mac-hacked-take-these-steps-immediately"
+    ],
+    "article": {
+      "id": "bang-xep-hang-tay-ua-cong-thuc-1-mua-giai-2026-dau-an-antonelli-va-nhung-78083d84",
+      "title": "Bảng xếp hạng tay đua Công thức 1 mùa giải 2026: Dấu ấn Antonelli và những bất ngờ",
+      "summary": "Mùa giải Công thức 1 năm 2026 khép lại với chức vô địch thuộc về Kimi Antonelli của Mercedes. Bình luận viên Harry Benjamin đã đưa ra đánh giá chi tiết về phong độ của 25 tay đua sau 23 chặng đua.",
+      "category": "sports",
+      "source_name": "BBC Sport - All",
+      "source_url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T16:58:02+00:00",
+      "fetched_at": "2026-12-06T17:32:27.743862+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Mùa giải Công thức 1 năm 2026 đã chính thức khép lại với 23 chặng đua đầy kịch tính, chứng kiến Kimi Antonelli đăng quang ngôi vương thế giới và đưa Mercedes trở lại đỉnh cao ở nội dung đội ngũ.",
+        "Trong chặng đua cuối cùng tại Abu Dhabi, Max Verstappen đã giành chiến thắng xuất sắc sau khi xuất phát từ vị trí thứ tư trên vạch xuất phát. Về nhì là Oscar Piastri của đội McLaren, trong khi nhà vô địch Antonelli tiếp tục góp mặt trên bục nhận thưởng với vị trí thứ ba.",
+        "Dựa trên diễn biến toàn mùa giải, bình luận viên Harry Benjamin đã công bố bảng xếp hạng phong độ cho 25 tay đua từng tranh tài. Ở tuổi 20, Antonelli đã thể hiện sự kết hợp ấn tượng giữa tốc độ và sự ổn định để giành 10 chiến thắng, dù vẫn gặp một số sự cố tại Baku hay Brazil.",
+        "Trong khi đó, Verstappen có nửa cuối mùa giải vô cùng mạnh mẽ với các chiến thắng tại Malaysia, Singapore, Mexico, Las Vegas và Abu Dhabi để giành ngôi á quân. Các tay đua khác như Lando Norris, Charles Leclerc và Lewis Hamilton cũng trải qua một mùa giải nhiều dấu ấn với những chiến thắng chặng quan trọng.",
+        "Bên cạnh các gương mặt kỳ cựu, một số tài năng trẻ như Isack Hadjar hay Arvid Lindblad cũng tạo được tiếng vang lớn qua các màn trình diễn tốc độ cao và sự ổn định trong suốt chiến dịch thi đấu."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Bảng xếp hạng tay đua F1 2026: Antonelli vô địch, Verstappen bứt phá",
+      "meta_description": "Khám phá đánh giá chi tiết về 25 tay đua Công thức 1 trong mùa giải 2026 sau 23 chặng đua, nổi bật là nhà vô địch Kimi Antonelli và các màn thể hiện ấn tượng.",
+      "keywords": [
+        "Công thức 1",
+        "F1 2026",
+        "Kimi Antonelli",
+        "Max Verstappen",
+        "bảng xếp hạng tay đua"
+      ],
+      "slug": "bang-xep-hang-tay-ua-cong-thuc-1-mua-giai-2026-dau-an-antonelli-va-nhung-78083d84",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 260,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+        "https://www.engadget.com/2333660/think-mac-hacked-take-these-steps-immediately"
+      ],
+      "source_links": [
+        "https://www.engadget.com/2333660/think-mac-hacked-take-these-steps-immediately"
+      ],
+      "source_references": [
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T16:58:02+00:00"
+        },
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2333660/think-mac-hacked-take-these-steps-immediately",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T15:45:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Mùa giải 2026 kết thúc với Kimi Antonelli vô địch thế giới và Mercedes dẫn đầu bảng xếp hạng đội đua.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The 2026 season has ended with Kimi Antonelli crowned the new drivers' world champion and Mercedes back on top in the constructors' title fight.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+              "snippet": "The 2026 season has ended with Kimi Antonelli crowned the new drivers' world champion and Mercedes back on top in the constructors' title fight.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "1d67c030be71cf06a3fe8c0aad53e9ef66ca54fbb980aa9b71220117e4fb8eac",
+              "snippet_sha256": "f8bc364eab59616941f204583efe5664ee00c1dee84d7c2d3ba05f446543851f",
+              "verified_at": "2026-12-06T17:32:27.743433+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Max Verstappen thắng chặng cuối tại Abu Dhabi, Oscar Piastri về nhì và Kimi Antonelli đứng thứ ba.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Max Verstappen triumphed at the final grand prix in Abu Dhabi after starting fourth on the grid, with McLaren's Oscar Piastri second and Antonelli on the podium in third.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Max Verstappen triumphed at the final grand prix in Abu Dhabi after starting fourth on the grid, with McLaren's Oscar Piastri second and Antonelli on the podium in third.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "1d67c030be71cf06a3fe8c0aad53e9ef66ca54fbb980aa9b71220117e4fb8eac",
+              "snippet_sha256": "24c95926fe8a298d012f776f67a80677a99cc201596dbc40ebbaff73aebc2c19",
+              "verified_at": "2026-12-06T17:32:27.743433+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Có tổng cộng 25 tay đua đã tranh tài trong mùa giải 2026 qua 23 chặng đua.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "With 23 races complete, here are my ratings for all 25 drivers who have raced in Formula 1 this season, listed in championship order.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+              "snippet": "With 23 races complete, here are my ratings for all 25 drivers who have raced in Formula 1 this season, listed in championship order.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "1d67c030be71cf06a3fe8c0aad53e9ef66ca54fbb980aa9b71220117e4fb8eac",
+              "snippet_sha256": "67ef09afa27d42edae10fa7c624fc97c0c9638dbcda9e2240d180526be4a4a0a",
+              "verified_at": "2026-12-06T17:32:27.743433+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp và làm rõ diễn biến phong độ của các tay đua Công thức 1 mùa giải 2026 dựa trên đánh giá của chuyên gia. Nội dung phân tích cụ thể vị trí và thành tích của các tay đua hàng đầu sau 23 chặng đua.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-06T17:32:27.743932+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "10",
+        "20",
+        "2026",
+        "23",
+        "25"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-06T17:32:27.744695+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 260,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1244
+        },
+        "independent_domains": [
+          "bbc.com",
+          "engadget.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
