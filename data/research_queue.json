@@ -2119,7 +2119,7 @@
   },
   {
     "queue_id": "f16b44b00c5d19eb474d",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-07T14:17:37.388915+00:00",
     "expires_at": "2026-12-10T14:15:30.401599+00:00",
     "category_hint": "vietnam",
@@ -2719,7 +2719,8 @@
       ]
     },
     "research_ready_at": "2026-12-07T14:17:37.388941+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "giao-dich-23-gio-moi-ngay-o-pho-wall-co-hoi-moi-cho-nha-au-tu-chau-a-20a40e53"
   },
   {
     "queue_id": "ong-gadi-eisenkot-tuyen-bo-thanh-lap-chinh-phu-moi-tai-israel-d38e8139",
@@ -8286,7 +8287,7 @@
   },
   {
     "queue_id": "9f7a8bb7343de43574a9",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-07T02:56:00.804788+00:00",
     "expires_at": "2026-12-10T02:54:20.737629+00:00",
     "category_hint": "vietnam",
@@ -9584,7 +9585,8 @@
       ]
     },
     "research_ready_at": "2026-12-07T02:56:00.804809+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "xe-khach-cho-cong-nhan-tong-trung-an-voi-rung-o-ong-nai-cc191644"
   },
   {
     "queue_id": "ceo-pangram-thua-nhan-cong-cu-phat-hien-ai-khong-the-tuyet-oi-chinh-xac-9c772a99",
@@ -14951,7 +14953,7 @@
   },
   {
     "queue_id": "365e0a759bcdfbcfa001",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-06T17:31:06.719087+00:00",
     "expires_at": "2026-12-09T17:29:04.629570+00:00",
     "category_hint": "vietnam",
@@ -16048,7 +16050,8 @@
       ]
     },
     "research_ready_at": "2026-12-06T17:31:06.719111+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "clb-cong-an-ha-noi-thang-sat-nut-ninh-binh-ap-sat-top-au-v-league-4de934c1"
   },
   {
     "queue_id": "cddcac0c3e0650c80890",
@@ -85051,7 +85054,7 @@
   },
   {
     "queue_id": "commission-says-manchester-city-officials-misled-inquiry-into-club-finan-d211952c",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-07T14:18:37.495096+00:00",
     "expires_at": "2026-12-08T14:18:37.495096+00:00",
     "source_urls": [
@@ -85068,7 +85071,7 @@
       "source_url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
       "published_at": "2026-12-06T16:43:23+00:00",
       "fetched_at": "2026-12-07T14:19:38.748397+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-07T16:22:44.189604+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -85258,28 +85261,38 @@
         "958"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-07T14:19:38.749848+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-07T16:22:44.189604+00:00",
         "stats": {
           "paragraphs": 6,
           "words": 247,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1653
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "cbssports.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1653,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "cbssports.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-07 23:22"
+    },
+    "published_at": "2026-12-07T16:22:44.189604+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "ong-hun-sen-giai-thich-chi-tiet-ve-khoan-tien-hon-1-ti-usd-mua-sam-vu-kh-8f664d57",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-07T14:18:37.495096+00:00",
     "expires_at": "2026-12-08T14:18:37.495096+00:00",
     "source_urls": [
@@ -85295,7 +85308,7 @@
       "source_url": "https://tuoitre.vn/ong-hun-sen-giai-thich-chi-tiet-ve-so-tien-1-ti-usd-mua-vu-khi-cho-campuchia-100261207194941033.htm",
       "published_at": "2026-12-07T13:45:00+00:00",
       "fetched_at": "2026-12-07T14:34:03.564709+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-07T16:22:44.189604+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -85455,22 +85468,804 @@
         "90"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-07T14:34:03.565739+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-07T16:22:44.189604+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 237,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1073
+          "body_chars": 1073,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/ong-hun-sen-giai-thich-chi-tiet-ve-so-tien-1-ti-usd-mua-vu-khi-cho-campuchia-100261207194941033.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-07 23:22"
+    },
+    "published_at": "2026-12-07T16:22:44.189604+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "giao-dich-23-gio-moi-ngay-o-pho-wall-co-hoi-moi-cho-nha-au-tu-chau-a-20a40e53",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-07T16:21:24.037172+00:00",
+    "expires_at": "2026-12-08T16:21:24.037172+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
+      "https://tuoitre.vn/tu-lap-thiet-bi-xe-uu-tien-tren-xe-cuu-ho-giao-thong-hu-coi-inh-oi-tren-pho-100261202101907144.htm"
+    ],
+    "article": {
+      "id": "giao-dich-23-gio-moi-ngay-o-pho-wall-co-hoi-moi-cho-nha-au-tu-chau-a-20a40e53",
+      "title": "Giao dịch 23 giờ mỗi ngày ở Phố Wall: Cơ hội mới cho nhà đầu tư châu Á",
+      "summary": "Các sàn chứng khoán lớn của Mỹ mở rộng giao dịch lên 23 giờ mỗi ngày, tạo cơ hội để nhà đầu tư châu Á mua bán cổ phiếu Mỹ ngay trong giờ làm việc.",
+      "category": "vietnam",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
+      "published_at": "2026-12-06T23:00:00+00:00",
+      "fetched_at": "2026-12-07T16:22:14.825556+00:00",
+      "appnho_published_at": "2026-12-07T16:22:44.189604+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Các sàn chứng khoán lớn của Mỹ mở rộng giao dịch lên 23 giờ mỗi ngày, tạo cơ hội để nhà đầu tư châu Á mua bán cổ phiếu Mỹ ngay trong giờ làm việc, thay vì phải thức khuya như trước.",
+        "Theo BNP Paribas, nhà đầu tư châu Á hiện nắm giữ hơn 4.500 tỷ USD cổ phiếu Mỹ, sau khi mua ròng 350 tỷ USD trong 12 tháng qua. Hàn Quốc là nguồn cầu lớn đối với giao dịch qua đêm, trong khi sự quan tâm cũng đang tăng lên ở các thị trường như Hong Kong và Singapore.",
+        "Các công ty môi giới đang đặt cược vào đà tăng trưởng tiếp theo. Tiger Brokers đang tăng cường hoạt động ban ngày và mở rộng thời gian hỗ trợ khách hàng. PhillipCapital của Singapore dự đoán dịch vụ nâng cấp này ban đầu sẽ giúp khối lượng giao dịch qua đêm hiện tại của họ tăng hơn gấp đôi."
+      ],
+      "generation_provider": "Cloudflare Workers AI:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "seo_title": "Giao dịch 23 giờ mỗi ngày ở Phố Wall: Cơ hội mới cho nhà đầu tư châu Á",
+      "meta_description": "Các sàn chứng khoán lớn của Mỹ mở rộng giao dịch lên 23 giờ mỗi ngày, tạo cơ hội để nhà đầu tư châu Á mua bán cổ phiếu Mỹ ngay trong giờ làm việc.",
+      "keywords": [
+        "Giao dịch 23 giờ",
+        "Phố Wall",
+        "Nhà đầu tư châu Á",
+        "Cổ phiếu Mỹ"
+      ],
+      "slug": "giao-dich-23-gio-moi-ngay-o-pho-wall-co-hoi-moi-cho-nha-au-tu-chau-a-20a40e53",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 161,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
+        "https://tuoitre.vn/tu-lap-thiet-bi-xe-uu-tien-tren-xe-cuu-ho-giao-thong-hu-coi-inh-oi-tren-pho-100261202101907144.htm"
+      ],
+      "source_links": [
+        "https://tuoitre.vn/tu-lap-thiet-bi-xe-uu-tien-tren-xe-cuu-ho-giao-thong-hu-coi-inh-oi-tren-pho-100261202101907144.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/tu-lap-thiet-bi-xe-uu-tien-tren-xe-cuu-ho-giao-thong-hu-coi-inh-oi-tren-pho-100261202101907144.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-02T04:19:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Các sàn chứng khoán lớn của Mỹ mở rộng giao dịch lên 23 giờ mỗi ngày",
+          "source_urls": [
+            "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "(Dân trí) - Các sàn chứng khoán lớn của Mỹ mở rộng giao dịch lên 23 giờ mỗi ngày, tạo cơ hội để nhà đầu tư châu Á mua bán cổ phiếu Mỹ ngay trong giờ làm việc, thay vì phải thức khuya như trước.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
+              "snippet": "(Dân trí) - Các sàn chứng khoán lớn của Mỹ mở rộng giao dịch lên 23 giờ mỗi ngày, tạo cơ hội để nhà đầu tư châu Á mua bán cổ phiếu Mỹ ngay trong giờ làm việc, thay vì phải thức khuya như trước.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
+              "page_sha256": "e8796fad256c2a3d3ab03356c5a7d65ebda546b63e63d22d0587d41417bad695",
+              "snippet_sha256": "37d8c72a0abd593e41ec308ff9d635ae03e091f240921eb4567b7a6763ceadcb",
+              "verified_at": "2026-12-07T16:22:14.825015+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhà đầu tư châu Á hiện nắm giữ hơn 4.500 tỷ USD cổ phiếu Mỹ",
+          "source_urls": [
+            "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Theo BNP Paribas, nhà đầu tư châu Á hiện nắm giữ hơn 4.500 tỷ USD cổ phiếu Mỹ, sau khi mua ròng 350 tỷ USD trong 12 tháng qua.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
+              "snippet": "Theo BNP Paribas, nhà đầu tư châu Á hiện nắm giữ hơn 4.500 tỷ USD cổ phiếu Mỹ, sau khi mua ròng 350 tỷ USD trong 12 tháng qua.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
+              "page_sha256": "e8796fad256c2a3d3ab03356c5a7d65ebda546b63e63d22d0587d41417bad695",
+              "snippet_sha256": "4e54c0305cb4465296597a2fd73790c2ca73ea8029645077283b91a5a74c1636",
+              "verified_at": "2026-12-07T16:22:14.825015+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hàn Quốc là nguồn cầu lớn đối với giao dịch qua đêm",
+          "source_urls": [
+            "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Hàn Quốc là nguồn cầu lớn đối với giao dịch qua đêm, trong khi sự quan tâm cũng đang tăng lên ở các thị trường như Hong Kong và Singapore.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
+              "snippet": "Hàn Quốc là nguồn cầu lớn đối với giao dịch qua đêm, trong khi sự quan tâm cũng đang tăng lên ở các thị trường như Hong Kong và Singapore.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
+              "page_sha256": "e8796fad256c2a3d3ab03356c5a7d65ebda546b63e63d22d0587d41417bad695",
+              "snippet_sha256": "c4061830850d5facc3823f66bfb25f565755e7e2bfd33066973a62bd9e048b22",
+              "verified_at": "2026-12-07T16:22:14.825015+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết này cung cấp thông tin mới nhất về sự thay đổi trong giờ giao dịch của các sàn chứng khoán lớn tại Mỹ và tác động của nó đến nhà đầu tư châu Á. Chúng tôi đã phân tích các dữ kiện và cung cấp một cái nhìn tổng quan về cơ hội mới này cho nhà đầu tư.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-07T16:22:14.825614+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "12",
+        "23",
+        "350",
+        "4.500"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-07T16:22:44.189604+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 161,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 736,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-07 23:22"
+    },
+    "published_at": "2026-12-07T16:22:44.189604+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "xe-khach-cho-cong-nhan-tong-trung-an-voi-rung-o-ong-nai-cc191644",
+    "status": "HOLD",
+    "prepared_at": "2026-12-07T16:21:24.037172+00:00",
+    "expires_at": "2026-12-08T16:21:24.037172+00:00",
+    "source_urls": [
+      "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+      "https://thanhnien.vn/tranh-voi-rung-xe-cho-cong-nhan-o-dong-nai-gap-nan-185261207090405756.htm",
+      "https://tuoitre.vn/xe-cho-cong-nhan-lao-xuong-muong-sau-khi-tong-dan-voi-rung-dang-bang-qua-duong-o-dong-nai-10026120708562503.htm",
+      "https://dantri.com.vn/thoi-su/dong-nai-lay-y-kien-lap-phuong-long-thanh-nhon-trach-20261204153323330.htm"
+    ],
+    "article": {
+      "id": "xe-khach-cho-cong-nhan-tong-trung-an-voi-rung-o-ong-nai-cc191644",
+      "title": "Xe khách chở công nhân tông trúng đàn voi rừng ở Đồng Nai",
+      "summary": "Một xe khách 48 chỗ chở công nhân đã va chạm với đàn voi rừng khoảng 6 con khi đang di chuyển qua đường ĐT 761 thuộc tỉnh Đồng Nai vào sáng 7/12 khiến phương tiện lao xuống mương và một con voi bị thương.",
+      "category": "vietnam",
+      "source_name": "VnExpress - Thời sự",
+      "source_url": "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+      "published_at": "2026-12-07T01:18:52+00:00",
+      "fetched_at": "2026-12-07T16:22:30.906257+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Sáng 7/12, một vụ tai nạn giao thông hy hữu đã xảy ra trên tuyến đường ĐT 761 khi xe khách chở công nhân bất ngờ đối đầu với một đàn voi rừng đang băng qua khu vực thuộc Khu bảo tồn thiên nhiên - văn hóa Đồng Nai. Sự việc thu hút sự quan tâm lớn trong bối cảnh các tuyến đường xuyên rừng tại đây thường xuyên ghi nhận sự xuất hiện của động vật hoang dã.",
+        "Theo thông tin từ các cơ quan chức năng, khoảng 4h đến 5h sáng cùng ngày, chiếc xe khách 48 chỗ đang hành trình từ xã Phú Lý đi làm tại nhà máy ở khu vực Trị An. Khi đến đoạn qua khu vực 481 Mã Đà cũ hay cách hồ Bà Hào khoảng 4 km thuộc địa bàn phường Trị An, tài xế phát hiện một đàn voi khoảng 6 con đang di chuyển qua đường.",
+        "Đại diện nhà xe cho biết thời điểm đó có hai con voi lớn chiếm phần lớn mặt đường, trong đó một con đã qua trước và một con tiếp tục bước ra. Do tình huống bất ngờ, tài xế đã cố gắng đánh lái để né tránh nhưng không thành công, khiến ô tô tông trúng một con voi rồi lao thẳng xuống mương nước bên đường.",
+        "Cú va chạm mạnh làm phần đầu xe khách hư hỏng nặng, kính chắn gió vỡ nát và cản trước bị bung ra. Hàng chục công nhân trên xe trải qua những giây phút hoảng loạn, la hét nhưng may mắn không ghi nhận thương vong nặng về người, một số trường hợp chỉ bị thương nhẹ.",
+        "Lãnh đạo Khu Bảo tồn thiên nhiên - văn hóa Đồng Nai xác nhận vụ tai nạn khiến một con voi bị thương và con vật đã chạy vào rừng. Hiện lực lượng kiểm lâm đang triển khai tìm kiếm để xác định chính xác tình trạng sức khỏe của con voi này sau va chạm.",
+        "Tuyến đường ĐT 761 là tuyến giao thông trọng điểm đi xuyên qua khu bảo tồn có diện tích rừng tự nhiên lớn. Tỉnh Đồng Nai hiện sở hữu quần thể voi rừng lớn thứ hai cả nước với khoảng 25 đến 27 cá thể sinh sống, thường xuyên di chuyển qua lại gần khu dân cư và các tuyến đường dân sinh.",
+        "Trước tình trạng xung đột giữa người và động vật hoang dã, chính quyền địa phương đã triển khai công tác tuyên truyền và dựng biển cảnh báo tại các điểm voi hay xuất hiện. Bên cạnh đó, định hướng quy hoạch giao thông dài hạn của tỉnh cũng bao gồm các phương án xây dựng đường trên cao nhằm hạn chế tác động tới hệ sinh thái rừng tự nhiên."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Xe khách tông đàn voi rừng ở Đồng Nai sáng 7/12",
+      "meta_description": "Xe khách chở công nhân đi làm trên đường ĐT 761 qua Đồng Nai đã gặp nạn do tránh đàn voi rừng băng qua đường vào sáng 7/12.",
+      "keywords": [
+        "xe khách tông voi",
+        "voi rừng Đồng Nai",
+        "đường ĐT 761",
+        "Khu bảo tồn thiên nhiên văn hóa Đồng Nai",
+        "tai nạn giao thông"
+      ],
+      "slug": "xe-khach-cho-cong-nhan-tong-trung-an-voi-rung-o-ong-nai-cc191644",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 471,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+        "https://thanhnien.vn/tranh-voi-rung-xe-cho-cong-nhan-o-dong-nai-gap-nan-185261207090405756.htm",
+        "https://tuoitre.vn/xe-cho-cong-nhan-lao-xuong-muong-sau-khi-tong-dan-voi-rung-dang-bang-qua-duong-o-dong-nai-10026120708562503.htm",
+        "https://dantri.com.vn/thoi-su/dong-nai-lay-y-kien-lap-phuong-long-thanh-nhon-trach-20261204153323330.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/tranh-voi-rung-xe-cho-cong-nhan-o-dong-nai-gap-nan-185261207090405756.htm",
+        "https://tuoitre.vn/xe-cho-cong-nhan-lao-xuong-muong-sau-khi-tong-dan-voi-rung-dang-bang-qua-duong-o-dong-nai-10026120708562503.htm",
+        "https://dantri.com.vn/thoi-su/dong-nai-lay-y-kien-lap-phuong-long-thanh-nhon-trach-20261204153323330.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thời sự",
+          "url": "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-07T01:18:52+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/tranh-voi-rung-xe-cho-cong-nhan-o-dong-nai-gap-nan-185261207090405756.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-07T02:40:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/xe-cho-cong-nhan-lao-xuong-muong-sau-khi-tong-dan-voi-rung-dang-bang-qua-duong-o-dong-nai-10026120708562503.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-07T02:20:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/thoi-su/dong-nai-lay-y-kien-lap-phuong-long-thanh-nhon-trach-20261204153323330.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T14:02:30+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Xe khách chở công nhân tông vào đàn voi băng qua đường ở Đồng Nai sáng 7/12",
+          "source_urls": [
+            "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đang chở công nhân đi làm, xe khách tông vào đàn voi băng qua đường khiến nhiều công nhân hoảng hốt, một con voi bị thương, sáng 7/12.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+              "snippet": "Đang chở công nhân đi làm, xe khách tông vào đàn voi băng qua đường khiến nhiều công nhân hoảng hốt, một con voi bị thương, sáng 7/12.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+              "page_sha256": "60a9734f4164f2f5e9fb19eb9cfc3ec110344ce33886e2472d5b931d79afc759",
+              "snippet_sha256": "83d8eaac99886d90057d6e2ce22f83ac0d044b6d3b5a41c239250bb194b55afa",
+              "verified_at": "2026-12-07T16:22:30.905728+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Xe khách 48 chỗ chạy trên đường 761, khi đến khu vực 481 Mã Đà cũ thì gặp đàn voi khoảng 6 con băng qua đường",
+          "source_urls": [
+            "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Khoảng 4h, xe khách 48 chỗ chở công nhân chạy trên đường 761, từ xã Phú Lý đến nhà máy ở Trị An, hành trình dài gần 40 km.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+              "snippet": "Khoảng 4h, xe khách 48 chỗ chở công nhân chạy trên đường 761, từ xã Phú Lý đến nhà máy ở Trị An, hành trình dài gần 40 km.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+              "page_sha256": "60a9734f4164f2f5e9fb19eb9cfc3ec110344ce33886e2472d5b931d79afc759",
+              "snippet_sha256": "b517da9d54aa9660dd22f9aa3ebcd443c8c93a8c934005ead9e803b58e096905",
+              "verified_at": "2026-12-07T16:22:30.905728+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tài xế đánh lái tránh không kịp, tông trúng một con voi rồi lao xuống mương nước bên đường",
+          "source_urls": [
+            "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Tài xế đánh lái tránh nhưng không kịp, khiến ôtô tông trúng một con voi rồi lao xuống mương nước bên đường.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+              "snippet": "Tài xế đánh lái tránh nhưng không kịp, khiến ôtô tông trúng một con voi rồi lao xuống mương nước bên đường.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+              "page_sha256": "60a9734f4164f2f5e9fb19eb9cfc3ec110344ce33886e2472d5b931d79afc759",
+              "snippet_sha256": "a6d1bf56cb0b18ecab97213144e519b5fcfdd99a370b808da20f7459dec15fd6",
+              "verified_at": "2026-12-07T16:22:30.905728+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Lãnh đạo Khu Bảo tồn thiên nhiên - văn hóa Đồng Nai xác nhận vụ tai nạn khiến một con voi bị thương và lực lượng kiểm lâm đang tìm kiếm",
+          "source_urls": [
+            "https://thanhnien.vn/tranh-voi-rung-xe-cho-cong-nhan-o-dong-nai-gap-nan-185261207090405756.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Theo lãnh đạoKhu bảo tồn thiên nhiên văn hóa Đồng Nai, vụ việc khiến một con voi bị thương hiện lực lượng kiểm lâm của khu bảo tồn đang đi tìm xác định tình hình sức khỏe.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/tranh-voi-rung-xe-cho-cong-nhan-o-dong-nai-gap-nan-185261207090405756.htm",
+              "snippet": "Theo lãnh đạoKhu bảo tồn thiên nhiên văn hóa Đồng Nai, vụ việc khiến một con voi bị thương hiện lực lượng kiểm lâm của khu bảo tồn đang đi tìm xác định tình hình sức khỏe.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/tranh-voi-rung-xe-cho-cong-nhan-o-dong-nai-gap-nan-185261207090405756.htm",
+              "page_sha256": "0a4ce3edfb2c66989e8559910240e26d069ef7236aed8aebdc19ca348b99168b",
+              "snippet_sha256": "f0d844a5ad3747a8e5f4c359ae9352649cebe2d72760f8c88401760b4d9a5099",
+              "verified_at": "2026-12-07T16:22:30.905728+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đồng Nai có quần thể voi rừng lớn thứ 2 cả nước với khoảng 25 - 27 cá thể",
+          "source_urls": [
+            "https://thanhnien.vn/tranh-voi-rung-xe-cho-cong-nhan-o-dong-nai-gap-nan-185261207090405756.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Hiện thành phố Đồng Nai có quần thể voi rừng lớn thứ 2 cả nước, khoảng 25 - 27 cá thể, bao gồm voi trưởng thành lẫn voi con.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/tranh-voi-rung-xe-cho-cong-nhan-o-dong-nai-gap-nan-185261207090405756.htm",
+              "snippet": "Hiện thành phố Đồng Nai có quần thể voi rừng lớn thứ 2 cả nước, khoảng 25 - 27 cá thể, bao gồm voi trưởng thành lẫn voi con.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/tranh-voi-rung-xe-cho-cong-nhan-o-dong-nai-gap-nan-185261207090405756.htm",
+              "page_sha256": "0a4ce3edfb2c66989e8559910240e26d069ef7236aed8aebdc19ca348b99168b",
+              "snippet_sha256": "b5125f5de96d0d19df1531af604f12d49b93d58056bcc2386e526d8bb5ebc92f",
+              "verified_at": "2026-12-07T16:22:30.905728+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ diễn biến chi tiết của vụ va chạm giữa xe khách và đàn voi rừng trên tuyến đường xuyên rừng tại Đồng Nai. Đồng thời, tác phẩm cung cấp bức tranh tổng thể về môi trường sống, số lượng cá thể voi rừng và các giải pháp hạ tầng đang được địa phương triển khai để giảm thiểu xung đột giao thông với động vật hoang dã.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-07T16:22:30.906363+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "25",
+        "27",
+        "4",
+        "48",
+        "481",
+        "5",
+        "6",
+        "761"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-07T16:22:30.907569+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 7,
+          "words": 471,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 2115
         },
         "independent_domains": [
           "dantri.com.vn",
-          "tuoitre.vn"
+          "thanhnien.vn",
+          "tuoitre.vn",
+          "vnexpress.net"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[2] trích đoạn từ vnexpress.net không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-07T16:22:44.189604+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-07T16:22:44.189604+00:00",
+      "errors": [
+        "fact_ledger[2] trích đoạn từ vnexpress.net không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 7,
+        "words": 471,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 2115,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          },
+          {
+            "url": "https://thanhnien.vn/tranh-voi-rung-xe-cho-cong-nhan-o-dong-nai-gap-nan-185261207090405756.htm",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "tuoitre.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
     }
+  },
+  {
+    "queue_id": "clb-cong-an-ha-noi-thang-sat-nut-ninh-binh-ap-sat-top-au-v-league-4de934c1",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-07T16:21:24.037172+00:00",
+    "expires_at": "2026-12-08T16:21:24.037172+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/highlight-clb-ninh-binh-0-1-clb-cong-an-ha-noi-leo-artur-toa-sang-nha-vo-dich-ap-sat-ngoi-dau-185261206220510551.htm",
+      "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm"
+    ],
+    "article": {
+      "id": "clb-cong-an-ha-noi-thang-sat-nut-ninh-binh-ap-sat-top-au-v-league-4de934c1",
+      "title": "CLB Công an Hà Nội thắng sát nút Ninh Bình, áp sát top đầu V-League",
+      "summary": "Bàn thắng duy nhất của ngoại binh Leo Artur giúp CLB Công an Hà Nội giành trọn 3 điểm trên sân của Ninh Bình tại vòng 10 V-League 2026-2027.",
+      "category": "sports",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm",
+      "published_at": "2026-12-06T15:15:42+00:00",
+      "fetched_at": "2026-12-07T16:22:42.814603+00:00",
+      "appnho_published_at": "2026-12-07T16:22:44.189604+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trở lại đấu trường quốc nội sau thất bại trước Kashiwa Reysol tại Cúp C1 châu Á, CLB Công an Hà Nội hành quân đến làm khách trên sân của Ninh Bình trong khuôn khổ vòng 10 LPBank V-League 2026-2027 với nhiều tổn thất về lực lượng do chấn thương.",
+        "Dù đội chủ nhà tạo ra không ít sóng gió và bỏ lỡ các cơ hội ngon ăn trong hiệp một, hàng thủ đội khách vẫn thi đấu tập trung để bảo toàn mảnh lưới trước những đợt lên bóng của đối phương.",
+        "Bước ngoặt của trận đấu diễn ra ở phút 66. Từ pha ném biên nhanh của Brayan Perea và đường chuyền dài thuận lợi từ Quang Hảí, tiền đạo Leo Artur khéo léo vượt qua sự truy cản của Hồ Tấn Tài trước khi dứt điểm hiểm hóc về góc xa, ghi bàn thắng duy nhất khai thông thế bế tắc cho trận đấu.",
+        "Quãng thời gian cuối trận, Ninh Bình dâng cao đội hình tìm kiếm bàn gỡ nhưng gặp khó khăn lớn khi Hoàng Thái Bình nhận thẻ đỏ trực tiếp. Chung cuộc, CLB Công an Hà Nội giành chiến thắng 1-0, qua đó vươn lên đứng thứ tư trên bảng xếp hạng với 18 điểm sau 10 vòng đấu, trong khi Ninh Bình tụt xuống vị trí thứ 5 với 16 điểm."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "CLB Công an Hà Nội thắng Ninh Bình 1-0, Leo Artur tỏa sáng",
+      "meta_description": "Cập nhật kết quả vòng 10 V-League 2026-2027, CLB Công an Hà Nội đánh bại Ninh Bình 1-0 nhờ pha lập công của Leo Artur để vươn lên top đầu.",
+      "keywords": [
+        "V-League",
+        "CLB Công an Hà Nội",
+        "Ninh Bình",
+        "Leo Artur",
+        "Bóng đá Việt Nam"
+      ],
+      "slug": "clb-cong-an-ha-noi-thang-sat-nut-ninh-binh-ap-sat-top-au-v-league-4de934c1",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 228,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/highlight-clb-ninh-binh-0-1-clb-cong-an-ha-noi-leo-artur-toa-sang-nha-vo-dich-ap-sat-ngoi-dau-185261206220510551.htm",
+        "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/highlight-clb-ninh-binh-0-1-clb-cong-an-ha-noi-leo-artur-toa-sang-nha-vo-dich-ap-sat-ngoi-dau-185261206220510551.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/highlight-clb-ninh-binh-0-1-clb-cong-an-ha-noi-leo-artur-toa-sang-nha-vo-dich-ap-sat-ngoi-dau-185261206220510551.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T15:05:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-06T15:15:42+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "CLB Công an Hà Nội đánh bại Ninh Bình với tỷ số 1-0 ở vòng 10 V-League 2026-2027.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Chung cuộc CLB Ninh Bình để thua CLB Công an Hà Nội với tỷ số 0-1 và tụt xuống vị trí thứ 5 với 16 điểm sau 10 vòng đấu ởLPBankV-League 2026-2027, trong khi đoàn quân của HLV Mano Polking vươn lên vị trí thứ 4 với 18 điểm.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm",
+              "snippet": "Chung cuộc CLB Ninh Bình để thua CLB Công an Hà Nội với tỷ số 0-1 và tụt xuống vị trí thứ 5 với 16 điểm sau 10 vòng đấu ởLPBankV-League 2026-2027, trong khi đoàn quân của HLV Mano Polking vươn lên vị trí thứ 4 với 18 điểm.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm",
+              "page_sha256": "b2f0cbeec8bf14e5e47557f334e4ceb25bf6805a737fd0835e42c98da1a253dc",
+              "snippet_sha256": "e884eae9ef816c4c1fe5fd0dae40f6ecf89e1881305a596ed1235739066711a7",
+              "verified_at": "2026-12-07T16:22:42.813994+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Leo Artur ghi bàn mở tỷ số ở phút 66 sau đường chuyền dài của Quang Hải và tình huống ném biên của Perea.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Phút 66, từ tình huống ném biên nhanh của Perea,Quang Hảithực hiện đường chuyền dài đưa bóng sang vị trí của Leo Artur.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm",
+              "snippet": "Phút 66, từ tình huống ném biên nhanh của Perea,Quang Hảithực hiện đường chuyền dài đưa bóng sang vị trí của Leo Artur.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm",
+              "page_sha256": "b2f0cbeec8bf14e5e47557f334e4ceb25bf6805a737fd0835e42c98da1a253dc",
+              "snippet_sha256": "be11feb37680404f8f7a0c6aa65d86a35503ce263198209fe0b0f14f0b32702a",
+              "verified_at": "2026-12-07T16:22:42.813994+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hoàng Thái Bình nhận thẻ đỏ trực tiếp ở những phút cuối trận phía CLB Ninh Bình.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Sau bàn thua, đội chủ nhà dâng cao đội hình tấn công tìm kiếm bàn gỡ hòa nhưng họ lại gặp bất lợi khi Hoàng Thái Bình nhận thẻ đỏ trực tiếp ở những phút cuối và không thể xoay chuyển cục diện trận đấu.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm",
+              "snippet": "Sau bàn thua, đội chủ nhà dâng cao đội hình tấn công tìm kiếm bàn gỡ hòa nhưng họ lại gặp bất lợi khi Hoàng Thái Bình nhận thẻ đỏ trực tiếp ở những phút cuối và không thể xoay chuyển cục diện trận đấu.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm",
+              "page_sha256": "b2f0cbeec8bf14e5e47557f334e4ceb25bf6805a737fd0835e42c98da1a253dc",
+              "snippet_sha256": "22c006817eeaa1f37670bea5a28f7f285afde3accaf0c4f82f1f04c910dca355",
+              "verified_at": "2026-12-07T16:22:42.813994+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Kết quả này giúp CLB Công an Hà Nội vươn lên vị trí thứ 4 với 18 điểm, trong khi Ninh Bình rơi xuống vị trí thứ 5 với 16 điểm.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Kết quả này vẫn giúp SL Nghệ An giữ được vị trí thứ 2 trên bảng xếp hạng với 18 điểm sau 10 vòng đấu, trong khi Thanh Hóa xếp ở vị trí thứ 6 và kém đối thủ 2 điểm.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm",
+              "snippet": "Kết quả này vẫn giúp SL Nghệ An giữ được vị trí thứ 2 trên bảng xếp hạng với 18 điểm sau 10 vòng đấu, trong khi Thanh Hóa xếp ở vị trí thứ 6 và kém đối thủ 2 điểm.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm",
+              "page_sha256": "b2f0cbeec8bf14e5e47557f334e4ceb25bf6805a737fd0835e42c98da1a253dc",
+              "snippet_sha256": "33bc2a622c688177efde3c300c05163e074425dc668c6a1766f8201de57060c4",
+              "verified_at": "2026-12-07T16:22:42.813994+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bước ngoặt chiến thuật ở phút 66 và sự khác biệt về khả năng tận dụng cơ hội giữa hai đội trong bối cảnh CLB Công an Hà Nội vừa trải qua lịch thi đấu dày đặc tại đấu trường châu lục. Đồng thời, bài phản ánh đầy đủ cục diện thay đổi trên bảng xếp hạng sau vòng 10 V-League.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-07T16:22:42.814666+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "10",
+        "16",
+        "18",
+        "2026",
+        "2027",
+        "5",
+        "66"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-07T16:22:44.189604+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 228,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1040,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/the-thao/ha-noi-fc-va-clb-cong-an-ha-noi-thang-tran-sl-nghe-an-hoa-thanh-hoa-20261206220719277.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-07 23:22"
+    },
+    "published_at": "2026-12-07T16:22:44.189604+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]

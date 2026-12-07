@@ -1771,5 +1771,20 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-07 23:22",
+    "slot_kind": "digest",
+    "checked_at": "2026-12-07T16:22:44.189604+00:00",
+    "prepared_candidates": 33,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "xe-khach-cho-cong-nhan-tong-trung-an-voi-rung-o-ong-nai-cc191644",
+        "status": "HOLD",
+        "reason": "fact_ledger[2] trích đoạn từ vnexpress.net không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]
