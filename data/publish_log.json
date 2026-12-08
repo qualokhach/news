@@ -1804,5 +1804,30 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-08 22:59",
+    "slot_kind": "digest",
+    "checked_at": "2026-12-08T15:59:08.294864+00:00",
+    "prepared_candidates": 40,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "pnj-bo-lua-chon-nhan-tien-mat-trong-chuong-trinh-thu-oi-moi-6d4fc221",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      },
+      {
+        "id": "cuc-dien-va-chia-khoa-chien-thang-cho-houston-alabama-duke-va-georgia-ta-45712f8f",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: espn.com (HTTP 202)"
+      },
+      {
+        "id": "anh-gia-12-oi-tham-gia-college-football-playoff-uu-va-nhuoc-iem-cua-tung-1a6c4026",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: espn.com (HTTP 202)"
+      }
+    ]
   }
 ]
