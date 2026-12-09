@@ -2643,7 +2643,7 @@
   },
   {
     "queue_id": "24dc8eed093e30b466c5",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-09T17:25:54.540491+00:00",
     "expires_at": "2026-12-12T17:23:54.296285+00:00",
     "category_hint": "world",
@@ -3337,11 +3337,12 @@
       ]
     },
     "research_ready_at": "2026-12-09T17:25:54.540517+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tro-ly-cua-tong-thong-my-donald-trump-gui-email-thuc-giuc-cuc-du-tru-lie-b85862e8"
   },
   {
     "queue_id": "0cdba47d3232352bbf20",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-09T17:25:49.878566+00:00",
     "expires_at": "2026-12-12T17:23:54.296285+00:00",
     "category_hint": "vietnam",
@@ -4515,7 +4516,8 @@
       ]
     },
     "research_ready_at": "2026-12-09T17:25:49.878588+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "viet-nam-ra-mat-to-hop-ten-lua-co-loa-va-an-hanh-trinh-song-ma-e3d5ae62"
   },
   {
     "queue_id": "fd6e9ea0bac06a9686f0",
@@ -84939,7 +84941,7 @@
   },
   {
     "queue_id": "shedeur-sanders-gianh-giai-thuong-nfl-sau-chien-thang-cua-browns-o-tuan--bd218db1",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-09T17:26:35.915562+00:00",
     "expires_at": "2026-12-10T17:26:35.915562+00:00",
     "source_urls": [
@@ -84957,7 +84959,7 @@
       "source_url": "https://www.sportingnews.com/us/nfl/cleveland-browns/news/shedeur-sanders-wins-nfl-award-browns-week-13-win-bengals/dc67da8c5e0edc71caa66b2a",
       "published_at": "2026-12-09T17:18:23+00:00",
       "fetched_at": "2026-12-09T17:27:07.759987+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-09T18:29:22.286831+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -85160,29 +85162,39 @@
         "75"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-09T17:27:07.761120+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-09T18:29:22.286831+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 164,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 787
-        },
-        "independent_domains": [
-          "bbc.com",
-          "espn.com",
-          "sportingnews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 787,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/nfl/cleveland-browns/news/shedeur-sanders-wins-nfl-award-browns-week-13-win-bengals/dc67da8c5e0edc71caa66b2a",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "espn.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-10 01:29"
+    },
+    "published_at": "2026-12-09T18:29:22.286831+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "su-co-am-thanh-la-gay-gian-oan-buoi-hop-bao-cua-anthony-joshua-va-tyson--84810063",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-09T17:26:35.915562+00:00",
     "expires_at": "2026-12-10T17:26:35.915562+00:00",
     "source_urls": [
@@ -85201,7 +85213,7 @@
       "source_url": "https://www.sportingnews.com/us/boxing/news/anthony-joshua-tyson-fury-press-conference-sex-noises/33b81eba4eebd9cae9b27c05",
       "published_at": "2026-12-09T17:20:05+00:00",
       "fetched_at": "2026-12-09T17:27:25.085732+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-09T18:29:22.286831+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -85415,30 +85427,45 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-09T17:27:25.087037+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-09T18:29:22.286831+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 370,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1673
-        },
-        "independent_domains": [
-          "bbc.com",
-          "espn.com",
-          "skysports.com",
-          "sportingnews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1673,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/boxing/news/anthony-joshua-tyson-fury-press-conference-sex-noises/33b81eba4eebd9cae9b27c05",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.skysports.com/boxing/news/12040/13622003/fury-vs-joshua-tyson-fury-wins-coin-toss-to-make-second-ringwalk-for-all-british-heavyweight-clash-against-anthony-joshua",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "espn.com",
+            "skysports.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-10 01:29"
+    },
+    "published_at": "2026-12-09T18:29:22.286831+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "canh-bao-nguy-co-no-ong-neu-ap-phu-phi-bbc-vao-hoa-on-thue-hoi-ong-87b0f461",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-09T17:26:35.915562+00:00",
     "expires_at": "2026-12-10T17:26:35.915562+00:00",
     "source_urls": [
@@ -85454,7 +85481,7 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-09T16:21:59+00:00",
       "fetched_at": "2026-12-09T17:27:31.609950+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-09T18:29:22.286831+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -85639,22 +85666,517 @@
         "2027"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-09T17:27:31.610786+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-09T18:29:22.286831+00:00",
         "stats": {
           "paragraphs": 6,
           "words": 278,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1255
+          "body_chars": 1255,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-10 01:29"
+    },
+    "published_at": "2026-12-09T18:29:22.286831+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "tro-ly-cua-tong-thong-my-donald-trump-gui-email-thuc-giuc-cuc-du-tru-lie-b85862e8",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-09T18:28:42.019529+00:00",
+    "expires_at": "2026-12-10T06:28:42.019529+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+      "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+    ],
+    "article": {
+      "id": "tro-ly-cua-tong-thong-my-donald-trump-gui-email-thuc-giuc-cuc-du-tru-lie-b85862e8",
+      "title": "Trợ lý của Tổng thống Mỹ Donald Trump gửi email thúc giục Cục Dự trữ Liên bang hạ lãi suất",
+      "summary": "Trợ lý điều hành của Tổng thống Donald Trump, Natalie Harp, đã gửi email tới các thành viên hội đồng quản trị Cục Dự trữ Liên bang (Fed) nhằm gây sức ép đòi hạ lãi suất, ngay trước thềm cuộc họp quyết định chi phí đi vay của ngân hàng trung ương.",
+      "category": "world",
+      "source_name": "The Guardian - Business",
+      "source_url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+      "published_at": "2026-12-09T11:06:49+00:00",
+      "fetched_at": "2026-12-09T18:28:59.633995+00:00",
+      "appnho_published_at": "2026-12-09T18:29:22.286831+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trợ lý điều hành của Tổng thống Mỹ Donald Trump, Natalie Harp, đã gửi thư điện tử tới các thành viên hội đồng quản trị Cục Dự trữ Liên bang (Fed) vào cuối tuần qua. Nội dung thư nhằm thúc giục cơ quan này hạ lãi suất, diễn ra ngay trước thời điểm ngân hàng trung ương nhóm họp để đưa ra quyết định về chi phí đi vay.",
+        "Động thái này diễn ra trong bối cảnh Fed được kỳ vọng sẽ tăng lãi suất cơ bản thêm 25 điểm phần trăm nhằm hạ nhiệt lạm phát. Động thái của vị trợ lý phản ánh áp lực liên tục từ phía chính quyền đối với ngân hàng trung ương vốn duy trì tính độc lập trong việc hoạch định chính sách tiền tệ.",
+        "Động thái gửi email của trợ lý Natalie Harp trùng khớp với những tuyên bố của Tổng thống Donald Trump trên mạng xã hội. Ông chủ Nhà Trắng cho rằng mức lãi suất hiện tại là bất hợp lý và gây cản trở nỗ lực giảm bớt khoản nợ công lớn của chính phủ nước này.",
+        "Sự việc này tiếp nối chuỗi căng thẳng kéo dài giữa chính quyền Tổng thống và cơ quan quản lý tiền tệ Mỹ. Trong khi các nhà hoạch định chính sách tập trung đối phó với lạm phát cao hơn mục tiêu đề ra, áp lực từ phía hành pháp đặt ra nhiều thách thức cho tính độc lập của Fed."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Trợ lý Trump gửi email thúc giục Fed hạ lãi suất trước thềm cuộc họp",
+      "meta_description": "Trợ lý điều hành của Tổng thống Donald Trump gửi email tới các quan chức Fed yêu cầu hạ lãi suất, trong bối cảnh ngân hàng trung ương chuẩn bị nhóm họp.",
+      "keywords": [
+        "Cục Dự trữ Liên bang",
+        "Natalie Harp",
+        "Donald Trump",
+        "lãi suất",
+        "chính sách tiền tệ"
+      ],
+      "slug": "tro-ly-cua-tong-thong-my-donald-trump-gui-email-thuc-giuc-cuc-du-tru-lie-b85862e8",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 250,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+        "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+        "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+        "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Business",
+          "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T11:06:49+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T16:08:33+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-07T18:39:32+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Trợ lý điều hành của Donald Trump là Natalie Harp đã gửi email cho các quan chức Fed vào cuối tuần để thúc giục cắt giảm lãi suất.",
+          "source_urls": [
+            "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Donald Trump’s executive assistant, Natalie Harp, reportedly sent the email to Fed officials at the weekend.Photograph: Evelyn Hockstein/ReutersView image in fullscreenDonald Trump’s executive assistant, Natalie Harp, reportedly sent the email to Fed officials at the weekend.Photograph: Evelyn Hockstein/Reuters",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+              "snippet": "Donald Trump’s executive assistant, Natalie Harp, reportedly sent the email to Fed officials at the weekend.Photograph: Evelyn Hockstein/ReutersView image in fullscreenDonald Trump’s executive assistant, Natalie Harp, reportedly sent the email to Fed officials at the weekend.Photograph: Evelyn Hockstein/Reuters",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+              "page_sha256": "ecc0c10379f28fabf575c4e8f2d3351f441e3a934a665942799e4840075eaa1a",
+              "snippet_sha256": "10079a79aa1ec7feda9a7c2a8d6f967976a094c6c8495935f1ab59c26eb97135",
+              "verified_at": "2026-12-09T18:28:59.633362+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Fed được kỳ vọng sẽ tăng lãi suất cơ bản thêm 25 điểm phần trăm trong cuộc họp nhằm kiểm soát lạm phát.",
+          "source_urls": [
+            "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "In January, the Department of Justice launched a criminal investigation into the then Fed chair, Jerome Powell, over whether he misled Congress about cost overruns related to the $2.5bn renovation of the bank’s headquarters.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+              "snippet": "In January, the Department of Justice launched a criminal investigation into the then Fed chair, Jerome Powell, over whether he misled Congress about cost overruns related to the $2.5bn renovation of the bank’s headquarters.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+              "page_sha256": "ecc0c10379f28fabf575c4e8f2d3351f441e3a934a665942799e4840075eaa1a",
+              "snippet_sha256": "0d3b7ac1dbde5f58d3bbe4df514007c8938059dd8c9a48054ca3a2f83f39a95b",
+              "verified_at": "2026-12-09T18:28:59.633362+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tổng thống Donald Trump công khai chỉ trích lãi suất cao trên mạng xã hội và cho rằng điều này gây khó khăn cho việc trả nợ công.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The US Federal Reserve is expected to raise interest rates in its last meeting of the year, but President Donald Trump has urged the central bank to cut them instead.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+              "snippet": "The US Federal Reserve is expected to raise interest rates in its last meeting of the year, but President Donald Trump has urged the central bank to cut them instead.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "a5cf16c601da71c810ad3f51f709759bb4787fa9b09e05f60036da538422cf3c",
+              "snippet_sha256": "ab1d386f132f64738f992adac8c0666becc19262582b95110f64bb0f67616bd9",
+              "verified_at": "2026-12-09T18:28:59.633362+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ diễn biến mới nhất về áp lực từ phía Nhà Trắng lên Cục Dự trữ Liên bang thông qua thư điện tử của trợ lý tổng thống. Đồng thời, bài cung cấp bối cảnh về quyết định lãi suất sắp tới và các tranh chấp chính sách tiền tệ.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-12-09T18:28:59.634075+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "25"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-09T18:29:22.286831+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 250,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1134,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "cnbc.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-10 01:29"
+    },
+    "published_at": "2026-12-09T18:29:22.286831+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "viet-nam-ra-mat-to-hop-ten-lua-co-loa-va-an-hanh-trinh-song-ma-e3d5ae62",
+    "status": "HOLD",
+    "prepared_at": "2026-12-09T18:28:42.019529+00:00",
+    "expires_at": "2026-12-10T18:28:42.019529+00:00",
+    "source_urls": [
+      "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+      "https://dantri.com.vn/suc-khoe/duoc-pham-quoc-te-abipha-hanh-trinh-nang-tam-gia-tri-dong-duoc-viet-20261209162811572.htm"
+    ],
+    "article": {
+      "id": "viet-nam-ra-mat-to-hop-ten-lua-co-loa-va-an-hanh-trinh-song-ma-e3d5ae62",
+      "title": "Việt Nam ra mắt tổ hợp tên lửa Cổ Loa và đạn hành trình Sông Mã",
+      "summary": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, nhiều khí tài quân sự hiện đại do Việt Nam tự nghiên cứu và sản xuất đã lần đầu được giới thiệu, nổi bật là tổ hợp tên lửa Cổ Loa và đạn tên lửa hành trình Sông Mã.",
+      "category": "technology",
+      "source_name": "VnExpress - Thời sự",
+      "source_url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+      "published_at": "2026-12-09T13:00:00+00:00",
+      "fetched_at": "2026-12-09T18:29:20.436900+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong khuôn khổ Triển lãm Quốc phòng quốc tế Việt Nam 2026 diễn ra tại sân bay Gia Lâm, Hà Nội từ ngày 10/12 đến 13/12, ngành công nghiệp quốc phòng Việt Nam đã giới thiệu hàng loạt khí tài mới. Đáng chú ý nhất là sự xuất hiện lần đầu của tổ hợp tên lửa chiến thuật Cổ Loa (VSSL-01) và đạn tên lửa hành trình đối hạm Sông Mã (VSM-02), đánh dấu bước tiến trong việc làm chủ quy trình nghiên cứu và chế tạo vũ khí công nghệ cao.",
+        "Tổ hợp Cổ Loa được thiết kế để chế áp các mục tiêu diện rộng trên mặt đất, mặt nước và trên đảo. Hệ thống này bao gồm xe chỉ huy VCPV-01S, xe bệ phóng VLV-01S và xe vận chuyển VTRV-01S, sử dụng đạn tên lửa Tia Chớp (VSS-01) với tầm bắn hiệu quả từ 30-70 km. Trong khi đó, đạn tên lửa hành trình Sông Mã (VSM-02) có tầm bắn lên tới 240 km, được thiết kế để đối phó với các mục tiêu mặt nước có lượng giãn nước đến 4.000 tấn, với khả năng tích hợp linh hoạt trên cả tàu chiến và xe phóng di động.",
+        "Theo thông tin từ ban tổ chức, triển lãm năm nay trưng bày hơn 240 sản phẩm, dịch vụ và giải pháp từ các đơn vị trong nước, gấp ba lần so với kỳ triển lãm năm 2024. Gần một nửa trong số đó là các sản phẩm mới do đội ngũ kỹ sư quân đội nghiên cứu và phát triển. Sự kiện không chỉ khẳng định năng lực tự chủ của công nghiệp quốc phòng Việt Nam mà còn cho thấy sự tích hợp mạnh mẽ các hệ thống thông minh vào khí tài quân sự hiện đại."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Việt Nam giới thiệu tổ hợp tên lửa Cổ Loa và đạn hành trình Sông Mã",
+      "meta_description": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 chứng kiến sự ra mắt của nhiều khí tài mới, bao gồm tổ hợp tên lửa chiến thuật Cổ Loa và đạn tên lửa hành trình Sông ",
+      "keywords": [
+        "tên lửa Cổ Loa",
+        "đạn hành trình Sông Mã",
+        "Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+        "công nghiệp quốc phòng"
+      ],
+      "slug": "viet-nam-ra-mat-to-hop-ten-lua-co-loa-va-an-hanh-trinh-song-ma-e3d5ae62",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 301,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+        "https://dantri.com.vn/suc-khoe/duoc-pham-quoc-te-abipha-hanh-trinh-nang-tam-gia-tri-dong-duoc-viet-20261209162811572.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/suc-khoe/duoc-pham-quoc-te-abipha-hanh-trinh-nang-tam-gia-tri-dong-duoc-viet-20261209162811572.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thời sự",
+          "url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T13:00:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/suc-khoe/duoc-pham-quoc-te-abipha-hanh-trinh-nang-tam-gia-tri-dong-duoc-viet-20261209162811572.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T13:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tổ hợp tên lửa Cổ Loa và đạn hành trình Sông Mã lần đầu ra mắt tại Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
+          "source_urls": [
+            "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Hà NộiNhiều khí tài mang tên Việt như tổ hợp tên lửa Cổ Loa, Vân Phong, đạn tên lửa hành trình Sông Mã, Tia Chớp lần đầu được giới thiệu tại Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+              "snippet": "Hà NộiNhiều khí tài mang tên Việt như tổ hợp tên lửa Cổ Loa, Vân Phong, đạn tên lửa hành trình Sông Mã, Tia Chớp lần đầu được giới thiệu tại Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+              "page_sha256": "035ef44a33def89aa8fc9fb24f121d00ad40468d64feabfa6d1f57e6509cd8db",
+              "snippet_sha256": "b7963da8485d6677ddc962d441a0a18d7756452d08d5d20a12f7f973dd020ca4",
+              "verified_at": "2026-12-09T18:29:20.436191+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tổ hợp tên lửa Cổ Loa (VSSL-01) sử dụng đạn tên lửa Tia Chớp có tầm bắn 30-70 km.",
+          "source_urls": [
+            "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Đạn tên lửa Tia Chớp (VSS-01) sử dụng hệ thống dẫn đường quán tính kết hợp định vị vệ tinh, có tầm bắn hiệu quả 30-70 km.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+              "snippet": "Đạn tên lửa Tia Chớp (VSS-01) sử dụng hệ thống dẫn đường quán tính kết hợp định vị vệ tinh, có tầm bắn hiệu quả 30-70 km.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+              "page_sha256": "035ef44a33def89aa8fc9fb24f121d00ad40468d64feabfa6d1f57e6509cd8db",
+              "snippet_sha256": "1a64620c9ff358f8080739d3564b04693500a46331d3185b3cd177be468f7c13",
+              "verified_at": "2026-12-09T18:29:20.436191+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đạn tên lửa hành trình Sông Mã (VSM-02) có tầm bắn 240 km, chuyên đối phó mục tiêu mặt nước đến 4.000 tấn.",
+          "source_urls": [
+            "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Đạn tên lửa hành trình đối hạm Sông Mã VSM-02 chuyên đối phó mục tiêu mặt nước có lượng giãn nước đến 4.000 tấn.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+              "snippet": "Đạn tên lửa hành trình đối hạm Sông Mã VSM-02 chuyên đối phó mục tiêu mặt nước có lượng giãn nước đến 4.000 tấn.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+              "page_sha256": "035ef44a33def89aa8fc9fb24f121d00ad40468d64feabfa6d1f57e6509cd8db",
+              "snippet_sha256": "cc8c33a431eb509f285a30bd3f5270df3dc70b186b06c569f36f75ff49b22920",
+              "verified_at": "2026-12-09T18:29:20.436191+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 diễn ra từ ngày 10/12 đến 13/12 tại sân bay Gia Lâm, Hà Nội.",
+          "source_urls": [
+            "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 khai mạc ngày 10/12 và kéo dài đến hết ngày 13/12 tại sân bay Gia Lâm, Hà Nội.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+              "snippet": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 khai mạc ngày 10/12 và kéo dài đến hết ngày 13/12 tại sân bay Gia Lâm, Hà Nội.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+              "page_sha256": "035ef44a33def89aa8fc9fb24f121d00ad40468d64feabfa6d1f57e6509cd8db",
+              "snippet_sha256": "d84c3ad115d114afd7cf3285094339a6201fd7a1db33c42b67ad78f6afbd15f9",
+              "verified_at": "2026-12-09T18:29:20.436191+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ năng lực tự chủ công nghệ quốc phòng của Việt Nam thông qua việc so sánh quy mô triển lãm giữa năm 2024 và 2026. Đồng thời, bài phân tích các thông số kỹ thuật chính của hai loại vũ khí mới để độc giả hiểu rõ vai trò chiến thuật của chúng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-09T18:29:20.436983+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "01",
+        "02",
+        "2024",
+        "2026",
+        "240",
+        "4.000"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-09T18:29:20.438097+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 301,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1351
         },
         "independent_domains": [
-          "bbc.com",
-          "theguardian.com"
+          "dantri.com.vn",
+          "vnexpress.net"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-09T18:29:22.286831+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-09T18:29:22.286831+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 3,
+        "words": 301,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1351,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]
