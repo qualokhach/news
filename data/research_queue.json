@@ -2201,7 +2201,7 @@
   },
   {
     "queue_id": "c5419b3e493f845616a2",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-09T06:14:23.427298+00:00",
     "expires_at": "2026-12-12T06:11:31.706970+00:00",
     "category_hint": "vietnam",
@@ -2782,7 +2782,8 @@
       ]
     },
     "research_ready_at": "2026-12-09T06:14:23.427327+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "chu-tich-quoc-hoi-tran-thanh-man-sap-tham-chinh-thuc-kazakhstan-va-nga-489de01b"
   },
   {
     "queue_id": "tong-thong-ukraine-thuc-giuc-my-gay-ap-luc-len-nga-trong-boi-canh-nguy-c-6fbb7a23",
@@ -84940,7 +84941,7 @@
   },
   {
     "queue_id": "tro-ly-cua-tong-thong-trump-oi-mat-voi-su-chu-y-qua-cac-tuyen-bo-y-te-va-55a80fe1",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-09T06:15:49.435305+00:00",
     "expires_at": "2026-12-09T18:15:49.435305+00:00",
     "source_urls": [
@@ -84957,7 +84958,7 @@
       "source_url": "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims",
       "published_at": "2026-12-08T20:28:57+00:00",
       "fetched_at": "2026-12-09T06:15:59.209013+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-09T07:09:07.526538+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -85134,28 +85135,43 @@
         "2020"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-09T06:15:59.210498+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-09T07:09:07.526538+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 280,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1243
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "cnbc.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1243,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "cnbc.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-09 14:09"
+    },
+    "published_at": "2026-12-09T07:09:07.526538+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "houthi-tan-cong-toa-nha-kingdom-tower-o-riyadh-lam-bi-thuong-13-nguoi-a0a7fad4",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-09T06:15:49.435305+00:00",
     "expires_at": "2026-12-10T06:15:49.435305+00:00",
     "source_urls": [
@@ -85174,7 +85190,7 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-09T05:46:52+00:00",
       "fetched_at": "2026-12-09T06:16:37.679987+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-09T07:09:07.526538+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -85389,30 +85405,40 @@
         "13"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-09T06:16:37.681320+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-09T07:09:07.526538+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 268,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1215
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "bbc.com",
-          "euronews.com",
-          "theguardian.com",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1215,
+          "source_access": [
+            {
+              "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "euronews.com",
+            "theguardian.com",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-09 14:09"
+    },
+    "published_at": "2026-12-09T07:09:07.526538+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "nvidia-oi-mat-suc-ep-giai-trinh-ve-oi-tac-va-mang-luoi-chuyen-huong-chip-292fd113",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-09T06:15:49.435305+00:00",
     "expires_at": "2026-12-10T06:15:49.435305+00:00",
     "source_urls": [
@@ -85428,7 +85454,7 @@
       "source_url": "https://dantri.com.vn/kinh-doanh/nvidia-truoc-suc-ep-giai-trinh-ve-ba-chu-xinh-dep-cua-doi-tac-20261209112248805.htm",
       "published_at": "2026-12-09T04:31:45+00:00",
       "fetched_at": "2026-12-09T06:16:51.202545+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-09T07:09:07.526538+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -85613,22 +85639,269 @@
         "2,5"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-09T06:16:51.203704+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-09T07:09:07.526538+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 292,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1353
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1353,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/kinh-doanh/nvidia-truoc-suc-ep-giai-trinh-ve-ba-chu-xinh-dep-cua-doi-tac-20261209112248805.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-09 14:09"
+    },
+    "published_at": "2026-12-09T07:09:07.526538+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "chu-tich-quoc-hoi-tran-thanh-man-sap-tham-chinh-thuc-kazakhstan-va-nga-489de01b",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-09T07:08:48.072723+00:00",
+    "expires_at": "2026-12-10T07:08:48.072723+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+      "https://thanhnien.vn/chi-huy-hai-quan-syria-thiet-mang-o-a-rap-xe-ut-nghi-do-houthi-185261204154617498.htm"
+    ],
+    "article": {
+      "id": "chu-tich-quoc-hoi-tran-thanh-man-sap-tham-chinh-thuc-kazakhstan-va-nga-489de01b",
+      "title": "Chủ tịch Quốc hội Trần Thanh Mẫn sắp thăm chính thức Kazakhstan và Nga",
+      "summary": "Theo thông cáo của Bộ Ngoại giao, Chủ tịch Quốc hội Trần Thanh Mẫn cùng Phu nhân và đoàn đại biểu cấp cao Việt Nam sẽ thăm chính thức Kazakhstan và Nga từ ngày 8 đến 13-12 tới.",
+      "category": "vietnam",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+      "published_at": "2026-12-05T12:09:00+00:00",
+      "fetched_at": "2026-12-09T07:09:05.988296+00:00",
+      "appnho_published_at": "2026-12-09T07:09:07.526538+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Theo thông cáo của Bộ Ngoại giao công bố ngày 5-12, Chủ tịch Quốc hội Trần Thanh Mẫn cùng Phu nhân và đoàn đại biểu cấp cao Việt Nam sẽ bắt đầu chuyến thăm chính thức Kazakhstan và Nga từ ngày 8 đến 13-12 tới đây.",
+        "Chuyến thăm chính thức Kazakhstan diễn ra theo lời mời của Chủ tịch Kurultai (Quốc hội) Kazakhstan Aibek Dadebay. Quan hệ ngoại giao giữa hai nước được thiết lập vào năm 1992 và nâng cấp lên Đối tác chiến lược vào tháng 5-2025 sau chuyến thăm của Tổng Bí thư, Chủ tịch nước Tô Lâm. Trong 10 tháng đầu năm 2026, kim ngạch thương mại song phương đạt 614,8 triệu USD, tăng 41,2% so với cùng kỳ năm trước.",
+        "Tại Liên bang Nga, Chủ tịch Quốc hội Trần Thanh Mẫn nhận lời mời của Chủ tịch Duma Quốc gia Vyacheslav Volodin để thăm chính thức và đồng chủ trì Phiên họp lần thứ 5 Ủy ban hợp tác liên Nghị viện giữa Quốc hội Việt Nam và Duma Quốc gia Nga. Theo Bộ Ngoại giao, trong 10 tháng đầu năm 2026, kim ngạch thương mại hai chiều với Nga đạt 4,46 tỉ USD, trong khi phía Nga có 253 dự án đầu tư với tổng vốn đăng ký khoảng 1,09 tỉ USD tính đến hết tháng 10-2026."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Chủ tịch Quốc hội Trần Thanh Mẫn thăm chính thức Kazakhstan và Nga từ ",
+      "meta_description": "Chủ tịch Quốc hội Trần Thanh Mẫn cùng Phu nhân sắp thăm chính thức Kazakhstan và Nga từ ngày 8 đến 13-12 theo lời mời của lãnh đạo nghị viện hai nước.",
+      "keywords": [
+        "Chủ tịch Quốc hội Trần Thanh Mẫn",
+        "thăm Kazakhstan",
+        "thăm Nga",
+        "Bộ Ngoại giao",
+        "hợp tác liên nghị viện"
+      ],
+      "slug": "chu-tich-quoc-hoi-tran-thanh-man-sap-tham-chinh-thuc-kazakhstan-va-nga-489de01b",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 223,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+        "https://thanhnien.vn/chi-huy-hai-quan-syria-thiet-mang-o-a-rap-xe-ut-nghi-do-houthi-185261204154617498.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/chi-huy-hai-quan-syria-thiet-mang-o-a-rap-xe-ut-nghi-do-houthi-185261204154617498.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-05T12:09:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/chi-huy-hai-quan-syria-thiet-mang-o-a-rap-xe-ut-nghi-do-houthi-185261204154617498.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T08:57:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Theo thông cáo của Bộ Ngoại giao ngày 5-12, Chủ tịch Quốc hội Trần Thanh Mẫn cùng Phu nhân và đoàn đại biểu cấp cao Việt Nam sẽ thăm chính thức Kazakhstan và Nga từ ngày 8 đến 13-12.",
+          "source_urls": [
+            "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo thông cáo của Bộ Ngoại giao ngày 5-12,Chủ tịch Quốc hội Trần Thanh Mẫncùng Phu nhân và đoàn đại biểu cấp cao Việt Nam sẽ có chuyến công tác Kazakhstan và Nga từ ngày 8 đến 13-12 tới đây.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+              "snippet": "Theo thông cáo của Bộ Ngoại giao ngày 5-12,Chủ tịch Quốc hội Trần Thanh Mẫncùng Phu nhân và đoàn đại biểu cấp cao Việt Nam sẽ có chuyến công tác Kazakhstan và Nga từ ngày 8 đến 13-12 tới đây.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+              "page_sha256": "6172c94de13eb9d0f6435357d61b6e166fae552c25be4d23d7633048388049b7",
+              "snippet_sha256": "7d7c8f8d16c030389cc9ef643515e5e41222a92242fb388749bd4c93ae6ea9c4",
+              "verified_at": "2026-12-09T07:09:05.987517+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chuyến thăm Kazakhstan diễn ra theo lời mời của Chủ tịch Kurultai (Quốc hội) Kazakhstan Aibek Dadebay.",
+          "source_urls": [
+            "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Chuyến thăm chính thức Kazakhstan của Chủ tịch Quốc hội và Phu nhân diễn ra theo lời mời của Chủ tịch Kurultai (Quốc hội) Kazakhstan Aibek Dadebay.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+              "snippet": "Chuyến thăm chính thức Kazakhstan của Chủ tịch Quốc hội và Phu nhân diễn ra theo lời mời của Chủ tịch Kurultai (Quốc hội) Kazakhstan Aibek Dadebay.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+              "page_sha256": "6172c94de13eb9d0f6435357d61b6e166fae552c25be4d23d7633048388049b7",
+              "snippet_sha256": "e904a33503ddb716c2f03eace1dc99579ffd0874f2dcfa83d2b7e03e17b1233a",
+              "verified_at": "2026-12-09T07:09:05.987517+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chủ tịch Quốc hội Trần Thanh Mẫn thăm chính thức Nga và đồng chủ trì Phiên họp lần thứ 5 Ủy ban hợp tác liên Nghị viện theo lời mời của Chủ tịch Duma Quốc gia Vyacheslav Volodin.",
+          "source_urls": [
+            "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Cũng theo Bộ Ngoại giao, nhận lời mời của Chủ tịch Duma Quốc gia, Quốc hội Liên bang Nga Vyacheslav Volodin, Chủ tịch Quốc hội Trần Thanh Mẫn và Phu nhân thăm chính thức Nga, đồng chủ trì Phiên họp lần thứ 5 Ủy ban hợp tác liên Nghị viện giữa Quốc hội Việt Nam và Duma Quốc gia, Quốc hội Liên bang Nga.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+              "snippet": "Cũng theo Bộ Ngoại giao, nhận lời mời của Chủ tịch Duma Quốc gia, Quốc hội Liên bang Nga Vyacheslav Volodin, Chủ tịch Quốc hội Trần Thanh Mẫn và Phu nhân thăm chính thức Nga, đồng chủ trì Phiên họp lần thứ 5 Ủy ban hợp tác liên Nghị viện giữa Quốc hội Việt Nam và Duma Quốc gia, Quốc hội Liên bang Nga.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+              "page_sha256": "6172c94de13eb9d0f6435357d61b6e166fae552c25be4d23d7633048388049b7",
+              "snippet_sha256": "8399fb98c11ab7ed15b63ec217437346f0e667755c3323e74dd795008ca64633",
+              "verified_at": "2026-12-09T07:09:05.987517+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Kim ngạch thương mại 10 tháng đầu năm 2026 với Kazakhstan đạt 614,8 triệu USD (tăng 41,2%) và với Nga đạt 4,46 tỉ USD.",
+          "source_urls": [
+            "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "10 tháng đầu năm 2026, kim ngạch song phương đạt 614,8 triệu USD, tăng 41,2% so với cùng kỳ năm 2025.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+              "snippet": "10 tháng đầu năm 2026, kim ngạch song phương đạt 614,8 triệu USD, tăng 41,2% so với cùng kỳ năm 2025.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+              "page_sha256": "6172c94de13eb9d0f6435357d61b6e166fae552c25be4d23d7633048388049b7",
+              "snippet_sha256": "8a62d47374e99736f4704e5f8e768ba70fa088d4129c6151c34a795511fc6a0e",
+              "verified_at": "2026-12-09T07:09:05.987517+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ lịch trình chuyến công tác đối ngoại quan trọng của Chủ tịch Quốc hội Trần Thanh Mẫn đến hai đối tác lớn tại khu vực Á - Âu. Cung cấp bối cảnh quan hệ ngoại giao, số liệu kim ngạch thương mại cập nhật trong 10 tháng đầu năm 2026 và các thỏa thuận hợp tác nghị viện song phương.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-09T07:09:05.988365+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1,09",
+        "10",
+        "1992",
+        "2025",
+        "2026",
+        "253",
+        "4,46",
+        "41,2",
+        "5",
+        "614,8"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-09T07:09:07.526538+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 223,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1066,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-09 14:09"
+    },
+    "published_at": "2026-12-09T07:09:07.526538+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
