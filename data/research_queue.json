@@ -2115,7 +2115,7 @@
   },
   {
     "queue_id": "71750e31776b2ebef1a4",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-09T23:45:55.073928+00:00",
     "expires_at": "2026-12-12T23:43:20.024919+00:00",
     "category_hint": "world",
@@ -2679,11 +2679,12 @@
       ]
     },
     "research_ready_at": "2026-12-09T23:45:55.073947+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "giam-oc-fbi-kash-patel-co-chuyen-cong-du-bat-ngo-toi-moscow-560f04f0"
   },
   {
     "queue_id": "82b033fd6592540eb225",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-09T23:45:54.726778+00:00",
     "expires_at": "2026-12-12T23:43:20.024919+00:00",
     "category_hint": "vietnam",
@@ -4379,13 +4380,14 @@
       ]
     },
     "research_ready_at": "2026-12-09T23:45:54.726800+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ra-mat-thuong-hieu-asahi-life-tai-viet-nam-buoc-i-chien-luoc-quoc-te-dc95a244"
   },
   {
     "queue_id": "f6dbf47ff63775382aeb",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-09T23:45:45.810558+00:00",
-    "expires_at": "2026-12-12T23:43:20.024919+00:00",
+    "expires_at": "2026-12-13T00:23:15.141223+00:00",
     "category_hint": "vietnam",
     "lead_title": "Bán kết U17 World Cup 2026: Đại diện châu Phi thách thức ứng viên vô địch",
     "source_urls": [
@@ -5341,11 +5343,14 @@
       ]
     },
     "research_ready_at": "2026-12-09T23:45:45.810580+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[6] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[6] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_led",
+    "write_attempts": 1,
+    "next_write_after": "2026-12-10T04:23:15.141223+00:00"
   },
   {
     "queue_id": "cc01969f969cd8c95a5d",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-09T23:45:34.203340+00:00",
     "expires_at": "2026-12-12T23:43:20.024919+00:00",
     "category_hint": "technology",
@@ -5934,7 +5939,8 @@
       ]
     },
     "research_ready_at": "2026-12-09T23:45:34.203359+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "openai-trien-khai-cac-bien-phap-can-thiep-moi-tren-chatgpt-nham-ngan-cha-cb40c27a"
   },
   {
     "queue_id": "f4ba33d08c535c489886",
@@ -87335,7 +87341,7 @@
   },
   {
     "queue_id": "su-sac-sao-cua-kylian-mbappe-va-real-madrid-trong-chien-thang-truoc-arse-72343516",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-09T23:46:51.171755+00:00",
     "expires_at": "2026-12-10T23:46:51.171755+00:00",
     "source_urls": [
@@ -87354,7 +87360,7 @@
       "source_url": "https://tuoitre.vn/mbappe-pha-ky-luc-champions-league-cua-messi-real-madrid-giu-mach-toan-thang-100261210045402635.htm",
       "published_at": "2026-12-09T23:12:00+00:00",
       "fetched_at": "2026-12-09T23:46:56.022849+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-10T00:33:46.203521+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -87603,26 +87609,36 @@
         "88"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-09T23:46:56.024253+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-10T00:33:46.203521+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 388,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1807
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "bbc.com",
-          "cbssports.com",
-          "dantri.com.vn",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1807,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/mbappe-pha-ky-luc-champions-league-cua-messi-real-madrid-giu-mach-toan-thang-100261210045402635.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "cbssports.com",
+            "dantri.com.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-10 07:33"
+    },
+    "published_at": "2026-12-10T00:33:46.203521+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "nvidia-giam-luong-ceo-jensen-huang-xuong-1-usd-sau-be-boi-lien-quan-en-t-2d28804a",
@@ -88072,5 +88088,666 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "giam-oc-fbi-kash-patel-co-chuyen-cong-du-bat-ngo-toi-moscow-560f04f0",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-10T00:23:15.141223+00:00",
+    "expires_at": "2026-12-11T00:23:15.141223+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+      "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
+    ],
+    "article": {
+      "id": "giam-oc-fbi-kash-patel-co-chuyen-cong-du-bat-ngo-toi-moscow-560f04f0",
+      "title": "Giám đốc FBI Kash Patel có chuyến công du bất ngờ tới Moscow",
+      "summary": "Giám đốc Cục Điều tra Liên bang Mỹ (FBI) Kash Patel đã có chuyến thăm không báo trước tới Moscow, đánh dấu chuyến công tác đầu tiên của người đứng đầu cơ quan này tới Nga kể từ năm 2013.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+      "published_at": "2026-12-09T22:38:09+00:00",
+      "fetched_at": "2026-12-10T00:23:18.291299+00:00",
+      "appnho_published_at": "2026-12-10T00:33:46.203521+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Giám đốc Cục Điều tra Liên bang Mỹ (FBI) Kash Patel vừa thực hiện chuyến thăm không báo trước tới thủ đô Moscow của Nga, theo thông tin được ghi nhận trong tuần này. Chuyến đi bắt đầu từ ngày Chủ nhật khi ông Patel đến Moscow trên một máy bay của chính phủ Mỹ và rời đi vào ngày thứ Ba.",
+        "Phía FBI xác nhận ông Patel vừa trở về sau các cuộc gặp với các đối tác nhằm thúc đẩy sứ mệnh an ninh quốc gia Mỹ và bảo vệ quê nhà. Theo các nguồn tin tường thuật lại, trong chuyến đi này, người đứng đầu FBI đã có cuộc gặp với Giám đốc Cơ quan An ninh Liên bang Nga (FSB) Alexander Bortnikov.",
+        "Sự kiện này đánh dấu chuyến thăm Moscow đầu tiên của một giám đốc FBI kể từ chuyến đi của ông Robert Mueller vào năm 2013 dưới thời chính quyền Tổng thống Barack Obama. Chuyến công tác diễn ra trong bối cảnh quan hệ tình báo và an ninh giữa hai nước tiếp tục đối mặt với nhiều thận trọng từ phía giới chức Mỹ."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Giám đốc FBI Kash Patel thăm Moscow lần đầu tiên kể từ năm 2013",
+      "meta_description": "Giám đốc FBI Kash Patel thực hiện chuyến thăm không báo trước tới Moscow, gặp gỡ các quan chức Nga trong chuyến công du đầu tiên của lãnh đạo FBI tới đây trong ",
+      "keywords": [
+        "Kash Patel",
+        "FBI",
+        "Moscow",
+        "Nga",
+        "Mỹ"
+      ],
+      "slug": "giam-oc-fbi-kash-patel-co-chuyen-cong-du-bat-ngo-toi-moscow-560f04f0",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 191,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+        "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
+      ],
+      "source_links": [
+        "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T22:38:09+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-04T17:42:40+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Giám đốc FBI Kash Patel đã có chuyến thăm không báo trước tới Moscow bằng máy bay chính phủ Mỹ từ Chủ nhật đến thứ Ba.",
+          "source_urls": [
+            "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The FBI director,Kash Patel, made an unannounced visit to Moscow on Sunday, becoming the first head of the US agency to travel to Russia in over a decade.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+              "snippet": "The FBI director,Kash Patel, made an unannounced visit to Moscow on Sunday, becoming the first head of the US agency to travel to Russia in over a decade.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+              "page_sha256": "e96de56df2039ae099c4ec52ab8e546d73b96c91648ba27c0e5f418c71c87928",
+              "snippet_sha256": "1f1dd8a9d841982a49045d7b03eb81c1e77502cf7d351b37bb542b4a8abfc6fe",
+              "verified_at": "2026-12-10T00:23:18.290825+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đây là chuyến thăm Moscow đầu tiên của một giám đốc FBI kể từ chuyến đi của Robert Mueller vào năm 2013.",
+          "source_urls": [
+            "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
+          ],
+          "importance": "core",
+          "evidence_snippet": "It marks the first trip to Moscow by an FBI director since Robert Mueller’s visit in 2013, during Barack Obama’s administration.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+              "snippet": "It marks the first trip to Moscow by an FBI director since Robert Mueller’s visit in 2013, during Barack Obama’s administration.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+              "page_sha256": "e96de56df2039ae099c4ec52ab8e546d73b96c91648ba27c0e5f418c71c87928",
+              "snippet_sha256": "bfb21de79b21d9886f077f82314e6cf1ebd27fb2fd0d71f5355f9ffc4da34bef",
+              "verified_at": "2026-12-10T00:23:18.290825+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ông Patel được cho là đã gặp Giám đốc Cơ quan An ninh Liên bang Nga Alexander Bortnikov trong chuyến đi này.",
+          "source_urls": [
+            "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Patel arrived in Moscow on Sunday via a US government plane and then left on Tuesday, Axios reported, citing several sources familiar with the matter, who added that Patel met with Russia’s Federal Security Service director Alexander Bortnikov.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+              "snippet": "Patel arrived in Moscow on Sunday via a US government plane and then left on Tuesday, Axios reported, citing several sources familiar with the matter, who added that Patel met with Russia’s Federal Security Service director Alexander Bortnikov.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+              "page_sha256": "e96de56df2039ae099c4ec52ab8e546d73b96c91648ba27c0e5f418c71c87928",
+              "snippet_sha256": "c175df71f1b822522b55040b50c46d88c313408fb5a6d950443bf97157133710",
+              "verified_at": "2026-12-10T00:23:18.290825+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết cung cấp thông tin cập nhật về chuyến công du hiếm hoi của người đứng đầu FBI tới Nga, đồng thời làm rõ mốc thời gian so với các chuyến thăm trước đó của lãnh đạo cơ quan này.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-10T00:23:18.291367+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2013"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-10T00:33:46.203521+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 191,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 888,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "npr.org",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-10 07:33"
+    },
+    "published_at": "2026-12-10T00:33:46.203521+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "ra-mat-thuong-hieu-asahi-life-tai-viet-nam-buoc-i-chien-luoc-quoc-te-dc95a244",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-10T00:23:15.141223+00:00",
+    "expires_at": "2026-12-11T00:23:15.141223+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+      "https://thanhnien.vn/sieu-tri-nho-the-gioi-2026-chao-viet-nam-185261209231337808.htm"
+    ],
+    "article": {
+      "id": "ra-mat-thuong-hieu-asahi-life-tai-viet-nam-buoc-i-chien-luoc-quoc-te-dc95a244",
+      "title": "Ra mắt thương hiệu Asahi Life tại Việt Nam: Bước đi chiến lược quốc tế",
+      "summary": "Asahi Life chính thức ra mắt thương hiệu tại Việt Nam vào ngày 2/12, đánh dấu cột mốc quan trọng trong chiến lược phát triển quốc tế sau thương vụ nhận chuyển nhượng 100% vốn MVI Life.",
+      "category": "vietnam",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+      "published_at": "2026-12-09T12:02:03+00:00",
+      "fetched_at": "2026-12-10T00:23:22.375556+00:00",
+      "appnho_published_at": "2026-12-10T00:33:46.203521+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Công ty TNHH Bảo hiểm Nhân thọ Asahi Việt Nam (Asahi Life) vừa tổ chức lễ ra mắt thương hiệu với chủ đề “Sớm mai hé mở” vào ngày 2/12. Sự kiện này diễn ra sau khi Asahi Mutual Life Insurance Company (Nhật Bản) hoàn tất việc nhận chuyển nhượng 100% vốn điều lệ của Công ty TNHH Bảo hiểm Nhân thọ MVI (MVI Life), đánh dấu thương vụ M&A đầu tiên của doanh nghiệp này tại thị trường nước ngoài.",
+        "Được thành lập từ năm 1888, Asahi Mutual Life Insurance Company hiện phục vụ hơn 3 triệu khách hàng tại Nhật Bản. Việc lựa chọn Việt Nam làm thị trường quốc tế đầu tiên xuất phát từ tiềm năng tăng trưởng kinh tế, quy mô dân số, dư địa phát triển của ngành bảo hiểm cũng như những nét tương đồng về văn hóa giữa hai quốc gia. Doanh nghiệp hoạt động theo Giấy phép điều chỉnh số 64/GPĐC9/KDBH do Bộ Tài chính cấp ngày 27/10/2026.",
+        "Trong giai đoạn đầu triển khai hoạt động, Asahi Life tập trung đầu tư vào nguồn nhân lực bản địa, củng cố năng lực phân phối và đưa các giải pháp bảo hiểm phù hợp đến khách hàng. Doanh nghiệp định hướng phát triển mô hình phân phối đa kênh gồm kênh tư vấn viên, hợp tác ngân hàng (bancassurance) và các kênh kỹ thuật số.",
+        "Bên cạnh đó, trong khuôn khổ lễ ra mắt, Asahi Life đã ký kết thỏa thuận hợp tác với Medlatec, Nam A Bank, JVI và Nura nhằm phát huy thế mạnh của các bên trong lĩnh vực tài chính và chăm sóc sức khỏe, qua đó từng bước hiện thực hóa cam kết đồng hành dài hạn tại thị trường trong nước."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Ra mắt thương hiệu Asahi Life tại Việt Nam trong chiến lược quốc tế",
+      "meta_description": "Asahi Life tổ chức lễ ra mắt thương hiệu tại Việt Nam sau khi hoàn tất nhận chuyển nhượng MVI Life, định hướng phát triển mạng lưới bảo hiểm đa kênh.",
+      "keywords": [
+        "Asahi Life",
+        "bảo hiểm nhân thọ",
+        "MVI Life",
+        "Asahi Mutual Life Insurance",
+        "thị trường Việt Nam"
+      ],
+      "slug": "ra-mat-thuong-hieu-asahi-life-tai-viet-nam-buoc-i-chien-luoc-quoc-te-dc95a244",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 295,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+        "https://thanhnien.vn/sieu-tri-nho-the-gioi-2026-chao-viet-nam-185261209231337808.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/sieu-tri-nho-the-gioi-2026-chao-viet-nam-185261209231337808.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T12:02:03+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/sieu-tri-nho-the-gioi-2026-chao-viet-nam-185261209231337808.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T23:30:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Asahi Life tổ chức lễ ra mắt thương hiệu tại Việt Nam vào ngày 2/12 sau thương vụ mua lại MVI Life.",
+          "source_urls": [
+            "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "(Dân trí) - Sau thương vụ mua lại MVI Life - thương vụ M&A đầu tiên của Asahi Mutual Life Insurance (Nhật Bản) tại thị trường nước ngoài, Asahi Life tổ chức lễ ra mắt thương hiệu tại Việt Nam vào ngày 2/12.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+              "snippet": "(Dân trí) - Sau thương vụ mua lại MVI Life - thương vụ M&A đầu tiên của Asahi Mutual Life Insurance (Nhật Bản) tại thị trường nước ngoài, Asahi Life tổ chức lễ ra mắt thương hiệu tại Việt Nam vào ngày 2/12.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+              "page_sha256": "64847f492497415401734f02cf09413a05472d281269b25d295983e4c5768136",
+              "snippet_sha256": "58d58b3f21f2815a7cc152dbbcd7d5d8f64d5bca47c748c2cc6ae0af0fc8ba9f",
+              "verified_at": "2026-12-10T00:23:22.374853+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Asahi Mutual Life Insurance Company thành lập năm 1888 và phục vụ hơn 3 triệu khách hàng tại Nhật Bản.",
+          "source_urls": [
+            "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Được thành lập năm 1888, Asahi Mutual Life Insurance Company là doanh nghiệp bảo hiểm nhân thọ có lịch sử lâu đời tại Nhật Bản, hiện phục vụ hơn 3 triệu khách hàng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+              "snippet": "Được thành lập năm 1888, Asahi Mutual Life Insurance Company là doanh nghiệp bảo hiểm nhân thọ có lịch sử lâu đời tại Nhật Bản, hiện phục vụ hơn 3 triệu khách hàng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+              "page_sha256": "64847f492497415401734f02cf09413a05472d281269b25d295983e4c5768136",
+              "snippet_sha256": "85dd6f155f163909d7e0c0d198362ccc680bd6ac2e4429df000e6ec1141ee580",
+              "verified_at": "2026-12-10T00:23:22.374853+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Công ty hoạt động theo Giấy phép điều chỉnh số 64/GPĐC9/KDBH do Bộ Tài chính cấp ngày 27/10/2026.",
+          "source_urls": [
+            "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Công ty hiện hoạt động dưới tên gọi mới theo Giấy phép điều chỉnh số 64/GPĐC9/KDBH do Bộ Tài chính cấp ngày 27/10/2026.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+              "snippet": "Công ty hiện hoạt động dưới tên gọi mới theo Giấy phép điều chỉnh số 64/GPĐC9/KDBH do Bộ Tài chính cấp ngày 27/10/2026.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+              "page_sha256": "64847f492497415401734f02cf09413a05472d281269b25d295983e4c5768136",
+              "snippet_sha256": "6ab6e3a2a13e82cf66553c03e1b56e6cf4bc4057fded55b2b9caadd4801e9143",
+              "verified_at": "2026-12-10T00:23:22.374853+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Asahi Life ký kết thỏa thuận hợp tác với Medlatec, Nam A Bank, JVI và Nura tại sự kiện ra mắt.",
+          "source_urls": [
+            "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Trong khuôn khổ lễ ra mắt, Asahi Life đã ký kết thỏa thuận hợp tác với Medlatec, Nam A Bank, JVI và Nura nhằm phát huy thế mạnh của các bên trong lĩnh vực tài chính và chăm sóc sức khỏe.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+              "snippet": "Trong khuôn khổ lễ ra mắt, Asahi Life đã ký kết thỏa thuận hợp tác với Medlatec, Nam A Bank, JVI và Nura nhằm phát huy thế mạnh của các bên trong lĩnh vực tài chính và chăm sóc sức khỏe.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+              "page_sha256": "64847f492497415401734f02cf09413a05472d281269b25d295983e4c5768136",
+              "snippet_sha256": "0bf90ffb2d4ef04f299e20f33dec22d6de174ae25f37fb45df1ab4a399325e93",
+              "verified_at": "2026-12-10T00:23:22.374853+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh chiến lược quốc tế của Asahi Mutual Life Insurance khi chọn Việt Nam làm điểm đến đầu tiên ngoài Nhật Bản. Tác phẩm tổng hợp thông tin về quá trình chuyển đổi từ MVI Life và các định hướng phân phối đa kênh.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-10T00:23:22.375633+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "100",
+        "1888",
+        "3",
+        "64",
+        "9"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-10T00:33:46.203521+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 295,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1420,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/kinh-doanh/ra-mat-thuong-hieu-asahi-life-viet-nam-trong-chien-luoc-phat-trien-quoc-te-20261209160620827.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-10 07:33"
+    },
+    "published_at": "2026-12-10T00:33:46.203521+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "openai-trien-khai-cac-bien-phap-can-thiep-moi-tren-chatgpt-nham-ngan-cha-cb40c27a",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-10T00:23:15.141223+00:00",
+    "expires_at": "2026-12-11T00:23:15.141223+00:00",
+    "source_urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
+    ],
+    "article": {
+      "id": "openai-trien-khai-cac-bien-phap-can-thiep-moi-tren-chatgpt-nham-ngan-cha-cb40c27a",
+      "title": "OpenAI triển khai các biện pháp can thiệp mới trên ChatGPT nhằm ngăn chặn nguy cơ bạo lực",
+      "summary": "OpenAI vừa công bố loạt cơ chế bảo vệ và can thiệp tự động mới trên chatbot ChatGPT, sau khi các tài liệu tòa án hé lộ chi tiết về các đoạn hội thoại liên quan đến vụ xả súng tại Tumbler Ridge.",
+      "category": "technology",
+      "source_name": "The Verge - All",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "published_at": "2026-12-09T23:19:04+00:00",
+      "fetched_at": "2026-12-10T00:33:44.502575+00:00",
+      "appnho_published_at": "2026-12-10T00:33:46.203521+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Công ty trí tuệ nhân tạo OpenAI vừa công bố các biện pháp bảo vệ và can thiệp mới trong hệ thống chatbot ChatGPT. Các cơ chế này được thiết kế để xử lý nhanh chóng các tương tác có khả năng gây hại, bao gồm cảnh báo tự động trong đoạn chat, kết thúc cuộc hội thoại và hạn chế quyền truy cập tài khoản của người dùng.",
+        "Theo thông báo từ phía công ty, các tính năng mới nhằm mục tiêu hỗ trợ giải quyết những tình huống khi người dùng thể hiện sự quan tâm dai dẳng và đáng lo ngại đối với bạo lực. Trong quá trình thử nghiệm, các tài khoản được kích hoạt nhóm bảo vệ này đã gửi ít hơn 43% tin nhắn bị hệ thống đánh dấu là có nguy cơ tiềm ẩn gây hại cho người khác.",
+        "Động thái cập nhật tính năng diễn ra ngay sau khi các tài liệu tòa án được công bố, liên quan đến vụ xả súng hàng loạt tại Tumbler Ridge, Canada. Các hồ sơ vụ án cho thấy những nội dung trao đổi chi tiết giữa nghi phạm và chatbot trước thời điểm xảy ra sự việc, làm dấy lên những tranh cãi pháp lý lớn về trách nhiệm của các nhà phát triển trí tuệ nhân tạo đối với hành vi của người dùng.",
+        "Để xây dựng hệ thống can thiệp mới, OpenAI đã phối hợp cùng Moonshot, một tổ chức chuyên nghiên cứu và phát triển công nghệ nhằm nhận diện cũng như ngăn chặn các hình thức lạm dụng và bạo lực trực tuyến. Quá trình hợp tác tập trung vào việc xác định thời điểm phù hợp để can thiệp sớm và thiết kế các thông báo hỗ trợ người dùng khi cuộc trò chuyện bị dừng lại hoặc tài khoản bị tạm khóa."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "OpenAI công bố biện pháp can thiệp mới trên ChatGPT trước áp lực pháp ",
+      "meta_description": "OpenAI giới thiệu các cơ chế cảnh báo và tạm dừng tài khoản mới trên ChatGPT nhằm xử lý các cuộc hội thoại có nguy cơ bạo lực đối với người khác.",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "bạo lực",
+        "Moonshot",
+        "Tumbler Ridge"
+      ],
+      "slug": "openai-trien-khai-cac-bien-phap-can-thiep-moi-tren-chatgpt-nham-ngan-cha-cb40c27a",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 314,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+        "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
+      ],
+      "source_links": [
+        "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+        "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
+      ],
+      "source_references": [
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T23:19:04+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T21:40:03+00:00"
+        },
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-07T15:47:33+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "OpenAI công bố các biện pháp bảo vệ mới trong ChatGPT nhằm can thiệp vào các cuộc hội thoại có nguy cơ bạo lực.",
+          "source_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+          ],
+          "importance": "core",
+          "evidence_snippet": "OpenAI detailednew safeguards in ChatGPTto intervene in conversations that “show persistent and concerning interest in violence,” including automated in-chat warnings, ending conversations, and pausing users’ account access.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+              "snippet": "OpenAI detailednew safeguards in ChatGPTto intervene in conversations that “show persistent and concerning interest in violence,” including automated in-chat warnings, ending conversations, and pausing users’ account access.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+              "page_sha256": "4690da290f87b6083dfb065602efc03504521424ecd72864426addfa230d3e8a",
+              "snippet_sha256": "640ea818f58b00e2fad296a723e17375bc74b93782261c35e61570a5c9939d32",
+              "verified_at": "2026-12-10T00:33:44.501979+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trong quá trình thử nghiệm, các tài khoản được bật bảo vệ đã gửi ít hơn 43% tin nhắn có nguy cơ gây hại.",
+          "source_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as “indicating a potential risk of harm to others.”",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+              "snippet": "It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as “indicating a potential risk of harm to others.”",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+              "page_sha256": "4690da290f87b6083dfb065602efc03504521424ecd72864426addfa230d3e8a",
+              "snippet_sha256": "8b58d41f62f5fbe392d442f671e8e0dc7fefcc7f0ac56d1fa0277615c86a89e0",
+              "verified_at": "2026-12-10T00:33:44.501979+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các biện pháp can thiệp mới được phát triển với sự hỗ trợ từ tổ chức Moonshot.",
+          "source_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "According to OpenAI, “Moonshot helped identify the right moments for early intervention and shaped the design of the notices people see when a conversation ends or an account is paused.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+              "snippet": "According to OpenAI, “Moonshot helped identify the right moments for early intervention and shaped the design of the notices people see when a conversation ends or an account is paused.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+              "page_sha256": "4690da290f87b6083dfb065602efc03504521424ecd72864426addfa230d3e8a",
+              "snippet_sha256": "46f66a0c7316b60440702084ac536309736b1502c73c85f89c8ecb0a4651b14a",
+              "verified_at": "2026-12-10T00:33:44.501979+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh ra mắt các biện pháp an toàn mới của ChatGPT ngay sau các hồ sơ tòa án về vụ xả súng Tumbler Ridge. Phân tích này kết nối các thay đổi về tính năng kỹ thuật với áp lực pháp lý và sự hỗ trợ từ tổ chức Moonshot.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-10T00:33:44.502678+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "43"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-10T00:33:46.203521+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 314,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1435,
+          "source_access": [
+            {
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "cnbc.com",
+            "techcrunch.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-10 07:33"
+    },
+    "published_at": "2026-12-10T00:33:46.203521+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
