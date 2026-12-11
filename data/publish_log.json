@@ -1904,5 +1904,20 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-11 18:47",
+    "slot_kind": "regular",
+    "checked_at": "2026-12-11T11:47:42.466853+00:00",
+    "prepared_candidates": 50,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "thu-tuong-phap-sebastien-lecornu-vuot-qua-hai-kien-nghi-bat-tin-nhiem-1cc037d2",
+        "status": "HOLD",
+        "reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]

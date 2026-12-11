@@ -2104,7 +2104,7 @@
   },
   {
     "queue_id": "7120c70a061779344636",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-11T11:13:53.063454+00:00",
     "expires_at": "2026-12-14T11:11:22.725423+00:00",
     "category_hint": "vietnam",
@@ -2800,11 +2800,12 @@
       ]
     },
     "research_ready_at": "2026-12-11T11:13:53.063482+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "momora-mo-hinh-o-cu-chuan-han-quoc-sap-ra-mat-tai-ha-noi-23bf98e2"
   },
   {
     "queue_id": "6a8ca4be65706d087411",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-11T11:13:38.117831+00:00",
     "expires_at": "2026-12-14T11:11:22.725423+00:00",
     "category_hint": "sports",
@@ -3743,11 +3744,12 @@
       ]
     },
     "research_ready_at": "2026-12-11T11:13:38.117853+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "netflix-cong-bo-oi-ngu-binh-luan-khung-cho-tran-sieu-ai-chien-fury-vs-jo-35c7ab2f"
   },
   {
     "queue_id": "5db6306f7e5c35b3a4f6",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-11T11:13:37.801656+00:00",
     "expires_at": "2026-12-14T11:11:22.725423+00:00",
     "category_hint": "sports",
@@ -4326,7 +4328,8 @@
       ]
     },
     "research_ready_at": "2026-12-11T11:13:37.801681+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "peter-wright-quyet-tam-vuot-qua-chi-trich-e-huong-toi-danh-hieu-vo-ich-t-2d9bfe5b"
   },
   {
     "queue_id": "nhung-su-that-it-biet-ve-cuu-vuong-quyen-anh-anthony-joshua-e303c833",
@@ -81807,7 +81810,7 @@
   },
   {
     "queue_id": "thu-tuong-phap-sebastien-lecornu-vuot-qua-hai-kien-nghi-bat-tin-nhiem-1cc037d2",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-11T11:14:33.917875+00:00",
     "expires_at": "2026-12-11T23:14:33.917875+00:00",
     "source_urls": [
@@ -82050,11 +82053,45 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-11T11:47:42.466853+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-11T11:47:42.466853+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 340,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1527,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          },
+          {
+            "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "france24.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
   },
   {
     "queue_id": "chau-au-nam-loi-the-ve-cong-nghe-luong-tu-nhung-can-but-pha-thanh-nha-la-faf56769",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-11T11:14:33.917875+00:00",
     "expires_at": "2026-12-12T11:14:33.917875+00:00",
     "source_urls": [
@@ -82071,7 +82108,7 @@
       "source_url": "https://www.euronews.com/2026/12/11/europe-has-a-quantum-advantage-now-it-needs-to-turn-it-into-global-leadership",
       "published_at": "2026-12-11T11:09:48+00:00",
       "fetched_at": "2026-12-11T11:14:44.419533+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-11T11:47:42.466853+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -82244,24 +82281,34 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-11T11:14:44.420603+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-11T11:47:42.466853+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 316,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1431
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "arstechnica.com",
-          "euronews.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1431,
+          "source_access": [
+            {
+              "url": "https://www.euronews.com/2026/12/11/europe-has-a-quantum-advantage-now-it-needs-to-turn-it-into-global-leadership",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "arstechnica.com",
+            "euronews.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-11 18:47"
+    },
+    "published_at": "2026-12-11T11:47:42.466853+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "thi-ua-yeu-nuoc-can-gan-lien-voi-ket-qua-thuc-chat-va-o-luong-uoc-866464ea",
@@ -82452,5 +82499,641 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "momora-mo-hinh-o-cu-chuan-han-quoc-sap-ra-mat-tai-ha-noi-23bf98e2",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-11T11:47:27.985742+00:00",
+    "expires_at": "2026-12-12T11:47:27.985742+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm",
+      "https://thanhnien.vn/ca-phe-buon-ma-thuot-mat-ca-ngu-dai-duong-sap-xuong-pho-trang-tien-185261209122113202.htm",
+      "https://tuoitre.vn/thoi-tiet-dong-a-dao-lon-han-quoc-mua-lon-giua-mua-dong-trung-quoc-noi-nong-buc-noi-tuyet-roi-100261207090047555.htm"
+    ],
+    "article": {
+      "id": "momora-mo-hinh-o-cu-chuan-han-quoc-sap-ra-mat-tai-ha-noi-23bf98e2",
+      "title": "Momora: Mô hình ở cữ chuẩn Hàn Quốc sắp ra mắt tại Hà Nội",
+      "summary": "Trung tâm ở cữ cao cấp Momora chuẩn bị tổ chức lễ ra mắt thương hiệu tại Hà Nội, mang đến mô hình chăm sóc hậu sản chuyên sâu lấy cảm hứng từ Hàn Quốc.",
+      "category": "vietnam",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm",
+      "published_at": "2026-12-11T10:00:00+00:00",
+      "fetched_at": "2026-12-11T11:47:31.921903+00:00",
+      "appnho_published_at": "2026-12-11T11:47:42.466853+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Khi em bé chào đời, mọi sự quan tâm thường hướng về trẻ nhỏ, trong khi người mẹ vừa trải qua hành trình mang thai và sinh nở cũng cần được chăm sóc toàn diện về thể chất lẫn tinh thần. Theo Tổ chức Y tế Thế giới, sáu tuần đầu sau sinh là giai đoạn rất quan trọng đối với sức khỏe của cả mẹ và bé. Tại Việt Nam, việc ở cữ truyền thống đôi khi tạo thêm áp lực cho người mẹ do những khác biệt về quan niệm giữa các thế hệ trong gia đình.",
+        "Trong khi đó, tại Hàn Quốc, chăm sóc sau sinh đã phát triển thành một lĩnh vực chuyên biệt với mô hình Sanhujoriwon, đạt tỷ lệ sử dụng rất cao theo khảo sát của Bộ Y tế và Phúc lợi Hàn Quốc năm 2024. Mô hình này cho phép mẹ và bé cùng lưu trú tại trung tâm để được hỗ trợ phục hồi sức khỏe, dinh dưỡng và trang bị kiến thức nuôi con trong môi trường chuyên nghiệp.",
+        "Sau sáu năm nghiên cứu và chuẩn bị, Trung tâm ở cữ cao cấp Momora đã được hình thành với sự đồng hành của các đối tác đến từ Hàn Quốc như Saint Park và PARC.BR. Hệ thống hướng tới việc cung cấp lộ trình phục hồi thể chất chuyên biệt cho người mẹ, cùng với hệ thống chăm sóc trẻ sơ sinh 24/7 và camera giám sát riêng giúp gia đình an tâm quan sát mọi lúc.",
+        "Ngày 19/12 tới đây, lễ công bố ra mắt thương hiệu Momora sẽ chính thức diễn ra tại khách sạn Sheraton Hanoi West, số 36 Lê Đức Thọ, phường Từ Liêm, Hà Nội. Sự kiện đánh dấu cột mốc khởi đầu của trung tâm nhằm giới thiệu tầm nhìn, triết lý thương hiệu và tôn vinh những giá trị chăm sóc hậu sản mới tại Việt Nam."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Momora ra mắt mô hình ở cữ chuẩn Hàn Quốc tại Hà Nội",
+      "meta_description": "Trung tâm chăm sóc sau sinh Momora chuẩn bị ra mắt tại Hà Nội vào ngày 19/12, giới thiệu mô hình ở cữ chuyên sâu học hỏi từ Hàn Quốc.",
+      "keywords": [
+        "Momora",
+        "ở cữ chuẩn Hàn Quốc",
+        "chăm sóc sau sinh",
+        "Hà Nội",
+        "Sanhujoriwon"
+      ],
+      "slug": "momora-mo-hinh-o-cu-chuan-han-quoc-sap-ra-mat-tai-ha-noi-23bf98e2",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 324,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm",
+        "https://thanhnien.vn/ca-phe-buon-ma-thuot-mat-ca-ngu-dai-duong-sap-xuong-pho-trang-tien-185261209122113202.htm",
+        "https://tuoitre.vn/thoi-tiet-dong-a-dao-lon-han-quoc-mua-lon-giua-mua-dong-trung-quoc-noi-nong-buc-noi-tuyet-roi-100261207090047555.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/ca-phe-buon-ma-thuot-mat-ca-ngu-dai-duong-sap-xuong-pho-trang-tien-185261209122113202.htm",
+        "https://tuoitre.vn/thoi-tiet-dong-a-dao-lon-han-quoc-mua-lon-giua-mua-dong-trung-quoc-noi-nong-buc-noi-tuyet-roi-100261207090047555.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T10:00:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/ca-phe-buon-ma-thuot-mat-ca-ngu-dai-duong-sap-xuong-pho-trang-tien-185261209122113202.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T05:14:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/thoi-tiet-dong-a-dao-lon-han-quoc-mua-lon-giua-mua-dong-trung-quoc-noi-nong-buc-noi-tuyet-roi-100261207090047555.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-07T02:14:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Momora là trung tâm ở cữ cao cấp chuẩn Hàn Quốc sắp ra mắt tại Hà Nội sau 6 năm nghiên cứu và chuẩn bị.",
+          "source_urls": [
+            "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Sau 6 năm nghiên cứu và chuẩn bị, Momora - Trung tâm ở cữ cao cấp chuẩn Hàn Quốc - được hình thành với mong muốn kiến tạo chuẩn mực mới về chăm sóc sau sinh tại Việt Nam.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm",
+              "snippet": "Sau 6 năm nghiên cứu và chuẩn bị, Momora - Trung tâm ở cữ cao cấp chuẩn Hàn Quốc - được hình thành với mong muốn kiến tạo chuẩn mực mới về chăm sóc sau sinh tại Việt Nam.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm",
+              "page_sha256": "3071eeb15d84bfc0ecdd1da92625ac26f979d0305f8e9ee342f000de8035d2ac",
+              "snippet_sha256": "90ad93877f84bc5b5cfe831bfb5c248f08a51150c92465775cb01d68d1e4d018",
+              "verified_at": "2026-12-11T11:47:31.921241+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Lễ công bố ra mắt thương hiệu Momora diễn ra vào ngày 19/12 tại Sheraton Hanoi West, số 36 Lê Đức Thọ, phường Từ Liêm, Hà Nội.",
+          "source_urls": [
+            "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Ngày 19/12, lễ công bố ra mắt thương hiệu Momora sẽ diễn ra tại Sheraton Hanoi West, đánh dấu cột mốc khởi đầu trên hành trình kiến tạo chuẩn mực mới về chăm sóc sau sinh tại Việt Nam.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm",
+              "snippet": "Ngày 19/12, lễ công bố ra mắt thương hiệu Momora sẽ diễn ra tại Sheraton Hanoi West, đánh dấu cột mốc khởi đầu trên hành trình kiến tạo chuẩn mực mới về chăm sóc sau sinh tại Việt Nam.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm",
+              "page_sha256": "3071eeb15d84bfc0ecdd1da92625ac26f979d0305f8e9ee342f000de8035d2ac",
+              "snippet_sha256": "f1a2146214737e30cd6cbec81c9194254695d7422f3c7f320a5b453f9dce8fd1",
+              "verified_at": "2026-12-11T11:47:31.921241+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Mô hình Sanhujoriwon tại Hàn Quốc đạt tỷ lệ sử dụng 85,5% theo khảo sát năm 2024 của Bộ Y tế và Phúc lợi Hàn Quốc.",
+          "source_urls": [
+            "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Theo khảo sát về chăm sóc sau sinh năm 2024 của Bộ Y tế và Phúc lợi Hàn Quốc, tỷ lệ sử dụng các trung tâm này đạt 85,5%.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm",
+              "snippet": "Theo khảo sát về chăm sóc sau sinh năm 2024 của Bộ Y tế và Phúc lợi Hàn Quốc, tỷ lệ sử dụng các trung tâm này đạt 85,5%.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm",
+              "page_sha256": "3071eeb15d84bfc0ecdd1da92625ac26f979d0305f8e9ee342f000de8035d2ac",
+              "snippet_sha256": "d080e5d784b45f7d72b17f935afde2acaeab027bdc0ae4aefc8885e336be3c55",
+              "verified_at": "2026-12-11T11:47:31.921241+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh áp lực của phụ nữ sau sinh tại Việt Nam và giới thiệu chi tiết mô hình chăm sóc hậu sản kiểu Hàn Quốc sắp xuất hiện tại Hà Nội. Qua đó, tác phẩm cung cấp thông tin thời gian, địa điểm và hệ thống dịch vụ đi kèm của sự kiện ra mắt thương hiệu Momora.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-11T11:47:31.921989+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2024",
+        "36"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-11T11:47:42.466853+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 324,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1463,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/suc-khoe/momora-mo-hinh-o-cu-tu-han-quoc-sap-ra-mat-tai-ha-noi-20261211164542814.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-11 18:47"
+    },
+    "published_at": "2026-12-11T11:47:42.466853+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "netflix-cong-bo-oi-ngu-binh-luan-khung-cho-tran-sieu-ai-chien-fury-vs-jo-35c7ab2f",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-11T11:47:27.985742+00:00",
+    "expires_at": "2026-12-12T11:47:27.985742+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a",
+      "https://www.bbc.co.uk/sport/boxing/videos/c680824p1xvpo?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "netflix-cong-bo-oi-ngu-binh-luan-khung-cho-tran-sieu-ai-chien-fury-vs-jo-35c7ab2f",
+      "title": "Netflix công bố đội ngũ bình luận khủng cho trận siêu đại chiến Fury vs. Joshua",
+      "summary": "Nền tảng phát trực tuyến Netflix vừa hé lộ danh sách các BLV, chuyên gia và phóng viên góp mặt trong đội ngũ phát sóng trận đấu quyền Anh được chờ đợi giữa Tyson Fury và Anthony Joshua.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a",
+      "published_at": "2026-12-11T11:00:01+00:00",
+      "fetched_at": "2026-12-11T11:47:36.618859+00:00",
+      "appnho_published_at": "2026-12-11T11:47:42.466853+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Nền tảng phát trực tuyến Netflix đang chuẩn bị lực lượng quy mô lớn cho sự kiện quyền Anh tâm điểm giữa hai cựu vô địch thế giới người Anh là Tyson Fury và Anthony Joshua, diễn ra tại xứ Wales vào thứ Sáu, ngày 11 tháng 12. Sự kiện này quy tụ dàn gương mặt quen thuộc của làng thể thao thế giới để đảm nhiệm công tác bình luận, phân tích và dẫn dắt chương trình.",
+        "Dẫn đầu đội ngũ bình luận là Andy Clarke, gương mặt quen thuộc của Sky Sports Boxing. Đảm nhận vai trò chuyên gia phân tích chính trong phòng thu là Andre Ward, cựu vô địch thế giới và thành viên Hall of Famer với thành tích sự nghiệp bất bại 32-0. Bên cạnh đó, chương trình còn có sự tham gia của Max Kellerman, nhà phân tích kỳ cựu từng làm việc với HBO và ESPN, cùng các cựu vô địch thế giới danh tiếng như Lennox Lewis và David Haye.",
+        "Ở mảng phát sóng trực tiếp và dẫn chương trình, Elle Duncan giữ vai trò neo sóng chính cho toàn bộ sự kiện của Netflix. Trong khi đó, võ sĩ bất bại vừa giải nghệ Terence Crawford sẽ chủ trì phần phát sóng các trận mở màn trên TikTok. Đội ngũ tác nghiệp trực tiếp tại hiện trường gồm có các phóng viên Heidi Androl và Josh Denzel.",
+        "Công tác xướng tên võ sĩ trên võ đài chính sẽ do Michael Buffer, huyền thoại nổi tiếng với câu khẩu hiệu quen thuộc từ năm 1982, đảm nhận cùng sự hỗ trợ từ Joe Martinez. Việc Netflix đầu tư mạnh mẽ vào đội ngũ nhân sự phát sóng cho thấy quy mô hoành tráng của trận đại chiến này."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Đội ngũ bình luận Netflix trận Tyson Fury vs Anthony Joshua 2026",
+      "meta_description": "Khám phá danh sách bình luận viên, chuyên gia và phóng viên của Netflix trong sự kiện quyền Anh giữa Tyson Fury và Anthony Joshua tại Wales.",
+      "keywords": [
+        "Tyson Fury",
+        "Anthony Joshua",
+        "Netflix",
+        "quyền anh",
+        "đội ngũ phát sóng"
+      ],
+      "slug": "netflix-cong-bo-oi-ngu-binh-luan-khung-cho-tran-sieu-ai-chien-fury-vs-jo-35c7ab2f",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 297,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a",
+        "https://www.bbc.co.uk/sport/boxing/videos/c680824p1xvpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/sport/boxing/videos/c680824p1xvpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T11:00:01+00:00"
+        },
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/boxing/videos/c680824p1xvpo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T10:37:54+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tyson Fury và Anthony Joshua thi đấu tại Wales vào thứ Sáu, ngày 11 tháng 12.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Two of boxing's biggest names finally face off when Tyson Fury and Anthony Joshua compete in Wales on Friday, Dec.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a",
+              "snippet": "Two of boxing's biggest names finally face off when Tyson Fury and Anthony Joshua compete in Wales on Friday, Dec.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a",
+              "page_sha256": "aa7680e95d6586151060662bcea7f8cdf2c3c4b868628aff64eb7552c51d5171",
+              "snippet_sha256": "e2f7ab5a5857de5b2287ce2519726bc7d6861806d96e0f4f2c80d6ac2f6c9a0f",
+              "verified_at": "2026-12-11T11:47:36.618349+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Andy Clarke dẫn đầu đội ngũ bình luận, trong khi Andre Ward là chuyên gia phân tích chính.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Former two-time world champion Andre Ward will be the lead booth analyst.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a",
+              "snippet": "Former two-time world champion Andre Ward will be the lead booth analyst.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a",
+              "page_sha256": "aa7680e95d6586151060662bcea7f8cdf2c3c4b868628aff64eb7552c51d5171",
+              "snippet_sha256": "f50ad49e0df3bdbdc7386682fd3005c1fea5da398c67a65def3a3c8b69c3e21f",
+              "verified_at": "2026-12-11T11:47:36.618349+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Terence Crawford sẽ chủ trì phần mở màn phát sóng trên TikTok.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "A three-weight undisputed champion, Terence Crawford will host the prelims streaming on TikTok.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a",
+              "snippet": "A three-weight undisputed champion, Terence Crawford will host the prelims streaming on TikTok.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a",
+              "page_sha256": "aa7680e95d6586151060662bcea7f8cdf2c3c4b868628aff64eb7552c51d5171",
+              "snippet_sha256": "53673038a1f4905982995b737af518606947797ad12264973472c612b0310967",
+              "verified_at": "2026-12-11T11:47:36.618349+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ cấu trúc đội ngũ phát sóng của Netflix cho sự kiện quyền Anh lớn, phân loại rõ vai trò của từng BLV và chuyên gia. Nội dung giúp độc giả nắm bắt toàn bộ nhân sự hậu trường từ bình luận viên chính, chuyên gia phân tích đến người xướng tên trên võ đài.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-11T11:47:36.618940+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1982"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-11T11:47:42.466853+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 297,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1407,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/boxing/news/tyson-fury-vs-anthony-joshua-announcers-netflix-broadcast-team/1b8103d4d7604332c65cca9a",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-11 18:47"
+    },
+    "published_at": "2026-12-11T11:47:42.466853+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "peter-wright-quyet-tam-vuot-qua-chi-trich-e-huong-toi-danh-hieu-vo-ich-t-2d9bfe5b",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-11T11:47:27.985742+00:00",
+    "expires_at": "2026-12-12T11:47:27.985742+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/darts/news/12040/13621117/world-darts-championship-2027-pundits-predict-whether-luke-littler-can-capture-a-third-straight-title-at-alexandra-palace"
+    ],
+    "article": {
+      "id": "peter-wright-quyet-tam-vuot-qua-chi-trich-e-huong-toi-danh-hieu-vo-ich-t-2d9bfe5b",
+      "title": "Peter Wright quyết tâm vượt qua chỉ trích để hướng tới danh hiệu vô địch thế giới thứ ba",
+      "summary": "Tay ném kỳ cựu Peter Wright đặt mục tiêu giành chức vô địch PDC World Darts Championship lần thứ ba dù trải qua một năm khó khăn và rơi xuống vị trí 36 thế giới.",
+      "category": "sports",
+      "source_name": "BBC Sport - All",
+      "source_url": "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T11:10:31+00:00",
+      "fetched_at": "2026-12-11T11:47:40.862104+00:00",
+      "appnho_published_at": "2026-12-11T11:47:42.466853+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tay ném kỳ cựu Peter Wright khẳng định ông vẫn đủ khả năng giành chức vô địch PDC World Darts Championship lần thứ ba, bất chấp trải qua 12 tháng đầy khó khăn và tụt xuống vị trí 36 trên bảng xếp hạng thế giới.",
+        "Nhà vô địch các năm 2020 và 2022 sẽ bắt đầu hành trình tại giải đấu diễn ra ở London Alexandra Palace vào ngày 18 tháng 12 với trận đấu gặp cơ thủ trẻ người Anh lần đầu tham dự là Henry Coates. Sự sa sút phong độ trong thời gian qua khiến Wright không nằm trong nhóm hạt giống hàng đầu, đồng nghĩa với việc ông có thể phải chạm trán tay ném đứng thứ hai thế giới Gian van Veen ngay ở vòng hai nếu vượt qua vòng đầu.",
+        "Chia sẻ trước giải đấu, tay ném 56 tuổi cho biết những lời chỉ trích và áp lực từ dư luận chính là động lực lớn nhất để ông nỗ lực tập luyện hơn bao giờ hết. Wright thừa nhận quãng thời gian trước đây ông từng lơ là việc tập luyện, nhưng hiện tại cường độ rèn luyện của ông đã tăng lên rõ rệt và bản thân ông từng nghĩ tới chuyện giải nghệ vào năm ngoái nhưng nay đã gác lại ý định đó."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Peter Wright đặt mục tiêu vô địch thế giới phi tiêu lần thứ ba",
+      "meta_description": "Tay ném Peter Wright khẳng định quyết tâm chứng tỏ bản thân tại giải vô địch thế giới PDC World Darts Championship sắp tới tại London.",
+      "keywords": [
+        "Peter Wright",
+        "PDC World Darts Championship",
+        "phi tiêu",
+        "thể thao thế giới"
+      ],
+      "slug": "peter-wright-quyet-tam-vuot-qua-chi-trich-e-huong-toi-danh-hieu-vo-ich-t-2d9bfe5b",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 223,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/darts/news/12040/13621117/world-darts-championship-2027-pundits-predict-whether-luke-littler-can-capture-a-third-straight-title-at-alexandra-palace"
+      ],
+      "source_links": [
+        "https://www.skysports.com/darts/news/12040/13621117/world-darts-championship-2027-pundits-predict-whether-luke-littler-can-capture-a-third-straight-title-at-alexandra-palace"
+      ],
+      "source_references": [
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T11:10:31+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/darts/news/12040/13621117/world-darts-championship-2027-pundits-predict-whether-luke-littler-can-capture-a-third-straight-title-at-alexandra-palace",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T07:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Peter Wright muốn chứng minh những người hoài nghi đã sai và đặt mục tiêu giành chức vô địch PDC World Darts Championship lần thứ ba.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Peter Wright wants to prove the doubters wrong and insists he is capable of winning a third PDC World Darts Championship, despite a torrid year.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss",
+              "snippet": "Peter Wright wants to prove the doubters wrong and insists he is capable of winning a third PDC World Darts Championship, despite a torrid year.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "18d0663ad6be20c1e73011f93650bc11bbb60917eba343150b664fa76e064e2a",
+              "snippet_sha256": "2426ec6f31879c89e17354821296de6861b39ef50a04c2ff3a7c6be0be078bbb",
+              "verified_at": "2026-12-11T11:47:40.861717+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Wright năm nay 56 tuổi, từng vô địch các năm 2020 và 2022, hiện xếp thứ 36 trên bảng xếp hạng thế giới.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The 56-year-old, who won darts' showpiece title in both 2020 and 2022, has slumped to 36th in the world rankings after a \"difficult\" 12 months.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss",
+              "snippet": "The 56-year-old, who won darts' showpiece title in both 2020 and 2022, has slumped to 36th in the world rankings after a \"difficult\" 12 months.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "18d0663ad6be20c1e73011f93650bc11bbb60917eba343150b664fa76e064e2a",
+              "snippet_sha256": "26fbe11d36f7e7ead3bb17a5282c5d34aa5cb9c5352f43ca39768d49a1eda1f0",
+              "verified_at": "2026-12-11T11:47:40.861717+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Wright sẽ bắt đầu giải đấu vào ngày 18 tháng 12 với đối thủ là tay ném người Anh Henry Coates.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Wright gets his tournament under way on 18 December against English debutant Henry Coates.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss",
+              "snippet": "Wright gets his tournament under way on 18 December against English debutant Henry Coates.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "18d0663ad6be20c1e73011f93650bc11bbb60917eba343150b664fa76e064e2a",
+              "snippet_sha256": "bf90f03e4a8942472df20f81166b721e77bb91687b6e60563926c972398e509a",
+              "verified_at": "2026-12-11T11:47:40.861717+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh sa sút phong độ của Peter Wright và hành trình chuẩn bị cho giải vô địch thế giới. Nội dung phân tích những thách thức về thứ hạng cũng như quyết tâm của tay ném này trước thềm giải đấu.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-11T11:47:40.862173+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "12",
+        "2020",
+        "2022",
+        "36",
+        "56"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-11T11:47:42.466853+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 223,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1010,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "skysports.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-11 18:47"
+    },
+    "published_at": "2026-12-11T11:47:42.466853+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
