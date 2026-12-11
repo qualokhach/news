@@ -1930,7 +1930,7 @@
   },
   {
     "queue_id": "4b133c9559de4a9c681a",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-11T20:10:54.899271+00:00",
     "expires_at": "2026-12-14T20:08:49.686827+00:00",
     "category_hint": "technology",
@@ -2841,11 +2841,12 @@
       ]
     },
     "research_ready_at": "2026-12-11T20:10:54.899292+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "resident-evil-requiem-giam-gia-mot-nua-trong-thoi-gian-ngan-cung-thong-t-3b7d10dc"
   },
   {
     "queue_id": "50306b4fce2b60c27bd4",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-11T20:10:53.144189+00:00",
     "expires_at": "2026-12-14T20:08:49.686827+00:00",
     "category_hint": "world",
@@ -3989,11 +3990,12 @@
       ]
     },
     "research_ready_at": "2026-12-11T20:10:53.144209+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "pho-downing-cong-bo-ho-so-54-su-kien-lien-quan-en-manchester-city-cua-th-df5389b2"
   },
   {
     "queue_id": "b06f9f122dbad9a9ea27",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-11T20:10:50.959426+00:00",
     "expires_at": "2026-12-14T20:08:49.686827+00:00",
     "category_hint": "world",
@@ -5467,7 +5469,8 @@
       ]
     },
     "research_ready_at": "2026-12-11T20:10:50.959447+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "thu-tuong-moi-cua-israel-gadi-eisenkot-cam-ket-tang-cuong-quan-oi-trong--167307f4"
   },
   {
     "queue_id": "thi-ua-yeu-nuoc-can-gan-lien-voi-ket-qua-thuc-chat-va-o-luong-uoc-866464ea",
@@ -79694,7 +79697,7 @@
   },
   {
     "queue_id": "iem-tin-premier-league-oi-hinh-du-kien-va-tinh-hinh-luc-luong-cuoi-tuan-9e38c4fe",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-11T20:11:35.387085+00:00",
     "expires_at": "2026-12-12T20:11:35.387085+00:00",
     "source_urls": [
@@ -79710,7 +79713,7 @@
       "source_url": "https://www.theguardian.com/football/2026/dec/11/premier-league-team-news-predicted-lineups-for-weekend-action",
       "published_at": "2026-12-11T17:59:13+00:00",
       "fetched_at": "2026-12-11T20:11:44.057356+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-11T21:28:45.144674+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -79867,27 +79870,37 @@
         "6"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-11T20:11:44.058412+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-11T21:28:45.144674+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 276,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1327
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1327,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-team-news-predicted-lineups-for-weekend-action",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-12 04:28"
+    },
+    "published_at": "2026-12-11T21:28:45.144674+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "lo-lot-du-lieu-ho-chieu-va-thi-thuc-cua-nhieu-nhan-vat-noi-tieng-toan-ca-79714324",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-11T20:11:35.387085+00:00",
     "expires_at": "2026-12-12T08:11:35.387085+00:00",
     "source_urls": [
@@ -79904,7 +79917,7 @@
       "source_url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed",
       "published_at": "2026-12-11T18:25:15+00:00",
       "fetched_at": "2026-12-11T20:11:49.459378+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-11T21:28:45.144674+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -80131,24 +80144,34 @@
         "2025"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-11T20:11:49.460443+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-11T21:28:45.144674+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 345,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1591
-        },
-        "independent_domains": [
-          "engadget.com",
-          "techcrunch.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1591,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "techcrunch.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-12 04:28"
+    },
+    "published_at": "2026-12-11T21:28:45.144674+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "du-oan-vong-bang-world-cup-nu-2027-my-va-tay-ban-nha-sang-cua-nhat-bang-200bfafd",
@@ -80346,5 +80369,778 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "resident-evil-requiem-giam-gia-mot-nua-trong-thoi-gian-ngan-cung-thong-t-3b7d10dc",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-11T21:28:24.935722+00:00",
+    "expires_at": "2026-12-12T21:28:24.935722+00:00",
+    "source_urls": [
+      "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "https://www.cbssports.com/soccer/news/mls-cup-playoffs-ranking-every-potential-final-with-first-time-champion-guaranteed",
+      "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "https://www.euronews.com/2026/12/11/syrian-jewish-community-celebrates-hanukkah-at-old-damascus-synagogue-for-first-time-in-a-",
+      "https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans"
+    ],
+    "article": {
+      "id": "resident-evil-requiem-giam-gia-mot-nua-trong-thoi-gian-ngan-cung-thong-t-3b7d10dc",
+      "title": "Resident Evil Requiem giảm giá một nửa trong thời gian ngắn cùng thông tin DLC mới",
+      "summary": "Tựa game Resident Evil Requiem đang có mức giảm giá 50% cho các nền tảng trong thời gian giới hạn sau các đề cử tại lễ trao giải Game Awards.",
+      "category": "technology",
+      "source_name": "The Verge - All",
+      "source_url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "published_at": "2026-12-11T19:28:01+00:00",
+      "fetched_at": "2026-12-11T21:28:32.218791+00:00",
+      "appnho_published_at": "2026-12-11T21:28:45.144674+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cộng đồng game thủ đang có cơ hội sở hữu tựa game nổi tiếng Resident Evil Requiem với mức giá ưu đãi chưa từng có. Theo thông tin từ các nhà bán lẻ, trò chơi này đang được giảm giá một nửa trong vài giờ cuối cùng trước khi chương trình khuyến mãi kết thúc, đánh dấu lần đầu tiên tựa game được áp dụng mức giảm sâu này kể từ khi ra mắt.",
+        "Về mặt giá bán cụ thể, trò chơi vốn có giá gốc 69,99 USD nay đã giảm xuống còn 34,99 USD trên các nền tảng PlayStation 5, Xbox Series X và phiên bản thẻ mã trò chơi dành cho Nintendo Switch 2 tại Amazon. Trong khi đó, các phiên bản kỹ thuật số trên PlayStation Store và Nintendo eShop được niêm yết ở mức khoảng 39,89 USD. Riêng phiên bản dành cho PC trên nền tảng Steam thông qua Newegg còn có mức giá thấp hơn, đạt khoảng 31,99 USD khi người mua sử dụng mã giảm giá tự động.",
+        "Đợt giảm giá này diễn ra trong bối cảnh nhà phát triển Capcom đang triển khai các hoạt động kỷ niệm xung quanh các đề cử tại sự kiện Game Awards gần đây. Dù không giành được giải thưởng nào tại buổi lễ, tựa game vẫn thu hút sự chú ý lớn nhờ cấu trúc cốt truyện kết hợp hai nhân vật chính độc đáo, bao gồm nhân vật mới Grace Ashcroft là một nhà phân tích của FBI vướng vào vụ án mạng liên quan đến các nạn nhân sống sót sau thảm họa Raccoon City năm 1998.",
+        "Bên cạnh chương trình giảm giá, hãng phát hành Capcom cũng thông báo về việc phát hành bản mở rộng cốt truyện mang tên Echoes of Spencer vào ngày 19 tháng 3 năm 2027. Mặc dù nhà phát hành chưa công bố mức giá chi tiết cho bản DLC này, thông tin trên đã phần nào duy trì sự quan tâm của cộng đồng đối với dòng game kinh dị sinh tồn này sau một năm phát hành nhiều dấu ấn."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Resident Evil Requiem giảm giá 50% lần đầu tiên và thông tin DLC",
+      "meta_description": "Khám phá chi tiết đợt giảm giá kỷ lục của Resident Evil Requiem trên các hệ máy cùng thông tin về bản mở rộng sắp ra mắt.",
+      "keywords": [
+        "Resident Evil Requiem",
+        "Capcom",
+        "Game Awards",
+        "giảm giá game",
+        "DLC"
+      ],
+      "slug": "resident-evil-requiem-giam-gia-mot-nua-trong-thoi-gian-ngan-cung-thong-t-3b7d10dc",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 354,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+        "https://www.cbssports.com/soccer/news/mls-cup-playoffs-ranking-every-potential-final-with-first-time-champion-guaranteed",
+        "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+        "https://www.euronews.com/2026/12/11/syrian-jewish-community-celebrates-hanukkah-at-old-damascus-synagogue-for-first-time-in-a-",
+        "https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans"
+      ],
+      "source_links": [
+        "https://www.cbssports.com/soccer/news/mls-cup-playoffs-ranking-every-potential-final-with-first-time-champion-guaranteed",
+        "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+        "https://www.euronews.com/2026/12/11/syrian-jewish-community-celebrates-hanukkah-at-old-damascus-synagogue-for-first-time-in-a-",
+        "https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans"
+      ],
+      "source_references": [
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T19:28:01+00:00"
+        },
+        {
+          "name": "CBS Sports - Soccer",
+          "url": "https://www.cbssports.com/soccer/news/mls-cup-playoffs-ranking-every-potential-final-with-first-time-champion-guaranteed",
+          "domain": "cbssports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cbssports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T16:02:59+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T12:00:06+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/11/syrian-jewish-community-celebrates-hanukkah-at-old-damascus-synagogue-for-first-time-in-a-",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T17:20:30+00:00"
+        },
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T16:25:58+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Resident Evil Requiem đang giảm giá một nửa từ mức gốc 69.99 USD xuống 34.99 USD trên PS5, Xbox Series X và Nintendo Switch 2 tại Amazon trong thời gian ngắn.",
+          "source_urls": [
+            "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) atAmazon— not bad for one of the best games of 2026 that only just recently dropped temporarily to $39.99.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+              "snippet": "Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) atAmazon— not bad for one of the best games of 2026 that only just recently dropped temporarily to $39.99.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+              "page_sha256": "51aee926843917db06d22fc21297653156fc7dd15869e0b5b39fc4db39c71256",
+              "snippet_sha256": "cc6847029ce3d42ba197bbcb3c3a45b84ef1c85e723815a8a73f773d46d170be",
+              "verified_at": "2026-12-11T21:28:32.218174+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sony và Nintendo cung cấp phiên bản kỹ thuật số với giá 39.89 USD.",
+          "source_urls": [
+            "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Sony is offering the digital version of the game for $39.89 on thePlayStation Store, and so isNintendo.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+              "snippet": "Sony is offering the digital version of the game for $39.89 on thePlayStation Store, and so isNintendo.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+              "page_sha256": "51aee926843917db06d22fc21297653156fc7dd15869e0b5b39fc4db39c71256",
+              "snippet_sha256": "1ec1dfdba42307f35f493e016355a3112f6f3aa9d3d17e8d49844a80d5e7d408",
+              "verified_at": "2026-12-11T21:28:32.218174+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Phiên bản Steam trên Newegg có giá 31.99 USD khi dùng mã giảm giá.",
+          "source_urls": [
+            "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The auto-applying code (EPF57257, just in case) brings it down to $31.99.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+              "snippet": "The auto-applying code (EPF57257, just in case) brings it down to $31.99.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+              "page_sha256": "51aee926843917db06d22fc21297653156fc7dd15869e0b5b39fc4db39c71256",
+              "snippet_sha256": "fb897e686f0b9bd334adff76e43b5e6e093377560f5d02d7370c5d3f1996c89c",
+              "verified_at": "2026-12-11T21:28:32.218174+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Capcom thông báo bản DLC cốt truyện Echoes of Spencer sẽ ra mắt vào ngày 19 tháng 3 năm 2027.",
+          "source_urls": [
+            "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox"
+          ],
+          "importance": "core",
+          "evidence_snippet": "It’s calledEchoes of Spencer, and it likely will cost extra, though the publisher hasn’t specified the amount.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+              "snippet": "It’s calledEchoes of Spencer, and it likely will cost extra, though the publisher hasn’t specified the amount.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+              "page_sha256": "51aee926843917db06d22fc21297653156fc7dd15869e0b5b39fc4db39c71256",
+              "snippet_sha256": "b9066c8107b41dd0f1eb202065ac36fcf58d1a46a0779b3b9eb98c6f4fa52639",
+              "verified_at": "2026-12-11T21:28:32.218174+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ mức giá ưu đãi hiện tại của Resident Evil Requiem trên nhiều nền tảng khác nhau cùng bối cảnh công bố bản mở rộng cốt truyện sắp tới. Qua đó, phân tích cách nhà phát hành duy trì sức hút của tựa game thông qua các chiến dịch giảm giá và thông tin nội dung mới.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-11T21:28:32.218876+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1998",
+        "2",
+        "31,99",
+        "34,99",
+        "39,89",
+        "5",
+        "69,99"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-11T21:28:45.144674+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 354,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1635,
+          "source_access": [
+            {
+              "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "cbssports.com",
+            "engadget.com",
+            "euronews.com",
+            "theguardian.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-12 04:28"
+    },
+    "published_at": "2026-12-11T21:28:45.144674+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "pho-downing-cong-bo-ho-so-54-su-kien-lien-quan-en-manchester-city-cua-th-df5389b2",
+    "status": "HOLD",
+    "prepared_at": "2026-12-11T21:28:24.935722+00:00",
+    "expires_at": "2026-12-12T21:28:24.935722+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+      "https://www.skysports.com/football/news/12040/13622299/andy-burnham-no-10-releases-details-of-54-events-where-prime-minister-met-with-man-city-officials-while-mayor-of-manchester",
+      "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "pho-downing-cong-bo-ho-so-54-su-kien-lien-quan-en-manchester-city-cua-th-df5389b2",
+      "title": "Phố Downing công bố hồ sơ 54 sự kiện liên quan đến Manchester City của Thủ tướng Andy Burnham",
+      "summary": "Phố Downing vừa công bố danh sách chi tiết 54 sự kiện và cuộc gặp giữa Thủ tướng Anh Andy Burnham (khi còn là Thị trưởng Đại Manchester) với các quan chức Manchester City, trong bối cảnh vấp phải nhiều câu hỏi về mối quan hệ với câu lạc bộ này.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+      "published_at": "2026-12-11T20:05:03+00:00",
+      "fetched_at": "2026-12-11T21:28:37.845749+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Văn phòng Thủ tướng Anh (Phố Downing) đã chính thức công bố một hồ sơ chi tiết ghi nhận 54 sự kiện và cuộc gặp gỡ giữa ông Andy Burnham và các đại diện của câu lạc bộ bóng đá Manchester City trong giai đoạn ông giữ chức Thị trưởng Đại Manchester từ năm 2017 đến năm 2025. Tài liệu này được đưa ra sau quá trình yêu cầu rà soát thủ công từ phía cơ quan quản lý địa phương nhằm giải đáp những thắc mắc về mối liên kết giữa nhà lãnh đạo này với câu lạc bộ vùng Đông Bắc nước Anh.",
+        "Theo nội dung hồ sơ, trong tổng số 54 mục được liệt kê, có nhiều hoạt động mang tính chất ngoại giao, sự kiện công ích, chuyến công tác nước ngoài, cho đến việc tham dự các trận đấu bóng đá hoặc tiệc tối tri ân. Phía Thủ tướng khẳng định phần lớn các nội dung này phản ánh công việc thường nhật của một thị trưởng địa phương và nhấn mạnh rằng chỉ có một số ít cuộc gặp mang tính chất quan trọng với các chủ sở hữu cấp cao của câu lạc bộ.",
+        "Việc công bố tài liệu diễn ra giữa lúc Manchester City đang phải đối mặt với áp lực lớn từ các cáo buộc vi phạm quy tắc tài chính của Ngoại hạng Anh, cùng những tranh cãi xoay quanh phản ứng của ông Burnham trước các phán quyết kỷ luật. Trong khi phe đối lập chỉ trích việc có sự chênh lệch giữa số lượng cuộc gặp thực tế và những gì từng được mô tả trước đó, giới chức trách hy vọng rằng việc minh bạch hóa toàn bộ dữ liệu sẽ làm rõ bản chất của các cuộc tiếp xúc này."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Anh công bố hồ sơ quan hệ giữa Thủ tướng Andy Burnham và Man City",
+      "meta_description": "Phố Downing công bố báo cáo chi tiết về 54 sự kiện giao thiệp giữa Thủ tướng Andy Burnham và Manchester City trong thời gian làm thị trưởng.",
+      "keywords": [
+        "Andy Burnham",
+        "Manchester City",
+        "Phố Downing",
+        "Thủ tướng Anh",
+        "bóng đá Anh"
+      ],
+      "slug": "pho-downing-cong-bo-ho-so-54-su-kien-lien-quan-en-manchester-city-cua-th-df5389b2",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 304,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+        "https://www.skysports.com/football/news/12040/13622299/andy-burnham-no-10-releases-details-of-54-events-where-prime-minister-met-with-man-city-officials-while-mayor-of-manchester",
+        "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.skysports.com/football/news/12040/13622299/andy-burnham-no-10-releases-details-of-54-events-where-prime-minister-met-with-man-city-officials-while-mayor-of-manchester",
+        "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T20:05:03+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/news/12040/13622299/andy-burnham-no-10-releases-details-of-54-events-where-prime-minister-met-with-man-city-officials-while-mayor-of-manchester",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T18:50:00+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T20:01:58+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Phố Downing công bố hồ sơ gồm 54 sự kiện liên quan đến các cuộc gặp giữa ông Andy Burnham và Manchester City thời kỳ làm Thị trưởng Đại Manchester.",
+          "source_urls": [
+            "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Andy Burnham had 54 meetings with Manchester City officials, records showRead more",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+              "snippet": "Andy Burnham had 54 meetings with Manchester City officials, records showRead more",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+              "page_sha256": "95e3a2625d3a6497cbe9e851afdce74b034e34aad561ec5bd93de2964e076d78",
+              "snippet_sha256": "9003e1f7afd9bc6a482cfdfffcd15dd13ace4ba1a6cfee3adab2c01293406e0d",
+              "verified_at": "2026-12-11T21:28:37.845235+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các sự kiện trong danh sách kéo dài từ năm 2017 đến năm 2025, bao gồm các hoạt động như chuyến thăm sân vận động, tiệc tối kinh doanh, sự kiện công đồng và các cuộc gặp với nhà lãnh đạo câu lạc bộ.",
+          "source_urls": [
+            "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Burnham’s last meeting as mayor of Manchester was with Manchester City’s Jonathan Smith regarding a cyber-security education project in September 2025.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+              "snippet": "Burnham’s last meeting as mayor of Manchester was with Manchester City’s Jonathan Smith regarding a cyber-security education project in September 2025.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+              "page_sha256": "95e3a2625d3a6497cbe9e851afdce74b034e34aad561ec5bd93de2964e076d78",
+              "snippet_sha256": "e7f33cb03fd020be8b230ebc9fd7e8e28d37f7f366ad0fba80d72e9b176e2686",
+              "verified_at": "2026-12-11T21:28:37.845235+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Động thái minh bạch hóa diễn ra trong bối cảnh Manchester City vướng vào các cuộc điều tra tài chính và ông Burnham đối mặt với nhiều câu hỏi từ giới chính trị gia đối lập.",
+          "source_urls": [
+            "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Burnham ordered the GMCA to conduct a “manual trawl” of his interactions withManchester Cityin October, which was handed in to No 10 on 11 November.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+              "snippet": "Burnham ordered the GMCA to conduct a “manual trawl” of his interactions withManchester Cityin October, which was handed in to No 10 on 11 November.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+              "page_sha256": "95e3a2625d3a6497cbe9e851afdce74b034e34aad561ec5bd93de2964e076d78",
+              "snippet_sha256": "f33e0c2bd7ea019348052ccaac800cd08df7f22aaa7df338016bbefa967db884",
+              "verified_at": "2026-12-11T21:28:37.845235+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô và bối cảnh của 54 sự kiện trong hồ sơ công bố của Phố Downing, đồng thời phân tích những tranh cãi xung quanh mối quan hệ giữa nhà lãnh đạo Anh và câu lạc bộ Manchester City. Nội dung cung cấp góc nhìn toàn diện dựa trên tài liệu từ nhiều cơ quan báo chí lớn mà không suy diễn.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-11T21:28:37.845826+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2017",
+        "2025",
+        "54"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-11T21:28:37.846776+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 304,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1382
+        },
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-11T21:28:45.144674+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-11T21:28:45.144674+00:00",
+      "errors": [
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 3,
+        "words": 304,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1382,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "thu-tuong-moi-cua-israel-gadi-eisenkot-cam-ket-tang-cuong-quan-oi-trong--167307f4",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-11T21:28:24.935722+00:00",
+    "expires_at": "2026-12-12T21:28:24.935722+00:00",
+    "source_urls": [
+      "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+      "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+      "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "thu-tuong-moi-cua-israel-gadi-eisenkot-cam-ket-tang-cuong-quan-oi-trong--167307f4",
+      "title": "Thủ tướng mới của Israel Gadi Eisenkot cam kết tăng cường quân đội trong ngày đầu nhậm chức",
+      "summary": "Ông Gadi Eisenkot đã chính thức nhậm chức Thủ tướng Israel, cam kết củng cố lực lượng quân sự và mở rộng lực lượng dự bị, đồng thời có cuộc gặp bàn giao quyền lực với cựu Thủ tướng Benjamin Netanyahu.",
+      "category": "world",
+      "source_name": "France 24 - English",
+      "source_url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+      "published_at": "2026-12-11T18:02:58+00:00",
+      "fetched_at": "2026-12-11T21:28:43.595497+00:00",
+      "appnho_published_at": "2026-12-11T21:28:45.144674+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong ngày làm việc toàn thời gian đầu tiên trên cương vị Thủ tướng Israel, ông Gadi Eisenkot đã đưa ra cam kết mạnh mẽ về việc củng cố quy mô quân đội và mở rộng các lực lượng dự bị. Phát biểu tại lễ tưởng niệm người con trai quá cố từng thiệt mạng trong chiến sự ở Gaza, nhà lãnh đạo mới nhấn mạnh tầm quan trọng của việc duy trì dịch vụ quân sự có ý nghĩa và đảm bảo gánh nặng quốc phòng được phân bổ đều trong toàn xã hội Israel.",
+        "Sự kiện nhậm chức diễn ra sau khi ông Eisenkot giành chiến thắng với tỷ lệ ủng hộ 58 phiếu thuận và 50 phiếu chống tại quốc hội (Knesset) hôm thứ Năm, qua đó khép lại giai đoạn nắm quyền kéo dài của cựu Thủ tướng Benjamin Netanyahu. Ngay sau khi nhậm chức, ông Eisenkot đã có cuộc gặp bàn giao kéo dài hai giờ với ông Netanyahu tại văn phòng thủ tướng ở Jerusalem, đồng thời tiếp nhận một liên minh cầm quyền thiểu số gồm nhiều đảng phái có quan điểm tư tưởng khác biệt sâu sắc.",
+        "Bên cạnh việc củng cố an ninh quốc gia, chính quyền mới của ông Eisenkot đối mặt với thách thức lớn về sự mong manh của liên minh cầm quyền và các vấn đề đối ngoại phức tạp. Thủ tướng Eisenkot đã có cuộc điện đàm với Tổng thống Mỹ Donald Trump để thảo luận về quan hệ song phương, đồng thời cam kết sẽ nỗ lực hàn gắn những chia rẽ trong xã hội. Trong khi đó, ông Benjamin Netanyahu đã chuyển sang lãnh đạo phe đối lập và tuyên bố sẽ tiến hành các hoạt động vận động nhằm phản đối chính phủ mới."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Thủ tướng Israel Gadi Eisenkot cam kết tăng cường quân đội trong ngày ",
+      "meta_description": "Thủ tướng mới của Israel Gadi Eisenkot tuyên bố củng cố năng lực quốc phòng và mở rộng lực lượng dự bị ngay trong ngày làm việc chính thức đầu tiên.",
+      "keywords": [
+        "Gadi Eisenkot",
+        "Benjamin Netanyahu",
+        "Israel",
+        "quân đội Israel",
+        "chính phủ Israel"
+      ],
+      "slug": "thu-tuong-moi-cua-israel-gadi-eisenkot-cam-ket-tang-cuong-quan-oi-trong--167307f4",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 301,
+      "display_source": true,
+      "source_urls": [
+        "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+        "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+        "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+        "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T18:02:58+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T06:44:48+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T00:11:25+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Thủ tướng mới của Israel Gadi Eisenkot cam kết tăng cường quy mô quân đội và mở rộng lực lượng dự bị trong ngày làm việc đầy đủ đầu tiên.",
+          "source_urls": [
+            "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Watch moreBye Bye Bibi: Gadi Eisenkot becomes Israel's new prime minister",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+              "snippet": "Watch moreBye Bye Bibi: Gadi Eisenkot becomes Israel's new prime minister",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+              "page_sha256": "e85d1350288724a117c24ca5ed3b7b686aae712b310b3d85469119974032cbe5",
+              "snippet_sha256": "0dc5f3a36e3281dbd6d7a6d2ab2470a87c59f0d9d648b3858f24035218161e1c",
+              "verified_at": "2026-12-11T21:28:43.595037+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ông Eisenkot đã giành chiến thắng trong cuộc bỏ phiếu tại quốc hội với tỷ lệ 58 phiếu thuận và 50 phiếu chống để thành lập chính phủ thiểu số.",
+          "source_urls": [
+            "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Gadi Eisenkot won a crunch coalition vote 58 to 50.Photograph: Abir Sultan Pool/ReutersView image in fullscreenGadi Eisenkot won a crunch coalition vote 58 to 50.Photograph: Abir Sultan Pool/Reuters",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+              "snippet": "Gadi Eisenkot won a crunch coalition vote 58 to 50.Photograph: Abir Sultan Pool/ReutersView image in fullscreenGadi Eisenkot won a crunch coalition vote 58 to 50.Photograph: Abir Sultan Pool/Reuters",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+              "page_sha256": "b7cddaf18fda8ca17345686b0c3386d51e1fbf81e412751a1c471114df390d4c",
+              "snippet_sha256": "c0fc51431be1bd1e3ffbd2ded5b53ab5ef565385880f26fb37293659589c2c2e",
+              "verified_at": "2026-12-11T21:28:43.595037+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ông Eisenkot đã có cuộc gặp bàn giao quyền lực kéo dài hai giờ với người tiền nhiệm Benjamin Netanyahu tại văn phòng thủ tướng ở Jerusalem.",
+          "source_urls": [
+            "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Prime ​MinisterGadi Eisenkotvowed on Friday to bolster the military's ranks on his first full day in office, which he spent attending a memorial for his son killed in Gaza and meeting his predecessorBenjamin Netanyahu, now head of the opposition.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+              "snippet": "Prime ​MinisterGadi Eisenkotvowed on Friday to bolster the military's ranks on his first full day in office, which he spent attending a memorial for his son killed in Gaza and meeting his predecessorBenjamin Netanyahu, now head of the opposition.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+              "page_sha256": "e85d1350288724a117c24ca5ed3b7b686aae712b310b3d85469119974032cbe5",
+              "snippet_sha256": "e2b8c19a3c6b5bcc339a510c2a7cc2009ef0826fdb37a13e7fcb52b944449a33",
+              "verified_at": "2026-12-11T21:28:43.595037+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh chính trị nhạy cảm và các ưu tiên quốc phòng cấp bách của chính quyền mới tại Israel. Đồng thời, phân tích những thách thức nội bộ mà Thủ tướng Gadi Eisenkot phải đối mặt từ liên minh cầm quyền mỏng manh và áp lực từ phe đối lập của cựu Thủ tướng Benjamin Netanyahu.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-11T21:28:43.595574+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "50",
+        "58"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-11T21:28:45.144674+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 301,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1405,
+          "source_access": [
+            {
+              "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "france24.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-12 04:28"
+    },
+    "published_at": "2026-12-11T21:28:45.144674+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
