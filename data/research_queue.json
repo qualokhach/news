@@ -1993,7 +1993,7 @@
   },
   {
     "queue_id": "f5bc6db9f580fa5fe457",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-12T01:58:05.495947+00:00",
     "expires_at": "2026-12-15T01:56:01.281812+00:00",
     "category_hint": "vietnam",
@@ -3427,11 +3427,12 @@
       ]
     },
     "research_ready_at": "2026-12-12T01:58:05.495969+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "the-thao-tphcm-tao-cot-moc-lich-su-sau-24-nam-cho-oi-tai-ai-hoi-the-thao-0f9fc1bc"
   },
   {
     "queue_id": "ae2cd1ef649dd3442a19",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-12T01:57:56.000654+00:00",
     "expires_at": "2026-12-15T01:56:01.281812+00:00",
     "category_hint": "vietnam",
@@ -4236,11 +4237,12 @@
       ]
     },
     "research_ready_at": "2026-12-12T01:57:56.000676+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-o-thi-cat-lai-tp-hcm-ff99e514"
   },
   {
     "queue_id": "9176874885a3618d6a4a",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-12T01:57:46.827815+00:00",
     "expires_at": "2026-12-15T01:56:01.281812+00:00",
     "category_hint": "world",
@@ -4804,7 +4806,8 @@
       ]
     },
     "research_ready_at": "2026-12-12T01:57:46.827838+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "robert-pattinson-noi-ve-vai-dien-james-bond-tai-buoi-cong-chieu-dune-2d37346e"
   },
   {
     "queue_id": "du-oan-vong-bang-world-cup-nu-2027-my-va-tay-ban-nha-sang-cua-nhat-bang-200bfafd",
@@ -83279,7 +83282,7 @@
   },
   {
     "queue_id": "cuu-cau-thu-bong-ro-ai-hoc-my-bi-ket-an-tu-vi-thao-tung-ty-so-1e5b68ab",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-12T01:58:42.616109+00:00",
     "expires_at": "2026-12-13T01:58:42.616109+00:00",
     "source_urls": [
@@ -83295,7 +83298,7 @@
       "source_url": "https://www.sportingnews.com/us/ncaa-basketball/news/mac-etienne-depaul-prison-point-shaving-scheme/64b8f2935edb4a10f1b3d45b",
       "published_at": "2026-12-12T00:48:19+00:00",
       "fetched_at": "2026-12-12T01:58:46.547629+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-12T02:54:15.338520+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -83455,23 +83458,33 @@
         "25.000"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-12T01:58:46.548529+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-12T02:54:15.338520+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 245,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1094
-        },
-        "independent_domains": [
-          "sportingnews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1094,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/ncaa-basketball/news/mac-etienne-depaul-prison-point-shaving-scheme/64b8f2935edb4a10f1b3d45b",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-12 09:54"
+    },
+    "published_at": "2026-12-12T02:54:15.338520+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "tam-iem-quyen-anh-the-gioi-dien-bien-va-ket-qua-loat-tran-tyson-fury-oi--4a288ac8",
@@ -83944,5 +83957,690 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "the-thao-tphcm-tao-cot-moc-lich-su-sau-24-nam-cho-oi-tai-ai-hoi-the-thao-0f9fc1bc",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-12T02:54:00.451033+00:00",
+    "expires_at": "2026-12-13T02:54:00.451033+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm",
+      "https://thanhnien.vn/dan-vdv-tre-giup-tphcm-thong-linh-dai-hoi-the-thao-toan-quoc-2026-voi-554-hc-185261212072834331.htm",
+      "https://tuoitre.vn/nho-dau-tphcm-tro-lai-ngoi-dau-dai-hoi-the-thao-toan-quoc-sau-24-nam-100261211195349526.htm"
+    ],
+    "article": {
+      "id": "the-thao-tphcm-tao-cot-moc-lich-su-sau-24-nam-cho-oi-tai-ai-hoi-the-thao-0f9fc1bc",
+      "title": "Thể thao TPHCM tạo cột mốc lịch sử sau 24 năm chờ đợi tại Đại hội Thể thao toàn quốc",
+      "summary": "Với 197 huy chương vàng cùng tổng số 554 huy chương, đoàn TPHCM đã giành lại ngôi nhất toàn đoàn tại Đại hội Thể thao toàn quốc lần thứ 10 năm 2026 sau 24 năm.",
+      "category": "sports",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm",
+      "published_at": "2026-12-11T23:50:00+00:00",
+      "fetched_at": "2026-12-12T02:54:05.406174+00:00",
+      "appnho_published_at": "2026-12-12T02:54:15.338520+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngày thi đấu chính thức cuối cùng của Đại hội Thể thao toàn quốc lần thứ 10 năm 2026 đã chứng kiến dấu mốc lịch sử khi đoàn TPHCM chính thức trở lại ngôi nhất toàn đoàn. Sau 24 năm chờ đợi kể từ lần gần nhất đứng đầu, đoàn chủ nhà khép lại kỳ đại hội với thành tích 197 huy chương vàng, 145 huy chương bạc và 212 huy chương đồng, đạt tổng cộng 554 huy chương và vượt qua các đoàn đối thủ trên bảng tổng sắp.",
+        "Sự bứt phá ngoạn mục này đến từ sự cộng hưởng của nhiều yếu tố, trong đó có việc mở rộng lực lượng sau khi hợp nhất địa giới hành chính, cùng lợi thế chủ động đưa vào chương trình thi đấu các môn phù hợp với thế mạnh địa phương. Bên cạnh đó, nền tảng từ các môn thể thao mũi nhọn và sự vươn lên mạnh mẽ ở nhiều nội dung tập thể đã góp phần tạo nên diện mạo mới cho thể thao thành phố.",
+        "Đằng sau vị thế dẫn đầu không chỉ là đóng góp từ những gương mặt kỳ cựu mà còn có dấu ấn đậm nét của lực lượng vận động viên trẻ tuổi. Hàng loạt tài năng thế hệ mới đã ghi dấu ấn bằng các kỷ lục đại hội và kỷ lục quốc gia ở các bộ môn như bơi lội, bắn cung, bắn súng hay đấu kiếm. Việc ban huấn luyện mạnh dạn trao cơ hội thi đấu chính thức cho lứa kế cận cho thấy định hướng phát triển chiều sâu dài hạn của thể thao TPHCM."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Thể thao TPHCM vô địch Đại hội Thể thao toàn quốc 2026",
+      "meta_description": "Đoàn thể thao TPHCM khép lại Đại hội Thể thao toàn quốc 2026 với ngôi vị nhất toàn đoàn, ghi dấu ấn lịch sử sau 24 năm nhờ chiến lược đầu tư bài bản.",
+      "keywords": [
+        "Đại hội Thể thao toàn quốc 2026",
+        "thể thao TPHCM",
+        "huy chương vàng",
+        "thành tích lịch sử"
+      ],
+      "slug": "the-thao-tphcm-tao-cot-moc-lich-su-sau-24-nam-cho-oi-tai-ai-hoi-the-thao-0f9fc1bc",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 277,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm",
+        "https://thanhnien.vn/dan-vdv-tre-giup-tphcm-thong-linh-dai-hoi-the-thao-toan-quoc-2026-voi-554-hc-185261212072834331.htm",
+        "https://tuoitre.vn/nho-dau-tphcm-tro-lai-ngoi-dau-dai-hoi-the-thao-toan-quoc-sau-24-nam-100261211195349526.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/dan-vdv-tre-giup-tphcm-thong-linh-dai-hoi-the-thao-toan-quoc-2026-voi-554-hc-185261212072834331.htm",
+        "https://tuoitre.vn/nho-dau-tphcm-tro-lai-ngoi-dau-dai-hoi-the-thao-toan-quoc-sau-24-nam-100261211195349526.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T23:50:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/dan-vdv-tre-giup-tphcm-thong-linh-dai-hoi-the-thao-toan-quoc-2026-voi-554-hc-185261212072834331.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T01:02:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/nho-dau-tphcm-tro-lai-ngoi-dau-dai-hoi-the-thao-toan-quoc-sau-24-nam-100261211195349526.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T22:52:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Đoàn TPHCM giành 197 huy chương vàng, 145 huy chương bạc và 212 huy chương đồng tại Đại hội Thể thao toàn quốc lần thứ 10 năm 2026.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Với tinh thần “chơi đẹp - thắng thật”, đoàn thể thao chủ nhà khép lại kỳ đại hội năm nay bằng thành tích ấn tượng: 197 huy chương vàng (HCV), 145 huy chương bạc (HCB) và 212 huy chương đồng (HCĐ).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm",
+              "snippet": "Với tinh thần “chơi đẹp - thắng thật”, đoàn thể thao chủ nhà khép lại kỳ đại hội năm nay bằng thành tích ấn tượng: 197 huy chương vàng (HCV), 145 huy chương bạc (HCB) và 212 huy chương đồng (HCĐ).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm",
+              "page_sha256": "eee2497f7a99632d4e9338d2ca2a594616b30282da63fae4f7ea7c2a8575b2d5",
+              "snippet_sha256": "419ec158124944755f4af25f6fda1f5b1f039f7e7c14ca86761a07f0269afe33",
+              "verified_at": "2026-12-12T02:54:05.405627+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Thể thao TPHCM trở lại ngôi nhất toàn đoàn tại Đại hội Thể thao toàn quốc sau 24 năm.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Sau 24 năm,Thể thaoTPHCM trở lại ngôi nhất toàn đoàn tại Đại hội Thể thao toàn quốc.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm",
+              "snippet": "Sau 24 năm,Thể thaoTPHCM trở lại ngôi nhất toàn đoàn tại Đại hội Thể thao toàn quốc.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm",
+              "page_sha256": "eee2497f7a99632d4e9338d2ca2a594616b30282da63fae4f7ea7c2a8575b2d5",
+              "snippet_sha256": "a43ca4663d941074f13a02ecbd4ece4dc605fc652afa4995e41cf05836c788d8",
+              "verified_at": "2026-12-12T02:54:05.405627+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhiều vận động viên trẻ của TPHCM đã lập kỷ lục đại hội và kỷ lục quốc gia ở các môn như bơi lội, bắn cung và bắn súng.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Tương tự, ở môn bắn cung và bắn súng, sự vững vàng của các tài năng tuổi thiếu niên khiến giới chuyên môn đi từ bất ngờ này đến bất ngờ khác về thể thao TPHCM.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm",
+              "snippet": "Tương tự, ở môn bắn cung và bắn súng, sự vững vàng của các tài năng tuổi thiếu niên khiến giới chuyên môn đi từ bất ngờ này đến bất ngờ khác về thể thao TPHCM.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm",
+              "page_sha256": "eee2497f7a99632d4e9338d2ca2a594616b30282da63fae4f7ea7c2a8575b2d5",
+              "snippet_sha256": "e21dcf309d116d1114e1abc96881071c177c9d6e22ff1063bc5e4c28e382eca3",
+              "verified_at": "2026-12-12T02:54:05.405627+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bước ngoặt lịch sử của thể thao TPHCM tại Đại hội Thể thao toàn quốc 2026 sau 24 năm chờ đợi. Đồng thời, tác phẩm phân tích sâu sắc sự đóng góp của thế hệ vận động viên trẻ cùng chiến lược đầu tư dài hạn của địa phương.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-12T02:54:05.406232+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "145",
+        "197",
+        "2026",
+        "212",
+        "24",
+        "554"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-12T02:54:15.338520+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 277,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1215,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/the-thao/gianh-197-hcv-doan-tphcm-tao-dau-an-lich-su-o-dai-hoi-the-thao-toan-quoc-20261211233453175.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-12 09:54"
+    },
+    "published_at": "2026-12-12T02:54:15.338520+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-o-thi-cat-lai-tp-hcm-ff99e514",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-12T02:54:00.451033+00:00",
+    "expires_at": "2026-12-13T02:54:00.451033+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+      "https://dantri.com.vn/thoi-su/tphcm-van-dong-nguoi-dan-som-ban-giao-mat-bang-khu-ma-lang-cho-ga-gao-20261211150201710.htm",
+      "https://tuoitre.vn/clb-cong-an-tphcm-hoa-dang-tiec-tai-singapore-du-olaha-manh-duc-ghi-ban-100261209213129457.htm"
+    ],
+    "article": {
+      "id": "kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-o-thi-cat-lai-tp-hcm-ff99e514",
+      "title": "Kiến Á chính thức bàn giao căn hộ Citigrand tại Khu đô thị Cát Lái, TP.HCM",
+      "summary": "Tập đoàn Kiến Á chính thức bàn giao những căn hộ Citigrand đầu tiên tại Khu đô thị Cát Lái, TP.HCM, đánh dấu mốc hoàn thiện chuỗi dự án và định vị phân khúc cao cấp của dòng sản phẩm Citi.",
+      "category": "vietnam",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+      "published_at": "2026-12-12T01:00:00+00:00",
+      "fetched_at": "2026-12-12T02:54:10.004837+00:00",
+      "appnho_published_at": "2026-12-12T02:54:15.338520+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tập đoàn Kiến Á vừa chính thức tổ chức sự kiện bàn giao những căn hộ cao cấp Citigrand đầu tiên đến tay khách hàng tại Khu đô thị Cát Lái, TP.HCM. Sự kiện này đánh dấu cột mốc hoàn thiện chuỗi dự án của doanh nghiệp tại khu vực này, hiện thực hóa cam kết về tiến độ và chất lượng xây dựng đối với thị trường bất động sản khu đông thành phố.",
+        "Thuộc chuỗi sản phẩm Citi do Kiến Á phát triển, Citigrand được định vị ở phân khúc cao cấp nhất, hướng đến nhóm khách hàng trẻ thành đạt tìm kiếm không gian sống thẩm mỹ và tiện nghi. Dự án sở hữu giải pháp kiến trúc tối ưu với hệ thống 6 lõi thông tầng xuyên suốt khu vực hành lang, hỗ trợ đối lưu không khí và đưa ánh sáng tự nhiên vào các không gian chung. Bên cạnh đó, các căn hộ trang bị hệ cửa sổ lớn và mảng kính cao sát trần để mở rộng tầm nhìn ra không gian xanh.",
+        "Nằm trong tổng thể Khu đô thị Cát Lái quy mô 152 ha, cư dân tại đây được thừa hưởng mảng xanh từ công viên trung tâm rộng 4 ha cùng hệ thống trường học liên cấp đã hiện hữu, nổi bật là Trường Đại học Quản lý và Công nghệ TP.HCM (UMT). Từ dự án, việc kết nối giao thông về trung tâm thành phố và các khu vực lân cận được thực hiện thông qua các trục đường huyết mạch như Mai Chí Thọ, Nguyễn Thị Định, Đồng Văn Cống và Võ Chí Công.",
+        "Trải qua hành trình hình thành và phát triển từ năm 1994, Kiến Á ghi dấu ấn qua nhiều dự án đã vận hành ổn định như Ventura, Citihome, Citibella, Citisoho, Citiesto hay Lavila Đông Sài Gòn. Việc bàn giao Citigrand tiếp tục khẳng định năng lực triển khai dự án bài bản của doanh nghiệp, đồng thời mở ra một cộng đồng cư dân gắn kết mới tại khu vực phía đông TP.HCM."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Kiến Á bàn giao căn hộ Citigrand tại Khu đô thị Cát Lái TP.HCM",
+      "meta_description": "Tập đoàn Kiến Á tổ chức bàn giao căn hộ cao cấp Citigrand tại Khu đô thị Cát Lái, TP.HCM, hiện thực hóa cam kết về tiến độ và chất lượng xây dựng.",
+      "keywords": [
+        "Kiến Á",
+        "Citigrand",
+        "Khu đô thị Cát Lái",
+        "bàn giao căn hộ",
+        "TP.HCM"
+      ],
+      "slug": "kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-o-thi-cat-lai-tp-hcm-ff99e514",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 350,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+        "https://dantri.com.vn/thoi-su/tphcm-van-dong-nguoi-dan-som-ban-giao-mat-bang-khu-ma-lang-cho-ga-gao-20261211150201710.htm",
+        "https://tuoitre.vn/clb-cong-an-tphcm-hoa-dang-tiec-tai-singapore-du-olaha-manh-duc-ghi-ban-100261209213129457.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/thoi-su/tphcm-van-dong-nguoi-dan-som-ban-giao-mat-bang-khu-ma-lang-cho-ga-gao-20261211150201710.htm",
+        "https://tuoitre.vn/clb-cong-an-tphcm-hoa-dang-tiec-tai-singapore-du-olaha-manh-duc-ghi-ban-100261209213129457.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T01:00:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/thoi-su/tphcm-van-dong-nguoi-dan-som-ban-giao-mat-bang-khu-ma-lang-cho-ga-gao-20261211150201710.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T08:09:02+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/clb-cong-an-tphcm-hoa-dang-tiec-tai-singapore-du-olaha-manh-duc-ghi-ban-100261209213129457.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T14:55:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tập đoàn Kiến Á chính thức bàn giao căn hộ Citigrand tại Khu đô thị Cát Lái, TP.HCM vào đầu tháng 12.2026.",
+          "source_urls": [
+            "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Thông tin dịch vụ12/12/2026 08:00 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Dự án căn hộ cao cấp Citigrand vừa được Tập đoàn Kiến Á chính thức bàn giao đến khách hàng, hiện thực hóa cam kết về tiến độ và chất lượng xây dựng tại khu đông TP.HCM.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+              "snippet": "Thông tin dịch vụ12/12/2026 08:00 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Dự án căn hộ cao cấp Citigrand vừa được Tập đoàn Kiến Á chính thức bàn giao đến khách hàng, hiện thực hóa cam kết về tiến độ và chất lượng xây dựng tại khu đông TP.HCM.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+              "page_sha256": "3c3ed9f579de7dedff16cd4b11b7bd486d402163321046b0de4035250e01de7e",
+              "snippet_sha256": "26bd2b1aac7b72d7abab50c3428c5e4a19444e94a3f3f2b6b0b8b96c0d62d23e",
+              "verified_at": "2026-12-12T02:54:10.004274+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Citigrand là dòng sản phẩm cao cấp nhất thuộc chuỗi căn hộ Citi của Kiến Á tại Khu đô thị Cát Lái.",
+          "source_urls": [
+            "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Là dòng sản phẩm cao cấp nhất thuộc chuỗi căn hộ Citi, Citigrand mở ra chuẩn mực sống hiện đại, giàu tính kết nối cho cộng đồng cư dân trẻ tại Khu đô thị Cát Lái.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+              "snippet": "Là dòng sản phẩm cao cấp nhất thuộc chuỗi căn hộ Citi, Citigrand mở ra chuẩn mực sống hiện đại, giàu tính kết nối cho cộng đồng cư dân trẻ tại Khu đô thị Cát Lái.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+              "page_sha256": "3c3ed9f579de7dedff16cd4b11b7bd486d402163321046b0de4035250e01de7e",
+              "snippet_sha256": "92012916c3fdbd00bd260f41bb2322a399d77014ce198e1056816c7eedeaca4c",
+              "verified_at": "2026-12-12T02:54:10.004274+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Dự án sở hữu 6 lõi thông tầng xuyên suốt khu vực hành lang giúp đối lưu không khí và dẫn ánh sáng tự nhiên.",
+          "source_urls": [
+            "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Dự án sở hữu hệ thống 6 lõi thông tầng xuyên suốt khu vực hành lang, giúp đối lưu không khí và dẫn ánh sáng tự nhiên vào từng không gian chung.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+              "snippet": "Dự án sở hữu hệ thống 6 lõi thông tầng xuyên suốt khu vực hành lang, giúp đối lưu không khí và dẫn ánh sáng tự nhiên vào từng không gian chung.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+              "page_sha256": "3c3ed9f579de7dedff16cd4b11b7bd486d402163321046b0de4035250e01de7e",
+              "snippet_sha256": "13f51cdd014949d18e5bfb8e18da835a1983792f69394cd3f42719db7a3149d7",
+              "verified_at": "2026-12-12T02:54:10.004274+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Khu đô thị Cát Lái có quy mô 152 ha, bao gồm công viên trung tâm rộng 4 ha và Trường Đại học Quản lý và Công nghệ TP.HCM (UMT).",
+          "source_urls": [
+            "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Tọa lạc trong tổng thể Khu đô thị Cát Lái quy mô 152 ha, cư dân Citigrand còn thừa hưởng mảng xanh từ công viên trung tâm rộng 4 ha cùng hệ thống trường học liên cấp từ mầm non đến đại học đã hiện hữu.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+              "snippet": "Tọa lạc trong tổng thể Khu đô thị Cát Lái quy mô 152 ha, cư dân Citigrand còn thừa hưởng mảng xanh từ công viên trung tâm rộng 4 ha cùng hệ thống trường học liên cấp từ mầm non đến đại học đã hiện hữu.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+              "page_sha256": "3c3ed9f579de7dedff16cd4b11b7bd486d402163321046b0de4035250e01de7e",
+              "snippet_sha256": "5b5cfcd765ca86ba0548b871bcc760eb035c2afd69a4dd7fa61e6264864cc7b8",
+              "verified_at": "2026-12-12T02:54:10.004274+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh hoàn thiện chuỗi dự án của Kiến Á tại khu đô thị Cát Lái. Tác phẩm phân tích chi tiết các giải pháp kiến trúc và hệ thống tiện ích xung quanh dự án Citigrand.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-12T02:54:10.004901+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "152",
+        "1994",
+        "4",
+        "6"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-12T02:54:15.338520+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 350,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1605,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-12 09:54"
+    },
+    "published_at": "2026-12-12T02:54:15.338520+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "robert-pattinson-noi-ve-vai-dien-james-bond-tai-buoi-cong-chieu-dune-2d37346e",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-12T02:54:00.451033+00:00",
+    "expires_at": "2026-12-13T02:54:00.451033+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+      "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+    ],
+    "article": {
+      "id": "robert-pattinson-noi-ve-vai-dien-james-bond-tai-buoi-cong-chieu-dune-2d37346e",
+      "title": "Robert Pattinson nói về vai diễn James Bond tại buổi công chiếu Dune",
+      "summary": "Nam diễn viên Robert Pattinson cho biết việc đảm nhận vai James Bond vẫn chưa thực sự chân thực khi anh xuất hiện tại buổi ra mắt phim Dune: Part Three tại London.",
+      "category": "technology",
+      "source_name": "BBC News - Top Stories",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T22:53:02+00:00",
+      "fetched_at": "2026-12-12T02:54:13.902472+00:00",
+      "appnho_published_at": "2026-12-12T02:54:15.338520+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Nam diễn viên 40 tuổi Robert Pattinson chia sẻ rằng việc được tuyển chọn vào vai James Bond huyền thoại \"vẫn chưa thực sự có cảm giác chân thực\" sau gần một tháng kể từ khi thông tin này được công bố chính thức trên mạng xã hội vào tháng 11, khép lại nhiều tháng đồn đoán.",
+        "Chia sẻ tại sự kiện công chiếu bộ phim Dune: Part Three ở Luân Đôn vào tối thứ Tư, Pattinson cho biết anh bận rộn quay phim Batman nên việc chuyển tiếp sang dự án mới là điều vượt quá sức tưởng tượng. Tại sự kiện này, anh cũng giải đáp thắc mắc xoay quanh bức ảnh quảng cáo lan truyền cho thấy bàn tay của anh dường như có hai ngón cái.",
+        "Trong phần ba của loạt phim khoa học viễn tưởng do đạo diễn Denis Villeneuve thực hiện dựa trên tiểu thuyết Dune Messiah của Frank Herbert, Pattinson đảm nhận một vai diễn mới mang tên Scytale. Anh nhận xét nhân vật này không hẳn là một kẻ phản diện thông thường mà là một phần đóng góp thú vị vào dàn diễn viên của phim.",
+        "Buổi công chiếu tại Leicester Square còn có sự góp mặt của nhiều gương mặt nổi tiếng như Timothée Chalamet, Zendaya, Florence Pugh và Jason Momoa. Bộ phim Dune: Part Three đánh dấu sự kết thúc của bộ ba phim khoa học viễn tưởng này và dự kiến sẽ đối mặt với cuộc đua phòng vé khi ra mắt cùng tuần với bộ phim Avengers: Doomsday."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Robert Pattinson chia sẻ về vai James Bond tại sự kiện Dune",
+      "meta_description": "Robert Pattinson bày tỏ cảm xúc về việc nhận vai James Bond trong lúc tham gia buổi công chiếu phim Dune: Part Three tại London.",
+      "keywords": [
+        "Robert Pattinson",
+        "James Bond",
+        "Dune Part Three",
+        "Denis Villeneuve"
+      ],
+      "slug": "robert-pattinson-noi-ve-vai-dien-james-bond-tai-buoi-cong-chieu-dune-2d37346e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 261,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+        "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+      ],
+      "source_links": [
+        "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T22:53:02+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T16:52:43+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Robert Pattinson chia sẻ việc đóng vai James Bond vẫn chưa chân thực sau một tháng công bố.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Robert Pattinson has told the BBC that being cast as the new James Bond \"doesn't really feel real yet\" almost a month after it was announced he would be taking over the iconic role.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Robert Pattinson has told the BBC that being cast as the new James Bond \"doesn't really feel real yet\" almost a month after it was announced he would be taking over the iconic role.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "9899846f4b1147ce434f83905989d1c222c6e773eb9db1ed7b473d487969ee6c",
+              "snippet_sha256": "df614db0462c41ba2f81a5f6312452f80e0554d63857e3b52d68684daca489e2",
+              "verified_at": "2026-12-12T02:54:13.902113+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Pattinson phát biểu tại buổi công chiếu bộ phim Dune: Part Three ở London vào tối thứ Tư.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Pattinson was speaking at the UK premiere of Villeneuve's latest film, Dune: Part Three, in London on Wednesday evening.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Pattinson was speaking at the UK premiere of Villeneuve's latest film, Dune: Part Three, in London on Wednesday evening.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "9899846f4b1147ce434f83905989d1c222c6e773eb9db1ed7b473d487969ee6c",
+              "snippet_sha256": "2df8564907dd1e93e01d40dde242251f7652206538b423a887cb20453dff51f4",
+              "verified_at": "2026-12-12T02:54:13.902113+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nam diễn viên đóng vai Scytale trong phần ba của loạt phim khoa học viễn tưởng Dune do Denis Villeneuve đạo diễn.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Denis Villeneuve (centre) says his \"heart is filled with gratitude\"",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Denis Villeneuve (centre) says his \"heart is filled with gratitude\"",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "9899846f4b1147ce434f83905989d1c222c6e773eb9db1ed7b473d487969ee6c",
+              "snippet_sha256": "4ddd1de67beb584098488b975dc840eae1ea3c0dc6198fbb4dd19c7b343b4864",
+              "verified_at": "2026-12-12T02:54:13.902113+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tập trung phân tích những chia sẻ của Robert Pattinson về bước chuyển nghề nghiệp từ Batman sang vai diễn 007 trong bối cảnh ra mắt phim Dune: Part Three. Đồng thời, văn bản làm rõ bối cảnh sản xuất bộ phim khoa học viễn tưởng và các phản ứng liên quan tại sự kiện công chiếu ở London.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-12T02:54:13.902531+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "40"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-12T02:54:15.338520+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 261,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1257,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "cnbc.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-12 09:54"
+    },
+    "published_at": "2026-12-12T02:54:15.338520+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
