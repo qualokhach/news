@@ -2110,7 +2110,7 @@
   },
   {
     "queue_id": "bd5d1e51f0f7434df506",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-12T11:34:24.343207+00:00",
     "expires_at": "2026-12-15T11:31:52.895511+00:00",
     "category_hint": "vietnam",
@@ -3337,11 +3337,12 @@
       ]
     },
     "research_ready_at": "2026-12-12T11:34:24.343229+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "trau-xong-chuong-lao-vao-truong-hoc-c1a21d34"
   },
   {
     "queue_id": "4345b447726422d0c04f",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-12T11:34:12.510242+00:00",
     "expires_at": "2026-12-15T11:31:52.895511+00:00",
     "category_hint": "vietnam",
@@ -4516,11 +4517,12 @@
       ]
     },
     "research_ready_at": "2026-12-12T11:34:12.510263+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nu-hanh-khach-nhan-lai-ong-ho-rolex-430-trieu-ong-bo-quen-tai-san-bay-41f6c45e"
   },
   {
     "queue_id": "097ab238e0c8497c1360",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-12T11:33:56.460692+00:00",
     "expires_at": "2026-12-15T11:31:52.895511+00:00",
     "category_hint": "world",
@@ -5234,11 +5236,12 @@
       ]
     },
     "research_ready_at": "2026-12-12T11:33:56.460717+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "chien-dich-tan-cong-tau-nghi-cho-ma-tuy-cua-quan-oi-my-tai-thai-binh-duo-edf63ff8"
   },
   {
     "queue_id": "d446d8a95b8d79147114",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-12T11:33:53.235641+00:00",
     "expires_at": "2026-12-15T11:31:52.895511+00:00",
     "category_hint": "world",
@@ -5967,7 +5970,8 @@
       ]
     },
     "research_ready_at": "2026-12-12T11:33:53.235661+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "megaspeed-bac-bo-quan-he-voi-doanh-nhan-bi-my-cao-buoc-chuyen-huong-chip-dc956179"
   },
   {
     "queue_id": "tam-iem-quyen-anh-the-gioi-dien-bien-va-ket-qua-loat-tran-tyson-fury-oi--4a288ac8",
@@ -83053,7 +83057,7 @@
   },
   {
     "queue_id": "jack-clayton-lap-ky-luc-australia-no-luc-cuu-van-the-tran-truoc-new-zeal-94d27076",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-12T11:34:59.725543+00:00",
     "expires_at": "2026-12-13T11:34:59.725543+00:00",
     "source_urls": [
@@ -83069,7 +83073,7 @@
       "source_url": "https://www.theguardian.com/sport/2026/dec/12/australia-new-zealand-first-test-day-four-cricket-match-report",
       "published_at": "2026-12-12T10:28:51+00:00",
       "fetched_at": "2026-12-12T11:35:18.989510+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-12T11:59:34.497538+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -83259,23 +83263,38 @@
         "84"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-12T11:35:18.990558+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-12T11:59:34.497538+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 280,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1322
-        },
-        "independent_domains": [
-          "bbc.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1322,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/sport/2026/dec/12/australia-new-zealand-first-test-day-four-cricket-match-report",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-12 18:59"
+    },
+    "published_at": "2026-12-12T11:59:34.497538+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "goi-y-qua-tang-cho-nguoi-yeu-sach-nam-2026-tu-thiet-bi-oc-ien-tu-en-phu--eebed75c",
@@ -83749,5 +83768,1023 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "trau-xong-chuong-lao-vao-truong-hoc-c1a21d34",
+    "status": "HOLD",
+    "prepared_at": "2026-12-12T11:58:42.831380+00:00",
+    "expires_at": "2026-12-13T11:58:42.831380+00:00",
+    "source_urls": [
+      "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
+      "https://thanhnien.vn/vi-sao-4-truong-dai-hoc-chon-huong-hop-tac-rung-bien-185261212164614172.htm"
+    ],
+    "article": {
+      "id": "trau-xong-chuong-lao-vao-truong-hoc-c1a21d34",
+      "title": "Trâu xổng chuồng lao vào trường học",
+      "summary": "Một con trâu đực khoảng 300 kg đã xổng chuồng và lao vào trường Tiểu học Kim Tân, gây thương tích cho hai người và hư hỏng tài sản",
+      "category": "vietnam",
+      "source_name": "VnExpress - Thời sự",
+      "source_url": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
+      "published_at": "2026-12-10T13:55:29+00:00",
+      "fetched_at": "2026-12-12T11:59:13.472221+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Vào ngày 9/12, một con trâu đực khoảng 300 kg đã xổng chuồng và lao vào trường Tiểu học Kim Tân, gây thương tích cho hai người và hư hỏng tài sản. Sự việc xảy ra vào khoảng 17h30, khi con trâu bất ngờ xổng chuồng và chạy trên đường ở thôn 2 Thành Thọ, húc hai người bị thương.",
+        "Sau đó, con trâu lao vào khuôn viên trường tiểu học, chạy loạn xạ và húc đổ cây cối, gây hư hỏng một số tài sản. Chính quyền xã đã huy động công an và cán bộ thú y để vây bắt con trâu. Đến hơn 19h, con trâu đã được khống chế bằng thuốc gây mê."
+      ],
+      "generation_provider": "Cloudflare Workers AI:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "seo_title": "Trâu xổng chuồng lao vào trường học",
+      "meta_description": "Một con trâu đực khoảng 300 kg đã xổng chuồng và lao vào trường Tiểu học Kim Tân, gây thương tích cho hai người và hư hỏng tài sản",
+      "keywords": [
+        "trâu xổng chuồng",
+        "trường học",
+        "thương tích",
+        "Trâu xổng chuồng lao vào trường học",
+        "Việt Nam"
+      ],
+      "slug": "trau-xong-chuong-lao-vao-truong-hoc-c1a21d34",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 117,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
+        "https://thanhnien.vn/vi-sao-4-truong-dai-hoc-chon-huong-hop-tac-rung-bien-185261212164614172.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/vi-sao-4-truong-dai-hoc-chon-huong-hop-tac-rung-bien-185261212164614172.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thời sự",
+          "url": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-10T13:55:29+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/vi-sao-4-truong-dai-hoc-chon-huong-hop-tac-rung-bien-185261212164614172.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T11:27:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Con trâu đực khoảng 300 kg đã xổng chuồng và lao vào trường Tiểu học Kim Tân",
+          "source_urls": [
+            "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Thanh HóaTrong lúc chờ giết thịt, con trâu đực khoảng 300 kg xổng chuồng, húc hai người bị thương rồi lao vào trường Tiểu học Kim Tân.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
+              "snippet": "Thanh HóaTrong lúc chờ giết thịt, con trâu đực khoảng 300 kg xổng chuồng, húc hai người bị thương rồi lao vào trường Tiểu học Kim Tân.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
+              "page_sha256": "61f971fa595c5657941c5331eb7287778c3912d56de1b1491bb31217ab09d88e",
+              "snippet_sha256": "a1c9d78fbcbc1e646daaccad49cabbdcaebe7ef7dd3e2f7ec74792a3371e8136",
+              "verified_at": "2026-12-12T11:59:13.471677+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hai người bị trâu húc xây xát phần mềm, sau khi được thăm khám đã trở về nhà",
+          "source_urls": [
+            "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Hai người bị trâu húc xây xát phần mềm, sau khi được thăm khám đã trở về nhà.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
+              "snippet": "Hai người bị trâu húc xây xát phần mềm, sau khi được thăm khám đã trở về nhà.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
+              "page_sha256": "61f971fa595c5657941c5331eb7287778c3912d56de1b1491bb31217ab09d88e",
+              "snippet_sha256": "47558041aa00700b0adeea7b50b5150d128fba5adfe275ef01778ed435f2b90f",
+              "verified_at": "2026-12-12T11:59:13.471677+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Con trâu bị bắn thuốc mê, đưa đi tiêu huỷ",
+          "source_urls": [
+            "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Con trâu bị bắn thuốc mê, đưa đi tiêu huỷ.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
+              "snippet": "Con trâu bị bắn thuốc mê, đưa đi tiêu huỷ.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
+              "page_sha256": "61f971fa595c5657941c5331eb7287778c3912d56de1b1491bb31217ab09d88e",
+              "snippet_sha256": "9f416000dd6b0949b48af817c74f43a06617f98ef392b060fd1453aa6e276cd0",
+              "verified_at": "2026-12-12T11:59:13.471677+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết này cung cấp thông tin về sự việc trâu xổng chuồng lao vào trường học, gây thương tích và hư hỏng tài sản. Chúng tôi đã phân tích diễn biến của sự việc và cung cấp thông tin về việc khống chế con trâu. Bài viết này giúp độc giả hiểu rõ hơn về sự việc và các biện pháp được thực hiện để đảm bảo an toàn cho người dân.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-12T11:59:13.472300+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "17",
+        "19",
+        "2",
+        "30",
+        "300"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-12T11:59:13.473229+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 2,
+          "words": 117,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 519
+        },
+        "independent_domains": [
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-12T11:59:34.497538+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-12T11:59:34.497538+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 2,
+        "words": 117,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 519,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "nu-hanh-khach-nhan-lai-ong-ho-rolex-430-trieu-ong-bo-quen-tai-san-bay-41f6c45e",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-12T11:58:42.831380+00:00",
+    "expires_at": "2026-12-13T11:58:42.831380+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/thoi-su/tim-duoc-nu-chu-nhan-chiec-rolex-bi-bo-quen-o-san-bay-tan-son-nhat-20261212180150263.htm",
+      "https://tuoitre.vn/tim-duoc-chu-nhan-dong-ho-rolex-430-trieu-dong-bo-quen-o-san-bay-tan-son-nhat-100261212175415321.htm",
+      "https://thanhnien.vn/san-bay-van-phong-ven-bien-o-khanh-hoa-khac-gi-voi-kansai-cua-nhat-ban-185261211234838057.htm"
+    ],
+    "article": {
+      "id": "nu-hanh-khach-nhan-lai-ong-ho-rolex-430-trieu-ong-bo-quen-tai-san-bay-41f6c45e",
+      "title": "Nữ hành khách nhận lại đồng hồ Rolex 430 triệu đồng bỏ quên tại sân bay",
+      "summary": "Lực lượng an ninh tại sân bay Tân Sơn Nhất đã kịp thời tìm kiếm và trao trả nguyên vẹn chiếc đồng hồ Rolex trị giá khoảng 430 triệu đồng cho một nữ hành khách bỏ quên tại khu vực soi chiếu.",
+      "category": "vietnam",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/thoi-su/tim-duoc-nu-chu-nhan-chiec-rolex-bi-bo-quen-o-san-bay-tan-son-nhat-20261212180150263.htm",
+      "published_at": "2026-12-12T11:15:32+00:00",
+      "fetched_at": "2026-12-12T11:59:22.617561+00:00",
+      "appnho_published_at": "2026-12-12T11:59:34.497538+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Sự việc xảy ra vào tối ngày 7/12, khi nhân viên làm thủ tục tại nhà ga T3, sân bay quốc tế Tân Sơn Nhất tiếp nhận thông tin về một chiếc đồng hồ hiệu Rolex màu trắng bị bỏ quên tại khu vực máy soi hành lý xách tay số 8. Vào thời điểm đó, danh tính của chủ nhân cũng như thông tin về chuyến bay liên quan đều chưa được xác định, gây khó khăn cho công tác tìm kiếm.",
+        "Ngay sau khi tiếp nhận tin báo, Đại úy Đoàn Đức Trung và Thượng sĩ Võ Hoàng Đức Minh thuộc Đội Kiểm soát an ninh quốc nội 2 đã chủ động rà soát các khu vực liên quan. Bằng các biện pháp nghiệp vụ, lực lượng chức năng nhanh chóng xác minh chủ nhân của tài sản là chị Phan Thị Chí Hoài, một hành khách trên chuyến bay VN1268 từ TP.HCM đi Vinh vừa hạ cánh.",
+        "Sau khi liên hệ và xác nhận thông tin, đơn vị an ninh đã bảo quản tài sản cẩn thận. Đến tối ngày 8/12, chị Hoài đã quay lại sân bay và nhận lại nguyên vẹn chiếc đồng hồ có giá trị ước tính khoảng 430 triệu đồng. Xúc động trước sự tận tâm của các cán bộ, nữ hành khách đã viết thư tay bày tỏ lòng cảm ơn sâu sắc, nhấn mạnh rằng món đồ không chỉ có giá trị vật chất lớn mà còn mang ý nghĩa tinh thần đặc biệt đối với cá nhân chị.",
+        "Đại diện Công an cửa khẩu Cảng hàng không quốc tế Tân Sơn Nhất cho biết, việc chủ động xác minh và trao trả tài sản kịp thời cho hành khách là một phần trong nỗ lực xây dựng hình ảnh chuyên nghiệp, tận tụy của lực lượng công an tại sân bay. Sự kiện này một lần nữa khẳng định vai trò quan trọng của công tác an ninh trong việc hỗ trợ hành khách và bảo đảm an toàn tài sản tại các cửa ngõ hàng không lớn."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Tìm thấy chủ nhân đồng hồ Rolex 430 triệu đồng bỏ quên ở sân bay Tân S",
+      "meta_description": "Đội Kiểm soát an ninh quốc nội 2 tại sân bay Tân Sơn Nhất đã xác minh và trao trả chiếc đồng hồ Rolex trị giá 430 triệu đồng cho hành khách Phan Thị Chí Hoài.",
+      "keywords": [
+        "sân bay Tân Sơn Nhất",
+        "đồng hồ Rolex",
+        "an ninh sân bay",
+        "Phan Thị Chí Hoài",
+        "trao trả tài sản"
+      ],
+      "slug": "nu-hanh-khach-nhan-lai-ong-ho-rolex-430-trieu-ong-bo-quen-tai-san-bay-41f6c45e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 349,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/thoi-su/tim-duoc-nu-chu-nhan-chiec-rolex-bi-bo-quen-o-san-bay-tan-son-nhat-20261212180150263.htm",
+        "https://tuoitre.vn/tim-duoc-chu-nhan-dong-ho-rolex-430-trieu-dong-bo-quen-o-san-bay-tan-son-nhat-100261212175415321.htm",
+        "https://thanhnien.vn/san-bay-van-phong-ven-bien-o-khanh-hoa-khac-gi-voi-kansai-cua-nhat-ban-185261211234838057.htm"
+      ],
+      "source_links": [
+        "https://tuoitre.vn/tim-duoc-chu-nhan-dong-ho-rolex-430-trieu-dong-bo-quen-o-san-bay-tan-son-nhat-100261212175415321.htm",
+        "https://thanhnien.vn/san-bay-van-phong-ven-bien-o-khanh-hoa-khac-gi-voi-kansai-cua-nhat-ban-185261211234838057.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/thoi-su/tim-duoc-nu-chu-nhan-chiec-rolex-bi-bo-quen-o-san-bay-tan-son-nhat-20261212180150263.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T11:15:32+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/tim-duoc-chu-nhan-dong-ho-rolex-430-trieu-dong-bo-quen-o-san-bay-tan-son-nhat-100261212175415321.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T11:08:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/san-bay-van-phong-ven-bien-o-khanh-hoa-khac-gi-voi-kansai-cua-nhat-ban-185261211234838057.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T22:47:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Chiếc đồng hồ Rolex trị giá khoảng 430 triệu đồng được tìm thấy tại khu vực máy soi hành lý số 8, nhà ga T3, sân bay Tân Sơn Nhất.",
+          "source_urls": [
+            "https://tuoitre.vn/tim-duoc-chu-nhan-dong-ho-rolex-430-trieu-dong-bo-quen-o-san-bay-tan-son-nhat-100261212175415321.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Một nữ hành khách bỏ quên đồng hồ Rolex trị giá khoảng 430 triệu đồng tại nhà ga T3, sân bay Tân Sơn Nhất.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-chu-nhan-dong-ho-rolex-430-trieu-dong-bo-quen-o-san-bay-tan-son-nhat-100261212175415321.htm",
+              "snippet": "Một nữ hành khách bỏ quên đồng hồ Rolex trị giá khoảng 430 triệu đồng tại nhà ga T3, sân bay Tân Sơn Nhất.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-chu-nhan-dong-ho-rolex-430-trieu-dong-bo-quen-o-san-bay-tan-son-nhat-100261212175415321.htm",
+              "page_sha256": "55903f258afb7f97d157d2119444c3bcb86c4c44ad02245fed3d92732e5633da",
+              "snippet_sha256": "2622c8dfc5268899fc20a3a053535dac1ef9269f56bf79332e9e703556bd4941",
+              "verified_at": "2026-12-12T11:59:22.616869+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chủ nhân chiếc đồng hồ là chị Phan Thị Chí Hoài, hành khách trên chuyến bay VN1268 từ TP.HCM đi Vinh.",
+          "source_urls": [
+            "https://tuoitre.vn/tim-duoc-chu-nhan-dong-ho-rolex-430-trieu-dong-bo-quen-o-san-bay-tan-son-nhat-100261212175415321.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Bằng các biện pháp nghiệp vụ, lực lượng công an nhanh chóng xác minh được chủ nhân chiếc đồng hồ là chị Phan Thị Chi Hoài (ngụ tỉnh Nghệ An), hành khách đi chuyến bay VN1268 từ TP.HCM đến Vinh vừa hạ cánh.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-chu-nhan-dong-ho-rolex-430-trieu-dong-bo-quen-o-san-bay-tan-son-nhat-100261212175415321.htm",
+              "snippet": "Bằng các biện pháp nghiệp vụ, lực lượng công an nhanh chóng xác minh được chủ nhân chiếc đồng hồ là chị Phan Thị Chi Hoài (ngụ tỉnh Nghệ An), hành khách đi chuyến bay VN1268 từ TP.HCM đến Vinh vừa hạ cánh.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-chu-nhan-dong-ho-rolex-430-trieu-dong-bo-quen-o-san-bay-tan-son-nhat-100261212175415321.htm",
+              "page_sha256": "55903f258afb7f97d157d2119444c3bcb86c4c44ad02245fed3d92732e5633da",
+              "snippet_sha256": "85129b1593bfee0af5c25efd29921387158ed11383fad4ba7e0f1e142b99f5af",
+              "verified_at": "2026-12-12T11:59:22.616869+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đại úy Đoàn Đức Trung và Thượng sĩ Võ Hoàng Đức Minh thuộc Đội Kiểm soát an ninh quốc nội 2 là những người trực tiếp xử lý vụ việc và trao trả tài sản cho hành khách vào tối 8/12.",
+          "source_urls": [
+            "https://dantri.com.vn/thoi-su/tim-duoc-nu-chu-nhan-chiec-rolex-bi-bo-quen-o-san-bay-tan-son-nhat-20261212180150263.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Trước đó, tối 7/12, Đại úy Đoàn Đức Trung và Thượng sĩ Võ Hoàng Đức Minh, thuộc Đội Kiểm soát an ninh quốc nội 2 tiếp nhận tin báo từ nhân viên thủ tục về việc một hành khách bỏ quên đồng hồ Rolex màu trắng nhưng không rõ danh tính hay số hiệu chuyến bay.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/tim-duoc-nu-chu-nhan-chiec-rolex-bi-bo-quen-o-san-bay-tan-son-nhat-20261212180150263.htm",
+              "snippet": "Trước đó, tối 7/12, Đại úy Đoàn Đức Trung và Thượng sĩ Võ Hoàng Đức Minh, thuộc Đội Kiểm soát an ninh quốc nội 2 tiếp nhận tin báo từ nhân viên thủ tục về việc một hành khách bỏ quên đồng hồ Rolex màu trắng nhưng không rõ danh tính hay số hiệu chuyến bay.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/thoi-su/tim-duoc-nu-chu-nhan-chiec-rolex-bi-bo-quen-o-san-bay-tan-son-nhat-20261212180150263.htm",
+              "page_sha256": "7d624ce53173b0e362b79da018290fbb6bd36eed25cfbaa444e26783ca62b26f",
+              "snippet_sha256": "db87375dbc3ff7bbc88c1822aaa8b8420817473de30044499783fe9a47b651f7",
+              "verified_at": "2026-12-12T11:59:22.616869+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy trình xử lý tài sản thất lạc tại sân bay thông qua sự phối hợp giữa nhân viên thủ tục và lực lượng an ninh. Đồng thời, bài báo cung cấp bối cảnh cụ thể về giá trị tài sản và phản hồi của hành khách để làm nổi bật ý nghĩa của sự việc.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-12T11:59:22.617685+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1268",
+        "2",
+        "3",
+        "430",
+        "8"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-12T11:59:34.497538+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 349,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1546,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/tim-duoc-chu-nhan-dong-ho-rolex-430-trieu-dong-bo-quen-o-san-bay-tan-son-nhat-100261212175415321.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://dantri.com.vn/thoi-su/tim-duoc-nu-chu-nhan-chiec-rolex-bi-bo-quen-o-san-bay-tan-son-nhat-20261212180150263.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-12 18:59"
+    },
+    "published_at": "2026-12-12T11:59:34.497538+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "chien-dich-tan-cong-tau-nghi-cho-ma-tuy-cua-quan-oi-my-tai-thai-binh-duo-edf63ff8",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-12T11:58:42.831380+00:00",
+    "expires_at": "2026-12-13T11:58:42.831380+00:00",
+    "source_urls": [
+      "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+      "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+      "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+      "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+    ],
+    "article": {
+      "id": "chien-dich-tan-cong-tau-nghi-cho-ma-tuy-cua-quan-oi-my-tai-thai-binh-duo-edf63ff8",
+      "title": "Chiến dịch tấn công tàu nghi chở ma túy của quân đội Mỹ tại Thái Bình Dương: Bối cảnh và tranh cãi pháp lý",
+      "summary": "Quân đội Mỹ tiêu diệt hai người trong cuộc không kích nhắm vào một tàu nghi chở ma túy ở Đông Thái Bình Dương, nâng tổng số người thiệt mạng trong chiến dịch lên ít nhất 250 người và vấp phải nhiều tranh cãi về pháp lý.",
+      "category": "world",
+      "source_name": "Euronews - World",
+      "source_url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+      "published_at": "2026-12-11T17:14:46+00:00",
+      "fetched_at": "2026-12-12T11:59:27.517301+00:00",
+      "appnho_published_at": "2026-12-12T11:59:34.497538+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Quân đội Mỹ vừa tiến hành một cuộc tấn công tiêu diệt hai người trên một tàu nghi ngờ liên quan đến hoạt động buôn lậu ma túy tại khu vực Đông Thái Bình Dương. Vụ việc diễn ra trong bối cảnh chiến dịch quân sự do chính quyền Tổng thống Donald Trump triển khai từ tháng 9 năm 2025 vẫn đang tiếp diễn tại vùng biển Mỹ Latinh.",
+        "Theo thông báo từ Bộ Tư lệnh miền Nam Hoa Kỳ, lực lượng tình báo đã xác nhận sự tham gia của phương tiện này vào các tuyến đường buôn lậu đã được thiết lập trước đó. Tuy nhiên, quân đội chưa công bố bằng chứng cụ thể cho thấy con tàu có chở ma túy vào thời điểm bị tiêu diệt bằng đoạn video ghi lại cảnh nổ tung trên mạng xã hội X.",
+        "Tính đến nay, chiến dịch nhắm vào những đối tượng mà Washington mô tả là \"tội phạm khủng bố ma túy\" đã ghi nhận ít nhất 250 trường hợp thiệt mạng. Đây là vụ tấn công gây tử vong thứ hai chỉ trong vòng chưa đầy một tuần, tiếp sau một chiến dịch tương tự diễn ra ở vùng biển Caribe vào ngày chủ nhật trước đó.",
+        "Bên cạnh mục tiêu ngăn chặn dòng chảy ma túy và giảm số ca tử vong do dùng quá liều, chiến dịch này đang đối mặt với làn sóng giám sát gay gắt từ các nhà lập pháp thuộc đảng Dân chủ và các chuyên gia luật quân sự. Nhiều ý kiến lo ngại rằng các cuộc tấn công này có thể cấu thành hành vi tước đoạt sinh mạng ngoài vòng pháp luật trên vùng biển quốc tế.",
+        "Những tranh cãi về mặt pháp lý đã dẫn đến hai vụ kiện nhằm vào chính quyền Mỹ. Một vụ do những ngư dân Ecuador sống sót sau cuộc không kích khởi kiện, trong khi vụ thứ hai do gia đình của hai công dân Trinidad và Tobago thiệt mạng trong một chiến dịch riêng biệt đệ trình lên cơ quan chức năng."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Chiến dịch tấn công tàu nghi chở ma túy của Mỹ tại Thái Bình Dương",
+      "meta_description": "Phân tích chiến dịch quân sự của Mỹ tại Thái Bình Dương chống buôn lậu ma túy, các tranh cãi pháp lý và phản ứng từ giới luật gia.",
+      "keywords": [
+        "quân đội Mỹ",
+        "Thái Bình Dương",
+        "buôn lậu ma túy",
+        "chính quyền Trump",
+        "Tư lệnh miền Nam Mỹ"
+      ],
+      "slug": "chien-dich-tan-cong-tau-nghi-cho-ma-tuy-cua-quan-oi-my-tai-thai-binh-duo-edf63ff8",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 353,
+      "display_source": true,
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+        "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+        "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+        "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+        "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+        "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+      ],
+      "source_references": [
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T17:14:46+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-10T19:23:11+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T15:48:47+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-07T10:02:39+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T06:24:15+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Quân đội Mỹ phá hủy một tàu nghi chở ma túy ở Đông Thái Bình Dương khiến hai người thiệt mạng.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat"
+          ],
+          "importance": "core",
+          "evidence_snippet": "US military strike on alleged drug boat kills at least three people",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+              "snippet": "US military strike on alleged drug boat kills at least three people",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+              "page_sha256": "9fab1fb2cf166d831b100e6d4fa18c31a4e9396a7e848f499ca999bc87248516",
+              "snippet_sha256": "94fd16040420069b3533861db6f892d418f0ec4dd49fa3a802bd72eb1f1e1b74",
+              "verified_at": "2026-12-12T11:59:27.516637+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Số người thiệt mạng trong chiến dịch của chính quyền Trump chống buôn lậu ma túy ở vùng biển Mỹ Latinh đạt ít nhất 250 người kể từ tháng 9 năm 2025.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The operation brings the number of people killed in such strikes to at least 250 since the administration launched its military campaign against those it describes as ‘narco-terrorists’ in September 2025.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+              "snippet": "The operation brings the number of people killed in such strikes to at least 250 since the administration launched its military campaign against those it describes as ‘narco-terrorists’ in September 2025.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+              "page_sha256": "9fab1fb2cf166d831b100e6d4fa18c31a4e9396a7e848f499ca999bc87248516",
+              "snippet_sha256": "8bca108c7b63802cbcc1d11b208573354d66213b2e1e2f7d76fc8a4c7b0dd134",
+              "verified_at": "2026-12-12T11:59:27.516637+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bộ Tư lệnh miền Nam Mỹ cho biết tình báo xác nhận tàu nằm trên tuyến đường buôn lậu nhưng không cung cấp bằng chứng có chở ma túy.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "US strike on alleged drug-smuggling boat in Pacific kills two",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+              "snippet": "US strike on alleged drug-smuggling boat in Pacific kills two",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+              "page_sha256": "9fab1fb2cf166d831b100e6d4fa18c31a4e9396a7e848f499ca999bc87248516",
+              "snippet_sha256": "427f78d40c1d99da0740112550cf4782676fdfb3060edc001db20ed7203b6783",
+              "verified_at": "2026-12-12T11:59:27.516637+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chiến dịch vấp phải hai vụ kiện pháp lý từ ngư dân Ecuador sống sót và gia đình hai công dân Trinidad và Tobago thiệt mạng.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "One was brought by Ecuadorian fishermen who survived a US strike, while the other was filed by the families of two Trinidadian nationals killed in a separate operation.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+              "snippet": "One was brought by Ecuadorian fishermen who survived a US strike, while the other was filed by the families of two Trinidadian nationals killed in a separate operation.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+              "page_sha256": "9fab1fb2cf166d831b100e6d4fa18c31a4e9396a7e848f499ca999bc87248516",
+              "snippet_sha256": "74c795e7cc016298dbc3b2d9eeee40f1d3db04e38cc575ff1e5b1bb8a3e94ea5",
+              "verified_at": "2026-12-12T11:59:27.516637+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô thương vong đã đạt mốc 250 người trong chiến dịch quân sự của Mỹ tại vùng biển Mỹ Latinh. Đồng thời, tác phẩm phân tích các khía cạnh pháp lý phức tạp và những tranh cãi xung quanh việc thiếu bằng chứng trực tiếp về hàng cấm trên tàu.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-12T11:59:27.517425+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2025",
+        "250"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-12T11:59:34.497538+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 353,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1606,
+          "source_access": [
+            {
+              "url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "cnbc.com",
+            "euronews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-12 18:59"
+    },
+    "published_at": "2026-12-12T11:59:34.497538+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "megaspeed-bac-bo-quan-he-voi-doanh-nhan-bi-my-cao-buoc-chuyen-huong-chip-dc956179",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-12T11:58:42.831380+00:00",
+    "expires_at": "2026-12-13T11:58:42.831380+00:00",
+    "source_urls": [
+      "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+      "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+      "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+      "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+    ],
+    "article": {
+      "id": "megaspeed-bac-bo-quan-he-voi-doanh-nhan-bi-my-cao-buoc-chuyen-huong-chip-dc956179",
+      "title": "Megaspeed bác bỏ quan hệ với doanh nhân bị Mỹ cáo buộc chuyển hướng chip Nvidia",
+      "summary": "Công ty Megaspeed có trụ sở tại Singapore đã chính thức lên tiếng bác bỏ mọi liên hệ với doanh nhân Shuwei 'Sam' Shao, người vừa bị Bộ Tư pháp Mỹ truy tố vì cáo buộc chuyển hướng công nghệ và chip trí tuệ nhân tạo của Nvidia sang Trung Quốc.",
+      "category": "technology",
+      "source_name": "Al Jazeera - All",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+      "published_at": "2026-12-09T14:54:41+00:00",
+      "fetched_at": "2026-12-12T11:59:32.627748+00:00",
+      "appnho_published_at": "2026-12-12T11:59:34.497538+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Công ty Megaspeed có trụ sở tại Singapore đã lên tiếng bác bỏ mọi mối quan hệ với một doanh nhân người Trung Quốc vừa bị Bộ Tư pháp Mỹ truy tố liên quan đến cáo buộc chuyển hướng công nghệ và chip trí tuệ nhân tạo của hãng Nvidia sang Trung Quốc.",
+        "Trong tuyên bố được đưa ra qua trang web chính thức của công ty vào thứ Tư, Giám đốc điều hành Megaspeed là Tan Yong Pong khẳng định cá nhân Shuwei 'Sam' Shao chưa từng là nhân viên của doanh nghiệp này, đồng thời tuyên bố mọi hoạt động do Shao thực hiện dưới danh nghĩa công ty đều hoàn toàn không liên quan.",
+        "Lãnh đạo Megaspeed cho biết thêm công ty có thể xem xét các hành động pháp lý và bảo lưu mọi quyền lợi để theo đuổi các biện pháp khắc phục thiệt hại chống lại Shao, do hành vi sử dụng trái phép tên tuổi của doanh nghiệp này gây ra các tổn thất liên quan.",
+        "Động thái phản hồi từ phía Megaspeed diễn ra sau khi bản cáo trạng liên bang được đệ trình tại tòa án Manhattan bởi Bộ Tư pháp Mỹ vào thứ Ba. Cáo trạng cáo buộc rằng Shao đã phối hợp cùng hai cá nhân khác để đưa các máy chủ chứa công nghệ tiên tiến của Nvidia vào Trung Quốc, vi phạm các quy định kiểm soát xuất khẩu.",
+        "Vụ việc này nằm trong bối cảnh Nvidia đang đối mặt với sự giám sát chặt chẽ từ giới chức Mỹ trong thời gian qua. Các cáo buộc pháp lý mới này mâu thuẫn trực tiếp với những phát biểu trước đó của Tổng Giám đốc Nvidia Jensen Huang trước Quốc hội Mỹ về việc công ty kiểm soát chặt chẽ khách hàng và không bán sản phẩm cho các bên có hành vi chuyển hướng."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Megaspeed bác bỏ liên hệ doanh nhân Trung Quốc trong vụ bê bối Nvidia",
+      "meta_description": "Công ty Megaspeed tại Singapore khẳng định Shuwei 'Sam' Shao chưa từng là nhân viên, sau khi cá nhân này bị Mỹ truy tố vì chuyển hướng chip Nvidia sang Trung Qu",
+      "keywords": [
+        "Megaspeed",
+        "Nvidia",
+        "Shuwei Sam Shao",
+        "Bộ Tư pháp Mỹ",
+        "chip AI"
+      ],
+      "slug": "megaspeed-bac-bo-quan-he-voi-doanh-nhan-bi-my-cao-buoc-chuyen-huong-chip-dc956179",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 318,
+      "display_source": true,
+      "source_urls": [
+        "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+        "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+        "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+        "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+        "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+        "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+        "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+        "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+      ],
+      "source_references": [
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T14:54:41+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-08T21:59:17+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-08T18:58:15+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-07T03:54:38+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-08T20:05:39+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Công ty Megaspeed có trụ sở tại Singapore đã phủ nhận các mối liên hệ với doanh nhân Trung Quốc bị Bộ Tư pháp Mỹ cáo buộc chuyển hướng công nghệ Nvidia sang Trung Quốc.",
+          "source_urls": [
+            "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Singapore-based firmMegaspeedhas denied ties to a Chinese businessman whom the US Justice Department accused of diverting Nvidia technology to China.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+              "snippet": "Singapore-based firmMegaspeedhas denied ties to a Chinese businessman whom the US Justice Department accused of diverting Nvidia technology to China.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+              "page_sha256": "bb67d57001a1b23e633e53b87094079c4ef5e8681c5ca21bc3c64dee3ee47bc7",
+              "snippet_sha256": "a2ab47fa06e5f3042834260f873587f79e1d7ed7556cacc4fb67c062f2cadb78",
+              "verified_at": "2026-12-12T11:59:32.627240+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "CEO của Megaspeed là Tan Yong Pong tuyên bố Shuwei 'Sam' Shao chưa từng là nhân viên của công ty và đơn vị này có thể cân nhắc hành động pháp lý chống lại Shao.",
+          "source_urls": [
+            "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "“SHUWEI “Sam” SHAO is not, and has never been, an employee of the Company,” the firm’s CEO Tan Yong Pong said in a statement on Wednesday and posted to the company’s website.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+              "snippet": "“SHUWEI “Sam” SHAO is not, and has never been, an employee of the Company,” the firm’s CEO Tan Yong Pong said in a statement on Wednesday and posted to the company’s website.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+              "page_sha256": "bb67d57001a1b23e633e53b87094079c4ef5e8681c5ca21bc3c64dee3ee47bc7",
+              "snippet_sha256": "90ee8b1ff2cab899da251a1e64a2039df032827c55365dcc7efd2321eeb2b1d3",
+              "verified_at": "2026-12-12T11:59:32.627240+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bộ Tư pháp Mỹ đã đệ trình bản cáo trạng liên bang tại tòa án Manhattan cáo buộc Shao phối hợp tổ chức chuyển hướng công nghệ sang Trung Quốc, trái ngược với những gì CEO Nvidia Jensen Huang trình bày trước Quốc hội.",
+          "source_urls": [
+            "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "On Tuesday, the US Justice Department filed a federal indictment in Manhattan federal court alleging that Shao orchestrated the diversion of the technology to China, contradicting what Nvidia CEO Jensen Huang told the US Congress last week.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+              "snippet": "On Tuesday, the US Justice Department filed a federal indictment in Manhattan federal court alleging that Shao orchestrated the diversion of the technology to China, contradicting what Nvidia CEO Jensen Huang told the US Congress last week.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+              "page_sha256": "bb67d57001a1b23e633e53b87094079c4ef5e8681c5ca21bc3c64dee3ee47bc7",
+              "snippet_sha256": "f77f4deeee8121dec3d3b3fe822a7786d57f50ff69e5fef9c3c32c83054f8842",
+              "verified_at": "2026-12-12T11:59:32.627240+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ lập trường bác bỏ hoàn toàn của doanh nghiệp Megaspeed trước cáo buộc từ phía cơ quan tư pháp Mỹ. Đồng thời, văn bản đặt mốc thời gian và bối cảnh các diễn biến pháp lý mới nhất cạnh nhau để người đọc thấy rõ sự mâu thuẫn giữa lập trường của doanh nghiệp, tuyên bố của giới chức Mỹ và nội dung điều trần của lãnh đạo Nvidia.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-12T11:59:32.627877+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-12T11:59:34.497538+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 318,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1478,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "cnbc.com",
+            "france24.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-12 18:59"
+    },
+    "published_at": "2026-12-12T11:59:34.497538+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
