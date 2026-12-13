@@ -2883,7 +2883,7 @@
   },
   {
     "queue_id": "a4bad4893d8975b10765",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-13T09:20:02.788071+00:00",
     "expires_at": "2026-12-16T09:18:24.062397+00:00",
     "category_hint": "world",
@@ -4248,13 +4248,14 @@
       ]
     },
     "research_ready_at": "2026-12-13T09:20:02.788097+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tong-thong-trump-lac-quan-ve-lenh-ngung-ban-tai-ukraine-3157e0ff"
   },
   {
     "queue_id": "9b2065a55a157d900d0f",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-13T09:19:57.033037+00:00",
-    "expires_at": "2026-12-16T09:18:24.062397+00:00",
+    "expires_at": "2026-12-16T09:46:53.115676+00:00",
     "category_hint": "sports",
     "lead_title": "Premier League, WSL, Scottish League Cup final buildup and more – matchday live",
     "source_urls": [
@@ -4816,7 +4817,10 @@
       ]
     },
     "research_ready_at": "2026-12-13T09:19:57.033058+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: AI returned malformed JSON (Expecting value at character 946) | Gemini/gemini-3.5-flash-lite: AI returned malformed JSON (Expecting value at character 793) | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có tríc",
+    "write_attempts": 1,
+    "next_write_after": "2026-12-13T13:46:53.115676+00:00"
   },
   {
     "queue_id": "stuart-carrington-ang-quang-ngoi-vuong-snooker-shoot-out-891c3890",
@@ -84895,7 +84899,7 @@
   },
   {
     "queue_id": "geminid-meteors-vu-ieu-thien-thach-tren-bau-troi-la-palma-f4dc7c98",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-13T09:20:36.480609+00:00",
     "expires_at": "2026-12-14T09:20:36.480609+00:00",
     "source_urls": [
@@ -84911,7 +84915,7 @@
       "source_url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
       "published_at": "2026-12-13T05:05:00+00:00",
       "fetched_at": "2026-12-13T09:20:50.742111+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-13T10:00:24.173874+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -85069,27 +85073,37 @@
         "3200"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-13T09:20:50.743483+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-13T10:00:24.173874+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 273,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1277
-        },
-        "independent_domains": [
-          "nasa.gov",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1277,
+          "source_access": [
+            {
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "nasa.gov",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-13 17:00"
+    },
+    "published_at": "2026-12-13T10:00:24.173874+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "chien-thang-ay-cam-xuc-cua-anthony-joshua-truoc-tyson-fury-1bc4441f",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-13T09:20:36.480609+00:00",
     "expires_at": "2026-12-14T09:20:36.480609+00:00",
     "source_urls": [
@@ -85107,7 +85121,7 @@
       "source_url": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-honours-late-friends-victory-over-tyson-fury-boxing",
       "published_at": "2026-12-13T08:00:02+00:00",
       "fetched_at": "2026-12-13T09:21:07.512111+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-13T10:00:24.173874+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -85303,29 +85317,39 @@
         "37"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-13T09:21:07.513603+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-13T10:00:24.173874+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 393,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1781
-        },
-        "independent_domains": [
-          "bbc.com",
-          "espn.com",
-          "euronews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1781,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-honours-late-friends-victory-over-tyson-fury-boxing",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "espn.com",
+            "euronews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-13 17:00"
+    },
+    "published_at": "2026-12-13T10:00:24.173874+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "australia-va-new-zealand-hoa-tran-test-au-tien-tai-perth-4adbd161",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-13T09:20:36.480609+00:00",
     "expires_at": "2026-12-14T09:20:36.480609+00:00",
     "source_urls": [
@@ -85344,7 +85368,7 @@
       "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-13T09:01:28+00:00",
       "fetched_at": "2026-12-13T09:21:24.369857+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-13T10:00:24.173874+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -85570,25 +85594,288 @@
         "84"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-13T09:21:24.371290+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-13T10:00:24.173874+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 396,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1863
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "bbc.com",
-          "france24.com",
-          "skysports.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1863,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/sport/2026/dec/13/australia-new-zealand-first-test-day-five-cricket-match-report",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "france24.com",
+            "skysports.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-13 17:00"
+    },
+    "published_at": "2026-12-13T10:00:24.173874+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "tong-thong-trump-lac-quan-ve-lenh-ngung-ban-tai-ukraine-3157e0ff",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-13T09:46:53.115676+00:00",
+    "expires_at": "2026-12-14T09:46:53.115676+00:00",
+    "source_urls": [
+      "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+      "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1212-chi-dao-moi-cua-ong-trump-dien-bien-trung-dong-ukraine-185261212081304809.htm",
+      "https://dantri.com.vn/the-gioi/tong-thong-putin-canh-bao-ukraine-ve-lanh-tho-huyet-mach-cua-nga-20261212064642050.htm",
+      "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
+    ],
+    "article": {
+      "id": "tong-thong-trump-lac-quan-ve-lenh-ngung-ban-tai-ukraine-3157e0ff",
+      "title": "Tổng thống Trump lạc quan về lệnh ngừng bắn tại Ukraine",
+      "summary": "Tổng thống Mỹ Donald Trump bày tỏ sự tin tưởng vào khả năng Nga ngừng leo thang xung đột tại Ukraine sau khi đạt được thỏa thuận ngừng bắn tạm thời và trao đổi tù binh quy mô lớn.",
+      "category": "world",
+      "source_name": "Euronews - World",
+      "source_url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+      "published_at": "2026-12-13T09:04:24+00:00",
+      "fetched_at": "2026-12-13T09:47:13.696746+00:00",
+      "appnho_published_at": "2026-12-13T10:00:24.173874+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tổng thống Mỹ Donald Trump vừa bày tỏ sự lạc quan về triển vọng giảm leo thang trong cuộc xung đột kéo dài tại Ukraine. Trong các phát biểu gần đây, ông Trump khẳng định niềm tin rằng Tổng thống Nga Vladimir Putin sẽ dừng các hành động quân sự gia tăng, ngay cả khi tình hình thực địa vẫn còn nhiều biến động phức tạp.",
+        "Cơ sở cho sự lạc quan này xuất phát từ các cuộc đàm phán trực tiếp giữa hai nhà lãnh đạo. Theo thông tin từ phía Nga và được Nhà Trắng xác nhận, hai bên đã thống nhất về một lệnh ngừng bắn trong dịp nghỉ lễ cuối năm. Cụ thể, lệnh ngừng bắn dự kiến kéo dài từ ngày 31/12 đến ngày 2/1 và đợt tiếp theo từ ngày 6/1 đến ngày 8/1. Đây được xem là nỗ lực ngoại giao quan trọng nhằm tạo không gian cho các cuộc đối thoại hòa bình.",
+        "Bên cạnh thỏa thuận ngừng bắn, một cột mốc đáng chú ý khác là kế hoạch trao đổi tù binh quy mô lớn. Tổng thống Trump thông báo rằng tổng cộng 3.404 tù binh, với 1.702 người từ mỗi quốc gia, sẽ được phép trở về nhà. Tổng thống Ukraine Volodymyr Zelensky cũng đã lên tiếng ủng hộ các lệnh ngừng bắn này, nhấn mạnh rằng đây là cơ hội để người dân cảm nhận được hiệu quả của ngoại giao và lãnh đạo trong việc tìm kiếm một nền hòa bình lâu dài.",
+        "Trong bối cảnh đó, sự kiện Hội nghị thượng đỉnh G20 diễn ra tại Miami cũng trở thành tâm điểm chú ý. Tổng thống Trump xác nhận ông Putin sẽ tham gia hội nghị này thông qua hình thức trực tuyến qua Zoom. Dù các bên vẫn còn nhiều khác biệt về quan điểm và mục tiêu chiến lược, việc duy trì các kênh liên lạc cấp cao và các thỏa thuận nhân đạo tạm thời đang được kỳ vọng sẽ là bước đệm để hạ nhiệt căng thẳng, tránh việc quay trở lại trạng thái xung đột toàn diện sau kỳ nghỉ lễ."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Tổng thống Trump lạc quan về lệnh ngừng bắn tại Ukraine",
+      "meta_description": "Tổng thống Donald Trump xác nhận Nga đồng ý ngừng bắn dịp lễ và trao đổi tù binh, đồng thời bày tỏ sự tin tưởng vào tiến trình hòa bình tại Ukraine.",
+      "keywords": [
+        "Donald Trump",
+        "Vladimir Putin",
+        "Ukraine",
+        "ngừng bắn",
+        "trao đổi tù binh"
+      ],
+      "slug": "tong-thong-trump-lac-quan-ve-lenh-ngung-ban-tai-ukraine-3157e0ff",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 359,
+      "display_source": true,
+      "source_urls": [
+        "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+        "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1212-chi-dao-moi-cua-ong-trump-dien-bien-trung-dong-ukraine-185261212081304809.htm",
+        "https://dantri.com.vn/the-gioi/tong-thong-putin-canh-bao-ukraine-ve-lanh-tho-huyet-mach-cua-nga-20261212064642050.htm",
+        "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1212-chi-dao-moi-cua-ong-trump-dien-bien-trung-dong-ukraine-185261212081304809.htm",
+        "https://dantri.com.vn/the-gioi/tong-thong-putin-canh-bao-ukraine-ve-lanh-tho-huyet-mach-cua-nga-20261212064642050.htm",
+        "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-13T09:04:24+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1212-chi-dao-moi-cua-ong-trump-dien-bien-trung-dong-ukraine-185261212081304809.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T01:22:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-gioi/tong-thong-putin-canh-bao-ukraine-ve-lanh-tho-huyet-mach-cua-nga-20261212064642050.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T23:57:16+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-13T08:07:36+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tổng thống Trump xác nhận Nga đồng ý ngừng bắn dịp lễ và trao đổi tù binh.",
+          "source_urls": [
+            "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1212-chi-dao-moi-cua-ong-trump-dien-bien-trung-dong-ukraine-185261212081304809.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Khánh An- khanhanpress@gmail.com12/12/2026 08:22 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Tổng thống Mỹ Donald Trump chỉ đạo các cơ quan đánh giá rủi ro an ninh mạng, diễn biến tích cực liên quan cuộc xung đột Nga - Ukraine với thỏa thuận ngừng bắn 2 đợt và trao đổi tù binh...",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1212-chi-dao-moi-cua-ong-trump-dien-bien-trung-dong-ukraine-185261212081304809.htm",
+              "snippet": "Khánh An- khanhanpress@gmail.com12/12/2026 08:22 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Tổng thống Mỹ Donald Trump chỉ đạo các cơ quan đánh giá rủi ro an ninh mạng, diễn biến tích cực liên quan cuộc xung đột Nga - Ukraine với thỏa thuận ngừng bắn 2 đợt và trao đổi tù binh...",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1212-chi-dao-moi-cua-ong-trump-dien-bien-trung-dong-ukraine-185261212081304809.htm",
+              "page_sha256": "044df7e105f3c9a9561697ae8fc175de3798b0519b7c8aa786af25a8d5720a6c",
+              "snippet_sha256": "5b5c5783625350d2a62357defc53a5e6f77c2c1df4d4eba000cf80e95fd431f3",
+              "verified_at": "2026-12-13T09:47:13.696290+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tổng thống Putin sẽ tham gia hội nghị G20 tại Miami thông qua hình thức trực tuyến.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Trump also announced that Putin would be joining the upcoming G20 leaders’ summit in Miami via Zoom.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+              "snippet": "Trump also announced that Putin would be joining the upcoming G20 leaders’ summit in Miami via Zoom.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+              "page_sha256": "2cf15f2fd9cc9e6ce930875160e1ce7eef97a81a220fcee893cb58635cd39ff7",
+              "snippet_sha256": "a88f0678ecbbd264e72b4f2f0342037d393cbac547f67bc09cbb009a75660a75",
+              "verified_at": "2026-12-13T09:47:13.696290+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tổng số tù binh được trao đổi là 3.404 người, với 1.702 người từ mỗi bên.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "\"We also finalized the prisoner exchange agreed to during our negotiations in Abu Dhabi, whereby 3,404 prisoners will be allowed to return home to their families, 1,702 from each country,\" Trump wrote in a post on his Truth Social account.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+              "snippet": "\"We also finalized the prisoner exchange agreed to during our negotiations in Abu Dhabi, whereby 3,404 prisoners will be allowed to return home to their families, 1,702 from each country,\" Trump wrote in a post on his Truth Social account.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+              "page_sha256": "2cf15f2fd9cc9e6ce930875160e1ce7eef97a81a220fcee893cb58635cd39ff7",
+              "snippet_sha256": "4fc55ee3c2e56c0a5cef4bcf9e805c92a994377a85f2d29ba4595b99f140c540",
+              "verified_at": "2026-12-13T09:47:13.696290+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ mối liên hệ giữa các thỏa thuận ngừng bắn, trao đổi tù binh và các nỗ lực ngoại giao trực tuyến tại G20. Đồng thời, bài phân tích giới hạn của các thỏa thuận này trong bối cảnh xung đột vẫn tiếp diễn.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-13T09:47:13.696829+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1.702",
+        "20",
+        "3.404"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-13T10:00:24.173874+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 359,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1656,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1212-chi-dao-moi-cua-ong-trump-dien-bien-trung-dong-ukraine-185261212081304809.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "dantri.com.vn",
+            "euronews.com",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-13 17:00"
+    },
+    "published_at": "2026-12-13T10:00:24.173874+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
