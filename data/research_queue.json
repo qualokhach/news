@@ -2043,7 +2043,7 @@
   },
   {
     "queue_id": "08972d6d02ba71354fbd",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-13T00:37:28.552298+00:00",
     "expires_at": "2026-12-16T00:35:32.056640+00:00",
     "category_hint": "sports",
@@ -2622,11 +2622,12 @@
       ]
     },
     "research_ready_at": "2026-12-13T00:37:28.552325+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "keane-lewis-potter-toa-sang-trong-chien-thang-cua-brentford-ghi-diem-tru-fdf72455"
   },
   {
     "queue_id": "fb62423111e36629a96c",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-13T00:37:28.019482+00:00",
     "expires_at": "2026-12-16T00:35:32.056640+00:00",
     "category_hint": "world",
@@ -3330,7 +3331,8 @@
       ]
     },
     "research_ready_at": "2026-12-13T00:37:28.019510+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "gia-inh-au-bep-liang-jie-cai-keu-goi-oan-ket-trong-cac-cuoc-tuan-hanh-tu-023afdcc"
   },
   {
     "queue_id": "liverpool-hoa-leeds-0-0-tai-anfield-khan-gia-nha-bay-to-su-that-vong-8a7f0780",
@@ -84595,7 +84597,7 @@
   },
   {
     "queue_id": "google-udaj-tam-ngung-hop-tac-voi-startup-gan-nhan-du-lieu-ai-mercor-35546b24",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-13T00:37:57.383925+00:00",
     "expires_at": "2026-12-14T00:37:57.383925+00:00",
     "source_urls": [
@@ -84613,7 +84615,7 @@
       "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
       "published_at": "2026-12-12T20:50:56+00:00",
       "fetched_at": "2026-12-13T00:38:01.810394+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-13T01:36:45.960980+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -84809,29 +84811,39 @@
         "1"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-13T00:38:01.812435+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-13T01:36:45.960980+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 298,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1364
-        },
-        "independent_domains": [
-          "arstechnica.com",
-          "cnbc.com",
-          "sciencedaily.com",
-          "techcrunch.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1364,
+          "source_access": [
+            {
+              "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "arstechnica.com",
+            "cnbc.com",
+            "sciencedaily.com",
+            "techcrunch.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-13 08:36"
+    },
+    "published_at": "2026-12-13T01:36:45.960980+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "my-du-kien-ky-thoa-thuan-thuong-mai-voi-viet-nam-va-gap-lanh-ao-trung-qu-940390fc",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-13T00:37:57.383925+00:00",
     "expires_at": "2026-12-14T00:37:57.383925+00:00",
     "source_urls": [
@@ -84847,7 +84859,7 @@
       "source_url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
       "published_at": "2026-12-12T20:28:14+00:00",
       "fetched_at": "2026-12-13T00:38:06.604037+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-13T01:36:45.960980+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -85004,23 +85016,33 @@
         "20"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-13T00:38:06.605416+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-13T01:36:45.960980+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 284,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1284
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "cnbc.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1284,
+          "source_access": [
+            {
+              "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "cnbc.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-13 08:36"
+    },
+    "published_at": "2026-12-13T01:36:45.960980+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "stuart-carrington-ang-quang-ngoi-vuong-snooker-shoot-out-891c3890",
@@ -85217,5 +85239,482 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "keane-lewis-potter-toa-sang-trong-chien-thang-cua-brentford-ghi-diem-tru-fdf72455",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-13T01:36:31.422421+00:00",
+    "expires_at": "2026-12-14T01:36:31.422421+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/football/fulham-vs-brentford/report/559588"
+    ],
+    "article": {
+      "id": "keane-lewis-potter-toa-sang-trong-chien-thang-cua-brentford-ghi-diem-tru-fdf72455",
+      "title": "Keane Lewis-Potter toa sang trong chien thang cua Brentford, ghi diem truoc mat Thomas Tuchel",
+      "summary": "Man trinh dien an tuong cua Keane Lewis-Potter trong tran derby London giup Brentford danh bai Fulham 2-0, thu hut su chu y cua huan luyen vien tuyen Anh Thomas Tuchel.",
+      "category": "sports",
+      "source_name": "Sky Sports - Football",
+      "source_url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+      "published_at": "2026-12-12T17:00:00+00:00",
+      "fetched_at": "2026-12-13T01:36:39.831686+00:00",
+      "appnho_published_at": "2026-12-13T01:36:45.960980+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong tran dau thuoc Ngoai hang Anh dien ra tai san Craven Cottage, Brentford da gianh chien thang thuyet phuc 2-0 truoc doi chu nha Fulham. Ket qua nay dua doi khach vuon len vi tri thu tu tren bang xep hang nho chuoi nam tran bat bai lien tiep, trong khi Fulham tam dung o vi tri thu 16.",
+        "Ngay trong nhung phut dau tien cua tran dau, Brentford da tao ra loi the lon. Jaidon Anthony mo tỷ so o phut thu nam sau khi hang thu Fulham khong the pha bong an toan. Chi bay phut sau do, Keane Lewis-Potter nhan doi cach biet cho doi khach bang mot cu dut diem thap va kheo leo tu cu ly 10 yard sau mot tinh huong nem bien.",
+        "Man trinh dien cua Lewis-Potter tro nen dac biet dang chu y khi huan luyen vien tuyen Anh Thomas Tuchel co mat tren khan dai de theo doi truc tiep. Voi viec ong Tuchel dang tim kiem va tang cường canh tranh cho vi tri hau ve trai, phong do xuat sac cung danh hieu cau thu xuat sac nhat tran dau cua Lewis-Potter da den vao thoi diem rat thuan loi.",
+        "Ben phia Fulham, du tao ra nhieu co hoi ghi ban tu cac chan sut nhu Cesar Palacios hay Rodrigo Muniz, ho deu bo lo dang tiec hoac bi thu mon Caoimhin Kelleher cua Brentford tu choi bang nhung pha cuu thua xuat sac. That bai nay khien Fulham tiep tục gap kho khan o nua duoi bang xep hang."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Keane Lewis-Potter toa sang giup Brentford thang Fulham 2-0",
+      "meta_description": "Man trinh dien cua Keane Lewis-Potter trong tran Fulham vs Brentford giup anh ghi diem lon truoc su quan sat cua huan luyen vien tuyen Anh Thomas Tuchel.",
+      "keywords": [
+        "Keane Lewis-Potter",
+        "Brentford",
+        "Fulham",
+        "Thomas Tuchel",
+        "Ngoai hang Anh"
+      ],
+      "slug": "keane-lewis-potter-toa-sang-trong-chien-thang-cua-brentford-ghi-diem-tru-fdf72455",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 262,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/football/fulham-vs-brentford/report/559588"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "BBC Sport - Football",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T23:41:18+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T17:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Fulham thua Brentford 0-2 tai Craven Cottage trong tran dau Ngoai hang Anh",
+          "source_urls": [
+            "https://www.skysports.com/football/fulham-vs-brentford/report/559588"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Report and free match highlights as Brentford win 2-0 at Fulham in the Premier League; early goals from Jaidon Anthony and Keane Lewis-Potter saw the visitors win this west London derby; Bees go fourth, while Fulham are 16th; England boss Thomas Tuchel was in attendance at Craven Cottage",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+              "snippet": "Report and free match highlights as Brentford win 2-0 at Fulham in the Premier League; early goals from Jaidon Anthony and Keane Lewis-Potter saw the visitors win this west London derby; Bees go fourth, while Fulham are 16th; England boss Thomas Tuchel was in attendance at Craven Cottage",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+              "page_sha256": "f6ecdd0953b99d7f4e50352c02b4a94405cb8be49a0f62164d2cf9b90d0961c6",
+              "snippet_sha256": "ff05d96e7d38133f2fecd0b0953f2420a76014d16ceee518e3a8176cc2e141b7",
+              "verified_at": "2026-12-13T01:36:39.831124+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Jaidon Anthony mo ty so o phut thu nam va Keane Lewis-Potter ghi ban thang thu hai o phut thu 12",
+          "source_urls": [
+            "https://www.skysports.com/football/fulham-vs-brentford/report/559588"
+          ],
+          "importance": "core",
+          "evidence_snippet": "12:GOAL!It is a mess at the back by the Fulham defence, who fail to deal with a long throw into their box and Lewis-Potter is there to beat Bernd Leno from 10 yards.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+              "snippet": "12:GOAL!It is a mess at the back by the Fulham defence, who fail to deal with a long throw into their box and Lewis-Potter is there to beat Bernd Leno from 10 yards.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+              "page_sha256": "f6ecdd0953b99d7f4e50352c02b4a94405cb8be49a0f62164d2cf9b90d0961c6",
+              "snippet_sha256": "e7ea3c811781c3089725271e73e6049cc64c4a41d0be9d11be33562d1be04a5c",
+              "verified_at": "2026-12-13T01:36:39.831124+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Huan luyen vien tuyen Anh Thomas Tuchel co mat tren khan dai theo doi tran dau",
+          "source_urls": [
+            "https://www.skysports.com/football/fulham-vs-brentford/report/559588"
+          ],
+          "importance": "core",
+          "evidence_snippet": "With Tuchel keen to strengthen competition for current left-back options Nico O'Reilly and Lewis Hall, Lewis-Potter's man-of-the-match performance could hardly have come at a better time.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+              "snippet": "With Tuchel keen to strengthen competition for current left-back options Nico O'Reilly and Lewis Hall, Lewis-Potter's man-of-the-match performance could hardly have come at a better time.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+              "page_sha256": "f6ecdd0953b99d7f4e50352c02b4a94405cb8be49a0f62164d2cf9b90d0961c6",
+              "snippet_sha256": "3e306ef4e747253e0c9039af2f5e9170c1b92ad358d678c39b3900f62ab4f953",
+              "verified_at": "2026-12-13T01:36:39.831124+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Brentford leo len vi tri thu tu trong khi Fulham dung o vi tri thu 16 tren bang xep hang",
+          "source_urls": [
+            "https://www.skysports.com/football/fulham-vs-brentford/report/559588"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The result leaves them 16th in the table, in stark contrast to their opponents, who sit comfortably in fourth place thanks to a five-game unbeaten run.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+              "snippet": "The result leaves them 16th in the table, in stark contrast to their opponents, who sit comfortably in fourth place thanks to a five-game unbeaten run.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+              "page_sha256": "f6ecdd0953b99d7f4e50352c02b4a94405cb8be49a0f62164d2cf9b90d0961c6",
+              "snippet_sha256": "774bc2305329c92bfb028ebe8bd0ea9ded646e48ad50ccb6742d769fce369e1b",
+              "verified_at": "2026-12-13T01:36:39.831124+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bai viet lam ro man trinh dien cua Keane Lewis-Potter trong tran dau giua Fulham va Brentford. Dong thoi, phan tich nay ket noi man the hien cua cau thu voi su quan sat cua huan luyen vien tuyen Anh Thomas Tuchel.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-13T01:36:39.831743+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "16"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-13T01:36:45.960980+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 262,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1249,
+          "source_access": [
+            {
+              "url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "skysports.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-13 08:36"
+    },
+    "published_at": "2026-12-13T01:36:45.960980+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "gia-inh-au-bep-liang-jie-cai-keu-goi-oan-ket-trong-cac-cuoc-tuan-hanh-tu-023afdcc",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-13T01:36:31.422421+00:00",
+    "expires_at": "2026-12-14T01:36:31.422421+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+      "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+      "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack"
+    ],
+    "article": {
+      "id": "gia-inh-au-bep-liang-jie-cai-keu-goi-oan-ket-trong-cac-cuoc-tuan-hanh-tu-023afdcc",
+      "title": "Gia đình đầu bếp Liang Jie Cai kêu gọi đoàn kết trong các cuộc tuần hành tưởng niệm tại Mỹ",
+      "summary": "Gia đình đầu bếp Liang Jie Cai cùng đông đảo người dân Mỹ đã tham gia các cuộc tuần hành tưởng niệm, kêu gọi sự đoàn kết và cải cách tư pháp sau vụ tấn công tử vong tại tàu điện ngầm New York.",
+      "category": "world",
+      "source_name": "BBC News - World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-13T00:13:23+00:00",
+      "fetched_at": "2026-12-13T01:36:44.333809+00:00",
+      "appnho_published_at": "2026-12-13T01:36:45.960980+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Hàng loạt cuộc tuần hành và lễ tưởng niệm đã diễn ra trên khắp nước Mỹ nhằm tưởng nhớ đầu bếp Liang Jie Cai, người thiệt mạng sau một vụ tấn công tại ga tàu điện ngầm ở New York hồi tháng trước. Sự việc đã gây ra làn sóng phẫn nộ mạnh mẽ trong cộng đồng người gốc Á cũng như dư luận cả nước về vấn đề an ninh công cộng.",
+        "Tại một buổi tưởng niệm ở Brooklyn, gia đình của nạn nhân, được biết đến với tên Jacky, đã đưa ra lời kêu gọi đoàn kết và gắn bó giữa các cộng đồng. Luật sư đại diện cho gia đình cho biết thông điệp chính là tình đoàn kết, mong muốn biến nỗi đau thành hành động thiết thực để bảo vệ lẫn nhau thay vì để sự cố chia rẽ xã hội.",
+        "Các tổ chức cộng đồng đã phối hợp tổ chức hơn một trăm cuộc tập trung tại nhiều thành phố lớn để tưởng nhớ người đầu bếp 42 tuổi. Người tham gia mang theo các biểu ngữ đòi công lý, đồng thời yêu cầu tăng cường các biện pháp bảo vệ an toàn cho người Mỹ gốc Á trong đời sống thường ngày.",
+        "Liên quan đến vụ án, ba thiếu niên đã bị lực lượng chức năng truy tố với các mức độ khác nhau. Trong khi nghi phạm 17 tuổi bị xét xử như người trưởng thành với cáo buộc giết người, nghi phạm nhỏ tuổi hơn bị xét xử tại tòa án gia đình, điều này đã vấp phải nhiều ý kiến tranh luận trái chiều về mức án phạt và quy định pháp lý hiện hành."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Gia đình đầu bếp Liang Jie Cai kêu gọi đoàn kết tại Mỹ",
+      "meta_description": "Các cuộc tuần hành diễn ra trên khắp nước Mỹ để tưởng niệm đầu bếp Liang Jie Cai, trong khi gia đình kêu gọi cộng đồng đoàn kết.",
+      "keywords": [
+        "Liang Jie Cai",
+        "Jacky Liang",
+        "New York",
+        "tưởng niệm",
+        "Mỹ"
+      ],
+      "slug": "gia-inh-au-bep-liang-jie-cai-keu-goi-oan-ket-trong-cac-cuoc-tuan-hanh-tu-023afdcc",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 285,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+        "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+        "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+        "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack"
+      ],
+      "source_links": [
+        "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+        "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+        "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-13T00:13:23+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T18:21:24+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T01:03:36+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-09T14:49:52+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Hàng loạt cuộc tuần hành diễn ra trên khắp nước Mỹ để tưởng niệm đầu bếp Liang Jie Cai sau vụ tấn công tại tàu điện ngầm New York.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "It was one week since thousands marched across the Brooklyn Bridge in New York City the day after Liang died.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+              "snippet": "It was one week since thousands marched across the Brooklyn Bridge in New York City the day after Liang died.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "eb213484d36854a8f9925dce6107593574778b86d2560b14a810f845b96f9f60",
+              "snippet_sha256": "d6fda88263390e1eb982e2f68fac2b26bea521c085ca0f83fa52e20a712234fe",
+              "verified_at": "2026-12-13T01:36:44.333391+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Gia đình Liang Jie Cai, được biết đến với tên Jacky, đã kêu gọi sự đoàn kết và gắn bó tại một buổi tưởng niệm ở Brooklyn.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "At a vigil in Brooklyn, the family of Liang Jie Cai - known as Jacky - called for unity.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+              "snippet": "At a vigil in Brooklyn, the family of Liang Jie Cai - known as Jacky - called for unity.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "eb213484d36854a8f9925dce6107593574778b86d2560b14a810f845b96f9f60",
+              "snippet_sha256": "0e97b799e8417fd42680e980e07afe2979feabfadaca880c2c02ae8b0b968897",
+              "verified_at": "2026-12-13T01:36:44.333391+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ba thiếu niên đã bị buộc tội liên quan đến vụ tấn công, trong đó nghi phạm 17 tuổi bị xét xử như người trưởng thành.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The 17-year-old will be tried as an adult and could face a possible sentence of life in prison.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+              "snippet": "The 17-year-old will be tried as an adult and could face a possible sentence of life in prison.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "eb213484d36854a8f9925dce6107593574778b86d2560b14a810f845b96f9f60",
+              "snippet_sha256": "477f10deab1324038a53bcda1f314b1b2b527b8391049ccc44a1e959649bb087",
+              "verified_at": "2026-12-13T01:36:44.333391+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ thông điệp đoàn kết từ phía gia đình nạn nhân Liang Jie Cai giữa lúc bối cảnh dư luận nước Mỹ đang tranh cãi gay gắt về mức hình phạt dành cho các thiếu niên phạm tội. Đồng thời, tác phẩm cung cấp góc nhìn tổng quan về làn sóng tuần hành trên diện rộng tại nhiều thành phố.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-13T01:36:44.333882+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "17",
+        "42"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-13T01:36:45.960980+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 285,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1264,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "france24.com",
+            "npr.org",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-13 08:36"
+    },
+    "published_at": "2026-12-13T01:36:45.960980+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
