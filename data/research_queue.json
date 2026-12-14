@@ -2559,7 +2559,7 @@
   },
   {
     "queue_id": "78092b983f4c79c5bb04",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-14T20:05:19.487799+00:00",
     "expires_at": "2026-12-17T20:02:44.592047+00:00",
     "category_hint": "world",
@@ -3123,11 +3123,12 @@
       ]
     },
     "research_ready_at": "2026-12-14T20:05:19.487821+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tranh-cai-tai-anh-khi-linh-muc-tham-gia-su-kien-cua-tommy-robinson-3ff08b09"
   },
   {
     "queue_id": "hang-hang-khong-lon-nhat-an-o-huy-hang-tram-chuyen-bay-sau-su-co-microso-3df1de70",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-14T09:45:41.360007+00:00",
     "expires_at": "2026-12-15T09:45:41.360007+00:00",
     "source_urls": [
@@ -3143,7 +3144,7 @@
       "source_url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
       "published_at": "2026-12-14T08:57:27+00:00",
       "fetched_at": "2026-12-14T09:46:14.391136+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-14T21:41:28.873025+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -3300,27 +3301,42 @@
         "250"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-14T09:46:14.392086+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-14T21:41:28.873025+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 301,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1389
-        },
-        "independent_domains": [
-          "bbc.com",
-          "cnbc.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1389,
+          "source_access": [
+            {
+              "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "cnbc.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-15 04:41"
+    },
+    "published_at": "2026-12-14T21:41:28.873025+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "p-s-ra-mat-salon-cham-rang-thuc-ay-thoi-quen-cham-soc-rang-mieng-on-tet-7e04ec82",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-14T09:45:41.360007+00:00",
     "expires_at": "2026-12-15T09:45:41.360007+00:00",
     "source_urls": [
@@ -3336,7 +3352,7 @@
       "source_url": "https://thanhnien.vn/p-s-ra-mat-salon-cham-rang-tai-viet-nam-nhac-nho-cham-rang-som-don-tet-18526121412041475.htm",
       "published_at": "2026-12-14T07:00:00+00:00",
       "fetched_at": "2026-12-14T09:46:37.033129+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-14T21:41:28.873025+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -3495,23 +3511,33 @@
         "6.12"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-14T09:46:37.034210+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-14T21:41:28.873025+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 298,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1406
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1406,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/p-s-ra-mat-salon-cham-rang-tai-viet-nam-nhac-nho-cham-rang-som-don-tet-18526121412041475.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-15 04:41"
+    },
+    "published_at": "2026-12-14T21:41:28.873025+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "5cac3c6fce6d7676af63",
@@ -84369,7 +84395,7 @@
   },
   {
     "queue_id": "openai-ra-mat-skydive-giao-dien-ieu-khien-may-tinh-bang-giong-noi-toc-o--8d641f4e",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-14T20:05:58.500972+00:00",
     "expires_at": "2026-12-15T20:05:58.500972+00:00",
     "source_urls": [
@@ -84386,7 +84412,7 @@
       "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
       "published_at": "2026-12-14T19:38:11+00:00",
       "fetched_at": "2026-12-14T20:06:05.445049+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-14T21:41:28.873025+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -84561,28 +84587,43 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-14T20:06:05.446122+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-14T21:41:28.873025+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 306,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1417
-        },
-        "independent_domains": [
-          "cnbc.com",
-          "techcrunch.com",
-          "theverge.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1417,
+          "source_access": [
+            {
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "cnbc.com",
+            "techcrunch.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-15 04:41"
+    },
+    "published_at": "2026-12-14T21:41:28.873025+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "giai-vo-ich-phi-tieu-the-gioi-pdc-2027-dien-bien-ngay-thi-au-thu-tu-486befe7",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-14T20:05:58.500972+00:00",
     "expires_at": "2026-12-15T20:05:58.500972+00:00",
     "source_urls": [
@@ -84801,11 +84842,39 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[3] trích đoạn từ sportingnews.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-14T21:41:28.873025+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-14T21:41:28.873025+00:00",
+      "errors": [
+        "fact_ledger[3] trích đoạn từ sportingnews.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 219,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1030,
+        "source_access": [
+          {
+            "url": "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
   },
   {
     "queue_id": "tong-thong-nga-vladimir-putin-phu-nhan-su-kien-xung-ot-tai-ukraine-trong-5b0de2a7",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-14T20:05:58.500972+00:00",
     "expires_at": "2026-12-15T08:05:58.500972+00:00",
     "source_urls": [
@@ -85016,6 +85085,243 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-14T21:41:28.873025+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-14T21:41:28.873025+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 298,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1383,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "euronews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
+  },
+  {
+    "queue_id": "tranh-cai-tai-anh-khi-linh-muc-tham-gia-su-kien-cua-tommy-robinson-3ff08b09",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-14T21:41:23.394530+00:00",
+    "expires_at": "2026-12-15T21:41:23.394530+00:00",
+    "source_urls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss",
+      "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "tranh-cai-tai-anh-khi-linh-muc-tham-gia-su-kien-cua-tommy-robinson-3ff08b09",
+      "title": "Tranh cãi tại Anh khi linh mục tham gia sự kiện của Tommy Robinson",
+      "summary": "Một cuộc tuần hành Giáng sinh do Tommy Robinson tổ chức tại London diễn ra trong bối cảnh vấp phải sự phản đối từ người biểu tình và chính các giáo dân tại nhà thờ địa phương.",
+      "category": "world",
+      "source_name": "BBC News - Top Stories",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T06:00:48+00:00",
+      "fetched_at": "2026-12-14T21:41:27.340644+00:00",
+      "appnho_published_at": "2026-12-14T21:41:28.873025+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Một cuộc tuần hành nhân dịp Giáng sinh tại London do nhân vật cực hữu Tommy Robinson tổ chức đang thu hút sự chú ý của dư luận, diễn ra chỉ vài ngày trước thời điểm ông này đối mặt với phán quyết tòa án liên quan đến cáo buộc quấy rối hai nhà báo của tờ Daily Mail.",
+        "Sự kiện này vấp phải nhiều chỉ trích từ những người biểu tình cho rằng các thông điệp tại đây lợi dụng đạo Thiên Chúa để thúc đẩy tư tưởng chống người nhập cư và bài trừ Hồi giáo. Song song đó, nội bộ một nhà thờ tại Harrow cũng đang đối mặt với căng thẳng lớn liên quan đến vị linh mục quản nhiệm.",
+        "Cụ thể, Cha Luke Dobson thuộc Nhà thờ St George's Headstone là một trong số ít các chức sắc thuộc Giáo hội Anh tham gia và chuẩn bị phát biểu tại sự kiện của Robinson. Quyết định này khiến nhiều giáo dân lâu năm bày tỏ sự bất bình, gửi đơn khiếu nại lên cấp trên và cáo buộc vị linh mục mang chương trình nghị sự chính trị vào nhà thờ.",
+        "Về phần mình, Cha Dobson bác bỏ mọi cáo buộc về hành vi kiểm soát hay cực đoan, đồng thời khẳng định việc tham gia các sự kiện công cộng xuất phát từ trách nhiệm và niềm tin tôn giáo của một linh mục. Trong khi đó, một nhóm giám mục trước thềm sự kiện cũng lên tiếng cảnh báo về tình trạng hiểu sai giá trị Thiên Chúa giáo."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Linh mục Anh quốc gây tranh cãi khi tham gia sự kiện của Tommy Robinso",
+      "meta_description": "Cộng đồng giáo dân phản ứng khi một linh mục thuộc Giáo hội Anh chuẩn bị phát biểu tại sự kiện Giáng sinh do nhân vật cực hữu Tommy Robinson tổ chức.",
+      "keywords": [
+        "Tommy Robinson",
+        "Luke Dobson",
+        "Anh",
+        "biểu tình"
+      ],
+      "slug": "tranh-cai-tai-anh-khi-linh-muc-tham-gia-su-kien-cua-tommy-robinson-3ff08b09",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 266,
+      "display_source": true,
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-13T00:58:50+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-11T06:00:48+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Protesters gathered ahead of a Christmas rally in London organised by far-right figure Tommy Robinson, days before he is due to be sentenced for harassing two Daily Mail journalists.",
+          "source_urls": [
+            "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Protesters gathered ahead of a Christmas rally in London organised by far-right figure Tommy Robinson, days before he is due to be sentenced for harassing two Daily Mail journalists.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss",
+              "snippet": "Protesters gathered ahead of a Christmas rally in London organised by far-right figure Tommy Robinson, days before he is due to be sentenced for harassing two Daily Mail journalists.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss",
+              "page_sha256": "d3888b6b5b78b41c713ec367e057355a75ace429575998bd7ca2f6ceac4470ac",
+              "snippet_sha256": "c028e04d6aead0b1ba811f4fe29e13b4ce9903a06ab65d7a0a962eb8b42f40c9",
+              "verified_at": "2026-12-14T21:41:27.340200+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Father Luke Dobson of St George's Headstone Church, Harrow, will be one of the key speakers at Tommy Robinson's event in central London, to the dismay of some of his parishioners.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "This weekend, Father Luke Dobson will be one of the key speakers at Tommy Robinson's \"Put the Christ Back into Christmas\" event in central London, to the dismay of some of his parishioners.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+              "snippet": "This weekend, Father Luke Dobson will be one of the key speakers at Tommy Robinson's \"Put the Christ Back into Christmas\" event in central London, to the dismay of some of his parishioners.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "15bf239f3938eb79c6fa32b521113fb666dc14053f030f94eb8641127dedffcd",
+              "snippet_sha256": "d35d3f99996b3eb28e327eb61891c4bed157d0838c0fdc9230c7029dd2a7475e",
+              "verified_at": "2026-12-14T21:41:27.340200+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "The vicar told the BBC that participation in lawful public events should not be conflated with political extremism or misconduct.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The vicar told the BBC that \"participation in lawful public events should not be conflated with political extremism, nor should it be used to imply misconduct\".",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+              "snippet": "The vicar told the BBC that \"participation in lawful public events should not be conflated with political extremism, nor should it be used to imply misconduct\".",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "15bf239f3938eb79c6fa32b521113fb666dc14053f030f94eb8641127dedffcd",
+              "snippet_sha256": "5c0e0d974e293fc06d05a24e086cd3b663f45f1f24e4fbe14971865fdf94e08d",
+              "verified_at": "2026-12-14T21:41:27.340200+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh căng thẳng nội bộ tại giáo xứ Harrow bên cạnh sự kiện tuần hành ngoài xã hội. Đồng thời, văn bản đối chiếu quan điểm giữa các giáo dân phản đối và lời giải thích từ phía linh mục Luke Dobson.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-14T21:41:27.340709+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-14T21:41:28.873025+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 266,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1221,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-15 04:41"
+    },
+    "published_at": "2026-12-14T21:41:28.873025+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
