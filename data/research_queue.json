@@ -1793,7 +1793,7 @@
   },
   {
     "queue_id": "5793a48d1111c72c3e60",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-14T00:12:17.078101+00:00",
     "expires_at": "2026-12-17T00:10:22.280527+00:00",
     "category_hint": "vietnam",
@@ -2824,11 +2824,12 @@
       ]
     },
     "research_ready_at": "2026-12-14T00:12:17.078129+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-at-en-inh-cao-su-nghiep-o-t-9ba94385"
   },
   {
     "queue_id": "9b5cf602159e83265537",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-14T00:12:09.513819+00:00",
     "expires_at": "2026-12-17T00:10:22.280527+00:00",
     "category_hint": "world",
@@ -3527,11 +3528,12 @@
       ]
     },
     "research_ready_at": "2026-12-14T00:12:09.513844+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "woolworths-thiet-hai-180-trieu-usd-sau-su-co-tan-cong-mang-va-canh-bao-n-d835d7fa"
   },
   {
     "queue_id": "57e97bce94e3b5a51474",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-14T00:12:07.246221+00:00",
     "expires_at": "2026-12-17T00:10:22.280527+00:00",
     "category_hint": "world",
@@ -4335,11 +4337,12 @@
       ]
     },
     "research_ready_at": "2026-12-14T00:12:07.246252+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "an-o-bat-thanh-cong-ho-uc-12-tuoi-sau-8-ngay-tron-thoat-2c8ddad5"
   },
   {
     "queue_id": "4a2bd691208417c7fd99",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-14T00:11:59.612127+00:00",
     "expires_at": "2026-12-17T00:10:22.280527+00:00",
     "category_hint": "vietnam",
@@ -5040,7 +5043,8 @@
       ]
     },
     "research_ready_at": "2026-12-14T00:11:59.612152+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "arsenal-noi-rong-khoang-cach-voi-man-city-len-6-iem-tai-ngoai-hang-anh-7aa9174b"
   },
   {
     "queue_id": "maya-le-tissier-ghi-ban-o-ca-hai-au-san-manchester-united-hoa-brighton-t-f0e3e035",
@@ -84836,7 +84840,7 @@
   },
   {
     "queue_id": "bo-nix-tien-gan-ky-luc-thang-loi-cua-cac-tien-ve-nfl-trong-ba-mua-giai-a-bfed311f",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-14T00:12:51.698712+00:00",
     "expires_at": "2026-12-15T00:12:51.698712+00:00",
     "source_urls": [
@@ -84853,7 +84857,7 @@
       "source_url": "https://www.sportingnews.com/us/nfl/denver-broncos/news/bo-nix-closer-breaking-record-most-wins-nfl-qb-first-three-seasons/e044d2b83271c975cbfe0100",
       "published_at": "2026-12-13T22:12:22+00:00",
       "fetched_at": "2026-12-14T00:13:05.703331+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-14T01:24:02.390476+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -85034,24 +85038,34 @@
         "4"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-14T00:13:05.704385+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-14T01:24:02.390476+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 393,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1837
-        },
-        "independent_domains": [
-          "nasa.gov",
-          "skysports.com",
-          "sportingnews.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1837,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/nfl/denver-broncos/news/bo-nix-closer-breaking-record-most-wins-nfl-qb-first-three-seasons/e044d2b83271c975cbfe0100",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "nasa.gov",
+            "skysports.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-14 08:24"
+    },
+    "published_at": "2026-12-14T01:24:02.390476+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "vi-sao-thiet-bi-quay-phim-inh-am-lai-bi-tra-ve-2f28d27f",
@@ -85443,5 +85457,905 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-at-en-inh-cao-su-nghiep-o-t-9ba94385",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-14T01:23:39.936241+00:00",
+    "expires_at": "2026-12-15T01:23:39.936241+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm",
+      "https://dantri.com.vn/kinh-doanh/nhieu-co-phieu-bat-dong-san-giam-50-70-tu-dinh-van-chiu-suc-ep-lai-suat-cao-20261213194830451.htm",
+      "https://thanhnien.vn/nghe-da-tram-tuoi-trong-di-tich-cap-quoc-gia-o-hung-yen-bi-trom-185261212182634999.htm"
+    ],
+    "article": {
+      "id": "du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-at-en-inh-cao-su-nghiep-o-t-9ba94385",
+      "title": "Dư luận cờ tướng Trung Quốc: Nguyễn Thành Bảo đạt đến đỉnh cao sự nghiệp ở tuổi 48",
+      "summary": "Kỳ thủ Nguyễn Thành Bảo gây chú ý tại làng cờ tướng Trung Quốc với phong độ ấn tượng, dẫn đầu bảng thành tích cá nhân tại giải đấu giao hữu và đạt cột mốc Elo cao nhất sự nghiệp.",
+      "category": "sports",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm",
+      "published_at": "2026-12-13T22:50:00+00:00",
+      "fetched_at": "2026-12-14T01:23:43.974847+00:00",
+      "appnho_published_at": "2026-12-14T01:24:02.390476+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ở tuổi 48, kỳ thủ Nguyễn Thành Bảo tiếp tục thu hút sự chú ý đặc biệt từ dư luận và giới chuyên môn cờ tướng Trung Quốc nhờ phong độ ổn định cùng những cột mốc đáng nhớ trên hệ thống xếp hạng quốc tế.",
+        "Trong cuộc đối đầu giữa đội cờ tướng ba tỉnh của Việt Nam và đoàn Quảng Tây diễn ra hồi tuần trước, Nguyễn Thành Bảo đã để lại dấu ấn đậm nét. Chuyên trang Quảng Tượng Võng vinh danh anh là \"vua ghi điểm\" với thành tích dẫn đầu bảng cá nhân đạt 12 điểm, góp công lớn giúp đội tuyển Việt Nam giành chiến thắng chung cuộc.",
+        "Không dừng lại ở đó, kỳ thủ quê Nam Định còn ghi nhận bước tiến lớn trên hệ thống \"Tượng kỳ anh hùng bảng\". Số liệu từ chuyên trang cờ tướng Trung Quốc cho thấy chỉ số Elo của Nguyễn Thành Bảo đã tăng từ mức 2457 hồi đầu năm lên 2518, đánh dấu mức cao nhất trong sự nghiệp thi đấu đỉnh cao của anh.",
+        "Nhìn lại chặng đường gắn bó với bộ môn cờ tướng, Nguyễn Thành Bảo từng bước khẳng định tài năng từ khi còn trẻ với danh hiệu vô địch trẻ châu Á năm 1998 sau khi đánh bại Hồng Trí. Dù trải qua nhiều thăng trầm, sự bền bỉ và khả năng cạnh tranh ở sân chơi quốc tế của anh vẫn là điểm tựa quan trọng cho cờ tướng Việt Nam."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Dư luận cờ tướng Trung Quốc đánh giá cao Nguyễn Thành Bảo ở tuổi 48",
+      "meta_description": "Khám phá phong độ ấn tượng của kỳ thủ Nguyễn Thành Bảo ở tuổi 48 qua góc nhìn của truyền thông và giới chuyên môn cờ tướng Trung Quốc.",
+      "keywords": [
+        "Nguyễn Thành Bảo",
+        "cờ tướng Trung Quốc",
+        "Quảng Tượng Võng",
+        "làng cờ Việt Nam",
+        "Elo cờ tướng"
+      ],
+      "slug": "du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-at-en-inh-cao-su-nghiep-o-t-9ba94385",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 252,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm",
+        "https://dantri.com.vn/kinh-doanh/nhieu-co-phieu-bat-dong-san-giam-50-70-tu-dinh-van-chiu-suc-ep-lai-suat-cao-20261213194830451.htm",
+        "https://thanhnien.vn/nghe-da-tram-tuoi-trong-di-tich-cap-quoc-gia-o-hung-yen-bi-trom-185261212182634999.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/kinh-doanh/nhieu-co-phieu-bat-dong-san-giam-50-70-tu-dinh-van-chiu-suc-ep-lai-suat-cao-20261213194830451.htm",
+        "https://thanhnien.vn/nghe-da-tram-tuoi-trong-di-tich-cap-quoc-gia-o-hung-yen-bi-trom-185261212182634999.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-13T22:50:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/kinh-doanh/nhieu-co-phieu-bat-dong-san-giam-50-70-tu-dinh-van-chiu-suc-ep-lai-suat-cao-20261213194830451.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-13T13:20:05+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/nghe-da-tram-tuoi-trong-di-tich-cap-quoc-gia-o-hung-yen-bi-trom-185261212182634999.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T14:10:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ở tuổi 48, kỳ thủ Nguyễn Thành Bảo đạt mức Elo 2518, cao nhất trong sự nghiệp theo dữ liệu của chuyên trang Quảng Tượng Võng.",
+          "source_urls": [
+            "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo dữ liệu của chuyên trang Trung Quốc, đây là mức Elo cao nhất trong sự nghiệp của anh, đạt được khi chưa đầy 48 tuổi.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm",
+              "snippet": "Theo dữ liệu của chuyên trang Trung Quốc, đây là mức Elo cao nhất trong sự nghiệp của anh, đạt được khi chưa đầy 48 tuổi.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm",
+              "page_sha256": "4121a27d7efd2f2c2379d251cc6e0e0ec4400d30c70bd4b891d77da585c7de29",
+              "snippet_sha256": "04e9b5257805e932c4c92b315cade8ab1c06204578fdf3516eec1444d4871f48",
+              "verified_at": "2026-12-14T01:23:43.973924+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hiệp hội Cờ tướng Quảng Tây gọi Nguyễn Thành Bảo là vua ghi điểm với 12 điểm cá nhân sau cuộc đối đầu giữa đội 3 tỉnh Việt Nam và Quảng Tây.",
+          "source_urls": [
+            "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Sau cuộc đối đầu giữa đội cờ tướng 3 tỉnh Việt Nam và Quảng Tây (Trung Quốc) hồi tuần rồi,Nguyễn Thành Bảonhận được sự ghi nhận đặc biệt từ phía đội bạn.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm",
+              "snippet": "Sau cuộc đối đầu giữa đội cờ tướng 3 tỉnh Việt Nam và Quảng Tây (Trung Quốc) hồi tuần rồi,Nguyễn Thành Bảonhận được sự ghi nhận đặc biệt từ phía đội bạn.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm",
+              "page_sha256": "4121a27d7efd2f2c2379d251cc6e0e0ec4400d30c70bd4b891d77da585c7de29",
+              "snippet_sha256": "5998f4d91de1c8932e34edfb5f2e70496f1bd56516ce02ce1c1d3c037a822f4d",
+              "verified_at": "2026-12-14T01:23:43.973924+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nguyễn Thành Bảo sinh năm 1978, từng vô địch trẻ châu Á năm 1998 và giành nhiều huy chương quan trọng như HCB cá nhân thế giới 2009, HCB Asiad 2010 và HCV đồng đội thế giới 2022.",
+          "source_urls": [
+            "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Trong sự nghiệp trải qua nhiều thăng trầm, Nguyễn Thành Bảo từng 3 lần vô địch quốc gia nội dung cờ tiêu chuẩn, giành HCB cá nhân thế giới năm 2009, HCB cá nhân Asiad 2010 và HCV đồng đội thế giới năm 2022.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm",
+              "snippet": "Trong sự nghiệp trải qua nhiều thăng trầm, Nguyễn Thành Bảo từng 3 lần vô địch quốc gia nội dung cờ tiêu chuẩn, giành HCB cá nhân thế giới năm 2009, HCB cá nhân Asiad 2010 và HCV đồng đội thế giới năm 2022.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm",
+              "page_sha256": "4121a27d7efd2f2c2379d251cc6e0e0ec4400d30c70bd4b891d77da585c7de29",
+              "snippet_sha256": "299dfe115c346058ccbaa4f57a9dcdc10165f50ad6ceb870ba8e597dd750bfa0",
+              "verified_at": "2026-12-14T01:23:43.973924+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ những mốc son sự nghiệp và bước tiến Elo của kỳ thủ Nguyễn Thành Bảo trên các chuyên trang cờ tướng Trung Quốc. Đồng thời, tác phẩm cung cấp góc nhìn đa chiều về vị thế của anh trong làng cờ đỉnh cao trước thềm các giải đấu lớn.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-14T01:23:43.974946+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "12",
+        "1998",
+        "2457",
+        "2518",
+        "48"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-14T01:24:02.390476+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 252,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1137,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/du-luan-co-tuong-trung-quoc-nguyen-thanh-bao-dat-den-dinh-cao-su-nghiep-o-tuoi-48-100261213221348761.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-14 08:24"
+    },
+    "published_at": "2026-12-14T01:24:02.390476+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "woolworths-thiet-hai-180-trieu-usd-sau-su-co-tan-cong-mang-va-canh-bao-n-d835d7fa",
+    "status": "HOLD",
+    "prepared_at": "2026-12-14T01:23:39.936241+00:00",
+    "expires_at": "2026-12-14T13:23:39.936241+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+      "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "woolworths-thiet-hai-180-trieu-usd-sau-su-co-tan-cong-mang-va-canh-bao-n-d835d7fa",
+      "title": "Woolworths thiệt hại 180 triệu USD sau sự cố tấn công mạng và cảnh báo nguy cơ thua lỗ tiếp",
+      "summary": "Siêu thị lớn nhất Australia Woolworths ghi nhận mức thiệt hại ước tính 180 triệu USD sau cuộc tấn công mạng làm gián đoạn hệ thống và doanh thu.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+      "published_at": "2026-12-14T00:01:50+00:00",
+      "fetched_at": "2026-12-14T01:23:50.907900+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tập đoàn siêu thị lớn nhất Australia Woolworths vừa thông báo mức thiệt hại ước tính 180 triệu USD sau một cuộc tấn công mạng nghiêm trọng khiến hệ thống bán hàng trực tuyến phải ngừng hoạt động. Phía doanh nghiệp đưa ra cảnh báo về khả năng tiếp tục sụt giảm doanh thu chừng nào các nền tảng mua sắm trực tuyến và hệ thống nội bộ chưa thể khôi phục hoàn toàn.",
+        "Khoản tổn thất tài chính bao gồm 140 triệu USD doanh thu bị mất từ bộ phận siêu thị cốt lõi tại Australia. Sự cố bắt nguồn từ vụ tấn công ngày 8 tháng 12, buộc công ty phải tạm dừng đơn hàng trực tuyến và gây gián đoạn nghiêm trọng đối với chuỗi cung ứng. Trước đó, một vụ rò rỉ dữ liệu đã bị phát hiện khi tin tặc truy cập vào cơ sở dữ liệu chứa khoảng 14 triệu hồ sơ khách hàng.",
+        "Các tài liệu nội bộ rò rỉ cho thấy phạm vi ảnh hưởng lan rộng tới hơn 20 hệ thống nội bộ, bao gồm quản lý kho hàng, nhãn sản phẩm và hệ thống giám sát nhiệt độ trung tâm. Cổ phiếu của hãng tiếp tục giảm trong phiên giao dịch sáng thứ Hai, đưa tổng mức sụt giảm trong năm phiên giao dịch qua vượt mốc 9% và thổi bay hơn 4 tỷ USD giá trị vốn hóa của công ty."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Woolworths thiệt hại 180 triệu USD vì tấn công mạng",
+      "meta_description": "Tập đoàn siêu thị Woolworths tại Australia đối mặt thiệt hại lớn và gián đoạn vận hành sau cuộc tấn công mạng nghiêm trọng.",
+      "keywords": [
+        "Woolworths",
+        "tấn công mạng",
+        "Australia",
+        "bảo mật",
+        "kinh tế"
+      ],
+      "slug": "woolworths-thiet-hai-180-trieu-usd-sau-su-co-tan-cong-mang-va-canh-bao-n-d835d7fa",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 242,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+        "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T00:01:50+00:00"
+        },
+        {
+          "name": "BBC - Business",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-10T13:26:22+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Woolworths chịu thiệt hại ước tính 180 triệu USD sau cuộc tấn công mạng làm gián đoạn hệ thống trực tuyến.",
+          "source_urls": [
+            "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Woolworths has suffered an estimated $180m hit after a major cyber-attack knocked its digital storefront offline, Australia’s biggest supermarket chain said on Monday.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+              "snippet": "Woolworths has suffered an estimated $180m hit after a major cyber-attack knocked its digital storefront offline, Australia’s biggest supermarket chain said on Monday.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+              "page_sha256": "bd32982d7c9512693473cbb61821ba436c442b2ba7fd4b8994af444b26cecb1a",
+              "snippet_sha256": "66fef7d2630f689bacb487b852276dedb42352b3631632a77489a7801e0fcd60",
+              "verified_at": "2026-12-14T01:23:50.907379+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Khoản tổn thất bao gồm 140 triệu USD doanh thu bị mất từ bộ phận siêu thị cốt lõi tại Australia.",
+          "source_urls": [
+            "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The financial toll, including $140m in lost sales from its core Australian supermarkets division, stems directly from the devastating 8 December attack, which forced the company to halt online orders and disrupted supply chain systems.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+              "snippet": "The financial toll, including $140m in lost sales from its core Australian supermarkets division, stems directly from the devastating 8 December attack, which forced the company to halt online orders and disrupted supply chain systems.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+              "page_sha256": "bd32982d7c9512693473cbb61821ba436c442b2ba7fd4b8994af444b26cecb1a",
+              "snippet_sha256": "e10abaec9864f36bd11d5ac47d9d1e9c710dfbb00c16df0af81ff6b96e61de9f",
+              "verified_at": "2026-12-14T01:23:50.907379+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sự cố bắt nguồn từ cuộc tấn công ngày 8 tháng 12, khiến đơn hàng trực tuyến bị đình trệ và hơn 20 hệ thống nội bộ bị ảnh hưởng.",
+          "source_urls": [
+            "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Leaked internal documents revealed the operational fallout wasfar wider than initially thought, knocking out more than 20 internal systems across the supermarket chain.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+              "snippet": "Leaked internal documents revealed the operational fallout wasfar wider than initially thought, knocking out more than 20 internal systems across the supermarket chain.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+              "page_sha256": "bd32982d7c9512693473cbb61821ba436c442b2ba7fd4b8994af444b26cecb1a",
+              "snippet_sha256": "d21009c6e27d03e38ddcab34b3729e954d97612ffe2763c6db828e7f3917c7a6",
+              "verified_at": "2026-12-14T01:23:50.907379+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài báo cập nhật chi tiết thiệt hại tài chính và gián đoạn vận hành của Woolworths sau sự cố tấn công mạng. Nội dung làm rõ quy mô ảnh hưởng chuỗi cung ứng và phản ứng từ thị trường chứng khoán.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-12-14T01:23:50.907991+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "14",
+        "140",
+        "180",
+        "20",
+        "4",
+        "9"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-14T01:23:50.908956+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 242,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1096
+        },
+        "independent_domains": [
+          "bbc.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-14T01:24:02.390476+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-14T01:24:02.390476+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 3,
+        "words": 242,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1096,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "an-o-bat-thanh-cong-ho-uc-12-tuoi-sau-8-ngay-tron-thoat-2c8ddad5",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-14T01:23:39.936241+00:00",
+    "expires_at": "2026-12-15T01:23:39.936241+00:00",
+    "source_urls": [
+      "https://www.france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search",
+      "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
+    ],
+    "article": {
+      "id": "an-o-bat-thanh-cong-ho-uc-12-tuoi-sau-8-ngay-tron-thoat-2c8ddad5",
+      "title": "Ấn Độ: Bắt thành công hổ đực 12 tuổi sau 8 ngày trốn thoát",
+      "summary": "Lực lượng chức năng tại bang Tamil Nadu (Ấn Độ) đã bắt giữ thành công một con hổ 12 tuổi trốn khỏi trung tâm cứu hộ sau 8 ngày truy lùng bằng flycam nhiệt và voi huấn luyện.",
+      "category": "world",
+      "source_name": "France 24 - English",
+      "source_url": "https://www.france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search",
+      "published_at": "2026-12-13T10:55:14+00:00",
+      "fetched_at": "2026-12-14T01:23:55.695289+00:00",
+      "appnho_published_at": "2026-12-14T01:24:02.390476+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Lực lượng kiểm lâm và cứu hộ tại bang Tamil Nadu (miền nam Ấn Độ) đã bắt giữ thành công một con hổ đực 12 tuổi vào ngày chủ nhật, khép lại chiến dịch tìm kiếm kéo dài 8 ngày gây chú ý lớn trên truyền thông.",
+        "Con hổ có mã định danh T37 đã trốn khỏi trung tâm cứu hộ động vật hoang dã thuộc Công viên Động vật học Arignar Anna ở thành phố Chennai vào ngày 5 tháng 12. Trong suốt thời gian lẩn trốn, con vật liên tục di chuyển qua nhiều hướng và biến vào rừng rậm, khiến các đội tìm kiếm gặp nhiều khó khăn.",
+        "Chiến dịch vây bắt huy động hàng trăm nhân viên cứu hộ, cảnh sát và lực lượng biệt kích, kết hợp sử dụng thiết bị bay không người lái gắn camera nhiệt cùng voi huấn luyện Kumki để định vị con vật. Vào ngày thứ sáu trước đó, lực lượng chức năng từng bắn một mũi tên gây mê nhưng con hổ vẫn trốn thoát được.",
+        "Bộ trưởng Lâm nghiệp bang Tamil Nadu, ông R.V. Ranjithkumar, xác nhận qua mạng xã hội rằng con hổ đã bị bắt sống và hiện có sức khỏe tốt, đang được các bác sĩ thú y theo dõi sát sao. Cơ quan chức năng sẽ tiến hành điều tra nguyên nhân vụ việc và siết chặt các biện pháp an ninh tại trung tâm cứu hộ."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "An Do bat thanh cong ho 12 tuoi tron thoat sau 8 ngay",
+      "meta_description": "Lực lượng chức năng Ấn Độ đã bắt lại con hổ 12 tuổi trốn khỏi trung tâm cứu hộ ở Chennai sau 8 ngày tìm kiếm căng thẳng.",
+      "keywords": [
+        "hổ trốn thoát",
+        "Ấn Độ",
+        "Tamil Nadu",
+        "bảo tồn động vật",
+        "Chennai"
+      ],
+      "slug": "an-o-bat-thanh-cong-ho-uc-12-tuoi-sau-8-ngay-tron-thoat-2c8ddad5",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 243,
+      "display_source": true,
+      "source_urls": [
+        "https://www.france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search",
+        "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
+      ],
+      "source_links": [
+        "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
+      ],
+      "source_references": [
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-13T10:55:14+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-13T22:28:54+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Con hổ đực 12 tuổi trốn khỏi trung tâm cứu hộ tại Công viên Động vật học Arignar Anna ở Chennai vào ngày 5 tháng 12.",
+          "source_urls": [
+            "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Rescuers tranquilized and captured the 12-year-old male Bengal tiger after it escaped the Arignar Anna Zoological Park near Chennai in the southeastern part of the country on Dec.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+              "snippet": "Rescuers tranquilized and captured the 12-year-old male Bengal tiger after it escaped the Arignar Anna Zoological Park near Chennai in the southeastern part of the country on Dec.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+              "page_sha256": "b806a821058d0b2bcf1bfbbc945671661908db2aa3cf7aded1092278ceaaf95e",
+              "snippet_sha256": "e3ff0b4d7ea584473976e19c2f75033f26bdc37b32db97c30093e45163af15ab",
+              "verified_at": "2026-12-14T01:23:55.694831+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Lực lượng chức năng bắt lại con hổ vào ngày chủ nhật sau 8 ngày tìm kiếm sử dụng flycam nhiệt, voi huấn luyện Kumki và mồi nhử.",
+          "source_urls": [
+            "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
+          ],
+          "importance": "core",
+          "evidence_snippet": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+              "snippet": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+              "page_sha256": "b806a821058d0b2bcf1bfbbc945671661908db2aa3cf7aded1092278ceaaf95e",
+              "snippet_sha256": "39c9ddfde1b04eccba701c71bac6e7b3fe3aa088a0ef2b49980a2cf9b61ec3a6",
+              "verified_at": "2026-12-14T01:23:55.694831+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bộ trưởng Lâm nghiệp bang Tamil Nadu R.V. Ranjithkumar thông báo con hổ đang ở trạng thái an toàn, sức khỏe tốt và sẽ có cuộc điều tra làm rõ nguyên nhân vượt chuồng.",
+          "source_urls": [
+            "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Ranjithkumar, Minister for Forests of Tamil Nadu, the tiger can be seen lying on its side in a cage with a cloth over its face after it was captured.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+              "snippet": "Ranjithkumar, Minister for Forests of Tamil Nadu, the tiger can be seen lying on its side in a cage with a cloth over its face after it was captured.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+              "page_sha256": "b806a821058d0b2bcf1bfbbc945671661908db2aa3cf7aded1092278ceaaf95e",
+              "snippet_sha256": "136bb026533542a7e2c1890bb32694fb38bbde976dec67c1f11ecbf68735629f",
+              "verified_at": "2026-12-14T01:23:55.694831+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ chi tiết quá trình vây bắt kéo dài tám ngày với các thiết bị chuyên dụng như flycam nhiệt và voi huấn luyện. Đồng thời, bài phản ánh bối cảnh pháp lý và phản ứng của dư luận xung quanh sự việc tại bang Tamil Nadu.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-14T01:23:55.695396+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "12",
+        "37",
+        "8"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-14T01:24:02.390476+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 243,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1106,
+          "source_access": [
+            {
+              "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "france24.com",
+            "npr.org"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-14 08:24"
+    },
+    "published_at": "2026-12-14T01:24:02.390476+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "arsenal-noi-rong-khoang-cach-voi-man-city-len-6-iem-tai-ngoai-hang-anh-7aa9174b",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-14T01:23:39.936241+00:00",
+    "expires_at": "2026-12-15T01:23:39.936241+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+      "https://dantri.com.vn/the-thao/real-madrid-pho-dien-suc-manh-quyet-dua-vo-dich-cung-barcelona-20261214061242461.htm"
+    ],
+    "article": {
+      "id": "arsenal-noi-rong-khoang-cach-voi-man-city-len-6-iem-tai-ngoai-hang-anh-7aa9174b",
+      "title": "Arsenal nới rộng khoảng cách với Man City lên 6 điểm tại Ngoại hạng Anh",
+      "summary": "Thắng Bournemouth 4-1 ở vòng 15 Premier League, Arsenal củng cố ngôi đầu bảng và tạo khoảng cách 6 điểm nhiều hơn đội xếp thứ hai Man City.",
+      "category": "sports",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+      "published_at": "2026-12-13T16:52:00+00:00",
+      "fetched_at": "2026-12-14T01:24:00.354957+00:00",
+      "appnho_published_at": "2026-12-14T01:24:02.390476+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Khuya 13-12, Arsenal đã vượt qua Bournemouth với tỷ số 4-1 ở vòng 15 Giải ngoại hạng Anh (Premier League). Dù vừa để thua Real Madrid tại đấu trường châu Âu ít ngày trước, đoàn quân của huấn luyện viên Mikel Arteta không cho thấy dấu hiệu suy giảm phong độ khi trở lại đấu trường quốc nội.",
+        "Trận đấu diễn ra với thế trận cởi mở khi Bournemouth dù chơi nỗ lực vẫn bất lực trong việc tận dụng các cơ hội, bất chấp việc tung ra tới 15 pha dứt điểm. Đội khách chỉ có được bàn duy nhất ở phút 32 nhờ công của trung vệ James Hill sau cú đánh đầu thành bàn.",
+        "Ở chiều ngược lại, Arsenal thể hiện sự sắc sảo rõ rệt với 8 pha dứt điểm trúng đích trên tổng số 10 lần bắn phá khung thành. Kai Havertz mở tỷ số cho đội chủ nhà ngay phút thứ 9 trên chấm phạt đền trước khi đội trưởng Martin Odegaard tỏa sáng với cú đúp ở các phút 52 và 75. Bàn thắng còn lại của Pháo thủ được ghi bởi tiền vệ Bruno Guimarães ở phút 56.",
+        "Với chiến thắng đậm đà này, Arsenal đã tích lũy được 34 điểm sau 15 trận đã đấu ở Premier League. Kết quả giúp đội chủ sân Emirates nới rộng khoảng cách với đội đứng thứ hai là Manchester City lên thành 6 điểm, qua đó nắm giữ lợi thế lớn trong cuộc đua vô địch giai đoạn này."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Arsenal hơn Man City 6 điểm tại Ngoại hạng Anh sau chiến thắng Bournem",
+      "meta_description": "Đánh bại Bournemouth 4-1 ở vòng 15 Giải ngoại hạng Anh, Arsenal vươn lên có 34 điểm và tạo khoảng cách 6 điểm với Man City.",
+      "keywords": [
+        "Arsenal",
+        "Man City",
+        "Ngoại hạng Anh",
+        "Bournemouth",
+        "bóng đá Anh"
+      ],
+      "slug": "arsenal-noi-rong-khoang-cach-voi-man-city-len-6-iem-tai-ngoai-hang-anh-7aa9174b",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 255,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+        "https://dantri.com.vn/the-thao/real-madrid-pho-dien-suc-manh-quyet-dua-vo-dich-cung-barcelona-20261214061242461.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/the-thao/real-madrid-pho-dien-suc-manh-quyet-dua-vo-dich-cung-barcelona-20261214061242461.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-13T16:52:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-thao/real-madrid-pho-dien-suc-manh-quyet-dua-vo-dich-cung-barcelona-20261214061242461.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-13T23:33:44+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Khuya 13-12, Arsenal đánh bại Bournemouth 4-1 ở vòng 15 Giải ngoại hạng Anh.",
+          "source_urls": [
+            "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Khuya 13-12, Arsenal đã đánh bại Bournemouth 4-1 ở vòng 15 Giải ngoại hạng Anh (Premier League) để nới rộng khoảng cách với Man City lên 6 điểm trong cuộc đua vô địch.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+              "snippet": "Khuya 13-12, Arsenal đã đánh bại Bournemouth 4-1 ở vòng 15 Giải ngoại hạng Anh (Premier League) để nới rộng khoảng cách với Man City lên 6 điểm trong cuộc đua vô địch.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+              "page_sha256": "2dc87e782c9aeb27adeaea7f7a28c57f34bca52626b6f7477f7e952fb3e80781",
+              "snippet_sha256": "b7fa7f855ca3a1980a99bf395593a3386beac351a2cc84666fc94eae637083b7",
+              "verified_at": "2026-12-14T01:24:00.354169+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Arsenal có 34 điểm sau 15 vòng đấu, tạo khoảng cách 6 điểm với Man City.",
+          "source_urls": [
+            "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Với chiến thắng này, Arsenal đã có trong tay 34 điểm sau 15 vòng đấu ở Premier League.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+              "snippet": "Với chiến thắng này, Arsenal đã có trong tay 34 điểm sau 15 vòng đấu ở Premier League.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+              "page_sha256": "2dc87e782c9aeb27adeaea7f7a28c57f34bca52626b6f7477f7e952fb3e80781",
+              "snippet_sha256": "c3a8eae198ae43f6bb93caf9e193e03bd5c5ced54f301308dd070e78401683d4",
+              "verified_at": "2026-12-14T01:24:00.354169+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Kai Havertz mở tỷ số phút thứ 9 trên chấm 11m, Martin Odegaard lập cú đúp phút 52 và 75, Bruno Guimarães ghi bàn phút 56.",
+          "source_urls": [
+            "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Mở màn cho chiến thắng của Arsenal là pha lập công của Kai Havertz ở phút thứ 9 trên chấm 11m.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+              "snippet": "Mở màn cho chiến thắng của Arsenal là pha lập công của Kai Havertz ở phút thứ 9 trên chấm 11m.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+              "page_sha256": "2dc87e782c9aeb27adeaea7f7a28c57f34bca52626b6f7477f7e952fb3e80781",
+              "snippet_sha256": "9f8a7cf961ca25543d9a4634a734bd61e05be4013a5e17e79f75b06a37d2f829",
+              "verified_at": "2026-12-14T01:24:00.354169+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "James Hill ghi bàn duy nhất cho Bournemouth ở phút 32.",
+          "source_urls": [
+            "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Tất cả những gì Bournemouth làm được ở trận này là bàn thắng của trung vệ James Hill (phút 32) sau cú đánh đầu dũng mãnh.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+              "snippet": "Tất cả những gì Bournemouth làm được ở trận này là bàn thắng của trung vệ James Hill (phút 32) sau cú đánh đầu dũng mãnh.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+              "page_sha256": "2dc87e782c9aeb27adeaea7f7a28c57f34bca52626b6f7477f7e952fb3e80781",
+              "snippet_sha256": "844bc3500679d8e43217bfb851384900e38bd2410a25bc2cc4cce463ae945631",
+              "verified_at": "2026-12-14T01:24:00.354169+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ diễn biến chi tiết trận đấu giữa Arsenal và Bournemouth cùng các thông số dứt điểm của hai đội. Đồng thời, văn bản phân tích rõ tác động trực tiếp của kết quả này tới bảng xếp hạng Ngoại hạng Anh và khoảng cách điểm số giữa Arsenal với Man City.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-14T01:24:00.355056+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "15",
+        "32",
+        "34",
+        "52",
+        "56",
+        "6",
+        "75",
+        "8",
+        "9"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-14T01:24:02.390476+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 255,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1176,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/arsenal-hon-man-city-6-diem-chiem-loi-the-lon-trong-cuoc-dua-vo-dich-1002612132333272.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-14 08:24"
+    },
+    "published_at": "2026-12-14T01:24:02.390476+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]

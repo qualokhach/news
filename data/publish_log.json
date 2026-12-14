@@ -1994,5 +1994,20 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-14 08:24",
+    "slot_kind": "regular",
+    "checked_at": "2026-12-14T01:24:02.390476+00:00",
+    "prepared_candidates": 64,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "woolworths-thiet-hai-180-trieu-usd-sau-su-co-tan-cong-mang-va-canh-bao-n-d835d7fa",
+        "status": "HOLD",
+        "reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]
