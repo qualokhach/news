@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "82bf09d78651d50c0b12",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-14T20:05:25.568331+00:00",
     "expires_at": "2026-12-17T20:02:44.592047+00:00",
     "category_hint": "technology",
@@ -620,11 +620,12 @@
       ]
     },
     "research_ready_at": "2026-12-14T20:05:25.568360+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "openai-ra-mat-skydive-giao-dien-ieu-khien-may-tinh-bang-giong-noi-toc-o--8d641f4e"
   },
   {
     "queue_id": "073359ec306b2df05938",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-14T20:05:23.322873+00:00",
     "expires_at": "2026-12-17T20:02:44.592047+00:00",
     "category_hint": "sports",
@@ -1608,11 +1609,12 @@
       ]
     },
     "research_ready_at": "2026-12-14T20:05:23.322909+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "giai-vo-ich-phi-tieu-the-gioi-pdc-2027-dien-bien-ngay-thi-au-thu-tu-486befe7"
   },
   {
     "queue_id": "c1f1784fede00a410737",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-14T20:05:22.666249+00:00",
     "expires_at": "2026-12-17T20:02:44.592047+00:00",
     "category_hint": "world",
@@ -2552,7 +2554,8 @@
       ]
     },
     "research_ready_at": "2026-12-14T20:05:22.666268+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tong-thong-nga-vladimir-putin-phu-nhan-su-kien-xung-ot-tai-ukraine-trong-5b0de2a7"
   },
   {
     "queue_id": "78092b983f4c79c5bb04",
@@ -84358,6 +84361,657 @@
           "espn.com",
           "theverge.com",
           "wired.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "openai-ra-mat-skydive-giao-dien-ieu-khien-may-tinh-bang-giong-noi-toc-o--8d641f4e",
+    "status": "READY",
+    "prepared_at": "2026-12-14T20:05:58.500972+00:00",
+    "expires_at": "2026-12-15T20:05:58.500972+00:00",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+    ],
+    "article": {
+      "id": "openai-ra-mat-skydive-giao-dien-ieu-khien-may-tinh-bang-giong-noi-toc-o--8d641f4e",
+      "title": "OpenAI ra mắt Skydive: Giao diện điều khiển máy tính bằng giọng nói tốc độ cao",
+      "summary": "OpenAI vừa chính thức giới thiệu Skydive, một tính năng mới trong ứng dụng ChatGPT trên máy tính cho phép người dùng điều khiển thiết bị bằng giọng nói với tốc độ xử lý nhanh vượt trội so với các công cụ trước đây.",
+      "category": "technology",
+      "source_name": "TechCrunch - All",
+      "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "published_at": "2026-12-14T19:38:11+00:00",
+      "fetched_at": "2026-12-14T20:06:05.445049+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "OpenAI vừa chính thức công bố Skydive, một giao diện mới được tích hợp vào ứng dụng ChatGPT trên máy tính, cho phép người dùng điều khiển thiết bị của mình hoàn toàn bằng giọng nói. Theo thông tin từ các tài liệu công nghệ, công cụ này được thiết kế để thực hiện các tác vụ kỹ thuật số với tốc độ cao hơn đáng kể so với thao tác thủ công thông thường của con người.",
+        "Khác với các phương thức tương tác trước đây chỉ dựa vào việc xử lý chuỗi ảnh chụp màn hình tĩnh, Skydive sử dụng mô hình tiên tiến để tiếp nhận trực tiếp nguồn cấp dữ liệu video từ màn hình kết hợp cùng giọng nói. Nhờ đó, hệ thống có thể hiểu ngữ cảnh tốt hơn, bấm chuột, gõ phím và điều hướng qua lại giữa các ứng dụng khác nhau trên máy tính một cách linh hoạt.",
+        "Về mặt hiệu năng, OpenAI cho biết tính năng này có tốc độ vượt trội hơn hẳn các công cụ điều khiển máy tính cũ của hãng. Trong các bài kiểm tra đánh giá trên hệ thống chuẩn mực, thời gian hoàn thành tác vụ được rút ngắn đáng kể, đồng thời hệ thống còn có khả năng hiển thị các lớp phủ văn bản hoặc hình ảnh trực tiếp lên màn hình để hướng dẫn người dùng.",
+        "Tuy nhiên, việc vận hành Skydive đòi hỏi một lượng lớn tài nguyên tính toán từ hạ tầng công nghệ. Tính năng này hiện được triển khai cho nhóm người dùng chuyên nghiệp và các gói tài khoản cao cấp với những giới hạn sử dụng theo thời gian hàng tuần, đồng thời đi kèm các cơ chế bảo mật và hệ thống kiểm tra an toàn theo thời gian thực."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "OpenAI ra mắt Skydive điều khiển máy tính bằng giọng nói tốc độ cao",
+      "meta_description": "Tìm hiểu về Skydive - giao diện điều khiển máy tính bằng giọng nói mới của OpenAI tích hợp trên ứng dụng ChatGPT dành cho người dùng trả phí.",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "ChatGPT",
+        "điều khiển máy tính",
+        "trí tuệ nhân tạo"
+      ],
+      "slug": "openai-ra-mat-skydive-giao-dien-ieu-khien-may-tinh-bang-giong-noi-toc-o--8d641f4e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 306,
+      "display_source": true,
+      "source_urls": [
+        "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+        "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+      ],
+      "source_links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+      ],
+      "source_references": [
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T19:38:11+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T19:34:24+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T19:46:20+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "OpenAI ra mắt Skydive, tính năng trong ứng dụng ChatGPT cho phép điều khiển máy tính bằng giọng nói.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Hanson Wang, a member of OpenAI’s research team, said when operating in the “fastest” mode, Skydive can click 300 times per minute, which is about 26 times faster than the company’s Terra model in ChatGPT.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+              "snippet": "Hanson Wang, a member of OpenAI’s research team, said when operating in the “fastest” mode, Skydive can click 300 times per minute, which is about 26 times faster than the company’s Terra model in ChatGPT.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+              "page_sha256": "59e23d871c4488b2b5d80acc10ed3fdfd7084daa898ec1054b42b3ed5b4cb8d1",
+              "snippet_sha256": "1d204fc757f9e6cd7fa758b7fbfed574ca65ebeb959ec6e7a392b568756b6712",
+              "verified_at": "2026-12-14T20:06:05.444523+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Skydive có khả năng nhận video trực tiếp từ màn hình và xử lý giọng nói để thao tác trên các ứng dụng nhanh hơn trước.",
+          "source_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’scalling the speedier interface Skydive, and it operates using OpenAI’s new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+              "snippet": "OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’scalling the speedier interface Skydive, and it operates using OpenAI’s new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+              "page_sha256": "9e8f67db15a9062bd0a3caab840b8be0e67909e43024bacfdf2b53f0b2dbf880",
+              "snippet_sha256": "2d747cea227315f3a86d2f6ec16db5408e2f7e8af39fb7d966b548d0daa1aa4d",
+              "verified_at": "2026-12-14T20:06:05.444523+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Skydive tiêu tốn nhiều tài nguyên tính toán và được phân phối cho người dùng Pro và Business Premium với giới hạn thời gian sử dụng cụ thể.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+              "snippet": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+              "page_sha256": "59e23d871c4488b2b5d80acc10ed3fdfd7084daa898ec1054b42b3ed5b4cb8d1",
+              "snippet_sha256": "e230cb1224daa87bf4ec0b1e890dc48fe28e6cd72d290fba48c497f79af961c2",
+              "verified_at": "2026-12-14T20:06:05.444523+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết giải thích chi tiết về công nghệ Skydive mới của OpenAI, làm rõ cách thức hoạt động dựa trên giọng nói và video trực tiếp, đồng thời cung cấp bối cảnh về mức độ tiêu thụ tài nguyên tính toán và giới hạn của hệ thống.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-14T20:06:05.445124+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-12-14T20:06:05.446122+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 306,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1417
+        },
+        "independent_domains": [
+          "cnbc.com",
+          "techcrunch.com",
+          "theverge.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "giai-vo-ich-phi-tieu-the-gioi-pdc-2027-dien-bien-ngay-thi-au-thu-tu-486befe7",
+    "status": "READY",
+    "prepared_at": "2026-12-14T20:05:58.500972+00:00",
+    "expires_at": "2026-12-15T20:05:58.500972+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+      "https://www.theguardian.com/sport/2026/dec/12/pdc-darts-world-championship-jack-drayton-cameron-menzies-james-wade-beau-graves"
+    ],
+    "article": {
+      "id": "giai-vo-ich-phi-tieu-the-gioi-pdc-2027-dien-bien-ngay-thi-au-thu-tu-486befe7",
+      "title": "Giải Vô địch Phi tiêu Thế giới PDC 2027: Diễn biến ngày thi đấu thứ tư",
+      "summary": "Cập nhật kết quả, lịch thi đấu và nhánh đấu vòng một trong ngày thi đấu thứ tư của Giải Vô địch Phi tiêu Thế giới PDC 2027 diễn ra tại Ally Pally.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+      "published_at": "2026-12-14T19:56:08+00:00",
+      "fetched_at": "2026-12-14T20:06:13.267905+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Giải Vô địch Phi tiêu Thế giới PDC 2027 bước vào ngày thi đấu thứ tư với loạt trận đấu vòng một thuộc phiên tối diễn ra tại Alexandra Palace, thu hút sự quan tâm của người hâm mộ môn thể thao phóng phi tiêu chuyên nghiệp.",
+        "Tâm điểm chú ý trong ngày là cuộc đọ sức giữa Kim Huybrechts và tay vợt vòng loại người Nhật Bản Haruki Muramatsu, đánh dấu sự trở lại của Muramatsu tại giải đấu thế giới lần đầu tiên kể từ năm 2024.",
+        "Bên cạnh đó, lịch trình thi đấu tối nay còn ghi nhận màn so tài giữa nhà vô địch thế giới năm 2018 Rob Cross với tân binh Derek Coulson trong trận ra mắt của anh tại giải đấu lớn này.",
+        "Hai cặp đấu đáng chú ý khác bao gồm tay vợt sở hữu hai danh hiệu lớn Ross Smith đối đầu Rusty-Jake Rodriguez, cùng cuộc chạm trán giữa nhà vô địch thế giới năm 2023 Michael Smith và đại diện đến từ Australia Brody Klinge.",
+        "Hệ thống nhánh đấu vòng hai (vòng 64 tay vợt) cũng đã được xác định rõ ràng qua các bảng đấu tứ kết, phác thảo hành trình tiếp theo cho các gương mặt giành chiến thắng trong giai đoạn mở màn tại Ally Pally."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "PDC World Darts Championship 2027: Kết quả ngày 4",
+      "meta_description": "Cập nhật thông tin vòng một, kết quả trận đấu và lịch trình ngày thứ tư của Giải Vô địch Phi tiêu Thế giới PDC 2027.",
+      "keywords": [
+        "PDC Darts World Championship",
+        "phi tiêu",
+        "Ally Pally",
+        "thể thao thế giới"
+      ],
+      "slug": "giai-vo-ich-phi-tieu-the-gioi-pdc-2027-dien-bien-ngay-thi-au-thu-tu-486befe7",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 219,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+        "https://www.theguardian.com/sport/2026/dec/12/pdc-darts-world-championship-jack-drayton-cameron-menzies-james-wade-beau-graves"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/sport/2026/dec/12/pdc-darts-world-championship-jack-drayton-cameron-menzies-james-wade-beau-graves"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T19:56:08+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/12/pdc-darts-world-championship-jack-drayton-cameron-menzies-james-wade-beau-graves",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-12T17:18:18+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ngày thi đấu thứ tư của Giải Vô địch Phi tiêu Thế giới PDC 2027 diễn ra với bốn trận đấu vòng một ở phiên tối.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2"
+          ],
+          "importance": "core",
+          "evidence_snippet": "MORE:2027 PDC Darts World Championship first round predictions and previews: Picking winners in all 64 matches",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+              "snippet": "MORE:2027 PDC Darts World Championship first round predictions and previews: Picking winners in all 64 matches",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+              "page_sha256": "351af70208a67245b931f4b196fefae8b30aa96d3c6c3753d3c37c967939aebf",
+              "snippet_sha256": "ad17c3e67059bc509b2537ee744143d4f8f2041c1c1a487f97f41b003270514f",
+              "verified_at": "2026-12-14T20:06:13.267372+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Kim Huybrechts đối đầu tay vợt vòng loại người Nhật Bản Haruki Muramatsu trong ngày thi đấu thứ tư.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Day 4 (evening session) - first roundMatchupDateTime (local)ScoreKim Huybrechts vs.Haruki MuramatsuMon., Dec.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+              "snippet": "Day 4 (evening session) - first roundMatchupDateTime (local)ScoreKim Huybrechts vs.Haruki MuramatsuMon., Dec.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+              "page_sha256": "351af70208a67245b931f4b196fefae8b30aa96d3c6c3753d3c37c967939aebf",
+              "snippet_sha256": "09783cecf781cd98b0c9e8ac191e7d36cb78e055a86137678d6254c4341f8722",
+              "verified_at": "2026-12-14T20:06:13.267372+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhà vô địch thế giới năm 2018 Rob Cross chạm trán Derek Coulson trong trận ra mắt giải đấu.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "2018 World Champion Rob Cross faces Derek Coulson, who will make his debut tonight.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+              "snippet": "2018 World Champion Rob Cross faces Derek Coulson, who will make his debut tonight.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+              "page_sha256": "351af70208a67245b931f4b196fefae8b30aa96d3c6c3753d3c37c967939aebf",
+              "snippet_sha256": "2583dcaa16215804f81ff63281f704e4e52a4b3fbec511f2f828e064cdd381a0",
+              "verified_at": "2026-12-14T20:06:13.267372+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ross Smith gặp Rusty-Jake Rodriguez và nhà vô địch thế giới năm 2023 Michael Smith đối đầu Brody Klinge.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Michael Smith/Brody Klinge(7) Ross Smith/Rusty-Jake Rodriguez vs.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+              "snippet": "Michael Smith/Brody Klinge(7) Ross Smith/Rusty-Jake Rodriguez vs.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/2027-pdc-darts-world-championship-day-4-live-results-scores-schedule/bb46568d2207708f7c2d25d2",
+              "page_sha256": "351af70208a67245b931f4b196fefae8b30aa96d3c6c3753d3c37c967939aebf",
+              "snippet_sha256": "87c4a9349826398a59ebf7272a829b8417dcfb75e9781e1c1b33b60f23cc112d",
+              "verified_at": "2026-12-14T20:06:13.267372+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp lịch thi đấu và kết quả vòng một ngày thứ tư của giải vô địch phi tiêu PDC 2027. Nội dung làm rõ các cặp đấu chính cùng cấu trúc nhánh vòng hai mà các bản tin ngắn chưa liệt kê chi tiết.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-14T20:06:13.267967+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2018",
+        "2023",
+        "2024",
+        "2027",
+        "64"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-14T20:06:13.268677+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 219,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1030
+        },
+        "independent_domains": [
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "tong-thong-nga-vladimir-putin-phu-nhan-su-kien-xung-ot-tai-ukraine-trong-5b0de2a7",
+    "status": "READY",
+    "prepared_at": "2026-12-14T20:05:58.500972+00:00",
+    "expires_at": "2026-12-15T08:05:58.500972+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit"
+    ],
+    "article": {
+      "id": "tong-thong-nga-vladimir-putin-phu-nhan-su-kien-xung-ot-tai-ukraine-trong-5b0de2a7",
+      "title": "Tổng thống Nga Vladimir Putin phủ nhận sự kiện xung đột tại Ukraine trong bài phát biểu trực tuyến tại G20",
+      "summary": "Tại hội nghị thượng đỉnh G20 ở Florida do Tổng thống Donald Trump chủ trì, Tổng thống Nga Vladimir Putin xuất hiện qua đường link video, tuyên bố xung đột tại Ukraine không phải là một cuộc xâm lược và chỉ trích các lệnh trừng phạt phương Tây.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "published_at": "2026-12-14T19:54:08+00:00",
+      "fetched_at": "2026-12-14T20:06:29.087329+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tại hội nghị thượng đỉnh G20 diễn ra tại khu nghỉ dưỡng của Tổng thống Donald Trump ở Florida, Tổng thống Nga Vladimir Putin đã tham gia bằng hình thức trực tuyến qua video link. Trong bài phát biểu của mình, ông Putin bất ngờ đề cập đến vấn đề Ukraine, đưa ra những luận điểm trái ngược hoàn toàn với quan điểm chung của nhiều nước phương Tây tham dự sự kiện này.",
+        "Cụ thể, nhà lãnh đạo Nga đã bác bỏ việc gọi cuộc xung đột kéo dài gần năm năm qua là một cuộc xâm lược. Ông cho rằng chiến dịch này xuất phát từ việc bảo vệ các quyền hợp pháp về tự quyết theo luật pháp quốc tế, đồng thời chỉ trích mạnh mẽ các biện pháp trừng phạt kinh tế mà phương Tây áp đặt lên Nga trong thời gian qua.",
+        "Bên cạnh việc phủ nhận cáo buộc xâm lược, ông Putin tuyên bố rằng nước Nga sẵn sàng tham gia đàm phán cùng Ukraine, Hoa Kỳ và châu Âu nhằm tìm kiếm giải pháp hòa bình. Tuy nhiên, nhà lãnh đạo Nga nhấn mạnh rằng bất kỳ thỏa thuận hòa bình nào cũng đòi hỏi phía Ukraine phải xác thực tính hợp pháp của chính quyền cũng như Tòa án Hiến pháp nước này.",
+        "Sự xuất hiện trực tuyến của ông Putin ngay lập tức vấp phải những phản ứng gay gắt từ các nhà lãnh đạo châu Âu có mặt tại hội nghị. Nhiều thủ tướng và nguyên thủ các quốc gia đã trực tiếp lên tiếng chỉ trích lập trường của Nga, yêu cầu Moscow phải chấm dứt cuộc chiến ngay lập tức nếu muốn các lệnh trừng phạt được dỡ bỏ và khôi phục ổn định khu vực."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Putin phủ nhận xung đột Ukraine tại hội nghị thượng đỉnh G20 ở Florida",
+      "meta_description": "Tại G20, Tổng thống Nga Vladimir Putin phát biểu từ xa, bác bỏ cáo buộc xâm lược Ukraine và đưa ra các điều kiện về thỏa thuận hòa bình.",
+      "keywords": [
+        "G20",
+        "Vladimir Putin",
+        "Donald Trump",
+        "Ukraine",
+        "Florida"
+      ],
+      "slug": "tong-thong-nga-vladimir-putin-phu-nhan-su-kien-xung-ot-tai-ukraine-trong-5b0de2a7",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 298,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+        "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+        "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+        "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T19:54:08+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T19:35:45+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T09:21:24+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tổng thống Nga Vladimir Putin tham gia hội nghị G20 tại Florida qua đường link video trực tuyến.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Vladimir Putin attends the G20 summit via video link.Photograph: Mikhail Metzel/Pool Sputnik Kremlin/AP",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+              "snippet": "Vladimir Putin attends the G20 summit via video link.Photograph: Mikhail Metzel/Pool Sputnik Kremlin/AP",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+              "page_sha256": "5470f4242c449bcad1d35a7e29cdfa5357ce5da049e5516a0ee72a29a3c49078",
+              "snippet_sha256": "5188c877ab214b912e1ea74ecdc983e9baf6b1ab7764b341da729de442e4446c",
+              "verified_at": "2026-12-14T20:06:29.086838+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ông Putin phủ nhận việc cuộc chiến tại Ukraine là một cuộc xâm lược của quân đội Nga.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Putin claims that Russia is ready ⁠to ⁠work ​withUkraine, the United ⁠States and Europe ⁠on ​a ‌peace ‌settlement for what he calls “the Ukrainian situation”.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+              "snippet": "Putin claims that Russia is ready ⁠to ⁠work ​withUkraine, the United ⁠States and Europe ⁠on ​a ‌peace ‌settlement for what he calls “the Ukrainian situation”.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+              "page_sha256": "5470f4242c449bcad1d35a7e29cdfa5357ce5da049e5516a0ee72a29a3c49078",
+              "snippet_sha256": "d25a790cc167bbb1cf10a366b22448790abe0ca2cefa2cf0ecb248d760999ceb",
+              "verified_at": "2026-12-14T20:06:29.086838+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhà lãnh đạo Nga tuyên bố không thể đạt được thỏa thuận hòa bình nếu không có cuộc bầu cử tại Ukraine và sự xác nhận tính hợp pháp của Tòa án Hiến pháp nước này.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Very often we hear condemnation of allegedly illegal invasion of Russian troops into Ukraine,I would like to point out that it’s not an invasion of Russian troops.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+              "snippet": "Very often we hear condemnation of allegedly illegal invasion of Russian troops into Ukraine,I would like to point out that it’s not an invasion of Russian troops.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+              "page_sha256": "5470f4242c449bcad1d35a7e29cdfa5357ce5da049e5516a0ee72a29a3c49078",
+              "snippet_sha256": "f3278b660fd2ef4d3dd88e37b783745d03c813b379339f24c62a4d6597fef2f7",
+              "verified_at": "2026-12-14T20:06:29.086838+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ diễn biến chính tại hội nghị G20 khi Tổng thống Nga Vladimir Putin lần đầu tiên sau nhiều năm đối diện trực tiếp với các nhà lãnh đạo phương Tây qua hình thức trực tuyến. Nội dung tập trung phân tích luận điểm bác bỏ chiến dịch xâm lược của ông Putin và phản ứng cụ thể từ các nguyên thủ tham dự hội nghị tại Mỹ.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-12-14T20:06:29.087406+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "20"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-14T20:06:29.088311+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 298,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1383
+        },
+        "independent_domains": [
+          "bbc.com",
+          "euronews.com",
+          "theguardian.com"
         ],
         "primary_source_present": false
       },
