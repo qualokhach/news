@@ -2091,5 +2091,20 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-16 16:58",
+    "slot_kind": "regular",
+    "checked_at": "2026-12-16T09:58:04.127247+00:00",
+    "prepared_candidates": 58,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "meta-ua-tro-ly-ai-muse-vao-thi-truong-an-o-sau-ong-thai-siet-chat-nen-ta-31dcd487",
+        "status": "HOLD",
+        "reason": "fact_ledger[2] trích đoạn từ techcrunch.com không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]

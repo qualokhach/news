@@ -8527,7 +8527,7 @@
   },
   {
     "queue_id": "29353bf192cae806af90",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-16T03:59:39.671109+00:00",
     "expires_at": "2026-12-19T03:57:56.644553+00:00",
     "category_hint": "technology",
@@ -9381,7 +9381,8 @@
       ]
     },
     "research_ready_at": "2026-12-16T03:59:39.671131+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "meta-ua-tro-ly-ai-muse-vao-thi-truong-an-o-sau-ong-thai-siet-chat-nen-ta-31dcd487"
   },
   {
     "queue_id": "tan-thu-tuong-israel-gadi-eisenkot-tai-khang-dinh-cam-ket-loai-tru-hamas-223bdda6",
@@ -14742,7 +14743,7 @@
   },
   {
     "queue_id": "255579074a5a2b1dc402",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-15T23:53:55.040905+00:00",
     "expires_at": "2026-12-18T23:52:03.778594+00:00",
     "category_hint": "technology",
@@ -15481,7 +15482,8 @@
       ]
     },
     "research_ready_at": "2026-12-15T23:53:55.040925+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "han-quoc-ra-mat-tro-ly-ao-ai-chinh-thuc-ho-tro-cu-dan-b0b2d50b"
   },
   {
     "queue_id": "d8c4f06bddd4f3e84629",
@@ -87352,7 +87354,7 @@
   },
   {
     "queue_id": "triet-pha-uong-day-mai-dam-tai-co-so-massage-luxury-ieu-thuyen-64d0d951",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-16T09:43:35.817197+00:00",
     "expires_at": "2026-12-17T09:43:35.817197+00:00",
     "source_urls": [
@@ -87368,7 +87370,7 @@
       "source_url": "https://thanhnien.vn/massage-e-am-chu-co-so-luxury-dieu-thuyen-cho-tiep-vien-ban-dam-de-tang-thu-nhap-185261216130408585.htm",
       "published_at": "2026-12-16T06:09:00+00:00",
       "fetched_at": "2026-12-16T09:43:52.575851+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-16T09:58:04.127247+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87533,27 +87535,37 @@
         "50"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-16T09:43:52.577434+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-16T09:58:04.127247+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 274,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1235
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1235,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/massage-e-am-chu-co-so-luxury-dieu-thuyen-cho-tiep-vien-ban-dam-de-tang-thu-nhap-185261216130408585.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-16 16:58"
+    },
+    "published_at": "2026-12-16T09:58:04.127247+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "tesla-nhan-en-xanh-trien-khai-tinh-nang-ho-tro-lai-tai-chau-au-voi-ten-g-6d2f6826",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-16T09:43:35.817197+00:00",
     "expires_at": "2026-12-17T09:43:35.817197+00:00",
     "source_urls": [
@@ -87570,7 +87582,7 @@
       "source_url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name",
       "published_at": "2026-12-15T19:03:50+00:00",
       "fetched_at": "2026-12-16T09:44:00.328007+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-16T09:58:04.127247+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -87773,28 +87785,43 @@
         "99"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-16T09:44:00.329622+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-16T09:58:04.127247+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 357,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1646
-        },
-        "independent_domains": [
-          "theguardian.com",
-          "theverge.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1646,
+          "source_access": [
+            {
+              "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "theguardian.com",
+            "theverge.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-16 16:58"
+    },
+    "published_at": "2026-12-16T09:58:04.127247+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "hon-100-nha-lap-phap-texas-keu-goi-ap-dung-mo-hinh-operation-warp-speed--9151a5f3",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-16T09:43:35.817197+00:00",
     "expires_at": "2026-12-17T09:43:35.817197+00:00",
     "source_urls": [
@@ -87810,7 +87837,7 @@
       "source_url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge",
       "published_at": "2026-12-15T19:44:38+00:00",
       "fetched_at": "2026-12-16T09:44:16.952543+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-16T09:58:04.127247+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87975,22 +88002,619 @@
         "800"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-16T09:44:16.953881+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-16T09:58:04.127247+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 291,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1331
+          "body_chars": 1331,
+          "source_access": [
+            {
+              "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "arstechnica.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-16 16:58"
+    },
+    "published_at": "2026-12-16T09:58:04.127247+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "meta-ua-tro-ly-ai-muse-vao-thi-truong-an-o-sau-ong-thai-siet-chat-nen-ta-31dcd487",
+    "status": "HOLD",
+    "prepared_at": "2026-12-16T09:57:33.988892+00:00",
+    "expires_at": "2026-12-17T09:57:33.988892+00:00",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+      "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents",
+      "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+      "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms",
+      "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+    ],
+    "article": {
+      "id": "meta-ua-tro-ly-ai-muse-vao-thi-truong-an-o-sau-ong-thai-siet-chat-nen-ta-31dcd487",
+      "title": "Meta đưa trợ lý AI Muse vào thị trường Ấn Độ sau động thái siết chặt nền tảng WhatsApp",
+      "summary": "Meta chính thức ra mắt trợ lý ảo Muse tại thị trường Ấn Độ với hơn 500 triệu người dùng WhatsApp, ngay sau khi các đối thủ cạnh tranh như Instinct bị loại bỏ khỏi nền tảng nhắn tin này.",
+      "category": "technology",
+      "source_name": "TechCrunch - All",
+      "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+      "published_at": "2026-12-16T03:42:00+00:00",
+      "fetched_at": "2026-12-16T09:57:42.033407+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Meta vừa chính thức ra mắt trợ lý trí tuệ nhân tạo Muse tại thị trường Ấn Độ, quốc gia sở hữu lượng người dùng WhatsApp lớn nhất với hơn 500 triệu tài khoản. Sự kiện này diễn ra hơn ba tháng sau khi sản phẩm ra mắt tại Mỹ và nối tiếp quyết định hạn chế các chatbot AI bên thứ ba hoạt động trên nền tảng nhắn tin này.",
+        "Tại thị trường Ấn Độ, Muse được triển khai trước tiên trên hệ điều hành iOS và sẽ mở rộng sang Android trong thời gian tới. Trợ lý này hỗ trợ người dùng mua sắm, quản lý lịch trình, tạo bản tin tóm tắt hằng ngày cũng như kết nối với nhiều công cụ phổ biến như Gmail, Google Drive, Spotify và Canva.",
+        "Về cấu trúc giá cước, Meta áp dụng mức phí 1.799 rupee mỗi tháng cho gói Power và 8.999 rupee cho gói Maximum nhằm mở rộng giới hạn sử dụng. Mức giá này tương đương với các gói dịch vụ tại Mỹ là 20 USD và 100 USD mỗi tháng, trong khi các đối thủ cạnh tranh như gói ChatGPT Plus của OpenAI có giá 1.999 rupee tại Ấn Độ.",
+        "Động thái mở rộng sang Ấn Độ diễn ra trong bối cảnh các đối thủ như Instinct buộc phải dừng dịch vụ trên WhatsApp do các quy định mới quản lý chatbot AI. Việc thay đổi chính sách này đã khép lại một kênh phân phối quan trọng giúp các startup tiếp cận người dùng trực tiếp mà không cần cài đặt ứng dụng riêng lẻ.",
+        "Trước khi có mặt tại Ấn Độ, tốc độ tăng trưởng của Muse trên toàn cầu có dấu hiệu chững lại sau giai đoạn đầu ra mắt tại Bắc Mỹ. Theo số liệu từ hãng nghiên cứu Sensor Tower, ứng dụng ghi nhận khoảng 35 triệu lượt tải xuống và mang lại 3.1 triệu USD doanh thu ròng trên toàn cầu kể từ tháng chín."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Meta ra mắt trợ lý AI Muse tại Ấn Độ sau khi loại bỏ đối thủ trên What",
+      "meta_description": "Meta đưa trợ lý AI Muse vào Ấn Độ với các gói cước khác nhau, diễn ra ngay sau khi các đối thủ bên thứ ba phải rời khỏi ứng dụng WhatsApp.",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "An Độ",
+        "WhatsApp",
+        "AI agent"
+      ],
+      "slug": "meta-ua-tro-ly-ai-muse-vao-thi-truong-an-o-sau-ong-thai-siet-chat-nen-ta-31dcd487",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 335,
+      "display_source": true,
+      "source_urls": [
+        "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+        "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents",
+        "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+        "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms",
+        "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+        "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+      ],
+      "source_links": [
+        "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents",
+        "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+        "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms",
+        "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+        "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+      ],
+      "source_references": [
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T03:42:00+00:00"
+        },
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T02:44:35+00:00"
+        },
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T17:01:57+00:00"
+        },
+        {
+          "name": "BBC - Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T12:53:07+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T09:12:54+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T07:54:06+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T06:41:02+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Meta ra mắt trợ lý AI Muse tại Ấn Độ, thị trường lớn nhất của WhatsApp với hơn 500 triệu người dùng.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Meta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after itsU.S.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+              "snippet": "Meta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after itsU.S.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+              "page_sha256": "de16d52f340bbaed62aa9394acd528ee4e80b8ca7c64f09eec58582ea2233247",
+              "snippet_sha256": "861a2e0fcee13476d2760411ec1b6307c6942d1a896f158920458dedf17ebc51",
+              "verified_at": "2026-12-16T09:57:42.032596+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Muse có giá 1.799 rupee mỗi tháng cho gói Power và 8.999 rupee cho gói Maximum tại Ấn Độ.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "In India, Muse is priced at ₹1,799 per month for its Power tier and ₹8,999 for its Maximum tier, with these plans unlocking higher usage.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+              "snippet": "In India, Muse is priced at ₹1,799 per month for its Power tier and ₹8,999 for its Maximum tier, with these plans unlocking higher usage.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+              "page_sha256": "de16d52f340bbaed62aa9394acd528ee4e80b8ca7c64f09eec58582ea2233247",
+              "snippet_sha256": "19c4ee59e7a09d588c2db0881b4e3e6ada88adcf4759476c55b87857bee103a7",
+              "verified_at": "2026-12-16T09:57:42.032596+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ứng dụng đạt khoảng 35 triệu lượt tải xuống và 3.1 triệu USD doanh thu ròng toàn cầu kể từ tháng chín.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The app has recorded about 35 million downloads and generated $3.1 million in net in-app revenue globally since its September launch, per estimates recently published by market intelligence firm Sensor Tower.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+              "snippet": "The app has recorded about 35 million downloads and generated $3.1 million in net in-app revenue globally since its September launch, per estimates recently published by market intelligence firm Sensor Tower.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+              "page_sha256": "de16d52f340bbaed62aa9394acd528ee4e80b8ca7c64f09eec58582ea2233247",
+              "snippet_sha256": "66195a59a21960df064b49c7596b47cd1f9007cb8b3ef383c2383a1f898cb1fc",
+              "verified_at": "2026-12-16T09:57:42.032596+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các đối thủ như Instinct phải dừng dịch vụ trên WhatsApp do chính sách quản lý chatbot bên thứ ba.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Muse’s launch in India comes afterInstinct had to wind down its services on WhatsApp, due to the messaging platform’s policies governing third-party AI chatbots.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+              "snippet": "Muse’s launch in India comes afterInstinct had to wind down its services on WhatsApp, due to the messaging platform’s policies governing third-party AI chatbots.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+              "page_sha256": "de16d52f340bbaed62aa9394acd528ee4e80b8ca7c64f09eec58582ea2233247",
+              "snippet_sha256": "b0ff513e58674b23c2719cbfc1562d8fbade4bd66bcec7bcaa1b3fbc815c3e92",
+              "verified_at": "2026-12-16T09:57:42.032596+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh chiến lược của Meta khi đưa trợ lý AI Muse vào thị trường Ấn Độ ngay sau các thay đổi chính sách đối với bên thứ ba trên WhatsApp. Đồng thời, văn bản phân tích chi tiết mức phí, các công cụ tích hợp và tác động đối với hệ sinh thái startup.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-16T09:57:42.033502+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1.799",
+        "1.999",
+        "100",
+        "20",
+        "3.1",
+        "35",
+        "500",
+        "8.999"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-16T09:57:42.035231+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 335,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1539
         },
         "independent_domains": [
-          "aljazeera.com",
-          "arstechnica.com"
+          "bbc.com",
+          "cnbc.com",
+          "engadget.com",
+          "france24.com",
+          "techcrunch.com",
+          "theguardian.com",
+          "wired.com"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[2] trích đoạn từ techcrunch.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-16T09:58:04.127247+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-16T09:58:04.127247+00:00",
+      "errors": [
+        "fact_ledger[2] trích đoạn từ techcrunch.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 335,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1539,
+        "source_access": [
+          {
+            "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "cnbc.com",
+          "engadget.com",
+          "france24.com",
+          "techcrunch.com",
+          "theguardian.com",
+          "wired.com"
+        ],
+        "primary_source_present": false
+      }
     }
+  },
+  {
+    "queue_id": "han-quoc-ra-mat-tro-ly-ao-ai-chinh-thuc-ho-tro-cu-dan-b0b2d50b",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-16T09:57:33.988892+00:00",
+    "expires_at": "2026-12-17T09:57:33.988892+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift",
+      "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan"
+    ],
+    "article": {
+      "id": "han-quoc-ra-mat-tro-ly-ao-ai-chinh-thuc-ho-tro-cu-dan-b0b2d50b",
+      "title": "Hàn Quốc ra mắt trợ lý ảo AI chính thức hỗ trợ cư dân",
+      "summary": "Chính phủ Hàn Quốc vừa cho ra mắt một ứng dụng trợ lý ảo trí tuệ nhân tạo (AI) chính thức, miễn phí dành cho mọi cư dân sinh sống tại quốc gia này nhằm hỗ trợ các nhu cầu sinh hoạt hàng ngày.",
+      "category": "technology",
+      "source_name": "BBC - Technology",
+      "source_url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T23:08:57+00:00",
+      "fetched_at": "2026-12-16T09:58:02.430128+00:00",
+      "appnho_published_at": "2026-12-16T09:58:04.127247+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Hàn Quốc vừa chính thức triển khai một ứng dụng trợ lý ảo trí tuệ nhân tạo (AI) do chính phủ hậu thuẫn, được thiết kế để phục vụ tất cả mọi người đang sinh sống và làm việc tại quốc gia này. Hệ thống này mang tên Modu AI, hướng đến mô hình \"AI cho mọi người\" nhằm hỗ trợ các nhu cầu thiết thực trong đời sống thường nhật.",
+        "Theo các thông tin ghi nhận từ quá trình trải nghiệm thực tế, ứng dụng này có khả năng trợ giúp người dùng thực hiện nhiều công việc đa dạng như đặt lịch kỳ nghỉ, mua vé tàu hoặc hỗ trợ gọi điện kết nối với bạn bè. Việc tích hợp công nghệ AI vào các dịch vụ công cộng và hỗ trợ đời sống cho thấy bước đi mới của chính phủ trong việc phổ biến hóa công nghệ đến toàn bộ người dân.",
+        "Phóng viên thường trú tại Seoul của BBC, anh Jake Kwon, đã tiến hành dùng thử ứng dụng miễn phí này để kiểm tra các tính năng thực tế. Sự ra mắt của nền tảng trợ lý ảo chính thức đánh dấu một nỗ lực đáng chú ý trong việc ứng dụng công nghệ trí tuệ nhân tạo trực tiếp vào các tiện ích phục vụ cộng đồng tại Hàn Quốc."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Hàn Quốc ra mắt trợ lý ảo AI chính thức cho người dân",
+      "meta_description": "Tìm hiểu về ứng dụng trợ lý ảo AI chính thức do chính phủ Hàn Quốc hậu thuẫn, hỗ trợ người dân đặt vé tàu, kỳ nghỉ hoặc liên lạc với bạn bè.",
+      "keywords": [
+        "Hàn Quốc",
+        "trợ lý ảo AI",
+        "Modu AI",
+        "công nghệ",
+        "AI chính phủ"
+      ],
+      "slug": "han-quoc-ra-mat-tro-ly-ao-ai-chinh-thuc-ho-tro-cu-dan-b0b2d50b",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 227,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+        "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift",
+        "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan"
+      ],
+      "source_links": [
+        "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift",
+        "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan"
+      ],
+      "source_references": [
+        {
+          "name": "BBC - Technology",
+          "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T23:08:57+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T10:36:43+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T00:30:51+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Hàn Quốc vừa ra mắt một ứng dụng trợ lý ảo AI chính thức do chính phủ hậu thuẫn dành cho mọi người dân sinh sống tại nước này.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Watch the BBC's Seoul correspondent Jake Kwon give it a go.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Watch the BBC's Seoul correspondent Jake Kwon give it a go.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "cceaf11f17b64571e9e5c4d25e86b2dcb5bf4f3b0e62c8e1d14b90ac683cf9e1",
+              "snippet_sha256": "5ab2897423714568226bc9ec728314eadd1b2b0ef6a62819c68bb6f42d1394fa",
+              "verified_at": "2026-12-16T09:58:02.429868+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ứng dụng trợ lý ảo này có thể hỗ trợ người dùng đặt kỳ nghỉ, mua vé tàu hoặc gọi điện cho bạn bè.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "It can help you book a holiday, purchase train tickets or call your friends.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+              "snippet": "It can help you book a holiday, purchase train tickets or call your friends.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "cceaf11f17b64571e9e5c4d25e86b2dcb5bf4f3b0e62c8e1d14b90ac683cf9e1",
+              "snippet_sha256": "40358e22490f3369a85306ec0e428bf1b3afcb35c23c8cd88ac862eff85f3b28",
+              "verified_at": "2026-12-16T09:58:02.429868+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Phóng viên thường trú của BBC tại Seoul là Jake Kwon đã trực tiếp dùng thử ứng dụng này.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "South Korea has just launched an official government-backed AI chatbot for anyone living in the country.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+              "snippet": "South Korea has just launched an official government-backed AI chatbot for anyone living in the country.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "cceaf11f17b64571e9e5c4d25e86b2dcb5bf4f3b0e62c8e1d14b90ac683cf9e1",
+              "snippet_sha256": "930ed524a28e50b9d745b2deae3369d82fcee5447ab240ff1f9fcbd90eb90779",
+              "verified_at": "2026-12-16T09:58:02.429868+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ thông tin về ứng dụng trợ lý ảo AI chính thức mới được Hàn Quốc ra mắt cho người dân. Đồng thời, bài phản ánh các tính năng hỗ trợ đời sống hằng ngày của hệ thống này dựa trên trải nghiệm thực tế từ phóng viên.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-16T09:58:02.430219+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-16T09:58:04.127247+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 227,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1014,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "euronews.com",
+            "france24.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-16 16:58"
+    },
+    "published_at": "2026-12-16T09:58:04.127247+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
