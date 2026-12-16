@@ -2102,7 +2102,7 @@
     "queue_id": "253ffbf4e6ed0dc60519",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-16T19:11:39.206523+00:00",
-    "expires_at": "2026-12-19T19:09:39.223153+00:00",
+    "expires_at": "2026-12-19T19:40:02.448763+00:00",
     "category_hint": "sports",
     "lead_title": "WCL LIVE! Arsenal, Chelsea, Man City aiming for top-four spot in final league phase games",
     "source_urls": [
@@ -3516,11 +3516,14 @@
       ]
     },
     "research_ready_at": "2026-12-16T19:11:39.206545+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.1-flash-lite: fact",
+    "write_attempts": 1,
+    "next_write_after": "2026-12-16T23:40:02.448763+00:00"
   },
   {
     "queue_id": "1bc6beb5dc54aefa92f1",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-16T19:11:36.264516+00:00",
     "expires_at": "2026-12-19T19:09:39.223153+00:00",
     "category_hint": "world",
@@ -4569,7 +4572,8 @@
       ]
     },
     "research_ready_at": "2026-12-16T19:11:36.264536+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "serbia-cuu-ho-tim-kiem-trong-nha-bi-pha-huy-sau-vu-no-nha-may-chet-choc-2c86149b"
   },
   {
     "queue_id": "toa-an-toi-cao-my-xem-xet-don-khang-cao-cua-ong-donald-trump-trong-vu-ki-acdbcf42",
@@ -10279,7 +10283,7 @@
   },
   {
     "queue_id": "4dc812c7f2700134a214",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-16T14:55:54.991953+00:00",
     "expires_at": "2026-12-19T14:53:58.789858+00:00",
     "category_hint": "sports",
@@ -11075,7 +11079,8 @@
       ]
     },
     "research_ready_at": "2026-12-16T14:55:54.991974+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ben-mckinney-chia-tay-oi-tuyen-anh-truoc-loat-tran-test-tai-nam-phi-ea939f45"
   },
   {
     "queue_id": "99445b773da1ba35af97",
@@ -91951,7 +91956,7 @@
   },
   {
     "queue_id": "google-bai-bo-chinh-sach-bat-buoc-dung-tinh-nang-ai-trong-truong-hoc-sau-a4a12e51",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-16T19:12:15.575897+00:00",
     "expires_at": "2026-12-17T19:12:15.575897+00:00",
     "source_urls": [
@@ -91967,7 +91972,7 @@
       "source_url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "published_at": "2026-12-16T18:37:02+00:00",
       "fetched_at": "2026-12-16T19:12:24.161198+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-16T19:49:38.473125+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -92125,27 +92130,42 @@
         "1"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-16T19:12:24.162799+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-16T19:49:38.473125+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 315,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1428
-        },
-        "independent_domains": [
-          "arstechnica.com",
-          "theverge.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1428,
+          "source_access": [
+            {
+              "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "arstechnica.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-17 02:49"
+    },
+    "published_at": "2026-12-16T19:49:38.473125+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "anh-gia-cac-mau-op-lung-tot-nhat-cho-nintendo-switch-2-sau-qua-trinh-thu-c4e6e26f",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-16T19:12:15.575897+00:00",
     "expires_at": "2026-12-17T19:12:15.575897+00:00",
     "source_urls": [
@@ -92161,7 +92181,7 @@
       "source_url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
       "published_at": "2026-12-16T18:51:56+00:00",
       "fetched_at": "2026-12-16T19:12:30.224720+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-16T19:49:38.473125+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -92319,23 +92339,33 @@
         "29"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-16T19:12:30.226124+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-16T19:49:38.473125+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 262,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1166
-        },
-        "independent_domains": [
-          "theverge.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1166,
+          "source_access": [
+            {
+              "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "theverge.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-17 02:49"
+    },
+    "published_at": "2026-12-16T19:49:38.473125+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "tranh-cai-tai-phap-quanh-viec-ang-cuc-huu-du-le-truy-ieu-nan-nhan-diet-c-6d300e94",
@@ -92530,5 +92560,476 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "serbia-cuu-ho-tim-kiem-trong-nha-bi-pha-huy-sau-vu-no-nha-may-chet-choc-2c86149b",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-16T19:40:02.448763+00:00",
+    "expires_at": "2026-12-17T19:40:02.448763+00:00",
+    "source_urls": [
+      "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+      "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+      "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions"
+    ],
+    "article": {
+      "id": "serbia-cuu-ho-tim-kiem-trong-nha-bi-pha-huy-sau-vu-no-nha-may-chet-choc-2c86149b",
+      "title": "Serbia: Cứu hộ tìm kiếm trong nhà bị phá hủy sau vụ nổ nhà máy chết chóc",
+      "summary": "Vụ nổ tại nhà máy sản xuất thuốc nổ ở Serbia đã khiến ít nhất 14 người thiệt mạng và hơn 1.800 người bị thương. Các cư dân đang trở lại nhà của họ để thu thập đồ dùng thiết yếu trong bối cảnh cảnh sát vẫn đang điều tra nguyên nhân của vụ nổ.",
+      "category": "world",
+      "source_name": "Euronews - World",
+      "source_url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+      "published_at": "2026-12-16T19:09:31+00:00",
+      "fetched_at": "2026-12-16T19:49:22.322098+00:00",
+      "appnho_published_at": "2026-12-16T19:49:38.473125+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Vụ nổ tại nhà máy sản xuất thuốc nổ ở Serbia đã khiến ít nhất 14 người thiệt mạng và hơn 1.800 người bị thương. Các cư dân đang trở lại nhà của họ để thu thập đồ dùng thiết yếu trong bối cảnh cảnh sát vẫn đang điều tra nguyên nhân của vụ nổ.",
+        "Các cư dân ở Baric, Serbia đã trở lại nhà của họ sau khi vụ nổ tại nhà máy sản xuất thuốc nổ đã khiến nhiều ngôi nhà bị phá hủy. Họ đã được cảnh sát hộ tống để thu thập đồ dùng thiết yếu và rời khỏi khu vực.",
+        "Cảnh sát đã ban hành lệnh cấm đi lại trong khu vực và yêu cầu cư dân không uống nước từ vòi vì lý do an toàn. Các nhà chức trách đang điều tra nguyên nhân của vụ nổ và chưa loại trừ khả năng sabotague hoặc lỗi kỹ thuật.",
+        "Vụ nổ đã gây ra một làn sóng đoàn kết trên toàn quốc, với nhiều người dân Serbia quyên góp máu và hàng hóa thiết yếu cho những người bị ảnh hưởng. Hơn 2.276 đơn vị máu đã được thu thập tại Belgrade trong cuối tuần qua, và nhiều tổ chức từ thiện đã quyên góp hàng hóa cho những người bị ảnh hưởng.",
+        "Tình hình vẫn đang được theo dõi chặt chẽ, và các nhà chức trách đang nỗ lực để hỗ trợ những người bị ảnh hưởng và điều tra nguyên nhân của vụ nổ."
+      ],
+      "generation_provider": "Cloudflare Workers AI:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "seo_title": "Vụ nổ nhà máy ở Serbia: Cứu hộ tìm kiếm trong nhà bị phá hủy",
+      "meta_description": "Vụ nổ tại nhà máy sản xuất thuốc nổ ở Serbia đã khiến ít nhất 14 người thiệt mạng và hơn 1.800 người bị thương. Các cư dân đang trở lại nhà của họ để thu thập đ",
+      "keywords": [
+        "Serbia",
+        "vụ nổ",
+        "nhà máy",
+        "thương vong"
+      ],
+      "slug": "serbia-cuu-ho-tim-kiem-trong-nha-bi-pha-huy-sau-vu-no-nha-may-chet-choc-2c86149b",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 252,
+      "display_source": true,
+      "source_urls": [
+        "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+        "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+        "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+        "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+        "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions"
+      ],
+      "source_references": [
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T19:09:31+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T22:00:42+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T18:18:03+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T15:01:51+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Vụ nổ tại nhà máy sản xuất thuốc nổ ở Serbia đã khiến ít nhất 14 người thiệt mạng và hơn 1.800 người bị thương.",
+          "source_urls": [
+            "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The disaster killed at least 14 people and injured more than 1,800, devastating much of the small town.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+              "snippet": "The disaster killed at least 14 people and injured more than 1,800, devastating much of the small town.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+              "page_sha256": "3057ee16a7d5c19c8e5c5c69c461e4963af10f7bf99396644d15bb0943c85635",
+              "snippet_sha256": "5c321d05a2a6f93addde3dfbbac706ff95968bfe8afea04fa0406b045418f5b7",
+              "verified_at": "2026-12-16T19:49:22.321693+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các cư dân đang trở lại nhà của họ để thu thập đồ dùng thiết yếu trong bối cảnh cảnh sát vẫn đang điều tra nguyên nhân của vụ nổ.",
+          "source_urls": [
+            "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "EU households could face record gas bills in 2027 even as wholesale prices ease",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+              "snippet": "EU households could face record gas bills in 2027 even as wholesale prices ease",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+              "page_sha256": "3057ee16a7d5c19c8e5c5c69c461e4963af10f7bf99396644d15bb0943c85635",
+              "snippet_sha256": "87b9151b255d6f20e7738193224eb3164de9551b8bbc07d311265c504628f2d6",
+              "verified_at": "2026-12-16T19:49:22.321693+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hơn 2.276 đơn vị máu đã được thu thập tại Belgrade trong cuối tuần qua, và nhiều tổ chức từ thiện đã quyên góp hàng hóa cho những người bị ảnh hưởng.",
+          "source_urls": [
+            "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Some 2,276 units of blood were collected in Belgrade over the weekend, while volunteers and charities gathered essential supplies for evacuees.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+              "snippet": "Some 2,276 units of blood were collected in Belgrade over the weekend, while volunteers and charities gathered essential supplies for evacuees.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+              "page_sha256": "3057ee16a7d5c19c8e5c5c69c461e4963af10f7bf99396644d15bb0943c85635",
+              "snippet_sha256": "9132d3583fa341e5a9fc3e46ee32ecd073bb2a292c64a92ddd454da1edd60e7a",
+              "verified_at": "2026-12-16T19:49:22.321693+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài báo này cung cấp thông tin chi tiết về vụ nổ tại nhà máy sản xuất thuốc nổ ở Serbia, bao gồm số người thương vong, tình hình hiện tại và phản ứng của chính phủ. Bài báo cũng nêu bật sự đoàn kết của người dân Serbia trong việc quyên góp máu và hàng hóa thiết yếu cho những người bị ảnh hưởng. Thông qua việc phân tích các nguồn tin, bài báo giúp độc giả hiểu rõ hơn về tình hình và nguyên nhân của vụ nổ.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-16T19:49:22.322173+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1.800",
+        "14",
+        "2.276"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-16T19:49:38.473125+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 252,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1109,
+          "source_access": [
+            {
+              "url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "euronews.com",
+            "france24.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-17 02:49"
+    },
+    "published_at": "2026-12-16T19:49:38.473125+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "ben-mckinney-chia-tay-oi-tuyen-anh-truoc-loat-tran-test-tai-nam-phi-ea939f45",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-16T19:40:02.448763+00:00",
+    "expires_at": "2026-12-17T19:40:02.448763+00:00",
+    "source_urls": [
+      "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury",
+      "https://www.theguardian.com/sport/2026/dec/16/emba-bavuma-proteas-end-englands-dominance-in-south-africa-cricket",
+      "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "ben-mckinney-chia-tay-oi-tuyen-anh-truoc-loat-tran-test-tai-nam-phi-ea939f45",
+      "title": "Ben McKinney chia tay đội tuyển Anh trước loạt trận Test tại Nam Phi",
+      "summary": "Tuyển thủ cricket Ben McKinney chính thức rút khỏi đội hình tuyển Anh trong chuyến làm khách tại Nam Phi sau khi gặp chấn thương ngón tay trong buổi tập.",
+      "category": "sports",
+      "source_name": "Sky Sports - Football",
+      "source_url": "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury",
+      "published_at": "2026-12-16T14:45:00+00:00",
+      "fetched_at": "2026-12-16T19:49:36.783672+00:00",
+      "appnho_published_at": "2026-12-16T19:49:38.473125+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Đội tuyển cricket Anh vừa đón nhận tổn thất nhân sự đáng tiếc ngay trước thềm loạt trận Test quan trọng với Nam Phi. Theo xác nhận từ tuyển trạch viên quốc gia Marcus North, vận động viên Ben McKinney đã chính thức bị loại khỏi danh sách thi đấu của đội tuyển sau khi gặp chấn thương nghiêm trọng ở bàn tay trái.",
+        "Sự cố xảy ra vào thứ Ba trong một buổi tập luyện của đội tuyển, khi McKinney không may bị gãy ngón tay trong lúc thực hiện các bài tập bắt bóng. Theo kế hoạch, vận động viên này sẽ ở lại cùng đội cho đến khi trận Test đầu tiên kết thúc vào thứ Năm, sau đó anh sẽ lên đường trở về nước để tiến hành điều trị và hồi phục.",
+        "Để khỏa lấp khoảng trống mà McKinney để lại, ban huấn luyện đội tuyển Anh đã triệu tập Asa Tribe, vận động viên hiện đang thi đấu cho Glamorgan, bổ sung vào đội hình. Sự thay đổi này diễn ra trong bối cảnh tuyển Anh đang gấp rút hoàn thiện đội hình cho chuỗi ba trận Test đầy thử thách tại Nam Phi, bắt đầu từ ngày 17 tháng 12 tại Johannesburg.",
+        "Việc thiếu vắng McKinney là một bài toán khó cho đội ngũ kỹ thuật của Anh khi họ đang nỗ lực duy trì phong độ trong các chuyến làm khách tại Nam Phi. Trong khi đó, Asa Tribe sẽ cần nhanh chóng hòa nhập với các đồng đội mới để sẵn sàng cho những diễn biến căng thẳng trên sân cỏ trong những ngày tới. Loạt trận Test giữa Nam Phi và Anh được kỳ vọng sẽ là màn so tài kịch tính, với toàn bộ các trận đấu được phát sóng trực tiếp trên hệ thống Sky Sports."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Ben McKinney vắng mặt trong loạt trận Test Anh vs Nam Phi",
+      "meta_description": "Ben McKinney bị gãy ngón tay và sẽ trở về nước, nhường chỗ cho Asa Tribe trong đội hình tuyển Anh chuẩn bị cho loạt trận Test với Nam Phi.",
+      "keywords": [
+        "Ben McKinney",
+        "Cricket",
+        "tuyển Anh",
+        "Nam Phi",
+        "Asa Tribe"
+      ],
+      "slug": "ben-mckinney-chia-tay-oi-tuyen-anh-truoc-loat-tran-test-tai-nam-phi-ea939f45",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 308,
+      "display_source": true,
+      "source_urls": [
+        "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury",
+        "https://www.theguardian.com/sport/2026/dec/16/emba-bavuma-proteas-end-englands-dominance-in-south-africa-cricket",
+        "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/sport/2026/dec/16/emba-bavuma-proteas-end-englands-dominance-in-south-africa-cricket",
+        "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T14:45:00+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/16/emba-bavuma-proteas-end-englands-dominance-in-south-africa-cricket",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T10:29:14+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T11:32:52+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ben McKinney bị gãy ngón tay trái trong buổi tập vào thứ Ba và phải rút khỏi loạt trận Test với Nam Phi.",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury"
+          ],
+          "importance": "core",
+          "evidence_snippet": "McKinney sustained the injury to his left hand while fielding during training on Tuesday and will return home following the first Test, which begins on Thursday.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury",
+              "snippet": "McKinney sustained the injury to his left hand while fielding during training on Tuesday and will return home following the first Test, which begins on Thursday.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury",
+              "page_sha256": "147d47120c39aaa8cc6cf3ffc5da1c281acb778df2b6de70834c3d241016c903",
+              "snippet_sha256": "b02ac8962f098613d9eb9cebb1dcd3252b76ebe511005d9c432562de3c30fec6",
+              "verified_at": "2026-12-16T19:49:36.783346+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Asa Tribe từ Glamorgan sẽ là người thay thế Ben McKinney trong đội hình tuyển Anh.",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Glamorgan's Asa Tribe will replace the injured Ben McKinney in the England squad;watch South Africa vs England live onSky Sports CricketandSky Sports Main Eventfrom 7am on Thursday",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury",
+              "snippet": "Glamorgan's Asa Tribe will replace the injured Ben McKinney in the England squad;watch South Africa vs England live onSky Sports CricketandSky Sports Main Eventfrom 7am on Thursday",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury",
+              "page_sha256": "147d47120c39aaa8cc6cf3ffc5da1c281acb778df2b6de70834c3d241016c903",
+              "snippet_sha256": "24bfaf101b37ad51d74d7df976393617cd15c7e220f6f14e701e43316de72583",
+              "verified_at": "2026-12-16T19:49:36.783346+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trận Test đầu tiên giữa Nam Phi và Anh bắt đầu vào thứ Năm, ngày 17 tháng 12 tại Johannesburg.",
+          "source_urls": [
+            "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "December 17-21:first Test, Johannesburg (8am)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury",
+              "snippet": "December 17-21:first Test, Johannesburg (8am)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury",
+              "page_sha256": "147d47120c39aaa8cc6cf3ffc5da1c281acb778df2b6de70834c3d241016c903",
+              "snippet_sha256": "f1f0df732100393ea632c11b013c678161558100e0847d60500fd0c446b4463b",
+              "verified_at": "2026-12-16T19:49:36.783346+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ tác động của chấn thương đối với đội hình thi đấu của tuyển Anh ngay trước thềm loạt trận quan trọng. Đồng thời, thông tin cung cấp bối cảnh về sự thay thế nhân sự và lịch trình thi đấu sắp tới giúp độc giả nắm bắt đầy đủ tình hình lực lượng của đội tuyển.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-16T19:49:36.783746+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-16T19:49:38.473125+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 308,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1426,
+          "source_access": [
+            {
+              "url": "https://www.skysports.com/cricket/news/12040/13624496/south-africa-vs-england-ben-mckinney-ruled-out-of-test-series-with-finger-injury",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "skysports.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-17 02:49"
+    },
+    "published_at": "2026-12-16T19:49:38.473125+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
