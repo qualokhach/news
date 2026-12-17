@@ -1919,7 +1919,7 @@
   },
   {
     "queue_id": "4a011405e9d8cc41ef33",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-17T01:58:55.677011+00:00",
     "expires_at": "2026-12-20T01:56:15.202206+00:00",
     "category_hint": "vietnam",
@@ -2662,11 +2662,12 @@
       ]
     },
     "research_ready_at": "2026-12-17T01:58:55.677035+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "psg-bao-ve-thanh-cong-ngoi-vuong-cup-lien-luc-ia-trong-lich-su-8b0ae036"
   },
   {
     "queue_id": "86f6d5e96a41e1767324",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-17T01:58:48.273088+00:00",
     "expires_at": "2026-12-20T01:56:15.202206+00:00",
     "category_hint": "vietnam",
@@ -3851,7 +3852,8 @@
       ]
     },
     "research_ready_at": "2026-12-17T01:58:48.273110+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "hyundai-santa-fe-2027-ra-mat-sua-oi-thiet-ke-gay-tranh-cai-va-bo-sung-co-cb58fb13"
   },
   {
     "queue_id": "tranh-cai-tai-phap-quanh-viec-ang-cuc-huu-du-le-truy-ieu-nan-nhan-diet-c-6d300e94",
@@ -6150,7 +6152,7 @@
     "queue_id": "253ffbf4e6ed0dc60519",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-16T19:11:39.206523+00:00",
-    "expires_at": "2026-12-19T19:40:02.448763+00:00",
+    "expires_at": "2026-12-20T02:48:26.621228+00:00",
     "category_hint": "sports",
     "lead_title": "WCL LIVE! Arsenal, Chelsea, Man City aiming for top-four spot in final league phase games",
     "source_urls": [
@@ -7565,9 +7567,9 @@
     },
     "research_ready_at": "2026-12-16T19:11:39.206545+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.1-flash-lite: fact",
-    "write_attempts": 1,
-    "next_write_after": "2026-12-16T23:40:02.448763+00:00"
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[4] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.1-flash-lite: fact_ledger[1",
+    "write_attempts": 2,
+    "next_write_after": "2026-12-17T10:48:26.621228+00:00"
   },
   {
     "queue_id": "1bc6beb5dc54aefa92f1",
@@ -86754,7 +86756,7 @@
   },
   {
     "queue_id": "cuc-dien-uefa-women-s-champions-league-bayern-gay-bat-ngo-truoc-barcelon-a5a4bf44",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-17T01:59:49.945771+00:00",
     "expires_at": "2026-12-18T01:59:49.945771+00:00",
     "source_urls": [
@@ -86770,7 +86772,7 @@
       "source_url": "https://www.cbssports.com/soccer/news/womens-champions-league-power-rankings-bayern-stun-reigning-champs-barcelona-chelsea-sneak-to-no-4",
       "published_at": "2026-12-16T23:32:49+00:00",
       "fetched_at": "2026-12-17T01:59:55.616993+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-17T02:54:25.013672+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -86956,27 +86958,37 @@
         "6"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-17T01:59:55.618305+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-17T02:54:25.013672+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 207,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 963
-        },
-        "independent_domains": [
-          "bbc.com",
-          "cbssports.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 963,
+          "source_access": [
+            {
+              "url": "https://www.cbssports.com/soccer/news/womens-champions-league-power-rankings-bayern-stun-reigning-champs-barcelona-chelsea-sneak-to-no-4",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "cbssports.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-17 09:54"
+    },
+    "published_at": "2026-12-17T02:54:25.013672+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "robert-pattinson-se-mang-hinh-anh-ngoi-sao-nhac-rock-vao-vai-dien-james--5ef741db",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-17T01:59:49.945771+00:00",
     "expires_at": "2026-12-18T01:59:49.945771+00:00",
     "source_urls": [
@@ -86993,7 +87005,7 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T01:07:04+00:00",
       "fetched_at": "2026-12-17T02:00:01.733118+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-17T02:54:25.013672+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -87223,24 +87235,34 @@
         "4"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-17T02:00:01.734856+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-17T02:54:25.013672+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 343,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1637
-        },
-        "independent_domains": [
-          "bbc.com",
-          "france24.com",
-          "npr.org"
-        ],
-        "primary_source_present": false
+          "body_chars": 1637,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "france24.com",
+            "npr.org"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-17 09:54"
+    },
+    "published_at": "2026-12-17T02:54:25.013672+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "tham-vong-cua-ong-trump-voi-boeing-tai-an-o-oi-mat-rao-can-tai-chinh-74d24900",
@@ -87466,5 +87488,490 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "psg-bao-ve-thanh-cong-ngoi-vuong-cup-lien-luc-ia-trong-lich-su-8b0ae036",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-17T02:48:26.621228+00:00",
+    "expires_at": "2026-12-18T02:48:26.621228+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm",
+      "https://thanhnien.vn/ong-tran-ba-duong-tiet-lo-tham-vong-dua-chu-lai-thanh-cu-diem-cong-nghiep-nang-185261216183921167.htm",
+      "https://tuoitre.vn/tphcm-vinh-danh-182-guong-mat-can-bo-cong-chuc-tre-tieu-bieu-100261215091053616.htm"
+    ],
+    "article": {
+      "id": "psg-bao-ve-thanh-cong-ngoi-vuong-cup-lien-luc-ia-trong-lich-su-8b0ae036",
+      "title": "PSG bảo vệ thành công ngôi vương Cúp Liên lục địa trong lịch sử",
+      "summary": "Paris Saint-Germain đã đánh bại Mamelodi Sundowns 2-0 để trở thành câu lạc bộ đầu tiên bảo vệ thành công chức vô địch FIFA Intercontinental Cup.",
+      "category": "sports",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm",
+      "published_at": "2026-12-16T23:30:00+00:00",
+      "fetched_at": "2026-12-17T02:48:32.680050+00:00",
+      "appnho_published_at": "2026-12-17T02:54:25.013672+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Paris Saint-Germain (PSG) chính thức ghi tên mình vào lịch sử bóng đá thế giới khi trở thành câu lạc bộ đầu tiên bảo vệ thành công ngôi vương tại FIFA Intercontinental Cup (Cúp Liên lục địa). Trong trận chung kết diễn ra tối 16/12 trên sân Ahmad Bin Ali ở Qatar, đại diện nước Pháp đã giành chiến thắng thuyết phục 2-0 trước đối thủ đến từ Nam Phi, Mamelodi Sundowns.",
+        "Bước vào trận đấu với tư cách là đương kim vô địch châu Âu, HLV Luis Enrique đã tung ra sân đội hình mạnh nhất với nhiều ngôi sao quen thuộc như Marquinhos, Achraf Hakimi, Vitinha, Joao Neves cùng tiền đạo Ousmane Dembele. Dù kiểm soát hoàn toàn thế trận trong hiệp một, nhà vô địch châu Âu gặp nhiều khó khăn trước hệ thống phòng ngự kỷ luật của đội bóng Nam Phi.",
+        "Thế bế tắc chỉ được phá vỡ ở phút 44 khi Ferran Torres đệm bóng cận thành, mở tỷ số sau pha phối hợp nhịp nhàng giữa Senny Mayulu và Nuno Mendes. Sang hiệp hai, Mamelodi Sundowns nỗ lực vùng lên và tạo ra một số tình huống nguy hiểm buộc thủ môn Matvey Safonov phải trổ tài cứu thua, trong khi Joao Neves bỏ lỡ cơ hội gia tăng cách biệt cho đại diện châu Âu.",
+        "Chiến thắng chỉ thực sự thuộc về đội bóng nước Pháp ở phút 87. Tiền đạo trẻ vào sân thay người Quentin Ndjantou thực hiện pha đột phá cá nhân táo bạo, trước khi dứt điểm hiểm hóc ở góc hẹp đánh bại thủ thành Ronwen Williams để ấn định tỷ số 2-0.",
+        "Danh hiệu này giúp PSG duy trì vị thế thống trị ở thể thức mới được tổ chức thường niên từ năm 2024. Về mặt cá nhân, chiến thắng này nâng tổng số danh hiệu vô địch thế giới cấp câu lạc bộ của HLV Luis Enrique lên con số 3, giúp ông áp sát kỷ lục của hai đồng nghiệp Pep Guardiola và Carlo Ancelotti."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "PSG vô địch Cúp Liên lục địa 2026 sau chiến thắng Mamelodi Sundowns",
+      "meta_description": "PSG thiết lập cột mốc lịch sử khi thắng Mamelodi Sundowns 2-0 để lần thứ hai liên tiếp đăng quang FIFA Intercontinental Cup vào tối 16/12.",
+      "keywords": [
+        "PSG",
+        "Cúp Liên lục địa",
+        "FIFA Intercontinental Cup",
+        "Mamelodi Sundowns",
+        "Luis Enrique"
+      ],
+      "slug": "psg-bao-ve-thanh-cong-ngoi-vuong-cup-lien-luc-ia-trong-lich-su-8b0ae036",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 342,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm",
+        "https://thanhnien.vn/ong-tran-ba-duong-tiet-lo-tham-vong-dua-chu-lai-thanh-cu-diem-cong-nghiep-nang-185261216183921167.htm",
+        "https://tuoitre.vn/tphcm-vinh-danh-182-guong-mat-can-bo-cong-chuc-tre-tieu-bieu-100261215091053616.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/ong-tran-ba-duong-tiet-lo-tham-vong-dua-chu-lai-thanh-cu-diem-cong-nghiep-nang-185261216183921167.htm",
+        "https://tuoitre.vn/tphcm-vinh-danh-182-guong-mat-can-bo-cong-chuc-tre-tieu-bieu-100261215091053616.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T23:30:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/ong-tran-ba-duong-tiet-lo-tham-vong-dua-chu-lai-thanh-cu-diem-cong-nghiep-nang-185261216183921167.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T13:10:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/tphcm-vinh-danh-182-guong-mat-can-bo-cong-chuc-tre-tieu-bieu-100261215091053616.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T04:44:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Paris Saint Germain trở thành CLB đầu tiên bảo vệ thành công ngôi vương FIFA Intercontinental Cup sau chiến thắng 2-0 trước Mamelodi Sundowns tối 16/12.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "(Dân trí) - Paris Saint Germain (PSG) chính thức trở thành CLB đầu tiên bảo vệ thành công ngôi vương FIFA Intercontinental Cup (Cúp Liên lục địa) sau chiến thắng 2-0 trước Mamelodi Sundowns tối 16/12.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm",
+              "snippet": "(Dân trí) - Paris Saint Germain (PSG) chính thức trở thành CLB đầu tiên bảo vệ thành công ngôi vương FIFA Intercontinental Cup (Cúp Liên lục địa) sau chiến thắng 2-0 trước Mamelodi Sundowns tối 16/12.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm",
+              "page_sha256": "89a0ba63ccc63f21138cd1bd3914e029e57998ef7f369fef82b0244b4553ee93",
+              "snippet_sha256": "48d9056a2482103a2cc9b13e84cad6d71a593b3f030c34eabd14284bd8874056",
+              "verified_at": "2026-12-17T02:48:32.679249+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ferran Torres ghi bàn mở tỷ số ở phút 44 và tiền đạo trẻ Quentin Ndjantou ấn định chiến thắng 2-0 ở phút 87 trên sân Ahmad Bin Ali ở Qatar.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Phải chờ đến phút 87, chiến thắng mới được định đoạt cho đội bóng nước Pháp.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm",
+              "snippet": "Phải chờ đến phút 87, chiến thắng mới được định đoạt cho đội bóng nước Pháp.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm",
+              "page_sha256": "89a0ba63ccc63f21138cd1bd3914e029e57998ef7f369fef82b0244b4553ee93",
+              "snippet_sha256": "5e48617f1db75df02e10567210c504e3820a466a03b0d699c28fe4cc00adaba9",
+              "verified_at": "2026-12-17T02:48:32.679249+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Danh hiệu này giúp HLV Luis Enrique nâng tổng số lần vô địch thế giới cấp CLB lên con số 3, áp sát thành tích của Pep Guardiola và Carlo Ancelotti.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Về mặt cá nhân, danh hiệu tại Qatar giúp HLV Luis Enrique nâng tổng số lần vô địchthế giớicấp CLB trong sự nghiệp lên con số 3 (tính cả FIFA Club World Cup 2015 cùng Barcelona).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm",
+              "snippet": "Về mặt cá nhân, danh hiệu tại Qatar giúp HLV Luis Enrique nâng tổng số lần vô địchthế giớicấp CLB trong sự nghiệp lên con số 3 (tính cả FIFA Club World Cup 2015 cùng Barcelona).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm",
+              "page_sha256": "89a0ba63ccc63f21138cd1bd3914e029e57998ef7f369fef82b0244b4553ee93",
+              "snippet_sha256": "4790d9bf4290fe291cacd54333a4b905d06cd800cf2cbe52401dfab85bb8001b",
+              "verified_at": "2026-12-17T02:48:32.679249+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ cột mốc lịch sử của PSG tại giải đấu Intercontinental Cup thể thức mới, đồng thời phân tích chi tiết diễn biến các bàn thắng và dấu ấn cá nhân của HLV Luis Enrique.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-17T02:48:32.680155+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2024",
+        "3",
+        "44",
+        "87"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-17T02:54:25.013672+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 342,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1633,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/the-thao/psg-di-vao-lich-su-khi-bao-ve-thanh-cong-chuc-vo-dich-lien-luc-dia-20261217055041978.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-17 09:54"
+    },
+    "published_at": "2026-12-17T02:54:25.013672+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "hyundai-santa-fe-2027-ra-mat-sua-oi-thiet-ke-gay-tranh-cai-va-bo-sung-co-cb58fb13",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-17T02:48:26.621228+00:00",
+    "expires_at": "2026-12-18T02:48:26.621228+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+      "https://dantri.com.vn/o-to-xe-may/hyundai-santa-fe-2027-chinh-thuc-ra-mat-voi-he-truyen-dong-hybrid-moi-20261216205810369.htm",
+      "https://thanhnien.vn/hai-bieu-tuong-kien-truc-apec-2027-lot-xac-tu-ban-ve-den-hien-thuc-185261216182250659.htm"
+    ],
+    "article": {
+      "id": "hyundai-santa-fe-2027-ra-mat-sua-oi-thiet-ke-gay-tranh-cai-va-bo-sung-co-cb58fb13",
+      "title": "Hyundai Santa Fe 2027 ra mắt: Sửa đổi thiết kế gây tranh cãi và bổ sung công nghệ mới",
+      "summary": "Bản nâng cấp giữa vòng đời của Hyundai Santa Fe 2027 vừa chính thức ra mắt với nhiều tinh chỉnh về ngoại thất nhằm khắc phục các điểm gây tranh cãi trước đó, đồng thời nâng cấp hệ truyền động hybrid và tích hợp nhiều công nghệ tiên tiến.",
+      "category": "technology",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+      "published_at": "2026-12-17T00:54:00+00:00",
+      "fetched_at": "2026-12-17T02:48:41.577809+00:00",
+      "appnho_published_at": "2026-12-17T02:54:25.013672+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Hãng ô tô Hàn Quốc Hyundai vừa chính thức công bố thông tin chi tiết về mẫu SUV Santa Fe 2027, đánh dấu bước nâng cấp giữa vòng đời của thế hệ thứ năm ra mắt lần đầu vào tháng 8 năm 2023. Trong đợt làm mới này, hãng tập trung tinh chỉnh nhiều chi tiết thiết kế ngoại thất và bổ sung các giải pháp công nghệ hướng đến tính thực dụng nhằm đáp ứng phản hồi từ thị trường.",
+        "Một trong những thay đổi đáng chú ý nhất nằm ở khu vực đuôi xe, nơi từng nhận nhiều ý kiến trái chiều kể từ khi thế hệ hiện hành xuất hiện. Cụm đèn hậu đặt thấp với tạo hình chữ H cỡ lớn nay đã được thay thế bằng thiết kế mới kết hợp dải đèn kéo ngang. Kiểu dáng tổng thể vẫn giữ nét vuông vức đặc trưng, kết hợp cùng hệ thống đèn H-Edge và cản trước, cản sau tạo hình mới giúp gia tăng chiều dài thân xe ở hai đầu.",
+        "Bên trong khoang lái, mẫu SUV áp dụng chủ đề thiết kế mới với màn hình trung tâm cỡ lớn tích hợp hệ thống thông tin giải trí Pleos Connect và trợ lý giọng nói Gleo AI sử dụng mô hình ngôn ngữ lớn. Không gian nội thất còn được làm mới thông qua vô lăng vát phẳng hai đầu, cần số điện tử trên cột lái cùng hộp chứa đồ trung tâm có khả năng mở từ cả hai hàng ghế trước, mang lại sự tiện nghi tối đa cho người sử dụng trong các chuyến đi dài.",
+        "Về khả năng vận hành, phiên bản nâng cấp được trang bị hệ truyền động hybrid thế hệ mới với mô-tơ điện kết nối trực tiếp với động cơ thay vì dùng dây đai truyền thống. Cải tiến này giúp nâng tổng công suất toàn hệ thống lên 242 mã lực trong khi vẫn duy trì mức tiêu thụ nhiên liệu ở khoảng 6,4 lít trên mỗi 100 km theo chu trình thử nghiệm. Xe cũng có thêm chế độ STAY Mode cho phép sử dụng các thiết bị điện như điều hòa khi đỗ mà không cần khởi động động cơ xăng.",
+        "Đáng chú ý, hãng xe Hàn Quốc còn giới thiệu công nghệ hỗ trợ phát hiện vật cản khi mở cốp điện, được công nhận là tính năng lần đầu xuất hiện trên ô tô thương mại toàn cầu. Hệ thống sử dụng cảm biến radar phía sau để giám sát và tự động dừng cửa cốp khi phát hiện vật cản như tường hoặc con người nhằm tránh va chạm. Tại thị trường nội địa, xe được phân phối với năm phiên bản cùng nhiều tùy chọn màu sắc khác nhau.",
+        "Hãng hiện chưa công bố mức giá bán chính thức cho dòng xe này. Sau thị trường Hàn Quốc, mẫu SUV dự kiến sẽ tiếp tục mở rộng sang khu vực Bắc Mỹ và châu Âu trong năm 2027, trong khi thời điểm đưa về thị trường Việt Nam vẫn chưa được nhà sản xuất xác định cụ thể."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Hyundai Santa Fe 2027 Chính Thức Ra Mắt Với Thiết Kế Và Công Nghệ Mới",
+      "meta_description": "Khám phá những thay đổi đáng chú ý trên Hyundai Santa Fe 2027 từ thiết kế ngoại thất, hệ truyền động hybrid mới đến công nghệ hỗ trợ an toàn.",
+      "keywords": [
+        "Hyundai Santa Fe 2027",
+        "xe hybrid",
+        "đánh giá ô tô",
+        "công nghệ ô tô",
+        "Hyundai"
+      ],
+      "slug": "hyundai-santa-fe-2027-ra-mat-sua-oi-thiet-ke-gay-tranh-cai-va-bo-sung-co-cb58fb13",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 529,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+        "https://dantri.com.vn/o-to-xe-may/hyundai-santa-fe-2027-chinh-thuc-ra-mat-voi-he-truyen-dong-hybrid-moi-20261216205810369.htm",
+        "https://thanhnien.vn/hai-bieu-tuong-kien-truc-apec-2027-lot-xac-tu-ban-ve-den-hien-thuc-185261216182250659.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/o-to-xe-may/hyundai-santa-fe-2027-chinh-thuc-ra-mat-voi-he-truyen-dong-hybrid-moi-20261216205810369.htm",
+        "https://thanhnien.vn/hai-bieu-tuong-kien-truc-apec-2027-lot-xac-tu-ban-ve-den-hien-thuc-185261216182250659.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T00:54:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/o-to-xe-may/hyundai-santa-fe-2027-chinh-thuc-ra-mat-voi-he-truyen-dong-hybrid-moi-20261216205810369.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T17:01:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/hai-bieu-tuong-kien-truc-apec-2027-lot-xac-tu-ban-ve-den-hien-thuc-185261216182250659.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T11:40:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Hyundai Santa Fe 2027 là bản nâng cấp giữa vòng đời của thế hệ thứ 5 ra mắt vào tháng 8-2023.",
+          "source_urls": [
+            "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đây là bản nâng cấp giữa vòng đời của thế hệ thứ 5, ra mắt lần đầu vào tháng 8-2023.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+              "snippet": "Đây là bản nâng cấp giữa vòng đời của thế hệ thứ 5, ra mắt lần đầu vào tháng 8-2023.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+              "page_sha256": "3805ec666fc9e749483cce6e9b566144bcbdf80b00a6b6f73ab0a763f2421b6f",
+              "snippet_sha256": "eda2c0782165f84a03efad8477ab6644b03790a45d64f51d332c1e22e8552ad1",
+              "verified_at": "2026-12-17T02:48:41.576807+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Khu vực đuôi xe được chỉnh sửa với dải đèn kéo ngang thay cho cụm đèn hậu đặt thấp hình chữ H cỡ lớn.",
+          "source_urls": [
+            "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Cụm đèn hậu đặt thấp với tạo hình chữ H cỡ lớn nhường chỗ cho thiết kế mới kết hợp dải đèn kéo ngang đuôi xe.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+              "snippet": "Cụm đèn hậu đặt thấp với tạo hình chữ H cỡ lớn nhường chỗ cho thiết kế mới kết hợp dải đèn kéo ngang đuôi xe.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+              "page_sha256": "3805ec666fc9e749483cce6e9b566144bcbdf80b00a6b6f73ab0a763f2421b6f",
+              "snippet_sha256": "304a8d6593694aa57a4accd3081bbb18127abba02f8e98c62f9d573c2fc53b25",
+              "verified_at": "2026-12-17T02:48:41.576807+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hệ truyền động hybrid mới tích hợp mô-tơ điện trực tiếp với động cơ, nâng tổng công suất hệ thống lên 242 mã lực.",
+          "source_urls": [
+            "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Tổng công suất hệ thống đạt 239 mã lực (242 PS), tăng một chút so với phiên bản tiền nhiệm.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+              "snippet": "Tổng công suất hệ thống đạt 239 mã lực (242 PS), tăng một chút so với phiên bản tiền nhiệm.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+              "page_sha256": "3805ec666fc9e749483cce6e9b566144bcbdf80b00a6b6f73ab0a763f2421b6f",
+              "snippet_sha256": "ed684c47f88b11f266537092b53f53f54a290b5c8e5dd17923d2ab86a8966f25",
+              "verified_at": "2026-12-17T02:48:41.576807+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hệ thống hỗ trợ phát hiện vật cản khi mở cốp điện là công nghệ lần đầu trang bị trên ô tô thương mại thế giới.",
+          "source_urls": [
+            "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo Hyundai, đây là công nghệ lần đầu được trang bị trên ô tô thương mại trên thế giới.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+              "snippet": "Theo Hyundai, đây là công nghệ lần đầu được trang bị trên ô tô thương mại trên thế giới.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+              "page_sha256": "3805ec666fc9e749483cce6e9b566144bcbdf80b00a6b6f73ab0a763f2421b6f",
+              "snippet_sha256": "f840ad7187e25645abf2e55ba778eda202824d73a775b0663dcfe3a749f8667e",
+              "verified_at": "2026-12-17T02:48:41.576807+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ những thay đổi cụ thể về thiết kế ngoại thất nhằm khắc phục điểm yếu của thế hệ trước, phân tích chi tiết hệ truyền động hybrid mới kết hợp trực tiếp và giới thiệu công nghệ hỗ trợ mở cốp độc đáo. Cấu trúc bài giải thích rõ các giá trị thực dụng và công nghệ số được bổ sung trong bản nâng cấp giữa vòng đời.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-17T02:48:41.577958+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "100",
+        "2023",
+        "2027",
+        "242",
+        "6,4"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-17T02:54:25.013672+00:00",
+        "stats": {
+          "paragraphs": 6,
+          "words": 529,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 2362,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/hyundai-santa-fe-2027-ra-mat-doi-thiet-ke-gay-tranh-cai-them-cong-nghe-lan-dau-xuat-hien-100261216185553338.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-17 09:54"
+    },
+    "published_at": "2026-12-17T02:54:25.013672+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
