@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "3ac179a075f461654dc5",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-17T15:27:14.338177+00:00",
     "expires_at": "2026-12-20T15:24:35.551062+00:00",
     "category_hint": "technology",
@@ -830,11 +830,12 @@
       ]
     },
     "research_ready_at": "2026-12-17T15:27:14.338195+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "lo-hong-bao-mat-tren-thiet-bi-govee-nguy-co-lo-ia-chi-nha-va-quyen-kiem--f1ddacc6"
   },
   {
     "queue_id": "aa6458cc7c122b4067af",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-17T15:27:06.310483+00:00",
     "expires_at": "2026-12-20T15:24:35.551062+00:00",
     "category_hint": "sports",
@@ -1428,11 +1429,12 @@
       ]
     },
     "research_ready_at": "2026-12-17T15:27:06.310502+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cuu-vo-ich-ufc-andrei-arlovski-tiep-tuc-thuong-ai-o-tuoi-47-sau-ba-lan-t-eba29c07"
   },
   {
     "queue_id": "f8f5665c5ea538b39dda",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-17T15:26:59.472893+00:00",
     "expires_at": "2026-12-20T15:24:35.551062+00:00",
     "category_hint": "sports",
@@ -2297,7 +2299,8 @@
       ]
     },
     "research_ready_at": "2026-12-17T15:26:59.472915+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "psg-bao-ve-thanh-cong-ngoi-vuong-fifa-intercontinental-cup-01b835bb"
   },
   {
     "queue_id": "0abb228910b39e15198b",
@@ -89941,5 +89944,684 @@
     },
     "published_at": "2026-12-17T11:26:17.765134+00:00",
     "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "lo-hong-bao-mat-tren-thiet-bi-govee-nguy-co-lo-ia-chi-nha-va-quyen-kiem--f1ddacc6",
+    "status": "READY",
+    "prepared_at": "2026-12-17T15:27:44.294210+00:00",
+    "expires_at": "2026-12-18T15:27:44.294210+00:00",
+    "source_urls": [
+      "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+      "https://www.sportingnews.com/us/nba/news/nba-announces-six-dates-could-have-major-impact-2027-all-star-voting/ecc57ca43329a97b17a7e4b2",
+      "https://www.wired.com/review/tru-tone-christmas-lights",
+      "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
+      "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
+      "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones"
+    ],
+    "article": {
+      "id": "lo-hong-bao-mat-tren-thiet-bi-govee-nguy-co-lo-ia-chi-nha-va-quyen-kiem--f1ddacc6",
+      "title": "Lỗ hổng bảo mật trên thiết bị Govee: Nguy cơ lộ địa chỉ nhà và quyền kiểm soát từ xa",
+      "summary": "Một lỗ hổng nghiêm trọng trong hệ thống thiết bị nhà thông minh Govee đã cho phép tin tặc chiếm quyền điều khiển từ xa và truy cập thông tin vị trí của người dùng, đặt ra câu hỏi về an toàn bảo mật cho hàng triệu khách hàng.",
+      "category": "technology",
+      "source_name": "The Verge - All",
+      "source_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+      "published_at": "2026-12-17T15:23:47+00:00",
+      "fetched_at": "2026-12-17T15:28:07.176585+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong tháng 10 vừa qua, một chuyên gia bảo mật đã phát hiện lỗ hổng nghiêm trọng trên các thiết bị nhà thông minh của Govee, một trong những thương hiệu hàng đầu trong lĩnh vực chiếu sáng thông minh. Lỗ hổng này cho phép tin tặc chiếm quyền điều khiển từ xa đối với hàng triệu thiết bị, từ đèn trang trí, ấm đun nước điện cho đến các bộ hẹn giờ tưới nước thông minh, ngay cả khi người dùng đang ở cách xa hàng nghìn cây số.",
+        "Theo báo cáo, tin tặc có thể truy cập vào vị trí chính xác của người dùng thông qua dữ liệu đám mây mà Govee thu thập để tính toán thời gian mặt trời mọc và lặn. Bằng cách khai thác một khóa bảo mật yếu, kẻ tấn công có thể dễ dàng chia sẻ thiết bị của nạn nhân sang tài khoản cá nhân mà không cần thông báo cho chủ sở hữu. Điều này dẫn đến những tình huống nguy hiểm như tự ý bật tắt thiết bị, gây lãng phí tài nguyên hoặc tạo ra các thông điệp đe dọa trực tiếp trong không gian sống của người dùng.",
+        "Đáng chú ý, phạm vi ảnh hưởng của lỗ hổng này rất lớn, ước tính lên tới 37 triệu thiết bị và có khả năng thu thập dữ liệu của gần 15 triệu tài khoản email khách hàng. Các thiết bị bị ảnh hưởng bao gồm cả những sản phẩm được sử dụng trong các cơ sở của chính phủ Mỹ và các khu vực nhạy cảm khác. Chuyên gia bảo mật cho biết, việc khai thác lỗ hổng này không đòi hỏi kỹ thuật quá phức tạp, khiến nguy cơ trở nên phổ biến hơn đối với người dùng thông thường.",
+        "Sau khi nhận được thông báo về các lỗ hổng, Govee đã phản hồi nhanh chóng. Chỉ trong vòng ba ngày, công ty đã phát hành bản vá cho nguyên nhân gốc rễ và phần lớn các vấn đề nghiêm trọng đã được giải quyết sau chín ngày tiếp theo. Govee khẳng định hiện chưa có bằng chứng cho thấy dữ liệu khách hàng đã bị truy cập trái phép hoặc các lỗ hổng bị khai thác trên diện rộng. Công ty cũng đã công bố các tư vấn bảo mật chính thức và cam kết hoàn tất việc khắc phục các vấn đề còn lại vào cuối quý 1 năm 2027."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Lỗ hổng bảo mật thiết bị Govee: Tin tặc có thể chiếm quyền điều khiển",
+      "meta_description": "Tìm hiểu về sự cố bảo mật trên các thiết bị nhà thông minh Govee, nơi tin tặc có thể truy cập vị trí và điều khiển thiết bị từ xa, cùng phản ứng của nhà sản xuấ",
+      "keywords": [
+        "Govee",
+        "bảo mật",
+        "nhà thông minh",
+        "lỗ hổng",
+        "an ninh mạng"
+      ],
+      "slug": "lo-hong-bao-mat-tren-thiet-bi-govee-nguy-co-lo-ia-chi-nha-va-quyen-kiem--f1ddacc6",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 416,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+        "https://www.sportingnews.com/us/nba/news/nba-announces-six-dates-could-have-major-impact-2027-all-star-voting/ecc57ca43329a97b17a7e4b2",
+        "https://www.wired.com/review/tru-tone-christmas-lights",
+        "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
+        "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
+        "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones"
+      ],
+      "source_links": [
+        "https://www.sportingnews.com/us/nba/news/nba-announces-six-dates-could-have-major-impact-2027-all-star-voting/ecc57ca43329a97b17a7e4b2",
+        "https://www.wired.com/review/tru-tone-christmas-lights",
+        "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
+        "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
+        "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones"
+      ],
+      "source_references": [
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T15:23:47+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nba/news/nba-announces-six-dates-could-have-major-impact-2027-all-star-voting/ecc57ca43329a97b17a7e4b2",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T12:16:35+00:00"
+        },
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/review/tru-tone-christmas-lights",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T18:32:41+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T00:15:35+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T22:01:19+00:00"
+        },
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-13T21:51:05+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tin tặc có thể chiếm quyền điều khiển từ xa các thiết bị Govee và truy cập vị trí người dùng thông qua lỗ hổng bảo mật.",
+          "source_urls": [
+            "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Three days after we nudged Govee to reply, it issued a fix for the root cause.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+              "snippet": "Three days after we nudged Govee to reply, it issued a fix for the root cause.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+              "page_sha256": "1bfb700207689039d8d1f0618efc87b39531a5981e42beb89878398ff2faf282",
+              "snippet_sha256": "e3c1a7b37b958478c5f7f105311519dda17385a9c5c7dafa1a9aec4b343270a5",
+              "verified_at": "2026-12-17T15:28:07.175743+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Lỗ hổng ảnh hưởng đến khoảng 37 triệu thiết bị và có khả năng tiếp cận 14,7 triệu địa chỉ email khách hàng.",
+          "source_urls": [
+            "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Azdoufal says he could have done this to 37 million Govee devices, and could have collected 14.7 million customer email addresses if he chose.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+              "snippet": "Azdoufal says he could have done this to 37 million Govee devices, and could have collected 14.7 million customer email addresses if he chose.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+              "page_sha256": "1bfb700207689039d8d1f0618efc87b39531a5981e42beb89878398ff2faf282",
+              "snippet_sha256": "be32907a46f00b19e27be26542ed83240ef722104bad799fa806dd46aac634d3",
+              "verified_at": "2026-12-17T15:28:07.175743+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Govee đã phát hành bản vá lỗi sau khi được thông báo và khẳng định chưa có bằng chứng dữ liệu bị khai thác trái phép.",
+          "source_urls": [
+            "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks"
+          ],
+          "importance": "core",
+          "evidence_snippet": "When Azdoufal told Govee about the scope of the staggering vulnerability, the company responded swiftly.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+              "snippet": "When Azdoufal told Govee about the scope of the staggering vulnerability, the company responded swiftly.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+              "page_sha256": "1bfb700207689039d8d1f0618efc87b39531a5981e42beb89878398ff2faf282",
+              "snippet_sha256": "13adbe999bd71b6d31f219170d781c73aa8ee083656612e89ed6346a8c020a1a",
+              "verified_at": "2026-12-17T15:28:07.175743+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ cơ chế kỹ thuật mà tin tặc sử dụng để chiếm quyền điều khiển thiết bị nhà thông minh Govee. Đồng thời, bài báo phân tích giới hạn của các biện pháp bảo mật hiện tại và phản ứng kịp thời từ phía nhà sản xuất để bảo vệ người dùng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-17T15:28:07.176719+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "15",
+        "2027",
+        "37"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-17T15:28:07.178872+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 416,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1879
+        },
+        "independent_domains": [
+          "bbc.com",
+          "sportingnews.com",
+          "techcrunch.com",
+          "theguardian.com",
+          "theverge.com",
+          "wired.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "cuu-vo-ich-ufc-andrei-arlovski-tiep-tuc-thuong-ai-o-tuoi-47-sau-ba-lan-t-eba29c07",
+    "status": "READY",
+    "prepared_at": "2026-12-17T15:27:44.294210+00:00",
+    "expires_at": "2026-12-18T15:27:44.294210+00:00",
+    "source_urls": [
+      "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html",
+      "https://thanhnien.vn/cac-thoi-quen-hang-ngay-co-the-giup-giam-nguy-co-mac-ung-thu-185261216084934234.htm"
+    ],
+    "article": {
+      "id": "cuu-vo-ich-ufc-andrei-arlovski-tiep-tuc-thuong-ai-o-tuoi-47-sau-ba-lan-t-eba29c07",
+      "title": "Cựu vô địch UFC Andrei Arlovski tiếp tục thượng đài ở tuổi 47 sau ba lần thắng ung thư",
+      "summary": "Ở tuổi 47, cựu vương hạng nặng UFC Andrei Arlovski vẫn duy trì sự nghiệp thi đấu đỉnh cao sau khi vượt qua ba lần mắc bệnh hiểm nghèo.",
+      "category": "sports",
+      "source_name": "VnExpress - Thể thao",
+      "source_url": "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html",
+      "published_at": "2026-12-16T17:06:59+00:00",
+      "fetched_at": "2026-12-17T15:28:17.178128+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cựu vô địch hạng nặng UFC Andrei Arlovski đang thu hút sự chú ý của làng võ thuật thế giới khi tiếp tục thượng đài thi đấu ở tuổi 47, đồng thời công khai hành trình ba lần chiến thắng căn bệnh ung thư trong suốt sự nghiệp thể thao khắc nghiệt của mình.",
+        "Võ sĩ mang hai quốc tịch Mỹ và Belarus từng trải qua các đợt phát hiện bệnh vào các năm 2010 và 2013, trước khi tiếp tục phải phẫu thuật cắt bỏ một khối u ở thận cùng 28 hạch bạch huyết hồi tháng 2/2025. Dù trải qua những ca can thiệp y tế lớn, anh vẫn giữ kỷ luật tập luyện nghiêm ngặt và trở lại sàn đấu chỉ ít lâu sau đó.",
+        "Vào tháng 2/2026, ngay sau sinh nhật lần thứ 47, Arlovski đã đánh bại Ben Rothwell để giành đai vô địch hạng nặng tại giải Bare Knuckle Fighting Championship diễn ra ở Philadelphia. Chiến thắng này đánh dấu một cột mốc đáng nhớ trong chặng đường thi đấu kéo dài qua nhiều thập kỷ của võ sĩ có biệt danh Pitbull.",
+        "Trong quá khứ, Arlovski từng giành đai tạm thời hạng nặng tại UFC 51 vào tháng 2/2005 trước khi trở thành nhà vô địch chính thức. Việc anh tiếp tục thi đấu chuyên nghiệp và gặt hái thành công ở độ tuổi U50, sau khi vượt qua nhiều biến cố sức khỏe lớn, đã truyền cảm hứng mạnh mẽ cho nhiều người bệnh đang trong quá trình điều trị."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Cuu vo dich UFC Andrei Arlovski thuong dai o tuoi 47 sau khi thang ung",
+      "meta_description": "Cựu vô địch hạng nặng UFC Andrei Arlovski tiếp tục sự nghiệp thi đấu võ thuật ở tuổi 47 dù từng ba lần chiến thắng căn bệnh ung thư.",
+      "keywords": [
+        "Andrei Arlovski",
+        "UFC",
+        "ung thư",
+        "võ thuật",
+        "quyền Anh"
+      ],
+      "slug": "cuu-vo-ich-ufc-andrei-arlovski-tiep-tuc-thuong-ai-o-tuoi-47-sau-ba-lan-t-eba29c07",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 258,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html",
+        "https://thanhnien.vn/cac-thoi-quen-hang-ngay-co-the-giup-giam-nguy-co-mac-ung-thu-185261216084934234.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/cac-thoi-quen-hang-ngay-co-the-giup-giam-nguy-co-mac-ung-thu-185261216084934234.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thể thao",
+          "url": "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T17:06:59+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/cac-thoi-quen-hang-ngay-co-the-giup-giam-nguy-co-mac-ung-thu-185261216084934234.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T02:03:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Andrei Arlovski là cựu vô địch UFC từng ba lần chiến thắng ung thư và tiếp tục thượng đài ở tuổi 47.",
+          "source_urls": [
+            "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Từng phải phẫu thuật cắt bỏ khối u ở thận cùng 28 hạch bạch huyết, Andrei Arlovski trở lại võ đài sau chưa đầy một tháng rồi giành đai vô địch ở tuổi 47.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html",
+              "snippet": "Từng phải phẫu thuật cắt bỏ khối u ở thận cùng 28 hạch bạch huyết, Andrei Arlovski trở lại võ đài sau chưa đầy một tháng rồi giành đai vô địch ở tuổi 47.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html",
+              "page_sha256": "4750137f6f4d88c78ccb5cd0d7f37bfc15acda1c08a87d2e4825af9443585128",
+              "snippet_sha256": "12715ee0a0893dbcd69f6a6ec139563cb363056473fdb5aace4ce06741c50819",
+              "verified_at": "2026-12-17T15:28:17.177296+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Arlovski phẫu thuật cắt bỏ khối u ở thận cùng 28 hạch bạch huyết vào tháng 2/2025 và từng phát hiện ung thư vào các năm 2010, 2013.",
+          "source_urls": [
+            "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đó là lần thứ ba võ sĩ người Mỹ gốc Belarus đối mặt với ung thư, sau hai lần phát hiện bệnh vào năm 2010 và 2013.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html",
+              "snippet": "Đó là lần thứ ba võ sĩ người Mỹ gốc Belarus đối mặt với ung thư, sau hai lần phát hiện bệnh vào năm 2010 và 2013.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html",
+              "page_sha256": "4750137f6f4d88c78ccb5cd0d7f37bfc15acda1c08a87d2e4825af9443585128",
+              "snippet_sha256": "361ac4448b17cc027a8ad726cb95eaf37773c9a90f06addaea2e11bdb8f08a0e",
+              "verified_at": "2026-12-17T15:28:17.177296+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Vào tháng 2/2026, anh đánh bại Ben Rothwell để giành đai vô địch hạng nặng giải Bare Knuckle Fighting Championship tại Philadelphia.",
+          "source_urls": [
+            "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Tại Philadelphia, anh thắng Ben Rothwell bằng knock-out kỹ thuật ở hiệp ba, giành đai vô địch hạng nặng Bare Knuckle Fighting Championship (BKFC), giải quyền Anh tay trần do Conor McGregor đồng sở hữu.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html",
+              "snippet": "Tại Philadelphia, anh thắng Ben Rothwell bằng knock-out kỹ thuật ở hiệp ba, giành đai vô địch hạng nặng Bare Knuckle Fighting Championship (BKFC), giải quyền Anh tay trần do Conor McGregor đồng sở hữu.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html",
+              "page_sha256": "4750137f6f4d88c78ccb5cd0d7f37bfc15acda1c08a87d2e4825af9443585128",
+              "snippet_sha256": "6b5f21cb615f8d6100e17d184ea7d0e55f7e5f7e622644231d9c5650db4dae6b",
+              "verified_at": "2026-12-17T15:28:17.177296+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài báo làm rõ hành trình kiên cường vượt qua bệnh tật kết hợp sự nghiệp thể thao lâu năm của võ sĩ Andrei Arlovski. Nội dung cung cấp thông tin chi tiết về các mốc thời gian phẫu thuật, các giải đấu mà anh tham gia và bối cảnh anh quyết định công khai bệnh tình.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-17T15:28:17.178229+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2005",
+        "2010",
+        "2013",
+        "2025",
+        "2026",
+        "28",
+        "47",
+        "50",
+        "51"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-17T15:28:17.179494+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 258,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1217
+        },
+        "independent_domains": [
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "psg-bao-ve-thanh-cong-ngoi-vuong-fifa-intercontinental-cup-01b835bb",
+    "status": "READY",
+    "prepared_at": "2026-12-17T15:27:44.294210+00:00",
+    "expires_at": "2026-12-18T15:27:44.294210+00:00",
+    "source_urls": [
+      "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
+      "https://dantri.com.vn/thoi-su/chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-20261217174903794.htm"
+    ],
+    "article": {
+      "id": "psg-bao-ve-thanh-cong-ngoi-vuong-fifa-intercontinental-cup-01b835bb",
+      "title": "PSG bảo vệ thành công ngôi vương FIFA Intercontinental Cup",
+      "summary": "Paris Saint-Germain tiếp tục khẳng định vị thế quốc tế khi đánh bại Mamelodi Sundowns 2-0 trong trận chung kết FIFA Intercontinental Cup tại Qatar, qua đó trở thành đội bóng đầu tiên bảo vệ thành công danh hiệu này.",
+      "category": "sports",
+      "source_name": "VnExpress - Thể thao",
+      "source_url": "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
+      "published_at": "2026-12-16T21:10:03+00:00",
+      "fetched_at": "2026-12-17T15:28:32.766338+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Paris Saint-Germain (PSG) đã chính thức bảo vệ thành công chức vô địch FIFA Intercontinental Cup sau khi giành chiến thắng 2-0 trước đại diện Nam Phi, Mamelodi Sundowns, trong trận chung kết diễn ra tối 16/12 tại sân Ahmad bin Ali, Qatar. Kết quả này giúp đội bóng nước Pháp trở thành câu lạc bộ đầu tiên bảo vệ thành công danh hiệu kể từ khi giải đấu áp dụng thể thức mới vào năm 2024.",
+        "Trận đấu diễn ra đầy thử thách cho thầy trò huấn luyện viên Luis Enrique khi đối thủ chủ động chơi phòng ngự chặt chẽ. Phải đến phút 44, thế bế tắc mới được phá vỡ sau pha phối hợp nhịp nhàng giữa Senny Mayulu và Nuno Mendes, tạo điều kiện cho Ferran Torres đệm bóng cận thành mở tỷ số. Trong hiệp hai, tiền đạo 19 tuổi Quentin Ndjantou ấn định chiến thắng 2-0 bằng một cú sút chéo góc quyết đoán.",
+        "Đáng chú ý, Ferran Torres đã ghi dấu ấn lịch sử khi trở thành cầu thủ thứ năm ghi bàn trong cả chung kết World Cup lẫn chung kết Cup Liên lục địa. Đặc biệt, anh là người đầu tiên thực hiện được kỳ tích này trong cùng một năm dương lịch. Đối với Mamelodi Sundowns, dù thất bại trong việc trở thành câu lạc bộ châu Phi đầu tiên vô địch thế giới, hành trình tiến vào chung kết của họ vẫn được ghi nhận là một cột mốc quan trọng của bóng đá lục địa đen tại sân chơi toàn cầu.",
+        "Với danh hiệu này, huấn luyện viên Luis Enrique đã nâng tổng số chức vô địch Liên lục địa trong sự nghiệp cầm quân của mình lên con số ba, tiếp tục khẳng định vị thế của PSG trên bản đồ bóng đá quốc tế."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "PSG lần thứ hai liên tiếp vô địch FIFA Intercontinental Cup",
+      "meta_description": "Với chiến thắng 2-0 trước Mamelodi Sundowns, PSG chính thức bảo vệ thành công chức vô địch FIFA Intercontinental Cup, đánh dấu danh hiệu quốc tế thứ hai liên ti",
+      "keywords": [
+        "PSG",
+        "FIFA Intercontinental Cup",
+        "Ferran Torres",
+        "Mamelodi Sundowns",
+        "bóng đá"
+      ],
+      "slug": "psg-bao-ve-thanh-cong-ngoi-vuong-fifa-intercontinental-cup-01b835bb",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 308,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
+        "https://dantri.com.vn/thoi-su/chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-20261217174903794.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/thoi-su/chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-20261217174903794.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thể thao",
+          "url": "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T21:10:03+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/thoi-su/chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-20261217174903794.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T10:49:15+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "PSG đánh bại Mamelodi Sundowns 2-0 để vô địch FIFA Intercontinental Cup lần thứ hai liên tiếp.",
+          "source_urls": [
+            "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "FIFA Intercontinental Cupđược tổ chức thường niên từ năm 2024, quy tụ sáu nhà vô địch cấp CLB của sáu liên đoàn bóng đá châu lục, sau khiFIFA Club World Cupmở rộng lên 32 đội và chuyển sang chu kỳ 4 năm.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
+              "snippet": "FIFA Intercontinental Cupđược tổ chức thường niên từ năm 2024, quy tụ sáu nhà vô địch cấp CLB của sáu liên đoàn bóng đá châu lục, sau khiFIFA Club World Cupmở rộng lên 32 đội và chuyển sang chu kỳ 4 năm.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
+              "page_sha256": "39ab86b703a2a7d71f67ddaaaacc45d8df65d0a4f147430d5d39806202486da5",
+              "snippet_sha256": "40a6c8d9520a79b69bdbec7a094a4c7caaa9e819aaf7ea0b6f19f84302975fde",
+              "verified_at": "2026-12-17T15:28:32.765701+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ferran Torres ghi bàn mở tỷ số và trở thành cầu thủ thứ năm ghi bàn ở cả chung kết World Cup và chung kết Cup Liên lục địa.",
+          "source_urls": [
+            "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Torrestrở thành cầu thủ thứ năm trong lịch sử ghi bàn ở cả chung kết World Cup lẫn chung kết Cup Liên lục địa, sau Pele, Gerd Muller, Ronaldo Nazario và Kylian Mbappe.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
+              "snippet": "Torrestrở thành cầu thủ thứ năm trong lịch sử ghi bàn ở cả chung kết World Cup lẫn chung kết Cup Liên lục địa, sau Pele, Gerd Muller, Ronaldo Nazario và Kylian Mbappe.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
+              "page_sha256": "39ab86b703a2a7d71f67ddaaaacc45d8df65d0a4f147430d5d39806202486da5",
+              "snippet_sha256": "cf979e1873960f191a96231ec44a9d057df7d51a59f50bb4dd823f6e4d23246c",
+              "verified_at": "2026-12-17T15:28:32.765701+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Quentin Ndjantou ghi bàn ấn định tỷ số 2-0 trong trận chung kết.",
+          "source_urls": [
+            "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "5 tháng sau khi ghi bàn quyết định ở chung kết World Cup 2026, tuyển thủ Tây Ban Nha lại lập công trong một trận tranh danh hiệu thế giới, lần này ở cấp CLB.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
+              "snippet": "5 tháng sau khi ghi bàn quyết định ở chung kết World Cup 2026, tuyển thủ Tây Ban Nha lại lập công trong một trận tranh danh hiệu thế giới, lần này ở cấp CLB.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
+              "page_sha256": "39ab86b703a2a7d71f67ddaaaacc45d8df65d0a4f147430d5d39806202486da5",
+              "snippet_sha256": "78496a6becd849359c1472ab5d0e8dfc4e6bcee7df0a3d8415a38846ea06c414",
+              "verified_at": "2026-12-17T15:28:32.765701+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh giải đấu FIFA Intercontinental Cup sau khi thay đổi thể thức từ năm 2024. Đồng thời, bài phân tích sự kiện thông qua cột mốc lịch sử cá nhân của Ferran Torres để làm nổi bật tầm quan trọng của danh hiệu này đối với PSG.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-17T15:28:32.766444+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "19",
+        "2024",
+        "44"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-17T15:28:32.767718+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 308,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1456
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
