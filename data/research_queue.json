@@ -2943,7 +2943,7 @@
   },
   {
     "queue_id": "143497c169f67167501b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-17T10:39:07.609135+00:00",
     "expires_at": "2026-12-20T10:35:51.684030+00:00",
     "category_hint": "vietnam",
@@ -4981,11 +4981,12 @@
       ]
     },
     "research_ready_at": "2026-12-17T10:39:07.609159+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tu-van-quoc-te-neu-thach-thuc-lon-khi-chon-cong-nghe-uong-sat-toc-o-cao--a9aae46e"
   },
   {
     "queue_id": "tham-vong-cua-ong-trump-voi-boeing-tai-an-o-oi-mat-rao-can-tai-chinh-74d24900",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-17T01:59:49.945771+00:00",
     "expires_at": "2026-12-18T01:59:49.945771+00:00",
     "source_urls": [
@@ -5001,7 +5002,7 @@
       "source_url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
       "published_at": "2026-12-17T01:14:18+00:00",
       "fetched_at": "2026-12-17T02:00:21.035392+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-17T11:26:17.765134+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -5190,23 +5191,33 @@
         "650"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-17T02:00:21.036871+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-17T11:26:17.765134+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 324,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1515
-        },
-        "independent_domains": [
-          "cnbc.com",
-          "npr.org"
-        ],
-        "primary_source_present": false
+          "body_chars": 1515,
+          "source_access": [
+            {
+              "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "cnbc.com",
+            "npr.org"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-17 18:26"
+    },
+    "published_at": "2026-12-17T11:26:17.765134+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "323ecb23a27ebcd1b425",
@@ -11361,7 +11372,7 @@
     "queue_id": "253ffbf4e6ed0dc60519",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-16T19:11:39.206523+00:00",
-    "expires_at": "2026-12-20T02:48:26.621228+00:00",
+    "expires_at": "2026-12-20T11:16:50.735518+00:00",
     "category_hint": "sports",
     "lead_title": "WCL LIVE! Arsenal, Chelsea, Man City aiming for top-four spot in final league phase games",
     "source_urls": [
@@ -12776,9 +12787,9 @@
     },
     "research_ready_at": "2026-12-16T19:11:39.206545+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[4] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.1-flash-lite: fact_ledger[1",
-    "write_attempts": 2,
-    "next_write_after": "2026-12-17T10:48:26.621228+00:00"
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không c",
+    "write_attempts": 3,
+    "next_write_after": "2026-12-18T03:16:50.735518+00:00"
   },
   {
     "queue_id": "1bc6beb5dc54aefa92f1",
@@ -91161,7 +91172,7 @@
   },
   {
     "queue_id": "pho-tong-thong-philippines-sara-duterte-bi-bai-nhiem-sau-phien-toa-luan--932901d0",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-17T10:40:13.088384+00:00",
     "expires_at": "2026-12-18T10:40:13.088384+00:00",
     "source_urls": [
@@ -91178,7 +91189,7 @@
       "source_url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
       "published_at": "2026-12-17T09:29:10+00:00",
       "fetched_at": "2026-12-17T10:40:34.627234+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-17T11:26:17.765134+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -91365,28 +91376,43 @@
         "817"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-17T10:40:34.628714+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-17T11:26:17.765134+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 364,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1689
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "npr.org",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1689,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "npr.org",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-17 18:26"
+    },
+    "published_at": "2026-12-17T11:26:17.765134+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "thu-tuong-anh-andy-burnham-cong-bo-ke-hoach-10-nam-va-cam-ket-ho-tro-the-ceb1d19a",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-17T10:40:13.088384+00:00",
     "expires_at": "2026-12-18T10:40:13.088384+00:00",
     "source_urls": [
@@ -91578,11 +91604,39 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-17T11:26:17.765134+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-17T11:26:17.765134+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 201,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 909,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
   },
   {
     "queue_id": "kim-long-motor-khanh-thanh-nha-may-pin-130-trieu-usd-ung-dung-cong-nghe--9e807c7d",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-17T10:40:13.088384+00:00",
     "expires_at": "2026-12-18T10:40:13.088384+00:00",
     "source_urls": [
@@ -91598,7 +91652,7 @@
       "source_url": "https://thanhnien.vn/kim-long-motor-khanh-thanh-nha-may-pin-130-trieu-usd-sac-day-trong-18-phut-185261217140458833.htm",
       "published_at": "2026-12-17T07:23:00+00:00",
       "fetched_at": "2026-12-17T10:40:44.146807+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-17T11:26:17.765134+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -91767,22 +91821,237 @@
         "90"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-17T10:40:44.148026+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-17T11:26:17.765134+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 309,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1394
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1394,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/kim-long-motor-khanh-thanh-nha-may-pin-130-trieu-usd-sac-day-trong-18-phut-185261217140458833.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-17 18:26"
+    },
+    "published_at": "2026-12-17T11:26:17.765134+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "tu-van-quoc-te-neu-thach-thuc-lon-khi-chon-cong-nghe-uong-sat-toc-o-cao--a9aae46e",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-17T11:16:50.735518+00:00",
+    "expires_at": "2026-12-18T11:16:50.735518+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
+      "https://tuoitre.vn/cao-toc-ve-mien-tay-tai-xe-ngan-ngam-vi-chay-toc-do-thap-100261217154930989.htm"
+    ],
+    "article": {
+      "id": "tu-van-quoc-te-neu-thach-thuc-lon-khi-chon-cong-nghe-uong-sat-toc-o-cao--a9aae46e",
+      "title": "Tư vấn quốc tế nêu thách thức lớn khi chọn công nghệ đường sắt tốc độ cao Bắc - Nam",
+      "summary": "Tại cuộc họp với Bộ Xây dựng, liên danh tư vấn quốc tế dự án đường sắt tốc độ cao Bắc - Nam đã chỉ ra các thách thức trọng tâm trong việc lựa chọn tiêu chuẩn công nghệ, hướng tuyến và bài toán chuyển giao công nghệ cho công nghiệp trong nước.",
+      "category": "vietnam",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
+      "published_at": "2026-12-17T10:34:00+00:00",
+      "fetched_at": "2026-12-17T11:17:04.325790+00:00",
+      "appnho_published_at": "2026-12-17T11:26:17.765134+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tại cuộc họp giữa Bộ Xây dựng và liên danh tư vấn dự án đường sắt tốc độ cao Bắc - Nam, đại diện đơn vị tư vấn quốc tế cho biết thách thức lớn nhất khi lựa chọn công nghệ là phải đáp ứng các tiêu chuẩn kỹ thuật nghiêm ngặt của Việt Nam, đồng thời tương thích với chuẩn quốc tế để có thể áp dụng cho các tuyến giao thông khác trong tương lai.",
+        "Theo đại diện liên danh tư vấn Systra Việt Nam, hệ thống tiêu chuẩn cho toàn dự án sẽ được nghiên cứu và sắp xếp theo thứ tự ưu tiên từ quy chuẩn, tiêu chuẩn quốc gia đến các tiêu chuẩn được thế giới công nhận. Việc lựa chọn công nghệ không chỉ phục vụ riêng dự án này mà còn phải bảo đảm khả năng chuyển giao cho ngành công nghiệp trong nước.",
+        "Bên cạnh đó, Giám đốc dự án gói thầu TV-02 Dominique Rulens chỉ ra rằng quy mô dự án rất lớn, đòi hỏi thiết lập hướng tuyến tích hợp các giải pháp công nghệ hiện đại nhằm bảo đảm tốc độ và thời gian hành trình theo yêu cầu. Việc xác định tổng mức đầu tư cùng hệ thống định mức, đơn giá cho các loại vật liệu và thiết bị phức tạp cũng là một bài toán khó.",
+        "Liên quan đến tiến độ, Bộ trưởng Bộ Xây dựng yêu cầu việc xây dựng khung tiêu chuẩn phục vụ khảo sát thiết kế phải hoàn thành trước tết Dương lịch. Đồng thời, các đơn vị cần sớm chốt hướng tuyến với địa phương, hỗ trợ hoạch định chiến lược phát triển khu vực TOD và tính toán phân chia các dự án thành phần nhằm hướng tới mục tiêu khởi công vào cuối năm 2027."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Tư vấn quốc tế nêu thách thức chọn công nghệ đường sắt tốc độ cao Bắc ",
+      "meta_description": "Cập nhật các thách thức trong việc lựa chọn công nghệ và tiêu chuẩn kỹ thuật cho dự án đường sắt tốc độ cao Bắc - Nam theo báo cáo của tư vấn quốc tế.",
+      "keywords": [
+        "đường sắt tốc độ cao Bắc Nam",
+        "tư vấn quốc tế",
+        "Bộ Xây dựng",
+        "SYSTRA",
+        "gói thầu TV-02"
+      ],
+      "slug": "tu-van-quoc-te-neu-thach-thuc-lon-khi-chon-cong-nghe-uong-sat-toc-o-cao--a9aae46e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 306,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
+        "https://tuoitre.vn/cao-toc-ve-mien-tay-tai-xe-ngan-ngam-vi-chay-toc-do-thap-100261217154930989.htm"
+      ],
+      "source_links": [
+        "https://tuoitre.vn/cao-toc-ve-mien-tay-tai-xe-ngan-ngam-vi-chay-toc-do-thap-100261217154930989.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T10:34:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/cao-toc-ve-mien-tay-tai-xe-ngan-ngam-vi-chay-toc-do-thap-100261217154930989.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T09:27:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Thách thức khi lựa chọn công nghệ đường sắt tốc độ cao Bắc - Nam là đảm bảo tiêu chuẩn Việt Nam, phù hợp quốc tế và áp dụng được cho các tuyến khác trong tương lai.",
+          "source_urls": [
+            "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Mai Hà17/12/2026 17:34 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Tư vấn quốc tế cho hay, thách thức khi lựa chọn công nghệ đường sắt tốc độ cao Bắc - Nam là phải đảm bảo tiêu chuẩn Việt Nam và phù hợp quốc tế, áp dụng được cho các tuyến khác trong tương lai.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
+              "snippet": "Mai Hà17/12/2026 17:34 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Tư vấn quốc tế cho hay, thách thức khi lựa chọn công nghệ đường sắt tốc độ cao Bắc - Nam là phải đảm bảo tiêu chuẩn Việt Nam và phù hợp quốc tế, áp dụng được cho các tuyến khác trong tương lai.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
+              "page_sha256": "be12738c458f80c4cff9625ab78d404654a8c90bf543c17c170b0f7ef804c651",
+              "snippet_sha256": "96f12c34f6867e7daff5f28ba215e7ad11be8bec6ec04438d89e2ec073f61a87",
+              "verified_at": "2026-12-17T11:17:04.324877+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Liên danh nhà thầu gồm Việt Nam - Pháp - Hàn Quốc trúng gói thầu TV-02 với giá hơn 10.200 tỉ đồng, trong đó SYSTRA (Pháp) đứng đầu.",
+          "source_urls": [
+            "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Liên danh nhà thầu Việt Nam - Pháp - Hàn Quốc trúng thầu với giá hơn 10.200 tỉ đồng, thời gian thực hiện hợp đồng 30 tháng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
+              "snippet": "Liên danh nhà thầu Việt Nam - Pháp - Hàn Quốc trúng thầu với giá hơn 10.200 tỉ đồng, thời gian thực hiện hợp đồng 30 tháng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
+              "page_sha256": "be12738c458f80c4cff9625ab78d404654a8c90bf543c17c170b0f7ef804c651",
+              "snippet_sha256": "5ef38cfe4e77802d8a3a6ab7a427f82058782576c9b846873863fd81926d776b",
+              "verified_at": "2026-12-17T11:17:04.324877+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bộ trưởng Bộ Xây dựng yêu cầu việc xây dựng khung tiêu chuẩn và lựa chọn tiêu chuẩn phục vụ khảo sát thiết kế phải phấn đấu xong trước tết Dương lịch.",
+          "source_urls": [
+            "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Tại cuộc họp, ông Minh yêu cầu việc xây dựng khung tiêu chuẩn và lựa chọn tiêu chuẩn phục vụ khảo sát thiết kế phải phấn đấu xong trước tết Dương lịch.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
+              "snippet": "Tại cuộc họp, ông Minh yêu cầu việc xây dựng khung tiêu chuẩn và lựa chọn tiêu chuẩn phục vụ khảo sát thiết kế phải phấn đấu xong trước tết Dương lịch.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
+              "page_sha256": "be12738c458f80c4cff9625ab78d404654a8c90bf543c17c170b0f7ef804c651",
+              "snippet_sha256": "4788373b2fa18482e418e1a1b99f14b3f45c5cf96a5d5085f1f4793bd6ecda0d",
+              "verified_at": "2026-12-17T11:17:04.324877+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ các thách thức kỹ thuật và tiêu chuẩn công nghệ theo báo cáo của tư vấn quốc tế. Đồng thời, văn bản cung cấp bức tranh toàn cảnh về tiến độ chuẩn bị khảo sát thiết kế và định hướng khởi công của Bộ Xây dựng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-17T11:17:04.325921+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "02",
+        "2027"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-17T11:26:17.765134+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 306,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1397,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/tu-van-quoc-te-neu-thach-thuc-chon-cong-nghe-duong-sat-toc-do-cao-bac-nam-185261217164116235.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-17 18:26"
+    },
+    "published_at": "2026-12-17T11:26:17.765134+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]

@@ -2133,5 +2133,20 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-17 18:26",
+    "slot_kind": "digest",
+    "checked_at": "2026-12-17T11:26:17.765134+00:00",
+    "prepared_candidates": 52,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "thu-tuong-anh-andy-burnham-cong-bo-ke-hoach-10-nam-va-cam-ket-ho-tro-the-ceb1d19a",
+        "status": "HOLD",
+        "reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]
