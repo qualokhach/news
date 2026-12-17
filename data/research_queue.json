@@ -2304,7 +2304,7 @@
   },
   {
     "queue_id": "0abb228910b39e15198b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-17T15:26:38.443146+00:00",
     "expires_at": "2026-12-20T15:24:35.551062+00:00",
     "category_hint": "vietnam",
@@ -3503,11 +3503,12 @@
       ]
     },
     "research_ready_at": "2026-12-17T15:26:38.443169+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "hd-securities-at-von-hoa-gan-47-400-ty-ong-sau-ot-ipo-750116d4"
   },
   {
     "queue_id": "dee9526481bbdc22b9cb",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-17T15:26:33.994399+00:00",
     "expires_at": "2026-12-20T15:24:35.551062+00:00",
     "category_hint": "vietnam",
@@ -4326,7 +4327,8 @@
       ]
     },
     "research_ready_at": "2026-12-17T15:26:33.994419+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-cho-khach-hang-tai--557728bd"
   },
   {
     "queue_id": "5a7a4414dd4e595499f6",
@@ -13171,7 +13173,7 @@
   },
   {
     "queue_id": "tranh-cai-tai-phap-quanh-viec-ang-cuc-huu-du-le-truy-ieu-nan-nhan-diet-c-6d300e94",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-16T19:12:15.575897+00:00",
     "expires_at": "2026-12-17T19:12:15.575897+00:00",
     "source_urls": [
@@ -13187,7 +13189,7 @@
       "source_url": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
       "published_at": "2026-12-16T12:14:12+00:00",
       "fetched_at": "2026-12-16T19:12:35.203894+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-17T16:06:16.341246+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -13345,23 +13347,33 @@
         "101"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-16T19:12:35.204952+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-17T16:06:16.341246+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 263,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1207
-        },
-        "independent_domains": [
-          "france24.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1207,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "france24.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-17 23:06"
+    },
+    "published_at": "2026-12-17T16:06:16.341246+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "cb744ce97c07fa8f31f4",
@@ -17941,7 +17953,7 @@
   },
   {
     "queue_id": "toa-an-toi-cao-my-xem-xet-don-khang-cao-cua-ong-donald-trump-trong-vu-ki-acdbcf42",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-16T14:56:47.998247+00:00",
     "expires_at": "2026-12-17T14:56:47.998247+00:00",
     "source_urls": [
@@ -18173,11 +18185,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "apple-au-tu-8-5-ty-usd-vao-micron-e-cung-co-chuoi-cung-ung-chip-nho-tai--ca0649be",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-16T14:56:47.998247+00:00",
     "expires_at": "2026-12-17T14:56:47.998247+00:00",
     "source_urls": [
@@ -18413,11 +18426,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "thanh-tra-chinh-phu-tiep-nhan-them-5-si-quan-cong-an-biet-phai-cee055c3",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-16T14:56:47.998247+00:00",
     "expires_at": "2026-12-17T14:56:47.998247+00:00",
     "source_urls": [
@@ -18628,7 +18642,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "3adefaf9918bd739407f",
@@ -26255,7 +26270,7 @@
   },
   {
     "queue_id": "vo-si-imane-khelif-thang-tran-ra-mat-chuyen-nghiep-sau-hai-nam-bien-ong--890fbf0a",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-16T04:00:25.640025+00:00",
     "expires_at": "2026-12-17T04:00:25.640025+00:00",
     "source_urls": [
@@ -26534,11 +26549,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "liverpool-vs-bournemouth-du-oan-va-thong-tin-tran-au-b4bf0580",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-16T04:00:25.640025+00:00",
     "expires_at": "2026-12-17T04:00:25.640025+00:00",
     "source_urls": [
@@ -26725,11 +26741,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "ba-binh-si-el-salvador-thiet-mang-trong-ung-o-voi-bang-ang-tai-haiti-bd262576",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-16T04:00:25.640025+00:00",
     "expires_at": "2026-12-17T04:00:25.640025+00:00",
     "source_urls": [
@@ -26990,7 +27007,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "382c6997934fe028e64f",
@@ -33833,7 +33851,7 @@
   },
   {
     "queue_id": "tan-thu-tuong-israel-gadi-eisenkot-tai-khang-dinh-cam-ket-loai-tru-hamas-223bdda6",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-15T23:54:53.838359+00:00",
     "expires_at": "2026-12-16T23:54:53.838359+00:00",
     "source_urls": [
@@ -34028,11 +34046,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "he-lo-thong-tin-mat-vu-nha-may-quan-su-serbia-phat-no-tham-khoc-628c5c7a",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-15T23:54:53.838359+00:00",
     "expires_at": "2026-12-16T23:54:53.838359+00:00",
     "source_urls": [
@@ -34221,11 +34240,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "tinh-nang-ieu-khien-may-tinh-cua-gemini-tren-mac-chinh-thuc-uoc-cung-cap-86c18914",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-15T23:54:53.838359+00:00",
     "expires_at": "2026-12-16T23:54:53.838359+00:00",
     "source_urls": [
@@ -34458,7 +34478,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "23e9bdb85bd58a9c7a3c",
@@ -44047,7 +44068,7 @@
   },
   {
     "queue_id": "chinh-phu-moi-cua-israel-mo-cuoc-dieu-tra-doc-lap-ve-su-kien-7-10-1f332de8",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-15T05:45:30.463794+00:00",
     "expires_at": "2026-12-16T05:45:30.463794+00:00",
     "source_urls": [
@@ -44313,11 +44334,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "siri-ai-chinh-thuc-co-mat-tren-homepod-mini-2-qua-ban-cap-nhat-phan-mem--1ad05982",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-15T05:45:30.463794+00:00",
     "expires_at": "2026-12-16T05:45:30.463794+00:00",
     "source_urls": [
@@ -44530,7 +44552,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "b06538c1b1bc4ff68452",
@@ -55802,7 +55825,7 @@
   },
   {
     "queue_id": "vi-sao-thiet-bi-quay-phim-inh-am-lai-bi-tra-ve-2f28d27f",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-14T00:12:51.698712+00:00",
     "expires_at": "2026-12-15T00:12:51.698712+00:00",
     "source_urls": [
@@ -55993,11 +56016,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "goi-nintendo-switch-2-sports-resort-giam-gia-30-usd-trong-mua-mua-sam-cu-f1baf93c",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-14T00:12:51.698712+00:00",
     "expires_at": "2026-12-15T00:12:51.698712+00:00",
     "source_urls": [
@@ -56189,7 +56213,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "e089b36ca68fe0ce3287",
@@ -61240,7 +61265,7 @@
   },
   {
     "queue_id": "maya-le-tissier-ghi-ban-o-ca-hai-au-san-manchester-united-hoa-brighton-t-f0e3e035",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-13T18:33:20.788022+00:00",
     "expires_at": "2026-12-14T18:33:20.788022+00:00",
     "source_urls": [
@@ -61427,11 +61452,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "australia-tuong-niem-mot-nam-vu-tan-cong-khung-bo-tai-bai-bien-bondi-9028031b",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-13T18:33:20.788022+00:00",
     "expires_at": "2026-12-14T18:33:20.788022+00:00",
     "source_urls": [
@@ -61621,11 +61647,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "arsenal-tang-cuong-vi-the-oi-au-bang-sau-chien-thang-4-1-truoc-bournemou-c7b39dbd",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-13T18:33:20.788022+00:00",
     "expires_at": "2026-12-14T18:33:20.788022+00:00",
     "source_urls": [
@@ -61818,7 +61845,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "21edfeb215975a26d839",
@@ -73756,7 +73784,7 @@
   },
   {
     "queue_id": "stuart-carrington-ang-quang-ngoi-vuong-snooker-shoot-out-891c3890",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-13T00:37:57.383925+00:00",
     "expires_at": "2026-12-14T00:37:57.383925+00:00",
     "source_urls": [
@@ -73948,7 +73976,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "7c47e8dd5a282e3af02f",
@@ -77287,7 +77316,7 @@
   },
   {
     "queue_id": "liverpool-hoa-leeds-0-0-tai-anfield-khan-gia-nha-bay-to-su-that-vong-8a7f0780",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-12T19:00:42.313637+00:00",
     "expires_at": "2026-12-13T19:00:42.313637+00:00",
     "source_urls": [
@@ -77474,11 +77503,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "nguyen-nhan-bat-ngo-ang-sau-cuoc-khung-hoang-thieu-hut-o-cung-a0be7c95",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-12T19:00:42.313637+00:00",
     "expires_at": "2026-12-13T19:00:42.313637+00:00",
     "source_urls": [
@@ -77754,11 +77784,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "houthis-tuyen-bo-55-nguoi-thiet-mang-trong-cuoc-tan-cong-trai-tu-b4b6aa35",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-12T19:00:42.313637+00:00",
     "expires_at": "2026-12-13T19:00:42.313637+00:00",
     "source_urls": [
@@ -77990,7 +78021,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "f50a4fce663c7cd54bae",
@@ -83327,7 +83359,7 @@
   },
   {
     "queue_id": "goi-y-qua-tang-cho-nguoi-yeu-sach-nam-2026-tu-thiet-bi-oc-ien-tu-en-phu--eebed75c",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-12T11:34:59.725543+00:00",
     "expires_at": "2026-12-13T11:34:59.725543+00:00",
     "source_urls": [
@@ -83520,11 +83552,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "tam-iem-ngoai-hang-anh-man-city-ai-chien-chelsea-liverpool-cham-tran-lee-f3dfc8e0",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-12T11:34:59.725543+00:00",
     "expires_at": "2026-12-13T11:34:59.725543+00:00",
     "source_urls": [
@@ -83796,11 +83829,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "tam-iem-quyen-anh-the-gioi-dien-bien-va-ket-qua-loat-tran-tyson-fury-oi--4a288ac8",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-12T01:58:42.616109+00:00",
     "expires_at": "2026-12-13T01:58:42.616109+00:00",
     "source_urls": [
@@ -84076,11 +84110,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "tham-phan-lien-bang-bac-yeu-cau-cua-chinh-quyen-trump-trong-vu-kien-kals-ad27b709",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-12T01:58:42.616109+00:00",
     "expires_at": "2026-12-13T01:58:42.616109+00:00",
     "source_urls": [
@@ -84268,11 +84303,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "du-oan-vong-bang-world-cup-nu-2027-my-va-tay-ban-nha-sang-cua-nhat-bang-200bfafd",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-11T20:11:35.387085+00:00",
     "expires_at": "2026-12-12T20:11:35.387085+00:00",
     "source_urls": [
@@ -84465,11 +84501,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "thi-ua-yeu-nuoc-can-gan-lien-voi-ket-qua-thuc-chat-va-o-luong-uoc-866464ea",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-11T11:14:33.917875+00:00",
     "expires_at": "2026-12-12T11:14:33.917875+00:00",
     "source_urls": [
@@ -84655,11 +84692,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "nhung-su-that-it-biet-ve-cuu-vuong-quyen-anh-anthony-joshua-e303c833",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-11T02:04:52.519029+00:00",
     "expires_at": "2026-12-12T02:04:52.519029+00:00",
     "source_urls": [
@@ -84926,11 +84964,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "dien-bien-ngay-thi-au-thu-ba-australia-va-new-zealand-oi-au-tai-perth-cab9a22e",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-11T02:04:52.519029+00:00",
     "expires_at": "2026-12-12T02:04:52.519029+00:00",
     "source_urls": [
@@ -85164,11 +85203,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "cong-nghe-noi-ia-hoa-nang-cap-bom-thong-thuong-thanh-bom-thong-minh-33f2e8e9",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-10T19:00:42.070145+00:00",
     "expires_at": "2026-12-11T19:00:42.070145+00:00",
     "source_urls": [
@@ -85405,11 +85445,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "quinshon-judkins-oi-mat-nguy-co-vang-mat-trong-tran-gap-falcons-045f9c23",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-10T19:00:42.070145+00:00",
     "expires_at": "2026-12-11T19:00:42.070145+00:00",
     "source_urls": [
@@ -85600,11 +85641,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "hon-400-000-nguoi-vo-gia-cu-tai-anh-so-lieu-moi-gay-chan-ong-eda78245",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-10T10:01:06.024023+00:00",
     "expires_at": "2026-12-11T10:01:06.024023+00:00",
     "source_urls": [
@@ -85799,11 +85841,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "masan-gianh-giai-vang-nha-tuyen-dung-cua-nam-tai-stevie-awards-2026-55041102",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-10T10:01:06.024023+00:00",
     "expires_at": "2026-12-11T10:01:06.024023+00:00",
     "source_urls": [
@@ -86028,11 +86071,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "viet-nam-ra-mat-hai-to-hop-ten-lua-oi-ham-oi-at-moi-65df39dd",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-10T10:01:06.024023+00:00",
     "expires_at": "2026-12-11T10:01:06.024023+00:00",
     "source_urls": [
@@ -86276,11 +86320,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "nvidia-giam-luong-ceo-jensen-huang-xuong-1-usd-sau-be-boi-lien-quan-en-t-2d28804a",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-09T23:46:51.171755+00:00",
     "expires_at": "2026-12-10T23:46:51.171755+00:00",
     "source_urls": [
@@ -86497,11 +86542,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "the-cong-viettel-anh-roi-chien-thang-truoc-a-nang-nhich-len-vi-tri-ap-ch-5a163e13",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-09T23:46:51.171755+00:00",
     "expires_at": "2026-12-10T23:46:51.171755+00:00",
     "source_urls": [
@@ -86725,11 +86771,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "tong-thong-ukraine-thuc-giuc-my-gay-ap-luc-len-nga-trong-boi-canh-nguy-c-6fbb7a23",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-08T20:57:43.587079+00:00",
     "expires_at": "2026-12-09T20:57:43.587079+00:00",
     "source_urls": [
@@ -86939,11 +86986,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "cuc-dien-champions-league-mason-mount-toa-sang-barcelona-dan-truoc-manch-7d031318",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-08T20:57:43.587079+00:00",
     "expires_at": "2026-12-09T20:57:43.587079+00:00",
     "source_urls": [
@@ -87156,11 +87204,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "anthony-joshua-va-tyson-fury-khi-nhung-tranh-cai-tren-mang-internet-buoc-8ae26519",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-08T07:20:41.009440+00:00",
     "expires_at": "2026-12-09T07:20:41.009440+00:00",
     "source_urls": [
@@ -87389,11 +87438,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "muc-gia-khoi-iem-1-300-usd-cua-may-choi-game-cam-tay-acer-tai-best-buy-a-470e8b17",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-08T07:20:41.009440+00:00",
     "expires_at": "2026-12-09T07:20:41.009440+00:00",
     "source_urls": [
@@ -87630,11 +87680,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "ban-cap-nhat-lon-cho-fitbit-edge-bo-sung-che-o-tu-ong-ngu-khi-nguoi-dung-616bf4be",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-07T22:12:11.980898+00:00",
     "expires_at": "2026-12-08T22:12:11.980898+00:00",
     "source_urls": [
@@ -87851,11 +87902,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "trai-nghiem-thuc-an-tuoi-cho-thu-cung-the-farmer-s-dog-duoi-goc-nhin-thu-996fdf4f",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-07T22:12:11.980898+00:00",
     "expires_at": "2026-12-08T22:12:11.980898+00:00",
     "source_urls": [
@@ -88041,11 +88093,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "bitcoin-phuc-hoi-vuot-46-000-usd-sau-khi-cac-phong-thi-nghiem-ai-tran-an-41cf26be",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-07T22:12:11.980898+00:00",
     "expires_at": "2026-12-08T10:12:11.980898+00:00",
     "source_urls": [
@@ -88259,11 +88312,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "ong-gadi-eisenkot-tuyen-bo-thanh-lap-chinh-phu-moi-tai-israel-d38e8139",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-07T02:56:47.850576+00:00",
     "expires_at": "2026-12-08T02:56:47.850576+00:00",
     "source_urls": [
@@ -88476,11 +88530,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "pho-wall-chinh-thuc-trien-khai-giao-dich-23-gio-moi-ngay-4af181cb",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-07T02:56:47.850576+00:00",
     "expires_at": "2026-12-08T02:56:47.850576+00:00",
     "source_urls": [
@@ -88673,11 +88728,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "chinh-quyen-trump-su-dung-quy-dan-xep-tiktok-cho-du-an-cai-tao-tai-washi-ab38a5f6",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-07T02:56:47.850576+00:00",
     "expires_at": "2026-12-08T02:56:47.850576+00:00",
     "source_urls": [
@@ -88868,11 +88924,12 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "ceo-pangram-thua-nhan-cong-cu-phat-hien-ai-khong-the-tuyet-oi-chinh-xac-9c772a99",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-06T17:32:08.804747+00:00",
     "expires_at": "2026-12-07T17:32:08.804747+00:00",
     "source_urls": [
@@ -89059,7 +89116,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "tu-van-quoc-te-neu-thach-thuc-lon-khi-chon-cong-nghe-uong-sat-toc-o-cao--a9aae46e",
@@ -89947,7 +90005,7 @@
   },
   {
     "queue_id": "lo-hong-bao-mat-tren-thiet-bi-govee-nguy-co-lo-ia-chi-nha-va-quyen-kiem--f1ddacc6",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-17T15:27:44.294210+00:00",
     "expires_at": "2026-12-18T15:27:44.294210+00:00",
     "source_urls": [
@@ -89967,7 +90025,7 @@
       "source_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
       "published_at": "2026-12-17T15:23:47+00:00",
       "fetched_at": "2026-12-17T15:28:07.176585+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-17T16:06:16.341246+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -90204,31 +90262,41 @@
         "37"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-17T15:28:07.178872+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-17T16:06:16.341246+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 416,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1879
-        },
-        "independent_domains": [
-          "bbc.com",
-          "sportingnews.com",
-          "techcrunch.com",
-          "theguardian.com",
-          "theverge.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1879,
+          "source_access": [
+            {
+              "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "sportingnews.com",
+            "techcrunch.com",
+            "theguardian.com",
+            "theverge.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-17 23:06"
+    },
+    "published_at": "2026-12-17T16:06:16.341246+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "cuu-vo-ich-ufc-andrei-arlovski-tiep-tuc-thuong-ai-o-tuoi-47-sau-ba-lan-t-eba29c07",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-17T15:27:44.294210+00:00",
     "expires_at": "2026-12-18T15:27:44.294210+00:00",
     "source_urls": [
@@ -90426,11 +90494,39 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-17T16:06:16.341246+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-17T16:06:16.341246+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 258,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1217,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/cuu-vo-dich-ufc-ba-lan-thang-ung-thu-van-thuong-dai-o-tuoi-47-5156983.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
     }
   },
   {
     "queue_id": "psg-bao-ve-thanh-cong-ngoi-vuong-fifa-intercontinental-cup-01b835bb",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-17T15:27:44.294210+00:00",
     "expires_at": "2026-12-18T15:27:44.294210+00:00",
     "source_urls": [
@@ -90622,6 +90718,553 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-17T16:06:16.341246+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-17T16:06:16.341246+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 308,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1456,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "hd-securities-at-von-hoa-gan-47-400-ty-ong-sau-ot-ipo-750116d4",
+    "status": "HOLD",
+    "prepared_at": "2026-12-17T16:05:57.431071+00:00",
+    "expires_at": "2026-12-18T16:05:57.431071+00:00",
+    "source_urls": [
+      "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+      "https://dantri.com.vn/kinh-doanh/hd-securities-ghi-nhan-hon-16000-ty-dong-dang-ky-mua-co-phieu-20261217164438160.htm"
+    ],
+    "article": {
+      "id": "hd-securities-at-von-hoa-gan-47-400-ty-ong-sau-ot-ipo-750116d4",
+      "title": "HD Securities đạt vốn hóa gần 47.400 tỷ đồng sau đợt IPO",
+      "summary": "Công ty Cổ phần Chứng khoán HD (HD Securities) vừa hoàn tất đợt chào bán cổ phiếu lần đầu ra công chúng (IPO) với tổng số vốn huy động hơn 4.737 tỷ đồng, nâng vốn điều lệ lên 12.179 tỷ đồng và đạt mức vốn hóa gần 47.400 tỷ đồng trước thềm niêm yết trên HoSE.",
+      "category": "vietnam",
+      "source_name": "VnExpress - Kinh doanh",
+      "source_url": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+      "published_at": "2026-12-17T14:20:00+00:00",
+      "fetched_at": "2026-12-17T16:06:02.781202+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngày 16/12, Ủy ban Chứng khoán Nhà nước đã nhận được báo cáo kết quả đợt chào bán cổ phiếu lần đầu ra công chúng (IPO) của Công ty Cổ phần Chứng khoán HD (HD Securities, mã HDS). Theo báo cáo, công ty đã phân phối thành công 100% lượng chào bán với gần 121,8 triệu cổ phiếu, qua đó huy động hơn 4.737 tỷ đồng và nâng vốn điều lệ lên 12.179 tỷ đồng.",
+        "Ở mức giá chào bán 38.900 đồng mỗi cổ phiếu, tổng khối lượng đăng ký mua hợp lệ đạt hơn 413,3 triệu đơn vị, tương đương hơn 16.078 tỷ đồng và vượt 3,39 lần so với lượng chào bán. Tỷ lệ phân bổ cho nhà đầu tư đạt 29,46% khối lượng đăng ký. Đợt IPO thu hút sự tham gia của 20.024 nhà đầu tư mua thành công, trong đó nhà đầu tư trong nước nắm giữ 91,63% và khối ngoại sở hữu 8,37% với sự góp mặt của Dragon Capital cùng các quỹ thành viên.",
+        "Quá trình phân phối ghi nhận dấu ấn từ nền tảng số khi công ty trực tiếp phân phối 78,3% lượng cổ phiếu nhờ tiếp cận 1,4 triệu khách hàng qua ứng dụng ngân hàng số. Khoảng 99,4% trong tổng số 15.667 tài khoản mở mới đã đăng ký trực tuyến bằng định danh điện tử eKYC. Sau đợt phát hành, tổng số cổ đông của HD Securities tăng lên 20.069 thành viên, trong đó HDBank tiếp tục duy trì vai trò cổ đông chi phối.",
+        "Với gần 1,218 tỷ cổ phiếu lưu hành, giá trị vốn hóa của HD Securities tính theo giá chào bán đạt gần 47.400 tỷ đồng. Doanh nghiệp hiện đang triển khai các thủ tục niêm yết cổ phiếu trên Sở Giao dịch Chứng khoán TP HCM (HoSE). Nguồn vốn huy động từ đợt IPO dự kiến được sử dụng từ quý IV/2026 đến hết quý II/2027 nhằm bổ sung cho hoạt động cho vay ký quỹ, ứng trước tiền bán chứng khoán và đầu tư giấy tờ có giá, hướng tới mục tiêu duy trì tỷ suất sinh lời ROE quanh mức 25%."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "HD Securities đạt vốn hóa gần 47.400 tỷ đồng sau đợt IPO",
+      "meta_description": "HD Securities huy động hơn 4.737 tỷ đồng qua đợt IPO với khối lượng đăng ký mua cao gấp 3,39 lần, nâng vốn hóa lên gần 47.400 tỷ đồng và chuẩn bị niêm yết trên ",
+      "keywords": [
+        "HD Securities",
+        "IPO",
+        "HDS",
+        "chứng khoán",
+        "HoSE",
+        "vốn hóa"
+      ],
+      "slug": "hd-securities-at-von-hoa-gan-47-400-ty-ong-sau-ot-ipo-750116d4",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 360,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+        "https://dantri.com.vn/kinh-doanh/hd-securities-ghi-nhan-hon-16000-ty-dong-dang-ky-mua-co-phieu-20261217164438160.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/kinh-doanh/hd-securities-ghi-nhan-hon-16000-ty-dong-dang-ky-mua-co-phieu-20261217164438160.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Kinh doanh",
+          "url": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T14:20:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/kinh-doanh/hd-securities-ghi-nhan-hon-16000-ty-dong-dang-ky-mua-co-phieu-20261217164438160.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T10:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "HD Securities phân phối thành công gần 121,8 triệu cổ phiếu, huy động hơn 4.737 tỷ đồng và nâng vốn điều lệ lên 12.179 tỷ đồng.",
+          "source_urls": [
+            "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "HD Securities đã phân phối thành công 100% lượng chào bán với gần 121,8 triệu cổ phiếu, huy động hơn 4.737 tỷ đồng, nâng vốn điều lệ lên 12.179 tỷ đồng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+              "snippet": "HD Securities đã phân phối thành công 100% lượng chào bán với gần 121,8 triệu cổ phiếu, huy động hơn 4.737 tỷ đồng, nâng vốn điều lệ lên 12.179 tỷ đồng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+              "page_sha256": "0abb43282e620e902e6c51a917e2c0b47caec0ad450860a49bfd0dea311237ee",
+              "snippet_sha256": "fc6a967ab56962e08809f6a6d37725a0b029b5fcd27ec4a01f8e8f7909301dcf",
+              "verified_at": "2026-12-17T16:06:02.780329+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ở mức giá 38.900 đồng một cổ phiếu, tổng khối lượng đăng ký mua hợp lệ đạt hơn 413,3 triệu cổ phiếu, tương đương hơn 16.078 tỷ đồng, cao gấp 3,39 lần lượng chào bán.",
+          "source_urls": [
+            "https://dantri.com.vn/kinh-doanh/hd-securities-ghi-nhan-hon-16000-ty-dong-dang-ky-mua-co-phieu-20261217164438160.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo thông tin từ HD Securities, ở mức giá 38.900 đồng/cổ phiếu, tổng khối lượng đăng ký mua hợp lệ đạt hơn 413,3 triệu cổ phiếu, tương đương hơn 16.078 tỷ đồng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/hd-securities-ghi-nhan-hon-16000-ty-dong-dang-ky-mua-co-phieu-20261217164438160.htm",
+              "snippet": "Theo thông tin từ HD Securities, ở mức giá 38.900 đồng/cổ phiếu, tổng khối lượng đăng ký mua hợp lệ đạt hơn 413,3 triệu cổ phiếu, tương đương hơn 16.078 tỷ đồng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/kinh-doanh/hd-securities-ghi-nhan-hon-16000-ty-dong-dang-ky-mua-co-phieu-20261217164438160.htm",
+              "page_sha256": "e164a52b674eecf5fae40458e56b267dc0964fb99ef6067724d1548d0efcdf1d",
+              "snippet_sha256": "24464c01718f2fe56d031a40df867f173ccf16bc0ebf3db30f3c94e50aa3501f",
+              "verified_at": "2026-12-17T16:06:02.780329+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Giá trị vốn hóa của HD Securities tính theo giá chào bán đạt gần 47.400 tỷ đồng với gần 1,218 tỷ cổ phiếu lưu hành sau IPO.",
+          "source_urls": [
+            "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Với gần 1,218 tỷ cổ phiếu lưu hành sau IPO, giá trị vốn hóa của HD Securities tính theo giá chào bán đạt gần 47.400 tỷ đồng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+              "snippet": "Với gần 1,218 tỷ cổ phiếu lưu hành sau IPO, giá trị vốn hóa của HD Securities tính theo giá chào bán đạt gần 47.400 tỷ đồng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+              "page_sha256": "0abb43282e620e902e6c51a917e2c0b47caec0ad450860a49bfd0dea311237ee",
+              "snippet_sha256": "651f45ad08e01754cf38ee44ede9e644cf492215253ab205c7ce258e75a915bc",
+              "verified_at": "2026-12-17T16:06:02.780329+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Số lượng cổ đông của HD Securities tăng lên 20.069 sau đợt phát hành, trong đó HDBank tiếp tục giữ vai trò cổ đông chi phối.",
+          "source_urls": [
+            "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Sau đợt phát hành, số lượng cổ đông của HD Securities tăng lên 20.069, trong đó HDBank tiếp tục giữ vai trò cổ đông chi phối.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+              "snippet": "Sau đợt phát hành, số lượng cổ đông của HD Securities tăng lên 20.069, trong đó HDBank tiếp tục giữ vai trò cổ đông chi phối.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+              "page_sha256": "0abb43282e620e902e6c51a917e2c0b47caec0ad450860a49bfd0dea311237ee",
+              "snippet_sha256": "ddfa5e92892405975a5af92280cf1e4392cf453a6641165c2c92fe788f1f8604",
+              "verified_at": "2026-12-17T16:06:02.780329+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô huy động vốn và tỷ lệ đăng ký mua hợp lệ cao gấp nhiều lần lượng chào bán trong đợt IPO của HD Securities. Đồng thời, nội dung phân tích chi tiết vai trò của hạ tầng công nghệ số trong việc phân phối cổ phiếu và mở rộng số lượng cổ đông trước thềm niêm yết trên HoSE.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-17T16:06:02.781310+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1,218",
+        "1,4",
+        "100",
+        "12.179",
+        "121,8",
+        "15.667",
+        "16.078",
+        "20.024",
+        "20.069",
+        "2026",
+        "2027",
+        "25",
+        "29,46",
+        "3,39",
+        "38.900",
+        "4.737",
+        "413,3",
+        "47.400",
+        "78,3",
+        "8,37",
+        "91,63",
+        "99,4"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-17T16:06:02.782687+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 360,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1664
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-17T16:06:16.341246+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-17T16:06:16.341246+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 360,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1664,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          },
+          {
+            "url": "https://dantri.com.vn/kinh-doanh/hd-securities-ghi-nhan-hon-16000-ty-dong-dang-ky-mua-co-phieu-20261217164438160.htm",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-cho-khach-hang-tai--557728bd",
+    "status": "HOLD",
+    "prepared_at": "2026-12-17T16:05:57.431071+00:00",
+    "expires_at": "2026-12-18T16:05:57.431071+00:00",
+    "source_urls": [
+      "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+      "https://dantri.com.vn/suc-khoe/tphcm-xu-phat-nhieu-cong-ty-duoc-nha-thuoc-tieu-huy-2-dong-san-pham-mat-na-20261217155613684.htm",
+      "https://thanhnien.vn/kham-pha-robot-cuu-hoa-chip-ban-dan-va-loat-san-pham-cong-nghe-made-by-vnuhcm-18526121617414821.htm"
+    ],
+    "article": {
+      "id": "techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-cho-khach-hang-tai--557728bd",
+      "title": "Techcom Life ra mắt sản phẩm bảo hiểm tử kỳ Vững Tâm cho khách hàng tài sản lớn",
+      "summary": "Techcom Life vừa chính thức giới thiệu sản phẩm bảo hiểm tử kỳ Vững Tâm, cung cấp giải pháp bảo vệ tài chính với mức bảo hiểm tối đa lên tới 500 lần phí bảo hiểm năm, hướng tới nhóm doanh nhân và khách hàng sở hữu tài sản lớn.",
+      "category": "vietnam",
+      "source_name": "VnExpress - Kinh doanh",
+      "source_url": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+      "published_at": "2026-12-17T03:00:00+00:00",
+      "fetched_at": "2026-12-17T16:06:14.276103+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Techcom Life vừa công bố ra mắt sản phẩm bảo hiểm tử kỳ mang tên Vững Tâm, được định hướng phát triển dựa trên ba mục tiêu trọng tâm gồm bảo vệ cơ đồ, bảo toàn gia sản và trao truyền di sản. Sản phẩm này tập trung khai thác quyền lợi bảo vệ chuyên sâu, đáp ứng nhu cầu thực tế của nhóm khách hàng có quy mô tài sản và trách nhiệm tài chính lớn tại Việt Nam.",
+        "Theo thông tin từ doanh nghiệp, sản phẩm Vững Tâm cung cấp mức bảo hiểm tối đa lên tới 500 lần phí bảo hiểm năm. Thời hạn bảo vệ của hợp đồng kéo dài tối đa 30 năm, trong đó mức phí bảo hiểm năm được cam kết duy trì ổn định xuyên suốt thời hạn hợp đồng. Đặc điểm kỹ thuật này cho phép khách hàng chủ động hoạch định kế hoạch tài chính dài hạn, cân đối nguồn lực giữa chi phí bảo hiểm và các mục tiêu đầu tư hay chuyển giao tài sản.",
+        "Bên cạnh quyền lợi tử kỳ chính, người tham gia có thể lựa chọn tích hợp thêm các sản phẩm bổ trợ về bệnh lý nghiêm trọng nhằm mở rộng phạm vi bảo vệ. Đại diện doanh nghiệp cho biết, sản phẩm được thiết kế dựa trên khảo sát thực tế cho thấy nhóm khách hàng cao cấp ưu tiên tìm kiếm giải pháp tương xứng với quy mô trách nhiệm thay vì các gói bảo hiểm thông thường.",
+        "Trong chiến lược phát triển sản phẩm, Techcom Life cũng thiết lập quy trình thẩm định dành riêng cho phân khúc cao cấp. Khách hàng được hỗ trợ thăm khám sức khỏe tại các cơ sở y tế và được đơn giản hóa thủ tục xác minh tài chính nhằm tối ưu hóa thời gian xử lý hồ sơ. Việc đưa Vững Tâm vào danh mục được kỳ vọng sẽ hoàn thiện hệ sinh thái giải pháp tài chính của tổ chức này đối với nhóm tài sản lớn."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Techcom Life ra mắt sản phẩm bảo hiểm tử kỳ Vững Tâm",
+      "meta_description": "Techcom Life vừa ra mắt sản phẩm bảo hiểm tử kỳ Vững Tâm dành cho doanh nhân và khách hàng sở hữu tài sản lớn với mức bảo vệ cao.",
+      "keywords": [
+        "Techcom Life",
+        "Vững Tâm",
+        "bảo hiểm tử kỳ",
+        "doanh nhân",
+        "bảo hiểm nhân thọ"
+      ],
+      "slug": "techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-cho-khach-hang-tai--557728bd",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 345,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+        "https://dantri.com.vn/suc-khoe/tphcm-xu-phat-nhieu-cong-ty-duoc-nha-thuoc-tieu-huy-2-dong-san-pham-mat-na-20261217155613684.htm",
+        "https://thanhnien.vn/kham-pha-robot-cuu-hoa-chip-ban-dan-va-loat-san-pham-cong-nghe-made-by-vnuhcm-18526121617414821.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/suc-khoe/tphcm-xu-phat-nhieu-cong-ty-duoc-nha-thuoc-tieu-huy-2-dong-san-pham-mat-na-20261217155613684.htm",
+        "https://thanhnien.vn/kham-pha-robot-cuu-hoa-chip-ban-dan-va-loat-san-pham-cong-nghe-made-by-vnuhcm-18526121617414821.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Kinh doanh",
+          "url": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T03:00:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/suc-khoe/tphcm-xu-phat-nhieu-cong-ty-duoc-nha-thuoc-tieu-huy-2-dong-san-pham-mat-na-20261217155613684.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T10:00:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/kham-pha-robot-cuu-hoa-chip-ban-dan-va-loat-san-pham-cong-nghe-made-by-vnuhcm-18526121617414821.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T13:03:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Techcom Life ra mắt sản phẩm bảo hiểm tử kỳ Vững Tâm với mức bảo vệ tới 500 lần phí bảo hiểm năm, thời hạn tối đa 30 năm.",
+          "source_urls": [
+            "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Techcom Life Vững Tâm có mức bảo vệ tới 500 lần phí bảo hiểm năm, thời hạn tối đa 30 năm, hướng đến nhóm doanh nhân và khách hàng sở hữu tài sản lớn.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+              "snippet": "Techcom Life Vững Tâm có mức bảo vệ tới 500 lần phí bảo hiểm năm, thời hạn tối đa 30 năm, hướng đến nhóm doanh nhân và khách hàng sở hữu tài sản lớn.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+              "page_sha256": "f8983d53e78c5ad9ccf82295c5f4705285e40ad19742a469b130a65b3d9558ca",
+              "snippet_sha256": "564198db99db9440664a116b1b5bd943dedbc6947f6f44e85de2fa60946a1c8c",
+              "verified_at": "2026-12-17T16:06:14.275615+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Vững Tâm được phát triển dựa trên ba mục tiêu gồm bảo vệ cơ đồ, bảo toàn gia sản và trao truyền di sản.",
+          "source_urls": [
+            "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Vững Tâm được phát triển dựa trên ba mục tiêu gồm bảo vệ cơ đồ, bảo toàn gia sản và trao truyền di sản.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+              "snippet": "Vững Tâm được phát triển dựa trên ba mục tiêu gồm bảo vệ cơ đồ, bảo toàn gia sản và trao truyền di sản.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+              "page_sha256": "f8983d53e78c5ad9ccf82295c5f4705285e40ad19742a469b130a65b3d9558ca",
+              "snippet_sha256": "c1234d68cb7a96da511f4adb82d600586e1ab64c3423cdcc55e22fe43ff279d2",
+              "verified_at": "2026-12-17T16:06:14.275615+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Khách hàng có thể lựa chọn bổ sung các sản phẩm bảo hiểm bệnh lý nghiêm trọng nhằm mở rộng phạm vi bảo vệ.",
+          "source_urls": [
+            "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Ngoài quyền lợi bảo hiểm chính, khách hàng có thể lựa chọn bổ sung các sản phẩm bảo hiểm bệnh lý nghiêm trọng nhằm mở rộng phạm vi bảo vệ cho bản thân và gia đình.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+              "snippet": "Ngoài quyền lợi bảo hiểm chính, khách hàng có thể lựa chọn bổ sung các sản phẩm bảo hiểm bệnh lý nghiêm trọng nhằm mở rộng phạm vi bảo vệ cho bản thân và gia đình.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+              "page_sha256": "f8983d53e78c5ad9ccf82295c5f4705285e40ad19742a469b130a65b3d9558ca",
+              "snippet_sha256": "20bd54f431b09f9cd002c002827345d294185959905583002174737159329f6c",
+              "verified_at": "2026-12-17T16:06:14.275615+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết cung cấp bức tranh toàn cảnh về sản phẩm bảo hiểm tử kỳ Vững Tâm mới ra mắt của Techcom Life. Nội dung tập trung phân tích các thông số kỹ thuật cốt lõi, đối tượng thụ hưởng và định hướng chiến lược của doanh nghiệp.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-17T16:06:14.276198+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "30",
+        "500"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-17T16:06:14.277334+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 345,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1551
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-17T16:06:16.341246+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-17T16:06:16.341246+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 345,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1551,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]
