@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "b7c1cef02d214aaccc59",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T15:25:23.249749+00:00",
     "expires_at": "2026-12-21T15:23:05.839836+00:00",
     "category_hint": "world",
@@ -660,11 +660,12 @@
       ]
     },
     "research_ready_at": "2026-12-18T15:25:23.249771+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "meta-that-bai-trong-vu-kien-chong-lai-quy-inh-xu-phat-cua-ofcom-fb6a513e"
   },
   {
     "queue_id": "76e7777e7a7155a1ad1b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T15:25:22.346425+00:00",
     "expires_at": "2026-12-21T15:23:05.839836+00:00",
     "category_hint": "world",
@@ -1747,11 +1748,12 @@
       ]
     },
     "research_ready_at": "2026-12-18T15:25:22.346444+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ukraine-tan-cong-cau-kerch-cang-thang-leo-thang-truoc-ky-nghi-le-f6ab5d43"
   },
   {
     "queue_id": "be7ecbfe05ddc469257e",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T15:25:20.518280+00:00",
     "expires_at": "2026-12-21T15:23:05.839836+00:00",
     "category_hint": "sports",
@@ -2355,7 +2357,8 @@
       ]
     },
     "research_ready_at": "2026-12-18T15:25:20.518301+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "luke-littler-huong-toi-cu-hat-trick-lich-su-tai-world-darts-championship-32f1c7b5"
   },
   {
     "queue_id": "66742395e15ef1be820e",
@@ -86105,5 +86108,738 @@
       "origin": "auto"
     },
     "result_reason": "Candidate freshness window expired before publication"
+  },
+  {
+    "queue_id": "meta-that-bai-trong-vu-kien-chong-lai-quy-inh-xu-phat-cua-ofcom-fb6a513e",
+    "status": "READY",
+    "prepared_at": "2026-12-18T15:25:54.832687+00:00",
+    "expires_at": "2026-12-19T15:25:54.832687+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement",
+      "https://www.theguardian.com/sport/2026/dec/14/ecb-legal-challenge-taliban-backed-afghan-t20-league-cricket-alex-hales"
+    ],
+    "article": {
+      "id": "meta-that-bai-trong-vu-kien-chong-lai-quy-inh-xu-phat-cua-ofcom-fb6a513e",
+      "title": "Meta thất bại trong vụ kiện chống lại quy định xử phạt của Ofcom",
+      "summary": "Tòa án cấp cao Anh đã bác bỏ đơn kiện của Meta, khẳng định quyền hạn của cơ quan quản lý Ofcom trong việc áp dụng các mức phạt dựa trên doanh thu toàn cầu đối với các công ty công nghệ vi phạm Đạo luật An toàn Trực tuyến.",
+      "category": "technology",
+      "source_name": "BBC News - Top Stories",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T15:20:54+00:00",
+      "fetched_at": "2026-12-18T15:26:11.643303+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tòa án cấp cao tại Anh vừa đưa ra phán quyết bác bỏ đơn kiện của Meta liên quan đến cơ chế xử phạt của cơ quan quản lý truyền thông Ofcom. Vụ kiện tập trung vào cách thức Ofcom tính toán các khoản phí và mức phạt đối với những công ty công nghệ không tuân thủ Đạo luật An toàn Trực tuyến (OSA). Theo quy định hiện hành, các doanh nghiệp vi phạm có thể đối mặt với mức phạt lên tới 10% doanh thu toàn cầu hoặc 18 triệu bảng Anh, tùy theo con số nào lớn hơn. Meta đã lập luận rằng cách tính dựa trên doanh thu toàn cầu là không cân xứng và đề xuất nên dựa trên doanh thu tại các quốc gia nơi dịch vụ được cung cấp.",
+        "Tuy nhiên, các thẩm phán đã đứng về phía Ofcom, khẳng định cơ quan này hoàn toàn có thẩm quyền trong việc đặt ra các mức phí và hình phạt dựa trên doanh thu toàn cầu của một công ty để duy trì bộ máy quản lý. Phán quyết này được xem là một thắng lợi quan trọng cho Ofcom trong nỗ lực thiết lập quyền kiểm soát đối với ngành công nghiệp công nghệ vốn đã hoạt động thiếu sự giám sát chặt chẽ trong hơn hai thập kỷ qua. Đại diện Ofcom nhấn mạnh rằng họ sẽ tiếp tục hành động kiên quyết để đảm bảo môi trường trực tuyến an toàn hơn cho người dùng tại Anh.",
+        "Về phía Meta, phát ngôn viên của công ty bày tỏ sự thất vọng trước kết quả này, đồng thời khẳng định đây chỉ là một thách thức pháp lý hẹp về quy trình thực thi luật pháp chứ không phải là sự phản đối đối với chính đạo luật. Công ty cho biết sẽ tiếp tục hợp tác với Ofcom trong quá trình triển khai các quy định. Trước đó, Meta cũng đã thất bại trong một vụ kiện khác liên quan đến yêu cầu cung cấp thông tin bổ sung của Ofcom vào tháng 10. Hiện tại, cơ quan quản lý này vẫn đang đối mặt với các thách thức pháp lý từ nhiều nền tảng khác như Roblox, Quora, WhatsApp và Instagram về việc phân loại dịch vụ theo Đạo luật An toàn Trực tuyến."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Meta thua kiện Ofcom về quy định xử phạt theo Đạo luật An toàn Trực tu",
+      "meta_description": "Tòa án cấp cao Anh bác bỏ thách thức pháp lý của Meta về cách Ofcom tính toán mức phạt và phí quản lý theo Đạo luật An toàn Trực tuyến, củng cố quyền hạn của cơ",
+      "keywords": [
+        "Meta",
+        "Ofcom",
+        "Đạo luật An toàn Trực tuyến",
+        "Anh",
+        "pháp lý"
+      ],
+      "slug": "meta-that-bai-trong-vu-kien-chong-lai-quy-inh-xu-phat-cua-ofcom-fb6a513e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 394,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+        "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+        "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement",
+        "https://www.theguardian.com/sport/2026/dec/14/ecb-legal-challenge-taliban-backed-afghan-t20-league-cricket-alex-hales"
+      ],
+      "source_links": [
+        "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+        "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement",
+        "https://www.theguardian.com/sport/2026/dec/14/ecb-legal-challenge-taliban-backed-afghan-t20-league-cricket-alex-hales"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T15:20:54+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T18:21:38+00:00"
+        },
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T13:30:00+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/14/ecb-legal-challenge-taliban-backed-afghan-t20-league-cricket-alex-hales",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T14:21:04+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tòa án cấp cao Anh bác bỏ đơn kiện của Meta về cách Ofcom tính phí và phạt theo Đạo luật An toàn Trực tuyến.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "In September, a Meta spokesperson told the BBC its legal challenges sought to appeal \"specific aspects of implementation\" and were \"not challenges to the law itself, but how Ofcom has interpreted it\".",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+              "snippet": "In September, a Meta spokesperson told the BBC its legal challenges sought to appeal \"specific aspects of implementation\" and were \"not challenges to the law itself, but how Ofcom has interpreted it\".",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "25ae07604c7ffb2b322d0284f55e707c6828d71742f65ba052ba6c901656f498",
+              "snippet_sha256": "2b9d1298b2ae58731305e591898f32edfc39077a624bd69659990ada891ba325",
+              "verified_at": "2026-12-18T15:26:11.642638+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Mức phạt tối đa theo Đạo luật An toàn Trực tuyến là 10% doanh thu toàn cầu hoặc 18 triệu bảng Anh, tùy mức nào cao hơn.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Companies found to have breached the UK's safety rules can face fines of up to 10% of their global turnover or £18m, whichever is greater - something Meta argued to be \"disproportionate\".",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Companies found to have breached the UK's safety rules can face fines of up to 10% of their global turnover or £18m, whichever is greater - something Meta argued to be \"disproportionate\".",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "25ae07604c7ffb2b322d0284f55e707c6828d71742f65ba052ba6c901656f498",
+              "snippet_sha256": "f775560e54bc8ad05e75e5fe70fd2639a2540d5a80a760e9719b96feebef271c",
+              "verified_at": "2026-12-18T15:26:11.642638+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ofcom đang đối mặt với các thách thức pháp lý từ Roblox, Quora, WhatsApp và Instagram về việc phân loại dịch vụ loại 1.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Ofcom said on Friday it was facing additional claims for judicial review from Roblox, Quora and Meta platforms WhatsApp and Instagram over its move to designate them as category 1 services under the OSA.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Ofcom said on Friday it was facing additional claims for judicial review from Roblox, Quora and Meta platforms WhatsApp and Instagram over its move to designate them as category 1 services under the OSA.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "25ae07604c7ffb2b322d0284f55e707c6828d71742f65ba052ba6c901656f498",
+              "snippet_sha256": "93781b3b81d0608fdb1c411efcfd9196c0c68160d0d1565097c6b8b820103483",
+              "verified_at": "2026-12-18T15:26:11.642638+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự khác biệt giữa quan điểm của Meta về phạm vi địa lý của doanh thu và quyền hạn thực thi của Ofcom theo luật định. Đồng thời, bài báo đặt sự kiện này trong bối cảnh rộng hơn về các thách thức pháp lý mà Ofcom đang đối mặt từ nhiều nền tảng công nghệ lớn khác nhau.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T15:26:11.643420+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "18"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-18T15:26:11.645032+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 394,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1801
+        },
+        "independent_domains": [
+          "bbc.com",
+          "cnbc.com",
+          "engadget.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "ukraine-tan-cong-cau-kerch-cang-thang-leo-thang-truoc-ky-nghi-le-f6ab5d43",
+    "status": "READY",
+    "prepared_at": "2026-12-18T15:25:54.832687+00:00",
+    "expires_at": "2026-12-19T15:25:54.832687+00:00",
+    "source_urls": [
+      "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+      "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+      "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+      "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned"
+    ],
+    "article": {
+      "id": "ukraine-tan-cong-cau-kerch-cang-thang-leo-thang-truoc-ky-nghi-le-f6ab5d43",
+      "title": "Ukraine tấn công cầu Kerch: Căng thẳng leo thang trước kỳ nghỉ lễ",
+      "summary": "Cây cầu Kerch nối Nga với bán đảo Crimea tiếp tục trở thành mục tiêu trong cuộc xung đột, gây gián đoạn giao thông đường sắt trong bối cảnh các nỗ lực ngoại giao về lệnh ngừng bắn đang diễn ra.",
+      "category": "world",
+      "source_name": "France 24 - English",
+      "source_url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+      "published_at": "2026-12-18T06:57:24+00:00",
+      "fetched_at": "2026-12-18T15:26:27.337876+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Vào sáng thứ Sáu, ngày 18/12/2026, cây cầu Kerch – công trình chiến lược nối liền lãnh thổ Nga với bán đảo Crimea – đã trở thành mục tiêu của một đợt tấn công bằng thiết bị bay không người lái (drone) từ phía Ukraine. Thông tin này được xác nhận bởi người đứng đầu chính quyền do Moscow bổ nhiệm tại Crimea, ông Sergei Aksyonov. Vụ tấn công đã buộc Nga phải tạm thời đình chỉ hoạt động giao thông đường sắt trên cây cầu dài 19km này, dù Bộ Giao thông vận tải Nga sau đó thông báo dịch vụ đã được khôi phục.",
+        "Mặc dù các hình ảnh lan truyền trên mạng xã hội cho thấy một số dấu hiệu biến dạng và cháy sém tại các cấu trúc hỗ trợ, giới chức Nga, bao gồm Phó Thủ tướng Marat Khusnullin, khẳng định không có thiệt hại nghiêm trọng nào xảy ra đối với công trình. Cây cầu Kerch từ lâu đã được coi là biểu tượng quyền lực của Tổng thống Vladimir Putin tại khu vực này và là tuyến đường huyết mạch để Nga vận chuyển quân đội, nhiên liệu cùng vũ khí. Đối với Ukraine, việc phá hủy hoặc làm tê liệt cây cầu này là một mục tiêu quân sự chiến lược quan trọng nhằm cắt đứt nguồn tiếp tế của đối phương.",
+        "Đợt tấn công mới nhất diễn ra trong bối cảnh nhạy cảm khi cả hai bên đang chuẩn bị thực hiện các đợt ngừng bắn ngắn hạn vào dịp lễ Giáng sinh và Năm mới, vốn được Mỹ làm trung gian hòa giải. Trước đó, vào tháng 11, một cuộc tấn công tương tự đã làm sập một phần cầu đường bộ song song. Dù chính quyền Kyiv chưa đưa ra tuyên bố chính thức về vụ việc lần này, các nguồn tin quân sự Ukraine từ lâu đã khẳng định quyết tâm vô hiệu hóa cấu trúc này. Sự kiện này một lần nữa cho thấy dù các nỗ lực ngoại giao và trao đổi tù binh đang được triển khai, cuộc xung đột vẫn tiếp diễn gay gắt với các mục tiêu hạ tầng then chốt liên tục bị nhắm tới."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Ukraine tấn công cầu Kerch nối Nga với Crimea",
+      "meta_description": "Ukraine thực hiện đợt tấn công mới vào cầu Kerch, gây gián đoạn giao thông đường sắt, trong khi các bên chuẩn bị cho các đợt ngừng bắn dịp lễ cuối năm.",
+      "keywords": [
+        "Ukraine",
+        "Nga",
+        "cầu Kerch",
+        "Crimea",
+        "xung đột"
+      ],
+      "slug": "ukraine-tan-cong-cau-kerch-cang-thang-leo-thang-truoc-ky-nghi-le-f6ab5d43",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 373,
+      "display_source": true,
+      "source_urls": [
+        "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+        "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+        "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+        "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+        "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+        "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned"
+      ],
+      "source_references": [
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T06:57:24+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T13:22:23+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T12:30:46+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T09:30:56+00:00"
+        },
+        {
+          "name": "Ars Technica - All",
+          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+          "domain": "arstechnica.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "arstechnica.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T18:47:34+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T11:18:54+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ukraine tấn công cầu Kerch bằng drone vào sáng 18/12/2026, khiến giao thông đường sắt bị đình chỉ tạm thời.",
+          "source_urls": [
+            "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The Russian central bank kept its key rate on hold at 14 percent but flagged for potential increases in 2027 after inflation, fuelled by Ukrainian drone attacks on refineries ​and by ‌higher-than-planned military spending.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+              "snippet": "The Russian central bank kept its key rate on hold at 14 percent but flagged for potential increases in 2027 after inflation, fuelled by Ukrainian drone attacks on refineries ​and by ‌higher-than-planned military spending.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+              "page_sha256": "255a03a5e5580800822baffda00b1580740ac56b060e23200458969cdee90096",
+              "snippet_sha256": "f72a63686a5cbaba24371b523d98c810a4406731409c0afb92cfbdda15df9398",
+              "verified_at": "2026-12-18T15:26:27.337235+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Giới chức Nga khẳng định không có thiệt hại nghiêm trọng đối với cầu Kerch sau vụ tấn công.",
+          "source_urls": [
+            "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "ShareBy:FRANCE 24/Louise NORDSTROM/Anaelle JONAHThe Crimea bridge, also known as Kerch Bridge, connects the Russian mainland with the Crimean Peninsula.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+              "snippet": "ShareBy:FRANCE 24/Louise NORDSTROM/Anaelle JONAHThe Crimea bridge, also known as Kerch Bridge, connects the Russian mainland with the Crimean Peninsula.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+              "page_sha256": "255a03a5e5580800822baffda00b1580740ac56b060e23200458969cdee90096",
+              "snippet_sha256": "5c2fe7921106c4e804c06c47ec9cb9131174a72f6f92dfad11d0c82d1da509fa",
+              "verified_at": "2026-12-18T15:26:27.337235+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nga và Ukraine đã đồng ý về ba đợt ngừng bắn ngắn hạn trong dịp lễ Giáng sinh và Năm mới.",
+          "source_urls": [
+            "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Developed as an alternative to the US-made Patriot system, the new Franco-Italian SAMP/T air defence system, which Ukraine has said it will test, is designed to counter ballistic missiles using Aster missiles.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+              "snippet": "Developed as an alternative to the US-made Patriot system, the new Franco-Italian SAMP/T air defence system, which Ukraine has said it will test, is designed to counter ballistic missiles using Aster missiles.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+              "page_sha256": "255a03a5e5580800822baffda00b1580740ac56b060e23200458969cdee90096",
+              "snippet_sha256": "b3f74fa4cdd40762d5c75fb52fb9459459666c6b248dcf315b84d04709cc88e0",
+              "verified_at": "2026-12-18T15:26:27.337235+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh chiến lược của cầu Kerch trong cuộc xung đột và đặt sự kiện này trong mối tương quan với các nỗ lực ngừng bắn dịp cuối năm. Đồng thời, bài viết đối chiếu thông tin từ phía chính quyền do Nga bổ nhiệm và các báo cáo từ truyền thông quốc tế để cung cấp cái nhìn khách quan về mức độ thiệt hại.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T15:26:27.337991+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "19"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-18T15:26:27.339757+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 373,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1723
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "arstechnica.com",
+          "bbc.com",
+          "euronews.com",
+          "france24.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "luke-littler-huong-toi-cu-hat-trick-lich-su-tai-world-darts-championship-32f1c7b5",
+    "status": "READY",
+    "prepared_at": "2026-12-18T15:25:54.832687+00:00",
+    "expires_at": "2026-12-19T15:25:54.832687+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
+      "https://www.theguardian.com/sport/2026/dec/16/humphries-takes-first-step-on-pdc-world-darts-collision-course-with-littler",
+      "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "luke-littler-huong-toi-cu-hat-trick-lich-su-tai-world-darts-championship-32f1c7b5",
+      "title": "Luke Littler hướng tới cú hat-trick lịch sử tại World Darts Championship 2026/27",
+      "summary": "Đương kim vô địch Luke Littler đang bắt đầu hành trình bảo vệ ngôi vương tại giải World Darts Championship 2026/27 với mục tiêu trở thành tay ném thứ ba trong lịch sử giành ba danh hiệu liên tiếp.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
+      "published_at": "2026-12-18T14:14:00+00:00",
+      "fetched_at": "2026-12-18T15:26:42.781813+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Giải vô địch phi tiêu thế giới (World Darts Championship) 2026/27 đang diễn ra tại Alexandra Palace, London, thu hút sự chú ý lớn khi Luke Littler trở lại với mục tiêu giành chức vô địch lần thứ ba liên tiếp. Sau khi vượt qua Christian Kist với tỷ số 3-0 ở vòng mở màn, tay ném 19 tuổi này đang tiếp tục hành trình bảo vệ danh hiệu của mình.",
+        "Trong vòng hai, đối thủ của Littler là Adam Sevada. Trận đấu này dự kiến diễn ra vào Chủ nhật, ngày 20 tháng 12, lúc 4:15 chiều theo giờ ET (tương đương 9:15 tối giờ địa phương). Người hâm mộ có thể theo dõi trực tiếp toàn bộ các trận đấu của giải thông qua ứng dụng ESPN, đơn vị nắm giữ bản quyền phát sóng giải đấu kéo dài ba tuần này.",
+        "Nếu thành công đăng quang tại giải đấu năm nay, Littler sẽ ghi tên mình vào lịch sử với tư cách là tay ném thứ ba giành được danh hiệu cao quý nhất của môn phi tiêu từ ba lần trở lên, sánh ngang với những huyền thoại như Phil Taylor và Michael van Gerwen. Đây là cột mốc quan trọng đối với sự nghiệp của Littler, người đã có một năm 2026 đầy ấn tượng với các danh hiệu tại Masters, Premier League, UK Open và World Matchplay, dù gặp đôi chút khó khăn ở các giải đấu gần đây như World Grand Prix hay Grand Slam of Darts.",
+        "Giải đấu năm nay quy tụ nhiều tên tuổi lớn, trong đó có Luke Humphries – nhà vô địch năm 2024 – người cũng đang được kỳ vọng sẽ tạo ra cuộc đối đầu kịch tính với Littler tại vòng bán kết. Với thể thức thi đấu chia thành các phiên buổi sáng và buổi tối trong giai đoạn đầu, trước khi tập trung vào các trận đấu buổi tối ở những vòng cuối, giải đấu hứa hẹn sẽ mang đến nhiều diễn biến khó lường cho đến trận chung kết diễn ra vào ngày 3 tháng 1 năm 2027."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Lịch thi đấu Luke Littler tại World Darts Championship 2026/27",
+      "meta_description": "Cập nhật lịch thi đấu, kết quả và thông tin về hành trình bảo vệ ngôi vương của Luke Littler tại giải vô địch phi tiêu thế giới 2026/27.",
+      "keywords": [
+        "Luke Littler",
+        "World Darts Championship",
+        "phi tiêu",
+        "lịch thi đấu"
+      ],
+      "slug": "luke-littler-huong-toi-cu-hat-trick-lich-su-tai-world-darts-championship-32f1c7b5",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 354,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
+        "https://www.theguardian.com/sport/2026/dec/16/humphries-takes-first-step-on-pdc-world-darts-collision-course-with-littler",
+        "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/sport/2026/dec/16/humphries-takes-first-step-on-pdc-world-darts-collision-course-with-littler",
+        "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T14:14:00+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/16/humphries-takes-first-step-on-pdc-world-darts-collision-course-with-littler",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T23:36:13+00:00"
+        },
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T14:36:42+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Luke Littler đang hướng tới chức vô địch World Darts Championship lần thứ ba liên tiếp.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Here is how Luke Littler has performed at the World Darts Championship each year:",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
+              "snippet": "Here is how Luke Littler has performed at the World Darts Championship each year:",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
+              "page_sha256": "b944771d4460e23ef150ce05decb11e0dbc14132b858d80dc202b160c8524a04",
+              "snippet_sha256": "d2af1e70bfc12d76fb50e20a4aeded7bc45384c08b034f63eb79cc03677fbd20",
+              "verified_at": "2026-12-18T15:26:42.781325+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trận đấu vòng hai của Luke Littler gặp Adam Sevada diễn ra vào ngày 20 tháng 12.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Luke Littler continues the defense of his title against Adam Sevada in the second round of the tournament.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
+              "snippet": "Luke Littler continues the defense of his title against Adam Sevada in the second round of the tournament.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
+              "page_sha256": "b944771d4460e23ef150ce05decb11e0dbc14132b858d80dc202b160c8524a04",
+              "snippet_sha256": "4fc5d3001346aacd002fa3fd0ce7351b8faca1a948d12c2dc27cb0a37d129023",
+              "verified_at": "2026-12-18T15:26:42.781325+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Giải World Darts Championship 2026/27 diễn ra từ ngày 11 tháng 12 đến ngày 3 tháng 1.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "World Darts Championship 2026/27 schedule",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
+              "snippet": "World Darts Championship 2026/27 schedule",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
+              "page_sha256": "b944771d4460e23ef150ce05decb11e0dbc14132b858d80dc202b160c8524a04",
+              "snippet_sha256": "cac074317a765b6baea61a04e71c9737b67e34ca1b1632e53c044228190d7f7b",
+              "verified_at": "2026-12-18T15:26:42.781325+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp lịch thi đấu cụ thể của Luke Littler và bối cảnh lịch sử của giải đấu. Đồng thời làm rõ áp lực thành tích và các đối thủ tiềm năng của đương kim vô địch trong hành trình bảo vệ ngôi vương.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T15:26:42.781916+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "15",
+        "19",
+        "2024",
+        "2026",
+        "27",
+        "4",
+        "9"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-18T15:26:42.783038+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 354,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1649
+        },
+        "independent_domains": [
+          "bbc.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
