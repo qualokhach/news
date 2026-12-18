@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "2be4de594a23df8f0040",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T01:03:30.458313+00:00",
     "expires_at": "2026-12-21T01:00:35.237578+00:00",
     "category_hint": "technology",
@@ -725,11 +725,12 @@
       ]
     },
     "research_ready_at": "2026-12-18T01:03:30.458334+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "google-oi-mat-chi-trich-va-an-phat-lich-su-lien-quan-en-viec-tich-hop-ai-288a16f6"
   },
   {
     "queue_id": "46a3e55e901a43f8514b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T01:03:28.502330+00:00",
     "expires_at": "2026-12-21T01:00:35.237578+00:00",
     "category_hint": "vietnam",
@@ -1638,11 +1639,12 @@
       ]
     },
     "research_ready_at": "2026-12-18T01:03:28.502352+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ha-anh-tuan-ky-niem-20-nam-ca-hat-voi-concert-circus-of-friends-32dffd8e"
   },
   {
     "queue_id": "0158833af8d56014a0c3",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T01:03:09.637779+00:00",
     "expires_at": "2026-12-21T01:00:35.237578+00:00",
     "category_hint": "sports",
@@ -2296,7 +2298,8 @@
       ]
     },
     "research_ready_at": "2026-12-18T01:03:09.637801+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "australia-va-new-zealand-tiep-tuc-ngay-thi-au-thu-hai-tran-test-tai-adel-4bae8d39"
   },
   {
     "queue_id": "2abecd3b6ad17bb824be",
@@ -85367,5 +85370,699 @@
       "origin": "auto"
     },
     "result_reason": "Candidate freshness window expired before publication"
+  },
+  {
+    "queue_id": "google-oi-mat-chi-trich-va-an-phat-lich-su-lien-quan-en-viec-tich-hop-ai-288a16f6",
+    "status": "READY",
+    "prepared_at": "2026-12-18T01:03:52.933932+00:00",
+    "expires_at": "2026-12-19T01:03:52.933932+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+      "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+      "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+      "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+    ],
+    "article": {
+      "id": "google-oi-mat-chi-trich-va-an-phat-lich-su-lien-quan-en-viec-tich-hop-ai-288a16f6",
+      "title": "Google đối mặt chỉ trích và án phạt lịch sử liên quan đến việc tích hợp AI cho trẻ em",
+      "summary": "Báo cáo mới dựa trên tài liệu pháp lý cho thấy Google đã lường trước những phản ứng tiêu cực khi ép buộc đưa Gemini vào môi trường học đường và tài khoản trẻ em trước khi phải ký thỏa thuận dàn xếp 1 tỷ USD với FTC.",
+      "category": "technology",
+      "source_name": "Engadget - All",
+      "source_url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+      "published_at": "2026-12-18T00:09:49+00:00",
+      "fetched_at": "2026-12-18T01:03:59.066068+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Những tài liệu nội bộ được công bố gần đây thông qua một vụ kiện pháp lý cho thấy Google từng nắm rõ những rủi ro và dự đoán trước sự phản ứng dữ dội từ phụ huynh cũng như các cơ quan quản lý giáo dục khi tích hợp trí tuệ nhân tạo Gemini vào các tài khoản của trẻ em.",
+        "Theo các tài liệu này, ngay từ quá trình lập kế hoạch đưa công nghệ AI tiếp cận người dùng nhỏ tuổi, các cuộc phỏng vấn do chính công ty thực hiện vào năm 2023 đã ghi nhận nhiều lo ngại từ phía phụ huynh. Họ bày tỏ sự bất an rằng các công cụ tóm tắt tự động có thể làm giảm khả năng tư duy phản biện của học sinh và khiến trẻ ít tham khảo nhiều nguồn thông tin khác nhau. Một phó chủ tịch phụ trách mảng giáo dục của Google khi đó cũng từng đưa ra cảnh báo về tiềm ẩn rủi ro rất lớn khi thúc đẩy đưa Gemini vào chương trình học phổ thông.",
+        "Bất chấp những cảnh báo nội bộ, công ty vẫn tiến hành kích hoạt Gemini làm mặc định trong các tài khoản giám sát dành cho trẻ em dưới 13 tuổi và mở rộng sang tài khoản giáo dục. Các chiến lược mở rộng này diễn ra trong bối cảnh nội bộ công ty thiên về xu hướng thúc đẩy tăng trưởng mạnh mẽ hơn. Việc thông báo các thay đổi quan trọng này chủ yếu qua email cũng dẫn đến thực tế là rất ít quản lý nhà trường mở thông báo theo dõi từ hãng.",
+        "Sức ép gia tăng mạnh mẽ khi Google đưa ra yêu cầu buộc các trường học phải chấp nhận tích hợp AI nếu muốn tiếp tục sử dụng công cụ tìm kiếm. Điều này vấp phải làn sóng phản đối quyết liệt từ nhiều hệ thống trường công lập lớn tại Mỹ như Los Angeles và New York, đồng thời hứng chịu các vụ kiện tập thể từ phụ huynh ở nhiều bang.",
+        "Sự việc đã khép lại bằng một thỏa thuận dàn xếp lịch sử trị giá 1 tỷ USD giữa Google và Ủy ban Thương mại Liên bang Mỹ, đánh dấu khoản phạt lớn nhất liên quan đến luật bảo vệ quyền riêng tư trực tuyến của trẻ em. Theo thỏa thuận, hãng công nghệ phải nhượng bộ, cho phép phụ huynh và nhà trường tùy chọn tắt các tính năng trí tuệ nhân tạo trên công cụ tìm kiếm."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Google biết trước phản ứng dữ dội khi ép buộc đưa Gemini vào trường họ",
+      "meta_description": "Tài liệu nội bộ bị phơi bày cho thấy Google đã lường trước sự phản đối từ phụ huynh và trường học trước khi vướng vào vụ kiện FTC và án phạt 1 tỷ USD.",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "FTC",
+        "AI trong trường học",
+        "phụ huynh"
+      ],
+      "slug": "google-oi-mat-chi-trich-va-an-phat-lich-su-lien-quan-en-viec-tich-hop-ai-288a16f6",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 432,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+        "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+        "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+        "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+        "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+        "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+        "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+        "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+        "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+        "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T00:09:49+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T21:48:39+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T22:01:42+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T21:15:58+00:00"
+        },
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T17:39:53+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T16:49:08+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Google biết rõ phụ huynh và trường học sẽ không thích việc Gemini bị ép buộc triển khai cho trẻ em, theo báo cáo từ New York Times dựa trên tài liệu vụ kiện FTC.",
+          "source_urls": [
+            "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Google knew that parents and schools wouldn't like Gemini being deployed to kids,according to a report fromThe New York Timeslooking at documents cited in therecently settled FTC complaintagainst the company.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+              "snippet": "Google knew that parents and schools wouldn't like Gemini being deployed to kids,according to a report fromThe New York Timeslooking at documents cited in therecently settled FTC complaintagainst the company.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+              "page_sha256": "d0e57e937e1d4f7f5d3f9d719336b9824e58f6f291b1f73f17bcd33496046d55",
+              "snippet_sha256": "d28e5362b81270a690a4a9c3c8a8822712cf737de5920c13f21054502077a3ca",
+              "verified_at": "2026-12-18T01:03:59.065624+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Phụ huynh từng nêu lo ngại về AI ảnh hưởng tư duy phản biện trong các cuộc phỏng vấn do Google thực hiện vào năm 2023.",
+          "source_urls": [
+            "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Parents first raised concerns about the effects of generative AI in interviews conducted by Google in 2023 as it worked on plans to introduce its AI to younger users,The New York Timeswrites.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+              "snippet": "Parents first raised concerns about the effects of generative AI in interviews conducted by Google in 2023 as it worked on plans to introduce its AI to younger users,The New York Timeswrites.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+              "page_sha256": "d0e57e937e1d4f7f5d3f9d719336b9824e58f6f291b1f73f17bcd33496046d55",
+              "snippet_sha256": "6929d31ece9272e03898b3d4788aac31a67ba6d2fac0a1c401c85dae601fbc8f",
+              "verified_at": "2026-12-18T01:03:59.065624+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Google đồng ý trả 1 tỷ USD để dàn xếp với FTC và hứa cung cấp phiên bản Tìm kiếm không có AI.",
+          "source_urls": [
+            "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "list 1 of 4US parents sue Google demanding removal of Gemini AI from schools",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+              "snippet": "list 1 of 4US parents sue Google demanding removal of Gemini AI from schools",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+              "page_sha256": "d209b671fadd265b6848cb735999e705e1bdf4eec91bcb76d7a74242323e5be6",
+              "snippet_sha256": "aaefff2c70cc7f87c7a582f8cfcd4ef0ac2194a42417541ce84255be1bc0b56e",
+              "verified_at": "2026-12-18T01:03:59.065624+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh tài liệu nội bộ và các cảnh báo ban đầu của Google trước khi vướng vào án phạt kỷ lục từ FTC. Phân tích kết nối giữa chiến lược mở rộng sản phẩm và phản ứng thực tế từ các cơ quan quản lý giáo dục.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T01:03:59.066153+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "13",
+        "2023"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-18T01:03:59.067383+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 432,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1929
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "engadget.com",
+          "npr.org",
+          "techcrunch.com",
+          "theverge.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "ha-anh-tuan-ky-niem-20-nam-ca-hat-voi-concert-circus-of-friends-32dffd8e",
+    "status": "READY",
+    "prepared_at": "2026-12-18T01:03:52.933932+00:00",
+    "expires_at": "2026-12-19T01:03:52.933932+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
+      "https://dantri.com.vn/giai-tri/quoc-thien-hoa-minzy-cat-tieng-hat-hao-hung-tai-cot-co-ha-noi-20261218013813224.htm",
+      "https://thanhnien.vn/ha-anh-tuan-tuoi-42-trai-nghiem-lon-len-de-cai-toi-dan-be-lai-185261218005626152.htm"
+    ],
+    "article": {
+      "id": "ha-anh-tuan-ky-niem-20-nam-ca-hat-voi-concert-circus-of-friends-32dffd8e",
+      "title": "Hà Anh Tuấn kỷ niệm 20 năm ca hát với concert 'Circus Of Friends'",
+      "summary": "Trong ngày sinh nhật tuổi 42, ca sĩ Hà Anh Tuấn đã tổ chức đêm nhạc Circus Of Friends tại TP.HCM, đánh dấu cột mốc hai thập kỷ hoạt động âm nhạc chuyên nghiệp cùng 2.000 khán giả.",
+      "category": "vietnam",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
+      "published_at": "2026-12-18T00:47:00+00:00",
+      "fetched_at": "2026-12-18T01:04:08.808092+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Đúng dịp sinh nhật tuổi 42, nam ca sĩ Hà Anh Tuấn đã tổ chức đêm nhạc mang tên Circus Of Friends tại Rạp Xiếc và biểu diễn đa năng Phú Thọ, TP.HCM. Sự kiện diễn ra vào tối 17-12, thu hút khoảng 2.000 khán giả tham gia và đánh dấu mốc son 20 năm hoạt động ca hát chuyên nghiệp kể từ cuộc thi Sao Mai - Điểm hẹn 2006.",
+        "Không chỉ là một đêm biểu diễn kỷ niệm thông thường, Circus Of Friends được thiết kế như một không gian hội ngộ, nơi nam ca sĩ nhìn lại hành trình hai thập kỷ qua. Chia sẻ với người hâm mộ, Hà Anh Tuấn bày tỏ niềm tự hào lớn nhất của anh không nằm ở những sân khấu lớn hay số lượng concert đã thực hiện, mà là khả năng mang theo khán giả trong mỗi cuộc hẹn âm nhạc suốt nhiều năm qua.",
+        "Trong chương trình, nam ca sĩ đã mang đến nhiều cung bậc cảm xúc khi kết hợp giữa các tiết mục âm nhạc và những câu chuyện chiêm nghiệm cá nhân. Điểm nhấn đáng chú ý là phần tri ân cố nghệ sĩ Ngọc Tân qua ca khúc Khoảnh khắc, nơi giọng hát trực tiếp của Hà Anh Tuấn hòa quyện cùng bản thu âm của thế hệ đi trước trên nền dương cầm của Giám đốc âm nhạc Nguyễn Hữu Vượng. Sự xuất hiện bất ngờ của ca sĩ Hồng Nhung trong các nhạc phẩm Cho em một ngày và Yêu em càng làm sâu sắc thêm bầu không khí gắn kết của đêm nhạc.",
+        "Bên cạnh đó, chương trình cũng nhắc lại những dự định âm nhạc từng được cất giữ qua nhiều năm như album Ba ngày hát, ghi lại các bản thu acoustic thực hiện sau khi nam ca sĩ trở về từ nước ngoài trước thềm bước chân vào con đường chuyên nghiệp. Việc công bố các dự án này được xem là cách Hà Anh Tuấn đối diện với tuổi trẻ và tìm lại cảm xúc nguyên sơ. Khép lại đêm diễn, sự đồng hành của cộng đồng khán giả tiếp tục khẳng định giá trị bền vững trong hành trình nghệ thuật của nam ca sĩ."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Hà Anh Tuấn kỷ niệm 20 năm ca hát tại TP.HCM",
+      "meta_description": "Hà Anh Tuấn tổ chức concert Circus Of Friends đánh dấu 20 năm ca hát đúng dịp sinh nhật tuổi 42 tại TP.HCM với 2.000 khán giả tham dự.",
+      "keywords": [
+        "Hà Anh Tuấn",
+        "Circus Of Friends",
+        "20 năm ca hát",
+        "đêm nhạc"
+      ],
+      "slug": "ha-anh-tuan-ky-niem-20-nam-ca-hat-voi-concert-circus-of-friends-32dffd8e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 379,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
+        "https://dantri.com.vn/giai-tri/quoc-thien-hoa-minzy-cat-tieng-hat-hao-hung-tai-cot-co-ha-noi-20261218013813224.htm",
+        "https://thanhnien.vn/ha-anh-tuan-tuoi-42-trai-nghiem-lon-len-de-cai-toi-dan-be-lai-185261218005626152.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/giai-tri/quoc-thien-hoa-minzy-cat-tieng-hat-hao-hung-tai-cot-co-ha-noi-20261218013813224.htm",
+        "https://thanhnien.vn/ha-anh-tuan-tuoi-42-trai-nghiem-lon-len-de-cai-toi-dan-be-lai-185261218005626152.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T00:47:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/giai-tri/quoc-thien-hoa-minzy-cat-tieng-hat-hao-hung-tai-cot-co-ha-noi-20261218013813224.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T00:03:03+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/ha-anh-tuan-tuoi-42-trai-nghiem-lon-len-de-cai-toi-dan-be-lai-185261218005626152.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T23:19:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Đúng ngày sinh nhật, Hà Anh Tuấn thực hiện concert Circus Of Friends tại TP.HCM, đánh dấu 20 năm ca hát.",
+          "source_urls": [
+            "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đúng ngày sinh nhật, Hà Anh Tuấn thực hiện concert Circus Of Friends tại TP.HCM, đánh dấu 20 năm ca hát.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
+              "snippet": "Đúng ngày sinh nhật, Hà Anh Tuấn thực hiện concert Circus Of Friends tại TP.HCM, đánh dấu 20 năm ca hát.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
+              "page_sha256": "38a53d4d0089c9a0e834c39a23cad2865a0435362b054df7646dcc9941b609ea",
+              "snippet_sha256": "b3370b7e15f562538b0e0f41fdc762500b845e610bd3c027dc4d95b999ba9b7d",
+              "verified_at": "2026-12-18T01:04:08.807630+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hà Anh Tuấn cùng 2.000 khán giả hội ngộ tại Rạp Xiếc và Biểu diễn đa năng Phú Thọ (TP.HCM) trong exclusive concert Circus Of Friends vào tối 17-12.",
+          "source_urls": [
+            "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Hà Anh Tuấncùng 2.000 khán giả hội ngộ tại Rạp Xiếc và Biểu diễn đa năng Phú Thọ (TP.HCM) trong exclusive concert Circus Of Friends vào tối 17-12.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
+              "snippet": "Hà Anh Tuấncùng 2.000 khán giả hội ngộ tại Rạp Xiếc và Biểu diễn đa năng Phú Thọ (TP.HCM) trong exclusive concert Circus Of Friends vào tối 17-12.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
+              "page_sha256": "38a53d4d0089c9a0e834c39a23cad2865a0435362b054df7646dcc9941b609ea",
+              "snippet_sha256": "0459b35443c098c59259a5aeb6228e606716c9ccd396a869f50328715c3c1623",
+              "verified_at": "2026-12-18T01:04:08.807630+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nam ca sĩ diễn Khoảnh khắc để tri ân cố nghệ sĩ Ngọc Tân, kết hợp giọng hát trực tiếp với bản thu âm của cố nghệ sĩ trên nền dương cầm của Giám đốc âm nhạc Nguyễn Hữu Vượng.",
+          "source_urls": [
+            "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Trên nền dương cầm của Giám đốc âm nhạc Nguyễn Hữu Vượng, giọng hát trực tiếp của Hà Anh Tuấn được kết hợp với bản thu âm của cố nghệ sĩ, tạo nên cuộc hội ngộ đặc biệt giữa hai thế hệ.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
+              "snippet": "Trên nền dương cầm của Giám đốc âm nhạc Nguyễn Hữu Vượng, giọng hát trực tiếp của Hà Anh Tuấn được kết hợp với bản thu âm của cố nghệ sĩ, tạo nên cuộc hội ngộ đặc biệt giữa hai thế hệ.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
+              "page_sha256": "38a53d4d0089c9a0e834c39a23cad2865a0435362b054df7646dcc9941b609ea",
+              "snippet_sha256": "d6dbb7a8322394988b377c498a8f5e3be66fb21cad3db05806a2cbbefb05ed77",
+              "verified_at": "2026-12-18T01:04:08.807630+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết giải thích chi tiết cột mốc 20 năm ca hát của ca sĩ Hà Anh Tuấn thông qua concert Circus Of Friends. Bối cảnh sự nghiệp từ Sao Mai - Điểm hẹn 2006 đến các dự án âm nhạc cá nhân được đặt cạnh nhau để làm rõ giá trị của sự đồng hành cùng khán giả.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T01:04:08.808159+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2.000",
+        "20",
+        "2006",
+        "42"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-18T01:04:08.809081+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 379,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1701
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "tuoitre.vn"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "australia-va-new-zealand-tiep-tuc-ngay-thi-au-thu-hai-tran-test-tai-adel-4bae8d39",
+    "status": "READY",
+    "prepared_at": "2026-12-18T01:03:52.933932+00:00",
+    "expires_at": "2026-12-19T01:03:52.933932+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+      "https://www.skysports.com/cricket/news/12040/13624736/new-zealand-in-control-vs-australia-until-mitchell-starc-takes-two-quick-wickets-in-second-test-in-adelaide"
+    ],
+    "article": {
+      "id": "australia-va-new-zealand-tiep-tuc-ngay-thi-au-thu-hai-tran-test-tai-adel-4bae8d39",
+      "title": "Australia và New Zealand tiếp tục ngày thi đấu thứ hai trận Test tại Adelaide Oval",
+      "summary": "Ngày thi đấu thứ hai trận Test thứ hai giữa Australia và New Zealand diễn ra tại Adelaide Oval với những diễn biến mới trong bối cảnh New Zealand duy trì thế trận từ ngày đầu tiên.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+      "published_at": "2026-12-18T00:54:04+00:00",
+      "fetched_at": "2026-12-18T01:04:13.251256+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trận Test thứ hai giữa đội tuyển cricket Australia và New Zealand bước sang ngày thi đấu thứ hai tại sân vận động Adelaide Oval, tiếp nối chuỗi diễn biến căng thẳng của loạt trận xuyên biển Tasman.",
+        "Trong buổi sáng ngày thi đấu thứ hai, điều kiện thời tiết tại Adelaide khá mát mẻ với nhiệt độ dự báo cao nhất khoảng 29 độ C, tạo thuận lợi hơn cho các vận động viên so với những ngày tới. Bộ đôi batsman Daryl Mitchell và Tom Blundell bước ra sân tiếp tục gánh vác hàng công cho New Zealand sau khi đội khách khép lại ngày thi đấu đầu tiên với tỷ số 240-4 sau 87 ô vuông.",
+        "Hàng bowling của Australia sớm thể hiện sự quyết tâm với sự góp mặt của Michael Neser ngay từ đầu ngày với trái bóng còn khá mới. Dù vậy, áp lực tạo ra từ các đợt ném bóng đòi hỏi sự tập trung cao độ từ phía New Zealand khi họ tìm cách củng cố lợi thế đã thiết lập từ ngày khai mạc với sự tự tin từ các trụ cột như Tom Latham và Devon Conway."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Australia và New Zealand đấu Test thứ hai ngày hai tại Adelaide",
+      "meta_description": "Cập nhật diễn biến ngày thi đấu thứ hai trận Test thứ hai giữa đội tuyển cricket Australia và New Zealand tại Adelaide Oval.",
+      "keywords": [
+        "Australia",
+        "New Zealand",
+        "Test cricket",
+        "Adelaide Oval",
+        "Mitchell Starc"
+      ],
+      "slug": "australia-va-new-zealand-tiep-tuc-ngay-thi-au-thu-hai-tran-test-tai-adel-4bae8d39",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 197,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+        "https://www.skysports.com/cricket/news/12040/13624736/new-zealand-in-control-vs-australia-until-mitchell-starc-takes-two-quick-wickets-in-second-test-in-adelaide"
+      ],
+      "source_links": [
+        "https://www.skysports.com/cricket/news/12040/13624736/new-zealand-in-control-vs-australia-until-mitchell-starc-takes-two-quick-wickets-in-second-test-in-adelaide"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T00:54:04+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/cricket/news/12040/13624736/new-zealand-in-control-vs-australia-until-mitchell-starc-takes-two-quick-wickets-in-second-test-in-adelaide",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T09:30:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Trận Test thứ hai giữa Australia và New Zealand diễn ra ngày thứ hai tại Adelaide Oval.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Follow for live updatesPhotograph: James Elsby/APView image in fullscreenMichael Neser bowls during play on day two of the second men’s Test between Australia and New Zealand at Adelaide Oval.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+              "snippet": "Follow for live updatesPhotograph: James Elsby/APView image in fullscreenMichael Neser bowls during play on day two of the second men’s Test between Australia and New Zealand at Adelaide Oval.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+              "page_sha256": "8303212ea504bb28d74f4726678621b189746ffce303b6704bf724aa543668f8",
+              "snippet_sha256": "26cfee78bb40330f0cb5ac8a8ca52ae1641fae96fa5582126bc2ced45adbc695",
+              "verified_at": "2026-12-18T01:04:13.250866+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Daryl Mitchell và Tom Blundell tiếp tục ra sân thi đấu cho New Zealand.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "87th over: New Zealand 240-4 (Mitchell 24, Blundell 2)It is Neser to start us off, with a relatively new ball.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+              "snippet": "87th over: New Zealand 240-4 (Mitchell 24, Blundell 2)It is Neser to start us off, with a relatively new ball.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+              "page_sha256": "8303212ea504bb28d74f4726678621b189746ffce303b6704bf724aa543668f8",
+              "snippet_sha256": "a2cd72529a94c7d5b701bfa1919889281a0b73e3067d7aa85c079eeea0eb62d0",
+              "verified_at": "2026-12-18T01:04:13.250866+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Thời tiết tại Adelaide Oval có nhiệt độ dự báo cao nhất là 29 độ C vào buổi chiều.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "It’s actually quite cool in the shade so far this morning, though it’s warming up in the sun, and the forecast High is only 29 this afternoon.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+              "snippet": "It’s actually quite cool in the shade so far this morning, though it’s warming up in the sun, and the forecast High is only 29 this afternoon.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+              "page_sha256": "8303212ea504bb28d74f4726678621b189746ffce303b6704bf724aa543668f8",
+              "snippet_sha256": "e4b25b47e8229f7bf13570f29c09a4d7cae59b7197d0ffd2c8daa3ea6e8bdfc0",
+              "verified_at": "2026-12-18T01:04:13.250866+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp diễn biến sáng ngày thứ hai của trận Test giữa Australia và New Zealand, làm nổi bật điều kiện thời tiết tại Adelaide Oval và tình hình lực lượng trên sân. Qua đó, thông tin cung cấp cái nhìn chi tiết về nhịp độ thi đấu tiếp theo sau ngày đầu nhiều biến động.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T01:04:13.251305+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "240",
+        "29",
+        "4",
+        "87"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-18T01:04:13.251840+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 197,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 911
+        },
+        "independent_domains": [
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
