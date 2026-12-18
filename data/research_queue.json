@@ -2362,7 +2362,7 @@
   },
   {
     "queue_id": "66742395e15ef1be820e",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T15:25:20.046504+00:00",
     "expires_at": "2026-12-21T15:23:05.839836+00:00",
     "category_hint": "sports",
@@ -3146,7 +3146,8 @@
       ]
     },
     "research_ready_at": "2026-12-18T15:25:20.046526+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ket-qua-boc-tham-vong-knock-out-uefa-women-s-champions-league-thu-thach--7f8d0496"
   },
   {
     "queue_id": "eaed1634b1bcf0f99018",
@@ -86111,7 +86112,7 @@
   },
   {
     "queue_id": "meta-that-bai-trong-vu-kien-chong-lai-quy-inh-xu-phat-cua-ofcom-fb6a513e",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-18T15:25:54.832687+00:00",
     "expires_at": "2026-12-19T15:25:54.832687+00:00",
     "source_urls": [
@@ -86129,7 +86130,7 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T15:20:54+00:00",
       "fetched_at": "2026-12-18T15:26:11.643303+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-18T15:58:20.697020+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -86325,29 +86326,39 @@
         "18"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-18T15:26:11.645032+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-18T15:58:20.697020+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 394,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1801
-        },
-        "independent_domains": [
-          "bbc.com",
-          "cnbc.com",
-          "engadget.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1801,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "cnbc.com",
+            "engadget.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-18 22:58"
+    },
+    "published_at": "2026-12-18T15:58:20.697020+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "ukraine-tan-cong-cau-kerch-cang-thang-leo-thang-truoc-ky-nghi-le-f6ab5d43",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-18T15:25:54.832687+00:00",
     "expires_at": "2026-12-19T15:25:54.832687+00:00",
     "source_urls": [
@@ -86367,7 +86378,7 @@
       "source_url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
       "published_at": "2026-12-18T06:57:24+00:00",
       "fetched_at": "2026-12-18T15:26:27.337876+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-18T15:58:20.697020+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -86600,31 +86611,41 @@
         "19"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-18T15:26:27.339757+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-18T15:58:20.697020+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 373,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1723
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "arstechnica.com",
-          "bbc.com",
-          "euronews.com",
-          "france24.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1723,
+          "source_access": [
+            {
+              "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "arstechnica.com",
+            "bbc.com",
+            "euronews.com",
+            "france24.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-18 22:58"
+    },
+    "published_at": "2026-12-18T15:58:20.697020+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "luke-littler-huong-toi-cu-hat-trick-lich-su-tai-world-darts-championship-32f1c7b5",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-18T15:25:54.832687+00:00",
     "expires_at": "2026-12-19T15:25:54.832687+00:00",
     "source_urls": [
@@ -86641,7 +86662,7 @@
       "source_url": "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
       "published_at": "2026-12-18T14:14:00+00:00",
       "fetched_at": "2026-12-18T15:26:42.781813+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-18T15:58:20.697020+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -86823,23 +86844,288 @@
         "9"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-18T15:26:42.783038+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-18T15:58:20.697020+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 354,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1649
-        },
-        "independent_domains": [
-          "bbc.com",
-          "sportingnews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1649,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-18 22:58"
+    },
+    "published_at": "2026-12-18T15:58:20.697020+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "ket-qua-boc-tham-vong-knock-out-uefa-women-s-champions-league-thu-thach--7f8d0496",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-18T15:57:48.272563+00:00",
+    "expires_at": "2026-12-19T15:57:48.272563+00:00",
+    "source_urls": [
+      "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash",
+      "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents"
+    ],
+    "article": {
+      "id": "ket-qua-boc-tham-vong-knock-out-uefa-women-s-champions-league-thu-thach--7f8d0496",
+      "title": "Kết quả bốc thăm vòng knock-out UEFA Women's Champions League: Thử thách lớn cho các đại diện Anh",
+      "summary": "Lễ bốc thăm vòng play-off knock-out UEFA Women's Champions League xác định các cặp đấu đáng chú ý, trong đó Arsenal gặp PSG và Man City chạm trán Benfica trước thềm vòng tứ kết.",
+      "category": "sports",
+      "source_name": "BBC News - Top Stories",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T12:57:18+00:00",
+      "fetched_at": "2026-12-18T15:58:18.897687+00:00",
+      "appnho_published_at": "2026-12-18T15:58:20.697020+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Lễ bốc thăm vòng loại trực tiếp UEFA Women's Champions League vừa chính thức ấn định lộ trình cho các câu lạc bộ bước vào giai đoạn quyết định của mùa giải. Điểm nhấn của vòng play-off sắp tới là những màn so tài nảy lửa giữa các đội bóng hàng đầu châu Âu nhằm tranh suất vào tứ kết.",
+        "Cụ thể, Arsenal sẽ phải đối đầu với Paris Saint-Germain ở loạt trận play-off. Đội bóng nước Anh giành vị trí thứ bảy ở giai đoạn vòng bảng gồm 18 đội. Nếu vượt qua đại diện nước Pháp, Pháo thủ sẽ tiến vào tứ kết để chạm trán Bayern Munich. Trong khi đó, Manchester City kết thúc vòng bảng ở vị trí thứ sáu và sẽ đọ sức với Benfica. Nếu giành chiến thắng, Man City nhiều khả năng phải đối đầu với nhà đương kim vô địch Barcelona ở vòng đấu tiếp theo.",
+        "Ở một diễn biến khác, Chelsea là đại diện Anh duy nhất giành vé đi tiếp trực tiếp vào tứ kết nhờ nằm trong top bốn đội dẫn đầu sau giai đoạn vòng bảng. The Blues sẽ chờ gặp đội thắng trong cặp đấu play-off giữa Roma và Real Madrid. Các trận lượt đi của vòng play-off sẽ diễn ra vào đầu tháng 2, trong khi các trận lượt về diễn ra một tuần sau đó trước khi vòng tứ kết khởi tranh vào cuối tháng 3.",
+        "Trận chung kết của giải đấu năm nay được ấn định tổ chức tại sân vận động Stadion Narodowy ở Warsaw, Ba Lan vào tháng 5. Ngoại trừ trận chung kết diễn ra một lượt, tất cả các cặp đấu trong giai đoạn knock-out đều thi đấu theo thể thức lượt đi và lượt về trên sân nhà và sân khách để tìm ra nhà vô địch châu Âu."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Ket qua boc tham vong knock-out UWCL: Arsenal dau PSG, Man City gap Be",
+      "meta_description": "Cap nhat ket qua boc tham vong play-off va tu ket UEFA Women's Champions League, khi Arsenal va Manchester City doi dien nhung thu thach lon.",
+      "keywords": [
+        "UWCL",
+        "Arsenal",
+        "Manchester City",
+        "Chelsea",
+        "bong da nu chau Au"
+      ],
+      "slug": "ket-qua-boc-tham-vong-knock-out-uefa-women-s-champions-league-thu-thach--7f8d0496",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 310,
+      "display_source": true,
+      "source_urls": [
+        "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash",
+        "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents"
+      ],
+      "source_links": [
+        "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash",
+        "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents"
+      ],
+      "source_references": [
+        {
+          "name": "CBS Sports - Soccer",
+          "url": "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash",
+          "domain": "cbssports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cbssports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T14:15:30+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T12:57:18+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T12:35:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Arsenal sẽ đối đầu với Paris Saint-Germain ở vòng play-off loại trực tiếp của Women's Champions League.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "3b1133de00238a3f391b6b5425dd667eab6110cd2adf816f954e81a370342d7f",
+              "snippet_sha256": "5f35b3728229d35b48fc4cb798b21bc0d9624e875ce6d23c42c414d6af27e3ed",
+              "verified_at": "2026-12-18T15:58:18.897195+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Manchester City kết thúc vòng bảng ở vị trí thứ sáu và sẽ chạm trán Benfica ở vòng play-off.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Meanwhile, Manchester City ended the league phase in sixth place so will also go through the play-offs, coming up against Benfica.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Meanwhile, Manchester City ended the league phase in sixth place so will also go through the play-offs, coming up against Benfica.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "3b1133de00238a3f391b6b5425dd667eab6110cd2adf816f954e81a370342d7f",
+              "snippet_sha256": "adda9c7abbbf3557196db4d9eed4ce05c7990d4a13d9cfa01d9cdeb1d0a1e2ae",
+              "verified_at": "2026-12-18T15:58:18.897195+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chelsea là đội bóng Anh duy nhất lọt vào top bốn vòng bảng và giành vé trực tiếp vào tứ kết, gặp đội thắng giữa Roma và Real Madrid.",
+          "source_urls": [
+            "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Lyon, meanwhile, await either Paris FC or Juventus and Chelsea will take on Roma or Real Madrid.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash",
+              "snippet": "Lyon, meanwhile, await either Paris FC or Juventus and Chelsea will take on Roma or Real Madrid.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash",
+              "page_sha256": "112632195f35e90823223b4a9bd90633475695ec2690ebff79f1895c22652353",
+              "snippet_sha256": "072f052106c0c6cb5fc34617326c98de6384cbdf1bf130ff5e088aa4d789fc21",
+              "verified_at": "2026-12-18T15:58:18.897195+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các trận đấu play-off diễn ra vào tháng 2 và tứ kết bắt đầu vào cuối tháng 3, trận chung kết tổ chức tại Stadion Narodowy ở Warsaw, Ba Lan vào tháng 5.",
+          "source_urls": [
+            "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "May 2027:final at Stadion Narodowy in Warsaw, Poland",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash",
+              "snippet": "May 2027:final at Stadion Narodowy in Warsaw, Poland",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash",
+              "page_sha256": "112632195f35e90823223b4a9bd90633475695ec2690ebff79f1895c22652353",
+              "snippet_sha256": "0eec45d7ba2f1ce04c395f90a1c849500cbcaf122053ddf1b1cbeb8677026478",
+              "verified_at": "2026-12-18T15:58:18.897195+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ cục diện bốc thăm vòng knock-out UEFA Women's Champions League và hành trình tiếp theo của các đại diện bóng đá Anh. Cung cấp chi tiết lịch trình thi đấu từ vòng play-off đến trận chung kết tại Ba Lan.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T15:58:18.897763+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "18"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-18T15:58:20.697020+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 310,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1438,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "cbssports.com",
+            "skysports.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-18 22:58"
+    },
+    "published_at": "2026-12-18T15:58:20.697020+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
