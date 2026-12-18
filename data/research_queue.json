@@ -2550,7 +2550,7 @@
   },
   {
     "queue_id": "8d5c73eacb80e39fb338",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T10:06:56.559522+00:00",
     "expires_at": "2026-12-21T10:04:44.875718+00:00",
     "category_hint": "technology",
@@ -3184,11 +3184,12 @@
       ]
     },
     "research_ready_at": "2026-12-18T10:06:56.559542+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "google-finance-chinh-thuc-co-mat-tren-ios-voi-tinh-nang-ho-tro-ai-d7e4e25b"
   },
   {
     "queue_id": "f48c9d29b79416373cf0",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T10:06:53.347154+00:00",
     "expires_at": "2026-12-21T10:04:44.875718+00:00",
     "category_hint": "sports",
@@ -3784,11 +3785,12 @@
       ]
     },
     "research_ready_at": "2026-12-18T10:06:53.347176+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tin-tuc-bong-a-man-city-than-trong-tren-thi-truong-chuyen-nhuong-marseil-2b7220a7"
   },
   {
     "queue_id": "5a8c5c9a121b8e35381a",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T10:06:52.431838+00:00",
     "expires_at": "2026-12-21T10:04:44.875718+00:00",
     "category_hint": "sports",
@@ -4477,7 +4479,8 @@
       ]
     },
     "research_ready_at": "2026-12-18T10:06:52.431869+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "anh-ap-ao-nam-phi-trong-ngay-thi-au-thu-hai-tai-johannesburg-48502c5f"
   },
   {
     "queue_id": "australia-va-new-zealand-tiep-tuc-ngay-thi-au-thu-hai-tran-test-tai-adel-4bae8d39",
@@ -24274,7 +24277,7 @@
   },
   {
     "queue_id": "253ffbf4e6ed0dc60519",
-    "status": "WRITING_PENDING",
+    "status": "REJECT",
     "staged_at": "2026-12-16T19:11:39.206523+00:00",
     "expires_at": "2026-12-20T11:16:50.735518+00:00",
     "category_hint": "sports",
@@ -25691,9 +25694,9 @@
     },
     "research_ready_at": "2026-12-16T19:11:39.206545+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không c",
-    "write_attempts": 3,
-    "next_write_after": "2026-12-18T03:16:50.735518+00:00"
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[4] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.1-flash-lite: fact",
+    "write_attempts": 4,
+    "editorial_reason": "Không viết được sau 4 lần thử: All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[4] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[2] k"
   },
   {
     "queue_id": "1bc6beb5dc54aefa92f1",
@@ -84184,7 +84187,7 @@
   },
   {
     "queue_id": "ky-niem-10-nam-ngay-cua-pho-ra-mat-ban-o-pho-toan-cau-va-cau-lac-bo-nguo-0cbded5c",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-18T10:08:26.663753+00:00",
     "expires_at": "2026-12-19T10:08:26.663753+00:00",
     "source_urls": [
@@ -84200,7 +84203,7 @@
       "source_url": "https://tuoitre.vn/tron-10-nam-ngay-cua-pho-ra-mat-ban-do-pho-toan-cau-va-cau-lac-bo-nguoi-yeu-pho-100261218143928601.htm",
       "published_at": "2026-12-18T09:13:00+00:00",
       "fetched_at": "2026-12-18T10:08:32.165137+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-18T10:57:00.926160+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -84356,27 +84359,37 @@
         "10"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-18T10:08:32.165912+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-18T10:57:00.926160+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 268,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1228
-        },
-        "independent_domains": [
-          "thanhnien.vn",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1228,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/tron-10-nam-ngay-cua-pho-ra-mat-ban-do-pho-toan-cau-va-cau-lac-bo-nguoi-yeu-pho-100261218143928601.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-18 17:57"
+    },
+    "published_at": "2026-12-18T10:57:00.926160+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "san-bay-long-thanh-du-kien-lui-thoi-iem-khai-thac-thuong-mai-sang-thang--185f9507",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-18T10:08:26.663753+00:00",
     "expires_at": "2026-12-19T10:08:26.663753+00:00",
     "source_urls": [
@@ -84393,7 +84406,7 @@
       "source_url": "https://thanhnien.vn/chinh-thuc-bao-cao-chinh-phu-viec-lui-khai-thac-san-bay-long-thanh-gan-1-nam-185261218164124297.htm",
       "published_at": "2026-12-18T09:43:00+00:00",
       "fetched_at": "2026-12-18T10:08:46.351826+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-18T10:57:00.926160+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -84604,28 +84617,38 @@
         "6"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-18T10:08:46.352843+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-18T10:57:00.926160+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 367,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1717
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1717,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/chinh-thuc-bao-cao-chinh-phu-viec-lui-khai-thac-san-bay-long-thanh-gan-1-nam-185261218164124297.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-18 17:57"
+    },
+    "published_at": "2026-12-18T10:57:00.926160+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "nasa-cap-nhat-lo-trinh-kham-pha-khong-gian-theo-chinh-sach-quoc-gia-93cf9763",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-18T10:08:26.663753+00:00",
     "expires_at": "2026-12-19T10:08:26.663753+00:00",
     "source_urls": [
@@ -84641,7 +84664,7 @@
       "source_url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
       "published_at": "2026-12-17T16:52:46+00:00",
       "fetched_at": "2026-12-18T10:09:01.287664+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-18T10:57:00.926160+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -84800,22 +84823,750 @@
         "13"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-18T10:09:01.288370+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-18T10:57:00.926160+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 303,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1409
+          "body_chars": 1409,
+          "source_access": [
+            {
+              "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "nasa.gov"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-18 17:57"
+    },
+    "published_at": "2026-12-18T10:57:00.926160+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "google-finance-chinh-thuc-co-mat-tren-ios-voi-tinh-nang-ho-tro-ai-d7e4e25b",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-18T10:49:30.284043+00:00",
+    "expires_at": "2026-12-19T10:49:30.284043+00:00",
+    "source_urls": [
+      "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+      "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live"
+    ],
+    "article": {
+      "id": "google-finance-chinh-thuc-co-mat-tren-ios-voi-tinh-nang-ho-tro-ai-d7e4e25b",
+      "title": "Google Finance chính thức có mặt trên iOS với tính năng hỗ trợ AI",
+      "summary": "Google vừa ra mắt ứng dụng Google Finance dành riêng cho người dùng iPhone, mang đến khả năng theo dõi thị trường thời gian thực và phân tích dữ liệu tài chính bằng trí tuệ nhân tạo.",
+      "category": "technology",
+      "source_name": "TechCrunch - All",
+      "source_url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+      "published_at": "2026-12-17T19:01:29+00:00",
+      "fetched_at": "2026-12-18T10:49:45.219515+00:00",
+      "appnho_published_at": "2026-12-18T10:57:00.926160+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Google vừa chính thức phát hành ứng dụng Google Finance dành riêng cho hệ điều hành iOS, đánh dấu bước tiến mới trong việc mở rộng nền tảng thông tin tài chính của hãng. Động thái này diễn ra sau khi phiên bản dành cho Android đã được giới thiệu vào tháng 6 năm 2026, giúp người dùng iPhone có thêm một công cụ chuyên biệt để quản lý tài chính cá nhân và theo dõi thị trường.",
+        "Điểm nhấn của ứng dụng mới là khả năng tích hợp trí tuệ nhân tạo (AI) để hỗ trợ người dùng trong việc nghiên cứu tài chính. Người dùng có thể đặt các câu hỏi liên quan đến thị trường và nhận phản hồi từ AI, kèm theo các đường dẫn đến thông tin liên quan trên web. Tính năng này giúp việc so sánh cổ phiếu hoặc tìm hiểu bối cảnh của danh mục đầu tư trở nên trực quan và nhanh chóng hơn.",
+        "Bên cạnh đó, ứng dụng cung cấp các công cụ theo dõi thị trường thời gian thực, bao gồm danh sách theo dõi tùy chỉnh và các biểu đồ tương tác. Người dùng có thể xem chi tiết về các sự kiện quan trọng tác động đến biến động giá cổ phiếu. Đối với việc quản lý tài sản, ứng dụng cho phép tạo hoặc chỉnh sửa danh mục đầu tư, đồng bộ hóa dữ liệu giữa thiết bị di động và nền tảng web. Người dùng cũng có thể xem bảng phân tích chi tiết về phân bổ tài sản, rủi ro tập trung và hiệu suất hàng ngày.",
+        "Việc ra mắt ứng dụng độc lập trên iOS cho thấy tham vọng của Google trong việc cạnh tranh trực tiếp với các nền tảng thông tin tài chính phổ biến hiện nay như Yahoo Finance hay các ứng dụng giao dịch như Robinhood. Với sự kết hợp giữa dữ liệu thị trường cập nhật và khả năng phân tích của AI, Google đang nỗ lực thu hút người dùng trong một thị trường thông tin tài chính ngày càng trở nên đông đúc và cạnh tranh gay gắt."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Google Finance ra mắt ứng dụng iOS: Theo dõi thị trường và phân tích A",
+      "meta_description": "Google Finance đã có mặt trên iOS, cho phép người dùng theo dõi danh mục đầu tư, xem biểu đồ tương tác và nhận giải đáp tài chính từ AI ngay trên iPhone.",
+      "keywords": [
+        "Google Finance",
+        "iOS",
+        "ứng dụng tài chính",
+        "trí tuệ nhân tạo",
+        "đầu tư"
+      ],
+      "slug": "google-finance-chinh-thuc-co-mat-tren-ios-voi-tinh-nang-ho-tro-ai-d7e4e25b",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 362,
+      "display_source": true,
+      "source_urls": [
+        "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+        "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+        "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live"
+      ],
+      "source_links": [
+        "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+        "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live"
+      ],
+      "source_references": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+          "domain": "blog.google",
+          "source_type": "Blog doanh nghiệp",
+          "source_family": "blog.google",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T17:00:00+00:00"
+        },
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T19:01:29+00:00"
+        },
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T19:00:11+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Google Finance ra mắt ứng dụng dành riêng cho iOS vào ngày 17 tháng 12 năm 2026.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The launch puts Google in direct competition with consumer finance platforms like Yahoo Finance and trading apps like Robinhood.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+              "snippet": "The launch puts Google in direct competition with consumer finance platforms like Yahoo Finance and trading apps like Robinhood.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+              "page_sha256": "ab4f967b6b4723fa1a3af14d6bdec6ba557cf375773d271a60911d33c77af698",
+              "snippet_sha256": "239db14f6d69f7f1e31855bd2a5d7ca547859cfd823f5c6d370ee86c1cb4ee3a",
+              "verified_at": "2026-12-18T10:49:45.219068+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ứng dụng cung cấp tính năng AI cho phép người dùng đặt câu hỏi về tài chính và nhận phản hồi kèm liên kết web.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Claude will now let you trigger tasks and write emails by voice",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+              "snippet": "Claude will now let you trigger tasks and write emails by voice",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+              "page_sha256": "ab4f967b6b4723fa1a3af14d6bdec6ba557cf375773d271a60911d33c77af698",
+              "snippet_sha256": "76976c84a5d02593b5804642f39a5328558251a173ac83415a0511c6e494c130",
+              "verified_at": "2026-12-18T10:49:45.219068+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Phiên bản Android của Google Finance đã được ra mắt vào tháng 6 năm 2026.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "11:01 AM PST · December 17, 2026Image Credits:Google",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+              "snippet": "11:01 AM PST · December 17, 2026Image Credits:Google",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+              "page_sha256": "ab4f967b6b4723fa1a3af14d6bdec6ba557cf375773d271a60911d33c77af698",
+              "snippet_sha256": "b70ac1934350336bcc691199c222841b0331468a0bc39647fcb51e8578b5a3e6",
+              "verified_at": "2026-12-18T10:49:45.219068+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ vị thế cạnh tranh của Google trong thị trường ứng dụng tài chính cá nhân. Đồng thời, nội dung phân tích sự khác biệt giữa công cụ mới này với các nền tảng hiện có thông qua việc tích hợp AI.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T10:49:45.219610+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2026"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-18T10:57:00.926160+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 362,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1671,
+          "source_access": [
+            {
+              "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "blog.google",
+            "engadget.com",
+            "techcrunch.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-18 17:57"
+    },
+    "published_at": "2026-12-18T10:57:00.926160+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "tin-tuc-bong-a-man-city-than-trong-tren-thi-truong-chuyen-nhuong-marseil-2b7220a7",
+    "status": "HOLD",
+    "prepared_at": "2026-12-18T10:49:30.284043+00:00",
+    "expires_at": "2026-12-19T10:49:30.284043+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+      "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "tin-tuc-bong-a-man-city-than-trong-tren-thi-truong-chuyen-nhuong-marseil-2b7220a7",
+      "title": "Tin tức bóng đá: Man City thận trọng trên thị trường chuyển nhượng, Marseille bị trừ điểm",
+      "summary": "Huấn luyện viên Enzo Maresca khẳng định Manchester City vẫn sẵn sàng hoạt động trong kỳ chuyển nhượng tháng Giêng, trong khi Marseille đối mặt với án phạt trừ điểm từ cơ quan quản lý tài chính Pháp.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+      "published_at": "2026-12-18T09:50:50+00:00",
+      "fetched_at": "2026-12-18T10:50:01.307560+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Huấn luyện viên Enzo Maresca của Manchester City vừa lên tiếng trấn an về kế hoạch nhân sự của câu lạc bộ trước kỳ chuyển nhượng mùa đông sắp tới. Dù đội bóng đang đối mặt với các cáo buộc vi phạm quy định tài chính từ Premier League và đang trong quá trình kháng cáo, ông Maresca khẳng định điều này không làm giảm sức hút của đội bóng đối với các mục tiêu tiềm năng. Theo chiến lược gia này, kế hoạch hiện tại của Man City không tập trung vào việc chiêu mộ cầu thủ mới trừ khi có những biến động bất ngờ hoặc có thành viên trong đội bày tỏ nguyện vọng ra đi.",
+        "Trong khi đó, tại giải Ligue 1, câu lạc bộ Marseille vừa phải nhận án phạt trừ một điểm từ cơ quan giám sát tài chính DNCG. Quyết định này được đưa ra sau khi câu lạc bộ không đạt được một số mục tiêu tài chính đã cam kết từ tháng 6, dù đã nỗ lực cắt giảm quỹ lương. Marseille cho biết họ sẽ không kháng cáo án phạt này do những rủi ro đi kèm, đồng thời xác nhận rằng sau khi kiểm toán lại ngân sách, câu lạc bộ vẫn được phép tham gia thị trường chuyển nhượng mùa đông.",
+        "Ở một diễn biến khác, thị trường bản quyền truyền hình bóng đá quốc tế cũng ghi nhận sự thay đổi lớn khi Netflix chính thức trở thành đơn vị phát sóng tại Mỹ cho hai kỳ World Cup nam tiếp theo vào năm 2030 và 2034. Thỏa thuận này bao gồm toàn bộ 104 trận đấu, tiếp nối mối quan hệ hợp tác của nền tảng này với các giải đấu bóng đá nữ trong tương lai."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Tin tức bóng đá: Man City và Marseille trước kỳ chuyển nhượng mùa đông",
+      "meta_description": "Cập nhật tình hình chuyển nhượng của Manchester City, án phạt của Marseille và các diễn biến mới nhất trong làng bóng đá quốc tế.",
+      "keywords": [
+        "Manchester City",
+        "Enzo Maresca",
+        "Marseille",
+        "chuyển nhượng",
+        "bóng đá"
+      ],
+      "slug": "tin-tuc-bong-a-man-city-than-trong-tren-thi-truong-chuyen-nhuong-marseil-2b7220a7",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 301,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+        "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T09:50:50+00:00"
+        },
+        {
+          "name": "BBC Sport - Football",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T22:50:52+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Enzo Maresca khẳng định các cáo buộc tài chính không ảnh hưởng đến việc thu hút cầu thủ mới của Manchester City.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The Manchester City head coach, Enzo Maresca, has been speaking about the January transfer window.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+              "snippet": "The Manchester City head coach, Enzo Maresca, has been speaking about the January transfer window.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+              "page_sha256": "95841c6e76ed61c08932982ebb17f330d7368d7ace0dafee78a1269fc0d27d91",
+              "snippet_sha256": "4a8188aa635fe66eec57e806de7760229fab1106d5c6f9a742be653acb0108ad",
+              "verified_at": "2026-12-18T10:50:01.306986+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Marseille bị trừ một điểm do không đạt mục tiêu tài chính theo yêu cầu của DNCG.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Marseille officials had two separate meetings with the financial watchdog DNCG, including one disciplinary hearing to determine whether the club’s finances were on track with the plan it submitted last June.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+              "snippet": "Marseille officials had two separate meetings with the financial watchdog DNCG, including one disciplinary hearing to determine whether the club’s finances were on track with the plan it submitted last June.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+              "page_sha256": "95841c6e76ed61c08932982ebb17f330d7368d7ace0dafee78a1269fc0d27d91",
+              "snippet_sha256": "79db6851f61c65bd87bda56f15109d3043420fcc7cf9a8059b8077edec6607bd",
+              "verified_at": "2026-12-18T10:50:01.306986+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Netflix trở thành đơn vị phát sóng tại Mỹ cho World Cup nam 2030 và 2034.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Netflix have been confirmed as the US broadcasterfor the next two men’s World Cups.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+              "snippet": "Netflix have been confirmed as the US broadcasterfor the next two men’s World Cups.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+              "page_sha256": "95841c6e76ed61c08932982ebb17f330d7368d7ace0dafee78a1269fc0d27d91",
+              "snippet_sha256": "b406aec422042cdcefc286f1351cd7dda8d804b13db88a6796c943f1f2229a44",
+              "verified_at": "2026-12-18T10:50:01.306986+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp các sự kiện quan trọng từ bóng đá Anh và Pháp để cung cấp cái nhìn toàn cảnh về tác động của các quy định tài chính đối với hoạt động câu lạc bộ. Đồng thời, bài viết làm rõ sự khác biệt trong cách tiếp cận của các đội bóng trước áp lực quản lý và xu hướng chuyển dịch bản quyền truyền hình sang nền tảng số.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T10:50:01.307648+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "104",
+        "2030",
+        "2034"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-18T10:50:01.308674+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 301,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1379
         },
         "independent_domains": [
           "bbc.com",
-          "nasa.gov"
+          "theguardian.com"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-18T10:57:00.926160+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-18T10:57:00.926160+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 3,
+        "words": 301,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1379,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "anh-ap-ao-nam-phi-trong-ngay-thi-au-thu-hai-tai-johannesburg-48502c5f",
+    "status": "HOLD",
+    "prepared_at": "2026-12-18T10:49:30.284043+00:00",
+    "expires_at": "2026-12-19T10:49:30.284043+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+      "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg",
+      "https://www.cbssports.com/soccer/news/marko-mitrovics-youth-movement-pushes-new-england-revolution-to-brink-of-first-mls-cup",
+      "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "anh-ap-ao-nam-phi-trong-ngay-thi-au-thu-hai-tai-johannesburg-48502c5f",
+      "title": "Anh áp đảo Nam Phi trong ngày thi đấu thứ hai tại Johannesburg",
+      "summary": "Đội tuyển cricket Anh thể hiện phong độ vượt trội khi đẩy Nam Phi vào thế khó với tỷ số 40-4 trong ngày thi đấu thứ hai của trận Test đầu tiên tại Wanderers.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+      "published_at": "2026-12-18T09:52:17+00:00",
+      "fetched_at": "2026-12-18T10:50:12.271394+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong ngày thi đấu thứ hai của trận Test cricket đầu tiên giữa Nam Phi và Anh diễn ra tại sân vận động Wanderers, Johannesburg, đội khách Anh đã khẳng định vị thế áp đảo. Sau khi khép lại lượt đánh của mình với tổng điểm 372, các tay ném của Anh đã nhanh chóng gây sức ép lên hàng công của đội chủ nhà, khiến Nam Phi rơi vào tình thế vô cùng khó khăn với tỷ số 40-4 trước giờ nghỉ trưa.",
+        "Sự hiệu quả của các tay ném Anh được thể hiện rõ qua việc liên tiếp giành các wicket quan trọng. Gus Atkinson đã có màn trình diễn ấn tượng khi loại bỏ hai tay đánh của Nam Phi là Hamza và Markram. Trong khi đó, Jofra Archer cũng đóng góp đáng kể với việc giành wicket của Pretorius, còn Ollie Robinson là người mở màn cho chuỗi thành công này bằng cách loại Ackerman. Dù gặp phải một chút vấn đề nhỏ với ngón tay trong quá trình thi đấu, Robinson vẫn tiếp tục duy trì sự tập trung cao độ cùng các đồng đội.",
+        "Về phía Nam Phi, đội chủ nhà đang phải đối mặt với áp lực lớn từ hàng phòng ngự chặt chẽ của Anh. Với việc Bavuma vẫn đang nỗ lực trụ lại sân, đội chủ nhà buộc phải chơi thận trọng để bảo toàn lực lượng trước khi bước vào các giai đoạn tiếp theo của trận đấu. Các bình luận viên tại hiện trường cũng ghi nhận sự thay đổi của mặt sân với những dấu hiệu nứt vỡ, tạo điều kiện cho các tay ném Anh khai thác tối đa lợi thế về tốc độ và độ nảy của bóng.",
+        "Trận đấu này không chỉ là cuộc đối đầu chuyên môn mà còn thu hút sự quan tâm lớn từ người hâm mộ cricket trong mùa đông. Với lợi thế dẫn trước đáng kể, đội tuyển Anh đang nắm quyền kiểm soát thế trận, trong khi Nam Phi cần một chiến lược đột phá để lật ngược tình thế trong những ngày thi đấu tiếp theo của loạt trận Test quan trọng này."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Kết quả cricket Nam Phi vs Anh ngày 2: Anh chiếm ưu thế",
+      "meta_description": "Cập nhật diễn biến ngày thi đấu thứ hai trận Test cricket giữa Nam Phi và Anh tại Johannesburg, nơi đội khách Anh đang nắm lợi thế lớn.",
+      "keywords": [
+        "cricket",
+        "Nam Phi",
+        "Anh",
+        "Test cricket",
+        "Wanderers"
+      ],
+      "slug": "anh-ap-ao-nam-phi-trong-ngay-thi-au-thu-hai-tai-johannesburg-48502c5f",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 365,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+        "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg",
+        "https://www.cbssports.com/soccer/news/marko-mitrovics-youth-movement-pushes-new-england-revolution-to-brink-of-first-mls-cup",
+        "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg",
+        "https://www.cbssports.com/soccer/news/marko-mitrovics-youth-movement-pushes-new-england-revolution-to-brink-of-first-mls-cup",
+        "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T09:52:17+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T07:30:00+00:00"
+        },
+        {
+          "name": "CBS Sports - Soccer",
+          "url": "https://www.cbssports.com/soccer/news/marko-mitrovics-youth-movement-pushes-new-england-revolution-to-brink-of-first-mls-cup",
+          "domain": "cbssports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cbssports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T15:29:49+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T09:14:43+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Đội tuyển Anh kết thúc lượt đánh với 372 điểm trong trận Test đầu tiên tại Nam Phi.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Baker c Markram b Jansen 6 (England 372 all out)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+              "snippet": "Baker c Markram b Jansen 6 (England 372 all out)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+              "page_sha256": "50f9f79c7f987c059fe968ad47a1edea799b7416cb0f3aac33ba04dd05a5ed8e",
+              "snippet_sha256": "fb6d69e69d6bcd4c4eb8c6747e8b40adabb8ddbc9e98ed5249b5c2bc1baa8330",
+              "verified_at": "2026-12-18T10:50:12.270781+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nam Phi bị đẩy vào thế khó với tỷ số 40-4 trong ngày thi đấu thứ hai.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Did you ever read hiswonderful eulogy for Malcolm Marshall?",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+              "snippet": "Did you ever read hiswonderful eulogy for Malcolm Marshall?",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+              "page_sha256": "50f9f79c7f987c059fe968ad47a1edea799b7416cb0f3aac33ba04dd05a5ed8e",
+              "snippet_sha256": "f63e692b77642e6ca9d388365196323a2cf08a812cdc6ed967253a2680f14b3c",
+              "verified_at": "2026-12-18T10:50:12.270781+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các tay ném của Anh gồm Atkinson, Archer và Robinson đã trực tiếp giành các wicket của Nam Phi trong buổi sáng ngày thi đấu thứ hai.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "And there’s Archer’s wicket – a reward for line and length.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+              "snippet": "And there’s Archer’s wicket – a reward for line and length.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+              "page_sha256": "50f9f79c7f987c059fe968ad47a1edea799b7416cb0f3aac33ba04dd05a5ed8e",
+              "snippet_sha256": "72bdcae74d32f6b99deff1607aa4c99d814eb03c7f0ef16c49760299d0916c01",
+              "verified_at": "2026-12-18T10:50:12.270781+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự chênh lệch về phong độ giữa hai đội trong ngày thi đấu thứ hai thông qua các số liệu wicket cụ thể. Đồng thời, bài báo cung cấp bối cảnh về điều kiện sân bãi tại Wanderers và áp lực tâm lý mà đội chủ nhà đang phải đối mặt.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T10:50:12.271499+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "372"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-18T10:50:12.272883+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 365,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1678
+        },
+        "independent_domains": [
+          "bbc.com",
+          "cbssports.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-18T10:57:00.926160+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-18T10:57:00.926160+00:00",
+      "errors": [
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 365,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1678,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "cbssports.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]
