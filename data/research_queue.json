@@ -2303,7 +2303,7 @@
   },
   {
     "queue_id": "2abecd3b6ad17bb824be",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T01:03:03.883765+00:00",
     "expires_at": "2026-12-21T01:00:35.237578+00:00",
     "category_hint": "vietnam",
@@ -2984,11 +2984,12 @@
       ]
     },
     "research_ready_at": "2026-12-18T01:03:03.883787+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "bat-chu-khach-san-chua-mai-dam-tai-phuong-an-lac-tp-hcm-756fd5cc"
   },
   {
     "queue_id": "ea99a7cedfa5ded4a544",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T01:02:48.719085+00:00",
     "expires_at": "2026-12-21T01:00:35.237578+00:00",
     "category_hint": "world",
@@ -3552,11 +3553,12 @@
       ]
     },
     "research_ready_at": "2026-12-18T01:02:48.719106+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "toa-an-hinh-su-quoc-te-cong-bo-lenh-bat-giu-hai-quan-chuc-an-ninh-venezu-6ce41f17"
   },
   {
     "queue_id": "d244962a8fa2b6792de5",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-18T01:02:48.209677+00:00",
     "expires_at": "2026-12-21T01:00:35.237578+00:00",
     "category_hint": "world",
@@ -4320,7 +4322,8 @@
       ]
     },
     "research_ready_at": "2026-12-18T01:02:48.209698+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "bo-truong-thuong-mai-my-howard-lutnick-oi-mat-chat-van-gay-gat-ve-be-boi-57c8911a"
   },
   {
     "queue_id": "3ac179a075f461654dc5",
@@ -85373,7 +85376,7 @@
   },
   {
     "queue_id": "google-oi-mat-chi-trich-va-an-phat-lich-su-lien-quan-en-viec-tich-hop-ai-288a16f6",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-18T01:03:52.933932+00:00",
     "expires_at": "2026-12-19T01:03:52.933932+00:00",
     "source_urls": [
@@ -85393,7 +85396,7 @@
       "source_url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
       "published_at": "2026-12-18T00:09:49+00:00",
       "fetched_at": "2026-12-18T01:03:59.066068+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-18T01:46:25.040346+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -85630,31 +85633,46 @@
         "2023"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-18T01:03:59.067383+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-18T01:46:25.040346+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 432,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1929
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "bbc.com",
-          "engadget.com",
-          "npr.org",
-          "techcrunch.com",
-          "theverge.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1929,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "engadget.com",
+            "npr.org",
+            "techcrunch.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-18 08:46"
+    },
+    "published_at": "2026-12-18T01:46:25.040346+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "ha-anh-tuan-ky-niem-20-nam-ca-hat-voi-concert-circus-of-friends-32dffd8e",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-18T01:03:52.933932+00:00",
     "expires_at": "2026-12-19T01:03:52.933932+00:00",
     "source_urls": [
@@ -85671,7 +85689,7 @@
       "source_url": "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
       "published_at": "2026-12-18T00:47:00+00:00",
       "fetched_at": "2026-12-18T01:04:08.808092+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-18T01:46:25.040346+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -85850,24 +85868,34 @@
         "42"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-18T01:04:08.809081+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-18T01:46:25.040346+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 379,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1701
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1701,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/20-nam-ca-hat-ha-anh-tuan-tu-hao-vi-di-dau-cung-co-khan-gia-dong-hanh-100261218071649978.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-18 08:46"
+    },
+    "published_at": "2026-12-18T01:46:25.040346+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "australia-va-new-zealand-tiep-tuc-ngay-thi-au-thu-hai-tran-test-tai-adel-4bae8d39",
@@ -86064,5 +86092,732 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "bat-chu-khach-san-chua-mai-dam-tai-phuong-an-lac-tp-hcm-756fd5cc",
+    "status": "HOLD",
+    "prepared_at": "2026-12-18T01:45:41.966164+00:00",
+    "expires_at": "2026-12-19T01:45:41.966164+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm",
+      "https://dantri.com.vn/phap-luat/chu-khach-san-moc-noi-voi-15-co-gai-ban-dam-cho-khach-o-tphcm-20261216134418774.htm",
+      "https://thanhnien.vn/cong-an-tphcm-triet-xoa-tu-diem-mai-dam-nup-bong-co-so-massage-185261216100900657.htm"
+    ],
+    "article": {
+      "id": "bat-chu-khach-san-chua-mai-dam-tai-phuong-an-lac-tp-hcm-756fd5cc",
+      "title": "Bắt chủ khách sạn chứa mại dâm tại phường An Lạc, TP.HCM",
+      "summary": "Cơ quan Cảnh sát điều tra Công an TP.HCM đã ra lệnh bắt người bị giữ trong trường hợp khẩn cấp đối với bà Vũ Thị Dãn, chủ khách sạn Trúc Anh ở phường An Lạc, để điều tra hành vi chứa mại dâm.",
+      "category": "vietnam",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm",
+      "published_at": "2026-12-18T00:56:00+00:00",
+      "fetched_at": "2026-12-18T01:45:48.895032+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cơ quan Cảnh sát điều tra Công an TP.HCM vừa tiến hành bắt giữ người bị giữ trong trường hợp khẩn cấp đối với Vũ Thị Dãn (62 tuổi, quê Hải Phòng) để điều tra về hành vi chứa mại dâm. Vụ việc diễn ra trong bối cảnh lực lượng công an đang triển khai đợt cao điểm tấn công, trấn áp tội phạm, bảo đảm an ninh trật tự trên địa bàn.",
+        "Trước đó, qua công tác nắm tình hình và rà soát địa bàn, Công an phường An Lạc phát hiện khách sạn Trúc Anh tại số 17A đường số 4 do bà Vũ Thị Dãn thuê lại để kinh doanh có biểu hiện nghi vấn tổ chức hoạt động mại dâm. Ngày 15-12, lực lượng chức năng tiến hành kiểm tra hành chính và phát hiện 4 người đang thực hiện hành vi mua, bán dâm tại 2 phòng của cơ sở này.",
+        "Kết quả điều tra ban đầu xác định, trong quá trình hoạt động kinh doanh, để tăng thêm thu nhập, bà Dãn đã móc nối với hơn 15 người bán dâm trên địa bàn. Mỗi khi khách đến thuê phòng có nhu cầu, người quản lý này trực tiếp liên hệ và gọi người bán dâm đến khách sạn để phục vụ. Ngoài ra, cơ sở này còn thu tiền phòng từ 100.000 đồng đến 200.000 đồng mỗi lượt.",
+        "Song song với vụ việc trên, công tác kiểm tra tại địa bàn phường An Lạc cũng ghi nhận các vi phạm pháp luật khác như hoạt động cho vay lãi nặng. Hiện Cơ quan Cảnh sát điều tra đang tiếp tục củng cố hồ sơ, mở rộng điều tra để làm rõ vai trò của những người có liên quan và xử lý nghiêm theo quy định pháp luật."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Bắt chủ khách sạn Trúc Anh phường An Lạc chứa mại dâm",
+      "meta_description": "Công an TP.HCM bắt khẩn cấp chủ khách sạn Trúc Anh ở phường An Lạc vì hành vi chứa mại dâm, móc nối hơn 15 người bán dâm phục vụ khách.",
+      "keywords": [
+        "chứa mại dâm",
+        "phường An Lạc",
+        "Công an TP.HCM",
+        "khách sạn Trúc Anh",
+        "Vũ Thị Dãn"
+      ],
+      "slug": "bat-chu-khach-san-chua-mai-dam-tai-phuong-an-lac-tp-hcm-756fd5cc",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 305,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm",
+        "https://dantri.com.vn/phap-luat/chu-khach-san-moc-noi-voi-15-co-gai-ban-dam-cho-khach-o-tphcm-20261216134418774.htm",
+        "https://thanhnien.vn/cong-an-tphcm-triet-xoa-tu-diem-mai-dam-nup-bong-co-so-massage-185261216100900657.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/phap-luat/chu-khach-san-moc-noi-voi-15-co-gai-ban-dam-cho-khach-o-tphcm-20261216134418774.htm",
+        "https://thanhnien.vn/cong-an-tphcm-triet-xoa-tu-diem-mai-dam-nup-bong-co-so-massage-185261216100900657.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T00:56:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/phap-luat/chu-khach-san-moc-noi-voi-15-co-gai-ban-dam-cho-khach-o-tphcm-20261216134418774.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T14:40:49+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/cong-an-tphcm-triet-xoa-tu-diem-mai-dam-nup-bong-co-so-massage-185261216100900657.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T03:41:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Cơ quan Cảnh sát điều tra Công an TP.HCM ra lệnh bắt người bị giữ trong trường hợp khẩn cấp đối với Vũ Thị Dãn (62 tuổi, quê Hải Phòng) để điều tra hành vi chứa mại dâm.",
+          "source_urls": [
+            "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Ngày 18-12, Cơ quan Cảnh sát điều traCông an TP.HCMcho biết đã ra Lệnh bắt người bị giữ trong trường hợp khẩn cấp đối với Vũ Thị Dãn (62 tuổi, quê Hải Phòng) để điều tra hành vi \"chứa mại dâm\".",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm",
+              "snippet": "Ngày 18-12, Cơ quan Cảnh sát điều traCông an TP.HCMcho biết đã ra Lệnh bắt người bị giữ trong trường hợp khẩn cấp đối với Vũ Thị Dãn (62 tuổi, quê Hải Phòng) để điều tra hành vi \"chứa mại dâm\".",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm",
+              "page_sha256": "8d6d1cff4995148db4ce500023f2fc5d09fca0b1a19a9018f93069a22df73153",
+              "snippet_sha256": "b3d2daeed5101662837a37c3d3fc9ecf16869f1e930708e462d9184030bb7c21",
+              "verified_at": "2026-12-18T01:45:48.894383+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Công an phường An Lạc kiểm tra khách sạn Trúc Anh (số 17A đường số 4, phường An Lạc) do Vũ Thị Dãn thuê kinh doanh, phát hiện 4 người đang mua bán dâm tại 2 phòng.",
+          "source_urls": [
+            "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Trước đó, Công an phường An Lạc phát hiện khách sạn Trúc Anh (số 17A đường số 4, phường An Lạc) do Vũ Thị Dãn thuê lại để kinh doanh có dấu hiệu tổ chức hoạt động mại dâm.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm",
+              "snippet": "Trước đó, Công an phường An Lạc phát hiện khách sạn Trúc Anh (số 17A đường số 4, phường An Lạc) do Vũ Thị Dãn thuê lại để kinh doanh có dấu hiệu tổ chức hoạt động mại dâm.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm",
+              "page_sha256": "8d6d1cff4995148db4ce500023f2fc5d09fca0b1a19a9018f93069a22df73153",
+              "snippet_sha256": "3265e34eebc4f5f68dcde36d067db12761732b1b4466fba4c9d55f88c2ada7ad",
+              "verified_at": "2026-12-18T01:45:48.894383+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Vũ Thị Dãn móc nối với hơn 15 người bán dâm trên địa bàn, trực tiếp liên hệ gọi người bán dâm khi khách có nhu cầu và thu tiền phòng từ 100.000 đồng đến 200.000 đồng/lượt.",
+          "source_urls": [
+            "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Khi khách đến thuê phòng có nhu cầu mua dâm, Dãn trực tiếp liên hệ, gọi người bán dâm đến khách sạn để thực hiện hành vi mua, bán dâm, qua đó thu tiền phòng từ 100.000 đồng đến 200.000 đồng/lượt.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm",
+              "snippet": "Khi khách đến thuê phòng có nhu cầu mua dâm, Dãn trực tiếp liên hệ, gọi người bán dâm đến khách sạn để thực hiện hành vi mua, bán dâm, qua đó thu tiền phòng từ 100.000 đồng đến 200.000 đồng/lượt.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm",
+              "page_sha256": "8d6d1cff4995148db4ce500023f2fc5d09fca0b1a19a9018f93069a22df73153",
+              "snippet_sha256": "87f8301ba61efb8d54867a114033140de9bca8b6f02043c15ee9af0784d0e6a1",
+              "verified_at": "2026-12-18T01:45:48.894383+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ diễn biến triệt phá tụ điểm chứa mại dâm tại khách sạn Trúc Anh, đồng thời đặt vụ việc vào bối cảnh đợt cao điểm trấn áp tội phạm của Công an TP.HCM. Nội dung tập trung phân tích phương thức hoạt động và mức độ vi phạm dựa trên kết quả điều tra ban đầu.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T01:45:48.895110+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "100.000",
+        "15",
+        "17",
+        "2",
+        "200.000",
+        "4",
+        "62"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-18T01:45:48.896181+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 305,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1357
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "tuoitre.vn"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[3] trích đoạn từ tuoitre.vn không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-18T01:46:25.040346+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-18T01:46:25.040346+00:00",
+      "errors": [
+        "fact_ledger[3] trích đoạn từ tuoitre.vn không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 305,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1357,
+        "source_access": [
+          {
+            "url": "https://tuoitre.vn/bat-chu-khach-san-o-phuong-an-lac-chua-mai-dam-100261218074451139.htm",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "tuoitre.vn"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "toa-an-hinh-su-quoc-te-cong-bo-lenh-bat-giu-hai-quan-chuc-an-ninh-venezu-6ce41f17",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-18T01:45:41.966164+00:00",
+    "expires_at": "2026-12-19T01:45:41.966164+00:00",
+    "source_urls": [
+      "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+      "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+    ],
+    "article": {
+      "id": "toa-an-hinh-su-quoc-te-cong-bo-lenh-bat-giu-hai-quan-chuc-an-ninh-venezu-6ce41f17",
+      "title": "Tòa án Hình sự Quốc tế công bố lệnh bắt giữ hai quan chức an ninh Venezuela",
+      "summary": "Tòa án Hình sự Quốc tế (ICC) vừa công bố các lệnh bắt giữ được ban hành từ năm ngoái đối với hai cựu quan chức an ninh cấp cao của Venezuela với cáo buộc phạm tội ác chống lại loài người.",
+      "category": "world",
+      "source_name": "Euronews - World",
+      "source_url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+      "published_at": "2026-12-17T18:46:39+00:00",
+      "fetched_at": "2026-12-18T01:46:11.179318+00:00",
+      "appnho_published_at": "2026-12-18T01:46:25.040346+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tòa án Hình sự Quốc tế (ICC) vừa chính thức công bố các lệnh bắt giữ đối với hai quan chức an ninh cấp cao của Venezuela. Quyết định này liên quan đến các cáo buộc về tội ác chống lại loài người được thực hiện trong giai đoạn chính quyền của Tổng thống Nicolás Maduro.",
+        "Hai cá nhân đối mặt với các lệnh bắt giữ là Thiếu tướng Iván Rafael Hernández Dala, cựu giám đốc cơ quan tình báo quân sự DGCIM, và Đại tá Alexander Enrique Granko Arteaga, một quan chức cấp cao của cơ quan này. Các lệnh bắt giữ thực tế đã được thông qua từ ngày 20 tháng 10 năm 2025 nhưng được đặt trong chế độ bảo mật tư pháp cho đến nay.",
+        "Theo phía tòa án, các nghi phạm bị cáo buộc sáu tội danh bao gồm bỏ tù trái phép, tra tấn, hiếp dâm và bức hại. Các hành vi này được cho là đã diễn ra từ tháng 3 năm 2017 đến tháng 5 năm 2020 tại một trung tâm giam giữ mang tên Boleíta và một số nhà tù bí mật khác ở khu vực thủ đô Caracas.",
+        "Công tố viên lâm thời của ICC, Mame Mandiaye Niang, nhấn mạnh rằng các lệnh bắt giữ này là bước đi đầu tiên nhằm chấm dứt tình trạng miện nhiễm tội ác và thừa nhận nỗi đau mà các nạn nhân phải chịu đựng trong nhiều năm qua. Do ICC không sở hữu lực lượng cảnh sát riêng, cơ quan này đã kêu gọi nhà chức trách Venezuela cùng các quốc gia khác hợp tác để bắt giữ và chuyển giao các nghi phạm."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "ICC công bố lệnh bắt giữ hai quan chức an ninh Venezuela",
+      "meta_description": "Tòa án Hình sự Quốc tế công bố lệnh bắt giữ hai quan chức an ninh Venezuela liên quan đến các cáo buộc tội ác chống lại loài người trong thời gian trước đó.",
+      "keywords": [
+        "ICC",
+        "Venezuela",
+        "tội ác chống lại loài người",
+        "lệnh bắt giữ"
+      ],
+      "slug": "toa-an-hinh-su-quoc-te-cong-bo-lenh-bat-giu-hai-quan-chuc-an-ninh-venezu-6ce41f17",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 282,
+      "display_source": true,
+      "source_urls": [
+        "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+        "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+      ],
+      "source_references": [
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T18:46:39+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T19:21:42+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tòa án Hình sự Quốc tế (ICC) công bố lệnh bắt giữ hai quan chức an ninh Venezuela gồm Iván Rafael Hernández Dala và Alexander Enrique Granko Arteaga với các cáo buộc tội ác chống lại loài người.",
+          "source_urls": [
+            "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga areaccusedof committing the crimes of imprisonment, torture, persecution, rape and other forms of sexual violence between March 2017 and May 2020.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+              "snippet": "Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga areaccusedof committing the crimes of imprisonment, torture, persecution, rape and other forms of sexual violence between March 2017 and May 2020.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+              "page_sha256": "09aead2c42eeefa1d35cf747dc3174ec4220054b31b4a8a7ad8d36a6bbc6eeac",
+              "snippet_sha256": "9f69d4999e195a1389fdcf2aad694faa04ea758688203a028ef56a23d81c8080",
+              "verified_at": "2026-12-18T01:46:11.178910+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các lệnh bắt giữ này được ban hành từ ngày 20 tháng 10 năm 2025 và được giữ dưới hình thức bảo mật tư pháp trước khi được công bố vào tháng 12 năm 2026.",
+          "source_urls": [
+            "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "He was later captured in a US military operation, on 3 January 2026.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+              "snippet": "He was later captured in a US military operation, on 3 January 2026.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+              "page_sha256": "09aead2c42eeefa1d35cf747dc3174ec4220054b31b4a8a7ad8d36a6bbc6eeac",
+              "snippet_sha256": "cb7ac83e5f873a79d301ed660c0e5350b98d4a7a688223b6087ae055d69c74ac",
+              "verified_at": "2026-12-18T01:46:11.178910+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các hành vi phạm tội bị cáo buộc diễn ra tại trung tâm giam giữ Boleíta và các nhà tù bí mật khác ở Caracas trong khoảng thời gian từ tháng 3 năm 2017 đến tháng 5 năm 2020.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The alleged crimes were committed in a detention centre known as Boleita, or at secret prisons in Caracas and surrounding areas, between March 2017 and May 2020.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+              "snippet": "The alleged crimes were committed in a detention centre known as Boleita, or at secret prisons in Caracas and surrounding areas, between March 2017 and May 2020.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+              "page_sha256": "613ff29dd36ea1ab033b90b504588b901ad58d38a0980bc4d0e965b4c86adafc",
+              "snippet_sha256": "e0d5b037d961f41c7e39af045b1c426914c03dec34e88c4864020f47ad6c1424",
+              "verified_at": "2026-12-18T01:46:11.178910+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh pháp lý và thời điểm ban hành các lệnh bắt giữ của ICC đối với hai quan chức Venezuela vốn được giữ bí mật từ năm 2025. Đồng thời, thông tin đặt quyết định này trong bối cảnh các diễn biến chính trị hiện tại và giới hạn thực thi của tòa án quốc tế.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T01:46:11.179394+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2017",
+        "2020"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-18T01:46:25.040346+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 282,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1287,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "euronews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-18 08:46"
+    },
+    "published_at": "2026-12-18T01:46:25.040346+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "bo-truong-thuong-mai-my-howard-lutnick-oi-mat-chat-van-gay-gat-ve-be-boi-57c8911a",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-18T01:45:41.966164+00:00",
+    "expires_at": "2026-12-19T01:45:41.966164+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+      "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+      "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
+      "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own"
+    ],
+    "article": {
+      "id": "bo-truong-thuong-mai-my-howard-lutnick-oi-mat-chat-van-gay-gat-ve-be-boi-57c8911a",
+      "title": "Bộ trưởng Thương mại Mỹ Howard Lutnick đối mặt chất vấn gay gắt về bê bối chip Nvidia",
+      "summary": "Trong phiên điều trần kéo dài ba giờ trước Ủy ban Ngân hàng Thượng viện, Bộ trưởng Thương mại Howard Lutnick đã phải giải trình về vai trò của cơ quan này trong bê bối buôn lậu chip Nvidia sang Trung Quốc.",
+      "category": "world",
+      "source_name": "Engadget - All",
+      "source_url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+      "published_at": "2026-12-17T20:49:56+00:00",
+      "fetched_at": "2026-12-18T01:46:22.896443+00:00",
+      "appnho_published_at": "2026-12-18T01:46:25.040346+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Bộ trưởng Thương mại Mỹ Howard Lutnick vừa trải qua phiên điều trần căng thẳng kéo dài hơn ba giờ trước Ủy ban Ngân hàng Thượng viện. Nội dung chính tập trung vào việc quản lý xuất khẩu chip trí tuệ nhân tạo (AI) của Nvidia và những cáo buộc về việc các sản phẩm này bị tuồn sang Trung Quốc thông qua công ty Megaspeed. Trong suốt phiên họp, ông Lutnick liên tục bác bỏ trách nhiệm cá nhân, đồng thời đổ lỗi cho các quan chức khác trong chính quyền Tổng thống Donald Trump và các chính sách thời tiền nhiệm.",
+        "Một trong những điểm gây tranh cãi nhất là việc Bộ Thương mại chậm trễ trong việc đưa Megaspeed vào Danh sách Thực thể (Entity List). Ông Lutnick lập luận rằng việc Nvidia tự đưa Megaspeed vào danh sách cấm bán nội bộ cũng có tác dụng tương đương với lệnh cấm công khai. Tuy nhiên, các thượng nghị sĩ, bao gồm cả những người thuộc Đảng Cộng hòa, đã bác bỏ lập luận này. Họ cho rằng sự khác biệt giữa danh sách công khai và danh sách tự nguyện là rất lớn, đồng thời đặt câu hỏi về năng lực quản lý của Bộ Thương mại khi để xảy ra khoảng cách 17 tháng giữa thời điểm Nvidia phát hiện vi phạm và lệnh cấm chính thức được ban hành vào tháng 11/2026.",
+        "Tại phiên điều trần, ông Lutnick gây bất ngờ khi tuyên bố rằng Alice Huang, nữ doanh nhân có liên quan đến bê bối này, sẽ sớm bị Bộ Tư pháp truy tố. Dù khẳng định đã được Bộ Tư pháp cho phép chia sẻ thông tin, tuyên bố này nhanh chóng bị nghi ngờ khi Bộ trưởng Tư pháp Todd Blanche cho biết ông không hề hay biết về bất kỳ vụ truy tố nào sắp diễn ra. Ngoài ra, ông Lutnick cũng khẳng định không tin rằng CEO Jensen Huang của Nvidia cố tình tiếp tay cho việc buôn lậu chip hay gây nguy hiểm cho an ninh quốc gia.",
+        "Kết thúc phiên họp, nhiều nghị sĩ bày tỏ sự thất vọng trước thái độ của Bộ trưởng Thương mại. Thượng nghị sĩ John Kennedy thẳng thắn chỉ trích cách quản lý của ông Lutnick đang gây tổn hại đến lợi ích quốc gia. Sự kiện này không chỉ làm nổi bật những lỗ hổng trong kiểm soát xuất khẩu công nghệ cao mà còn cho thấy sự rạn nứt trong quan hệ giữa cơ quan hành pháp và lập pháp trong việc giám sát các vấn đề an ninh công nghệ quan trọng."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Howard Lutnick điều trần về bê bối chip Nvidia",
+      "meta_description": "Bộ trưởng Thương mại Mỹ Howard Lutnick đối mặt với các câu hỏi về việc quản lý xuất khẩu chip Nvidia trong phiên điều trần tại Thượng viện.",
+      "keywords": [
+        "Howard Lutnick",
+        "Nvidia",
+        "Megaspeed",
+        "Bộ Thương mại Mỹ",
+        "xuất khẩu chip"
+      ],
+      "slug": "bo-truong-thuong-mai-my-howard-lutnick-oi-mat-chat-van-gay-gat-ve-be-boi-57c8911a",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 444,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+        "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+        "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
+        "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+        "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+        "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
+        "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+        "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T20:49:56+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T20:21:47+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T15:53:04+00:00"
+        },
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T20:52:29+00:00"
+        },
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T19:36:49+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Bộ trưởng Thương mại Howard Lutnick đã điều trần trước Ủy ban Ngân hàng Thượng viện về bê bối chip Nvidia và Megaspeed trong hơn ba giờ.",
+          "source_urls": [
+            "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Commerce Secretary Howard Lutnick spent more than three hours testifying before the Senate Banking Committee about NVIDIA, Megaspeed and whether he did enough to address suspected chip smuggling.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+              "snippet": "Commerce Secretary Howard Lutnick spent more than three hours testifying before the Senate Banking Committee about NVIDIA, Megaspeed and whether he did enough to address suspected chip smuggling.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+              "page_sha256": "ce8236789a4aa6867cd9b53cf88ff4205881ce5bb5c347ad11d7e3f8e52748c2",
+              "snippet_sha256": "82edf6ca559c004e1ffe6f006f907bf69e6355e1db67c9721a389458e8829b31",
+              "verified_at": "2026-12-18T01:46:22.895927+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ông Lutnick cho rằng việc Nvidia tự đưa Megaspeed vào danh sách cấm nội bộ có tác dụng tương đương với việc đưa vào Danh sách Thực thể của Bộ Thương mại.",
+          "source_urls": [
+            "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia"
+          ],
+          "importance": "core",
+          "evidence_snippet": "When it came to questions about Commerce's investigation into Megaspeed, Lutnick repeatedly said he was \"not involved.\" He later said he learned of NVIDIA's decision to put Megaspeed on its no-sell list sometime in October 2025.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+              "snippet": "When it came to questions about Commerce's investigation into Megaspeed, Lutnick repeatedly said he was \"not involved.\" He later said he learned of NVIDIA's decision to put Megaspeed on its no-sell list sometime in October 2025.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+              "page_sha256": "ce8236789a4aa6867cd9b53cf88ff4205881ce5bb5c347ad11d7e3f8e52748c2",
+              "snippet_sha256": "60e9d152f89b3a8ac99ce24e0ca67281ab0c46ff3cba45eb096256452ea4f4cf",
+              "verified_at": "2026-12-18T01:46:22.895927+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Có khoảng cách 17 tháng giữa thời điểm Nvidia đưa Megaspeed vào danh sách cấm nội bộ và thời điểm Bộ Thương mại công khai đưa công ty này vào Danh sách Thực thể.",
+          "source_urls": [
+            "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "All told, there was a gap of about 17 months between when the Commerce Department and Justice Department say NVIDIA put Megaspeed on its internal no-sell list and when it was publicly added to the Entity List.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+              "snippet": "All told, there was a gap of about 17 months between when the Commerce Department and Justice Department say NVIDIA put Megaspeed on its internal no-sell list and when it was publicly added to the Entity List.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+              "page_sha256": "ce8236789a4aa6867cd9b53cf88ff4205881ce5bb5c347ad11d7e3f8e52748c2",
+              "snippet_sha256": "c49506d8fd28035dc640bdd87fc86cc92eec91efd2f9267aba8b9d4a5d9b1b8e",
+              "verified_at": "2026-12-18T01:46:22.895927+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự khác biệt giữa danh sách cấm nội bộ của doanh nghiệp và danh sách thực thể của chính phủ. Đồng thời, bài phân tích làm nổi bật mâu thuẫn giữa tuyên bố của Bộ trưởng Thương mại và Bộ Tư pháp về các vụ truy tố liên quan.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-18T01:46:22.896543+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "17",
+        "2026"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-18T01:46:25.040346+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 444,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 2098,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "engadget.com",
+            "france24.com",
+            "techcrunch.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-18 08:46"
+    },
+    "published_at": "2026-12-18T01:46:25.040346+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
