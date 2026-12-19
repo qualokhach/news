@@ -2330,7 +2330,7 @@
   },
   {
     "queue_id": "5f47601232932c229a52",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-19T14:44:15.279674+00:00",
     "expires_at": "2026-12-22T14:42:04.615499+00:00",
     "category_hint": "vietnam",
@@ -3818,7 +3818,8 @@
       ]
     },
     "research_ready_at": "2026-12-19T14:44:15.279700+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "trung-quoc-lan-au-ban-hanh-bo-quy-inh-ve-huan-luyen-quan-su-chung-voi-nu-7d5ae7a2"
   },
   {
     "queue_id": "5c22c9d8a51099d264a9",
@@ -87273,7 +87274,7 @@
   },
   {
     "queue_id": "mua-giai-mls-2027-bat-au-khi-nao-lich-thi-au-va-thay-oi-quan-trong-bac0dd1e",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-19T14:45:02.993422+00:00",
     "expires_at": "2026-12-20T14:45:02.993422+00:00",
     "source_urls": [
@@ -87290,7 +87291,7 @@
       "source_url": "https://www.sportingnews.com/us/soccer/news/when-2027-mls-season-start-sprint-european-schedule/83e78b934e81c7a60963dcf9",
       "published_at": "2026-12-19T13:00:01+00:00",
       "fetched_at": "2026-12-19T14:45:37.275974+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-19T15:12:59.307595+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -87471,28 +87472,38 @@
         "34"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-19T14:45:37.277181+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-19T15:12:59.307595+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 258,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1144
-        },
-        "independent_domains": [
-          "sportingnews.com",
-          "techcrunch.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1144,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/soccer/news/when-2027-mls-season-start-sprint-european-schedule/83e78b934e81c7a60963dcf9",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "sportingnews.com",
+            "techcrunch.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-19 22:12"
+    },
+    "published_at": "2026-12-19T15:12:59.307595+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "tran-au-giua-manchester-city-va-hull-cap-nhat-truc-tiep-tu-premier-leagu-856a019c",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-19T14:45:02.993422+00:00",
     "expires_at": "2026-12-20T14:45:02.993422+00:00",
     "source_urls": [
@@ -87742,11 +87753,42 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-19T15:12:59.307595+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-19T15:12:59.307595+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 137,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 681,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "skysports.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
   },
   {
     "queue_id": "ninh-binh-cam-au-gia-at-oi-voi-10-ca-nhan-khong-nop-u-tien-trung-au-gia-9078313b",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-19T14:45:02.993422+00:00",
     "expires_at": "2026-12-20T02:45:02.993422+00:00",
     "source_urls": [
@@ -87762,7 +87804,7 @@
       "source_url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-21-lo-dat-o-ninh-binh-10-nguoi-bi-cam-dau-gia-185261219184839407.htm",
       "published_at": "2026-12-19T12:36:00+00:00",
       "fetched_at": "2026-12-19T14:46:11.137590+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-19T15:12:59.307595+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87931,22 +87973,236 @@
         "90"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-19T14:46:11.139006+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-19T15:12:59.307595+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 274,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1176
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1176,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-21-lo-dat-o-ninh-binh-10-nguoi-bi-cam-dau-gia-185261219184839407.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-19 22:12"
+    },
+    "published_at": "2026-12-19T15:12:59.307595+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "trung-quoc-lan-au-ban-hanh-bo-quy-inh-ve-huan-luyen-quan-su-chung-voi-nu-7d5ae7a2",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-19T15:12:50.429308+00:00",
+    "expires_at": "2026-12-20T15:12:50.429308+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm",
+      "https://dantri.com.vn/noi-vu/ket-noi-du-lieu-quoc-gia-mo-duong-xac-dinh-danh-tinh-liet-si-20261218215903321.htm"
+    ],
+    "article": {
+      "id": "trung-quoc-lan-au-ban-hanh-bo-quy-inh-ve-huan-luyen-quan-su-chung-voi-nu-7d5ae7a2",
+      "title": "Trung Quốc lần đầu ban hành bộ quy định về huấn luyện quân sự chung với nước ngoài",
+      "summary": "Chủ tịch nước Trung Quốc Tập Cận Bình đã ký sắc lệnh ban hành bộ quy định mới về huấn luyện quân sự chung với nước ngoài, thiết lập khuôn khổ pháp lý toàn diện từ khâu lập kế hoạch đến đánh giá kết quả.",
+      "category": "world",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm",
+      "published_at": "2026-12-19T14:24:00+00:00",
+      "fetched_at": "2026-12-19T15:12:57.364800+00:00",
+      "appnho_published_at": "2026-12-19T15:12:59.307595+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Chủ tịch nước Trung Quốc Tập Cận Bình đã ký sắc lệnh ban hành bộ quy định về huấn luyện quân sự chung giữa nước này và lực lượng nước ngoài. Đây là lần đầu tiên Bắc Kinh thiết lập một văn bản pháp lý chính thức ở cấp quốc gia nhằm điều chỉnh các hoạt động hợp tác quân sự dạng này, theo Tân Hoa xã.",
+        "Văn bản bao gồm 9 chương và 82 điều, có hiệu lực thi hành từ ngày 1/1/2027. Bộ quy định tạo ra một khuôn khổ toàn diện chi phối toàn bộ các giai đoạn của hoạt động huấn luyện chung, bao gồm công tác lập kế hoạch, khâu chuẩn bị, quá trình tổ chức thực hiện cho đến việc đánh giá và ứng dụng kết quả sau huấn luyện. Ngoài ra, văn bản cũng xác định rõ ràng trách nhiệm cùng quyền hạn của các bên liên quan, qua đó chuẩn hóa quy trình và kiện toàn cơ chế hỗ trợ.",
+        "Giới quan sát ghi nhận động thái này diễn ra trong bối cảnh Quân Giải phóng Nhân dân Trung Quốc (PLA) đẩy mạnh tần suất, mở rộng quy mô và phạm vi địa lý của các cuộc tập trận chung với quân đội nhiều quốc gia trong những năm gần đây. Theo các nguồn tin chính thức, văn bản hướng tới mục tiêu nâng cao chất lượng, hiệu quả của hoạt động huấn luyện chung với lực lượng nước ngoài và thúc đẩy sự phát triển của hợp tác an ninh quốc tế."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Trung Quốc ban hành quy định tập trận chung với nước ngoài",
+      "meta_description": "Trung Quốc lần đầu tiên ban hành bộ quy định gồm 9 chương và 82 điều về huấn luyện quân sự chung với nước ngoài, có hiệu lực từ ngày 1/1/2027.",
+      "keywords": [
+        "Trung Quốc",
+        "tập trận chung",
+        "huấn luyện quân sự",
+        "hợp tác quốc tế"
+      ],
+      "slug": "trung-quoc-lan-au-ban-hanh-bo-quy-inh-ve-huan-luyen-quan-su-chung-voi-nu-7d5ae7a2",
+      "images": [],
+      "content_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/N%E1%BB%98I_QUY_Ph%C3%A2n_Ban_G%C4%90PT_2018.pdf/page1-960px-N%E1%BB%98I_QUY_Ph%C3%A2n_Ban_G%C4%90PT_2018.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "content_image_alt": "Trung Quốc lần đầu ban hành bộ quy định về huấn luyện quân sự chung với nước ngoài",
+      "content_image_credit": "Khoipham1996 (CC BY-SA 4.0)",
+      "content_image_credit_url": "https://commons.wikimedia.org/wiki/File:N%E1%BB%98I_QUY_Ph%C3%A2n_Ban_G%C4%90PT_2018.pdf",
+      "word_count": 261,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm",
+        "https://dantri.com.vn/noi-vu/ket-noi-du-lieu-quoc-gia-mo-duong-xac-dinh-danh-tinh-liet-si-20261218215903321.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/noi-vu/ket-noi-du-lieu-quoc-gia-mo-duong-xac-dinh-danh-tinh-liet-si-20261218215903321.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T14:24:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/noi-vu/ket-noi-du-lieu-quoc-gia-mo-duong-xac-dinh-danh-tinh-liet-si-20261218215903321.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T04:58:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Chủ tịch nước Trung Quốc Tập Cận Bình ký sắc lệnh ban hành bộ quy định về huấn luyện quân sự chung với lực lượng nước ngoài vào ngày 18.12, có hiệu lực từ 1.1.2027.",
+          "source_urls": [
+            "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Tân Hoa xã đưa tin Chủ tịch nước Trung QuốcTập Cận Bìnhngày 18.12 đã ký sắc lệnh ban hành bộ quy định về huấn luyện quân sự chung giữa Trung Quốc và lực lượng nước ngoài, có hiệu lực từ ngày 1.1.2027.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm",
+              "snippet": "Tân Hoa xã đưa tin Chủ tịch nước Trung QuốcTập Cận Bìnhngày 18.12 đã ký sắc lệnh ban hành bộ quy định về huấn luyện quân sự chung giữa Trung Quốc và lực lượng nước ngoài, có hiệu lực từ ngày 1.1.2027.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm",
+              "page_sha256": "fef032695e0360ded24a6104b86b6d57267ee92be420869091e6bc6841421666",
+              "snippet_sha256": "9931e3ce0ebea99f853321c1c46faccb7bab53e23e37597917a75e289929198d",
+              "verified_at": "2026-12-19T15:12:57.364237+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Văn bản gồm 9 chương và 82 điều, thiết lập khuôn khổ toàn diện từ lập kế hoạch, chuẩn bị, tổ chức đến đánh giá kết quả.",
+          "source_urls": [
+            "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Gồm 9 chương và 82 điều, văn bản thiết lập khuôn khổ toàn diện cho các hoạt độnghuấn luyện quân sựchung, từ khâu lập kế hoạch, chuẩn bị, tổ chức thực hiện đến đánh giá và ứng dụng kết quả huấn luyện.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm",
+              "snippet": "Gồm 9 chương và 82 điều, văn bản thiết lập khuôn khổ toàn diện cho các hoạt độnghuấn luyện quân sựchung, từ khâu lập kế hoạch, chuẩn bị, tổ chức thực hiện đến đánh giá và ứng dụng kết quả huấn luyện.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm",
+              "page_sha256": "fef032695e0360ded24a6104b86b6d57267ee92be420869091e6bc6841421666",
+              "snippet_sha256": "17ad3b28259dd5078925fb4dea7d92c65c89bcce70817ae315c2b57b3716495a",
+              "verified_at": "2026-12-19T15:12:57.364237+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Động thái diễn ra trong bối cảnh PLA những năm gần đây gia tăng tần suất, quy mô và phạm vi địa lý của các cuộc tập trận chung với quân đội nước ngoài.",
+          "source_urls": [
+            "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Động thái trên diễn ra trong bối cảnhQuân Giải phóng Nhân dân Trung Quốc(PLA) những năm gần đây gia tăng tần suất, quy mô và phạm vi địa lý của các cuộc tập trận chung với quân đội nước ngoài.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm",
+              "snippet": "Động thái trên diễn ra trong bối cảnhQuân Giải phóng Nhân dân Trung Quốc(PLA) những năm gần đây gia tăng tần suất, quy mô và phạm vi địa lý của các cuộc tập trận chung với quân đội nước ngoài.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm",
+              "page_sha256": "fef032695e0360ded24a6104b86b6d57267ee92be420869091e6bc6841421666",
+              "snippet_sha256": "fd0f8982d6d05c9362bbfe7f20e9ac83a2b390b6f18c33f12bc5727b83678706",
+              "verified_at": "2026-12-19T15:12:57.364237+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô cấu trúc 9 chương 82 điều của văn bản pháp lý mới. Đồng thời, văn bản đặt sự kiện vào bối cảnh gia tăng tần suất tập trận của PLA giai đoạn trước.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-19T15:12:57.364867+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "82",
+        "9"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-19T15:12:59.307595+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 261,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1189,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/trung-quoc-lan-dau-ban-hanh-quy-dinh-ve-tap-tran-chung-voi-nuoc-ngoai-185261219192146937.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "content_image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "publication_slot": "2026-12-19 22:12"
+    },
+    "published_at": "2026-12-19T15:12:59.307595+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
