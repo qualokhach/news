@@ -4887,7 +4887,7 @@
   },
   {
     "queue_id": "7bf9d0fb113026c1fbe3",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-19T09:41:41.799866+00:00",
     "expires_at": "2026-12-22T09:39:40.950307+00:00",
     "category_hint": "vietnam",
@@ -5895,11 +5895,12 @@
       ]
     },
     "research_ready_at": "2026-12-19T09:41:41.799889+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tinh-than-ngay-toan-quoc-khang-chien-trong-ky-nguyen-tu-chu-va-phat-trie-8503e133"
   },
   {
     "queue_id": "0ece835360bfdbfd4a49",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-19T09:41:32.406499+00:00",
     "expires_at": "2026-12-22T09:39:40.950307+00:00",
     "category_hint": "sports",
@@ -7057,11 +7058,12 @@
       ]
     },
     "research_ready_at": "2026-12-19T09:41:32.406520+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "byu-khoi-au-vong-playoff-bong-a-ai-hoc-an-tuong-voi-chien-thang-truoc-in-33c0afb3"
   },
   {
     "queue_id": "5b6ce9294d8db8abee5f",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-19T09:41:30.902811+00:00",
     "expires_at": "2026-12-22T09:39:40.950307+00:00",
     "category_hint": "sports",
@@ -7740,7 +7742,8 @@
       ]
     },
     "research_ready_at": "2026-12-19T09:41:30.902834+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "an-cam-doping-va-ranh-gioi-quyen-khan-gia-truong-hop-cua-marketa-vondrou-145de112"
   },
   {
     "queue_id": "76eeff1a8e97d9b08201",
@@ -86790,7 +86793,7 @@
   },
   {
     "queue_id": "meta-cho-phep-dung-du-lieu-tro-chuyen-voi-tro-ly-muse-e-ca-nhan-hoa-quan-8f30458f",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-19T09:42:27.148329+00:00",
     "expires_at": "2026-12-19T21:42:27.148329+00:00",
     "source_urls": [
@@ -86808,7 +86811,7 @@
       "source_url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
       "published_at": "2026-12-19T02:24:49+00:00",
       "fetched_at": "2026-12-19T09:42:31.548998+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-19T10:21:17.806650+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -87003,29 +87006,39 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-19T09:42:31.550242+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-19T10:21:17.806650+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 420,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1895
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "engadget.com",
-          "techcrunch.com",
-          "theverge.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1895,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "engadget.com",
+            "techcrunch.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-19 17:21"
+    },
+    "published_at": "2026-12-19T10:21:17.806650+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "su-len-ngoi-cua-thiet-ke-man-hinh-gap-kho-rong-thay-oi-thoi-quen-cam-nam-d20a289a",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-19T09:42:27.148329+00:00",
     "expires_at": "2026-12-20T09:42:27.148329+00:00",
     "source_urls": [
@@ -87041,7 +87054,7 @@
       "source_url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
       "published_at": "2026-12-18T15:47:52+00:00",
       "fetched_at": "2026-12-19T09:42:36.423011+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-19T10:21:17.806650+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87201,27 +87214,37 @@
         "8"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-19T09:42:36.423861+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-19T10:21:17.806650+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 271,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1242
-        },
-        "independent_domains": [
-          "arstechnica.com",
-          "sciencedaily.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1242,
+          "source_access": [
+            {
+              "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "arstechnica.com",
+            "sciencedaily.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-19 17:21"
+    },
+    "published_at": "2026-12-19T10:21:17.806650+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "vo-si-goc-viet-o-viet-anh-noi-dai-chuoi-bat-bai-tren-vo-ai-mma-inh-cao-5b09e9d3",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-19T09:42:27.148329+00:00",
     "expires_at": "2026-12-20T09:42:27.148329+00:00",
     "source_urls": [
@@ -87237,7 +87260,7 @@
       "source_url": "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
       "published_at": "2026-12-19T07:45:00+00:00",
       "fetched_at": "2026-12-19T09:42:49.807622+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-19T10:21:17.806650+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87402,22 +87425,775 @@
         "8"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-19T09:42:49.808499+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-19T10:21:17.806650+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 253,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1185
+          "body_chars": 1185,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "tuoitre.vn",
+            "vnexpress.net"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-19 17:21"
+    },
+    "published_at": "2026-12-19T10:21:17.806650+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "tinh-than-ngay-toan-quoc-khang-chien-trong-ky-nguyen-tu-chu-va-phat-trie-8503e133",
+    "status": "HOLD",
+    "prepared_at": "2026-12-19T10:20:27.964409+00:00",
+    "expires_at": "2026-12-20T10:20:27.964409+00:00",
+    "source_urls": [
+      "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html",
+      "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-thanh-pho-no-luc-hoan-thanh-toi-da-nhiem-vu-nam-2026-tao-da-nam-2027-100261219111412064.htm",
+      "https://thanhnien.vn/khoi-u-phoi-chi-1-cm-da-phai-nhan-tin-ung-thu-giai-doan-4-185261219141006167.htm",
+      "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-da-hua-voi-dan-thi-phai-lam-20261219100739756.htm"
+    ],
+    "article": {
+      "id": "tinh-than-ngay-toan-quoc-khang-chien-trong-ky-nguyen-tu-chu-va-phat-trie-8503e133",
+      "title": "Tinh thần Ngày Toàn quốc kháng chiến trong kỷ nguyên tự chủ và phát triển",
+      "summary": "Tại lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh bài học về thực lực và sức mạnh nội sinh, khẳng định đây là yếu tố then chốt để Việt Nam giữ vững độc lập trong bối cảnh thế giới nhiều biến động.",
+      "category": "vietnam",
+      "source_name": "VnExpress - Thời sự",
+      "source_url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html",
+      "published_at": "2026-12-19T08:25:30+00:00",
+      "fetched_at": "2026-12-19T10:20:48.934438+00:00",
+      "appnho_published_at": "",
+      "content_type": "news_analysis",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Sáng ngày 19/12/2026, tại Hà Nội, Ban Chấp hành Trung ương Đảng cùng các cơ quan Nhà nước đã long trọng tổ chức lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 - 19/12/2026). Sự kiện không chỉ là dịp ôn lại truyền thống hào hùng của dân tộc mà còn là thời điểm để lãnh đạo Đảng và Nhà nước đưa ra những định hướng chiến lược trong giai đoạn phát triển mới. Trong bài diễn văn quan trọng, Tổng Bí thư, Chủ tịch nước Tô Lâm đã nhấn mạnh thông điệp cốt lõi: Để giữ vững quyền tự quyết và thực hiện mục tiêu tự chủ, quốc gia phải xây dựng được thực lực vững mạnh.",
+        "Nhìn lại cột mốc lịch sử 80 năm trước, khi Chủ tịch Hồ Chí Minh phát động kháng chiến toàn quốc, dân tộc Việt Nam đã đối mặt với những thử thách sinh tử. Tổng Bí thư, Chủ tịch nước Tô Lâm khẳng định, chính tinh thần 'thà hy sinh tất cả chứ không chịu mất nước' đã tạo nên sức mạnh nội sinh, giúp quân và dân ta vượt qua những thời khắc cam go nhất. Bài học lịch sử về việc 'dựa vào dân', tin tưởng vào nhân dân và đặt lợi ích của nhân dân làm gốc đã được chứng minh qua 40 năm đổi mới. Khi chủ trương của Đảng bắt nguồn từ nguyện vọng chính đáng của người dân, sức mạnh tổng hợp của cả dân tộc được nhân lên gấp bội.",
+        "Tuy nhiên, bối cảnh hiện nay đã thay đổi sâu sắc so với 80 năm trước. Người đứng đầu Đảng và Nhà nước phân tích rằng, dù Việt Nam đang sống trong hòa bình, nhưng thế giới vẫn tiềm ẩn nhiều biến động, xung đột và cạnh tranh chiến lược. Những quyết định chính trị hoặc kinh tế ở cách xa hàng nghìn cây số vẫn có thể tác động trực tiếp đến việc làm của người lao động, đầu ra nông sản và hoạt động của hàng vạn doanh nghiệp trong nước. Đây là thách thức khách quan mà Việt Nam phải đối mặt trong quá trình hội nhập.",
+        "Trước những cơ hội từ khoa học công nghệ, Tổng Bí thư, Chủ tịch nước cảnh báo rằng nếu chậm bước, đất nước sẽ đối mặt với nguy cơ tụt hậu xa hơn. Do đó, việc tận dụng từng năm tháng hòa bình để làm cho đất nước giàu mạnh, đời sống nhân dân tốt lên được xác định là trọng trách lớn. 'Muốn tự chủ, chúng ta phải có thực lực', ông nhấn mạnh. Thực lực này không chỉ nằm ở tiềm lực kinh tế mà còn ở năng lực học hỏi, sáng tạo của con người Việt Nam trong môi trường hợp tác quốc tế ngày càng mở rộng.",
+        "Để hiện thực hóa tầm nhìn này, Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu phải ưu tiên giữ vững môi trường hòa bình, ổn định làm nền tảng cho phát triển. Việc xây dựng nền quốc phòng toàn dân và an ninh nhân dân vững chắc là nhiệm vụ thường xuyên. Thông điệp này cho thấy sự kết hợp hài hòa giữa tư duy bảo vệ độc lập chủ quyền và tư duy phát triển kinh tế trong thời đại mới. Tinh thần ngày 19/12, vì thế, không chỉ là ký ức về một cuộc chiến, mà đã trở thành động lực để Việt Nam tiếp tục vươn lên, khẳng định vị thế và quyền tự quyết trên trường quốc tế."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Muốn tự chủ phải có thực lực",
+      "meta_description": "Phân tích thông điệp của Tổng Bí thư, Chủ tịch nước Tô Lâm tại lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến về tầm quan trọng của thực lực quốc gia.",
+      "keywords": [
+        "Tô Lâm",
+        "Ngày Toàn quốc kháng chiến",
+        "tự chủ",
+        "thực lực",
+        "độc lập dân tộc"
+      ],
+      "slug": "tinh-than-ngay-toan-quoc-khang-chien-trong-ky-nguyen-tu-chu-va-phat-trie-8503e133",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 602,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html",
+        "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-thanh-pho-no-luc-hoan-thanh-toi-da-nhiem-vu-nam-2026-tao-da-nam-2027-100261219111412064.htm",
+        "https://thanhnien.vn/khoi-u-phoi-chi-1-cm-da-phai-nhan-tin-ung-thu-giai-doan-4-185261219141006167.htm",
+        "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-da-hua-voi-dan-thi-phai-lam-20261219100739756.htm"
+      ],
+      "source_links": [
+        "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-thanh-pho-no-luc-hoan-thanh-toi-da-nhiem-vu-nam-2026-tao-da-nam-2027-100261219111412064.htm",
+        "https://thanhnien.vn/khoi-u-phoi-chi-1-cm-da-phai-nhan-tin-ung-thu-giai-doan-4-185261219141006167.htm",
+        "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-da-hua-voi-dan-thi-phai-lam-20261219100739756.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thời sự",
+          "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T08:25:30+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-thanh-pho-no-luc-hoan-thanh-toi-da-nhiem-vu-nam-2026-tao-da-nam-2027-100261219111412064.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T07:01:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/khoi-u-phoi-chi-1-cm-da-phai-nhan-tin-ung-thu-giai-doan-4-185261219141006167.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T07:01:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-da-hua-voi-dan-thi-phai-lam-20261219100739756.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T03:50:38+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến được tổ chức vào sáng ngày 19/12/2026 tại Hà Nội.",
+          "source_urls": [
+            "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Sáng 19/12, Ban Chấp hành Trung ương Đảng, Quốc hội, Chủ tịch nước, Chính phủ, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và TP Hà Nội tổ chức lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html",
+              "snippet": "Sáng 19/12, Ban Chấp hành Trung ương Đảng, Quốc hội, Chủ tịch nước, Chính phủ, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và TP Hà Nội tổ chức lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html",
+              "page_sha256": "08c4a35d8a071e8c8713339c5ca3b29a56808699cea219ff10e9216331f3f0da",
+              "snippet_sha256": "dc8fa53af97f8875594df29d4b88641654bfe53a0982054be4967e97ea464217",
+              "verified_at": "2026-12-19T10:20:48.933510+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tổng Bí thư, Chủ tịch nước Tô Lâm khẳng định muốn tự chủ thì quốc gia phải có thực lực.",
+          "source_urls": [
+            "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Trong Lời kêu gọi Toàn quốc kháng chiến, Chủ tịch Hồ Chí Minh khẳng định: \"Chúng ta muốn hòa bình, chúng ta phải nhân nhượng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html",
+              "snippet": "Trong Lời kêu gọi Toàn quốc kháng chiến, Chủ tịch Hồ Chí Minh khẳng định: \"Chúng ta muốn hòa bình, chúng ta phải nhân nhượng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html",
+              "page_sha256": "08c4a35d8a071e8c8713339c5ca3b29a56808699cea219ff10e9216331f3f0da",
+              "snippet_sha256": "c866df12e1f243a722c16983c43ac3f0630ccfc218426e2ac570a957cc9bec6b",
+              "verified_at": "2026-12-19T10:20:48.933510+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tổng Bí thư, Chủ tịch nước Tô Lâm cho rằng cần nâng cao năng lực học hỏi, sáng tạo của con người Việt Nam khi mở rộng hợp tác quốc tế.",
+          "source_urls": [
+            "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Hà NộiTổng Bí thư, Chủ tịch nước Tô Lâm cho rằng càng mở rộng hợp tác quốc tế, càng phải nâng cao năng lực học hỏi, sáng tạo và đóng góp của chính con người Việt Nam.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html",
+              "snippet": "Hà NộiTổng Bí thư, Chủ tịch nước Tô Lâm cho rằng càng mở rộng hợp tác quốc tế, càng phải nâng cao năng lực học hỏi, sáng tạo và đóng góp của chính con người Việt Nam.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html",
+              "page_sha256": "08c4a35d8a071e8c8713339c5ca3b29a56808699cea219ff10e9216331f3f0da",
+              "snippet_sha256": "4d7a5102c9e3b9fea0cf1d7b34b3179ecc670b6a4d7a862fe028d4eb22bbb945",
+              "verified_at": "2026-12-19T10:20:48.933510+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết phân tích mối liên hệ giữa tinh thần lịch sử 19/12 và yêu cầu thực lực trong bối cảnh hiện đại. Đồng thời, bài làm rõ thông điệp của Tổng Bí thư, Chủ tịch nước về việc chuyển hóa hòa bình thành sức mạnh phát triển kinh tế.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-19T10:20:48.934603+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "40",
+        "80"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-19T10:20:48.937399+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 602,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 2747
         },
         "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
           "tuoitre.vn",
           "vnexpress.net"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (TimeoutError: The read operation timed out)",
+    "checked_at": "2026-12-19T10:21:17.806650+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-19T10:21:17.806650+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (TimeoutError: The read operation timed out)"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 602,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 2747,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html",
+            "ok": false,
+            "reason": "TimeoutError: The read operation timed out"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "tuoitre.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "byu-khoi-au-vong-playoff-bong-a-ai-hoc-an-tuong-voi-chien-thang-truoc-in-33c0afb3",
+    "status": "HOLD",
+    "prepared_at": "2026-12-19T10:20:27.964409+00:00",
+    "expires_at": "2026-12-20T10:20:27.964409+00:00",
+    "source_urls": [
+      "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+      "https://www.sportingnews.com/us/ncaa-football/news/cfp-games-tnt-tv-channel-live-streams-2026-college-football-playoff/826a41fc48ed8b7b23c6d405"
+    ],
+    "article": {
+      "id": "byu-khoi-au-vong-playoff-bong-a-ai-hoc-an-tuong-voi-chien-thang-truoc-in-33c0afb3",
+      "title": "BYU khởi đầu vòng playoff bóng đá đại học ấn tượng với chiến thắng trước Indiana",
+      "summary": "Vòng play-off bóng đá đại học 2026 khởi tranh bằng chiến thắng 31-21 của BYU trước Indiana, trong khi bản quyền phát sóng giải đấu mở rộng sang các kênh TNT, TBS và truTV.",
+      "category": "sports",
+      "source_name": "ESPN - Top News",
+      "source_url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+      "published_at": "2026-12-19T05:43:22+00:00",
+      "fetched_at": "2026-12-19T10:20:54.620492+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Vòng chung kết bóng đá đại học Mỹ (College Football Playoff) năm 2026 đã chính thức khởi tranh tại Provo, Utah, ghi nhận kết quả bất ngờ khi đội bóng BYU đánh bại Indiana với tỷ số 31-21. Trận đấu mở màn này chứng kiến tình huống bước ngoặt khi Faletau Satuala cản phá đường chuyền ở vạch đổi bóng và chạy thẳng 100 yard ghi điểm trực tiếp, tạo thế trận áp đảo cho BYU từ hiệp một.",
+        "Dù Indiana nỗ lực bám đuổi ở hiệp đấu thứ hai với các pha lập công từ Tyler Morris và sự hỗ trợ của quarterback Josh Hoover, đội chủ nhà BYU vẫn duy trì thế trận kiểm soát bóng chặt chẽ. Tiền vệ Bear Bachmeier đóng vai trò then chốt khi thực hiện thành công nhiều tình huống phối hợp và trực tiếp mang về những điểm số quan trọng để dập tắt hy vọng lội ngược dòng của đối thủ.",
+        "Cùng với các diễn biến trên sân cỏ, mùa giải năm nay còn ghi nhận sự thay đổi đáng chú ý về hạ tầng phát sóng khi Turner Sports đạt thỏa thuận với ESPN để đưa gần một nửa số trận đấu thuộc vòng play-off lên các kênh TNT, TBS và truTV. Sự hợp tác này giúp phân phối rộng rãi các lượt trận quan trọng tới khán giả thông qua nhiều hạ tầng truyền hình và nền tảng trực tuyến khác nhau."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "BYU đánh bại Indiana tại vòng đầu College Football Playoff 2026",
+      "meta_description": "Cập nhật kết quả vòng đầu tiên College Football Playoff 2026 khi BYU vượt qua Indiana 31-21 và chi tiết phát sóng trực tiếp các trận đấu.",
+      "keywords": [
+        "College Football Playoff",
+        "BYU",
+        "Indiana",
+        "bóng đá đại học",
+        "thể thao Mỹ"
+      ],
+      "slug": "byu-khoi-au-vong-playoff-bong-a-ai-hoc-an-tuong-voi-chien-thang-truoc-in-33c0afb3",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 243,
+      "display_source": true,
+      "source_urls": [
+        "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+        "https://www.sportingnews.com/us/ncaa-football/news/cfp-games-tnt-tv-channel-live-streams-2026-college-football-playoff/826a41fc48ed8b7b23c6d405"
+      ],
+      "source_links": [
+        "https://www.sportingnews.com/us/ncaa-football/news/cfp-games-tnt-tv-channel-live-streams-2026-college-football-playoff/826a41fc48ed8b7b23c6d405"
+      ],
+      "source_references": [
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T05:43:22+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/ncaa-football/news/cfp-games-tnt-tv-channel-live-streams-2026-college-football-playoff/826a41fc48ed8b7b23c6d405",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T09:30:01+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Vòng play-off bóng đá đại học 2026 khởi tranh tại Provo, Utah và BYU đánh bại Indiana 31-21 nhờ tình huống pick-six 100 yard của Faletau Satuala cùng khả năng kiểm soát tình huống tốt.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis"
+          ],
+          "importance": "core",
+          "evidence_snippet": "play0:35Faletau Satuala takes 100-yard pick-six to the house for BYU",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+              "snippet": "play0:35Faletau Satuala takes 100-yard pick-six to the house for BYU",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+              "page_sha256": "a694d90ed91577b121cc9e90e5838284670bb74467ea47c4462933f28dfb7333",
+              "snippet_sha256": "79430289f55df8e8fdd3cd0226d6f56e1426cacb50972e3e91fbf554d8c87a2b",
+              "verified_at": "2026-12-19T10:20:54.619703+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bear Bachmeier hoàn thành 15 trong 20 đường chuyền được 169 yard, ghi 3 touchdown trong hiệp một và có thêm 106 yard chạy bóng cho BYU.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Bachmeier was sharp and physical, completing 15 of 20 passes for 169 yards and three first-half scores, and though he was sacked three times, including two in the red zone, he also rushed 18 other times for 106 yards.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+              "snippet": "Bachmeier was sharp and physical, completing 15 of 20 passes for 169 yards and three first-half scores, and though he was sacked three times, including two in the red zone, he also rushed 18 other times for 106 yards.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+              "page_sha256": "a694d90ed91577b121cc9e90e5838284670bb74467ea47c4462933f28dfb7333",
+              "snippet_sha256": "3b762d0ac7f1979a55b4409c4ec157ddd3ea351c5d32f7d8c5c9e4b1b4c4fb30",
+              "verified_at": "2026-12-19T10:20:54.619703+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Turner Sports đạt thỏa thuận với ESPN để phát sóng gần một nửa số trận đấu của vòng play-off trên các kênh TNT, TBS và truTV.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/ncaa-football/news/cfp-games-tnt-tv-channel-live-streams-2026-college-football-playoff/826a41fc48ed8b7b23c6d405"
+          ],
+          "importance": "core",
+          "evidence_snippet": "While Turner Sports only broadcasts a small number of games during the season, the company struck a deal with ESPN to have almost half of the CFP games air on TNT, TBS and truTV.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/ncaa-football/news/cfp-games-tnt-tv-channel-live-streams-2026-college-football-playoff/826a41fc48ed8b7b23c6d405",
+              "snippet": "While Turner Sports only broadcasts a small number of games during the season, the company struck a deal with ESPN to have almost half of the CFP games air on TNT, TBS and truTV.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/ncaa-football/news/cfp-games-tnt-tv-channel-live-streams-2026-college-football-playoff/826a41fc48ed8b7b23c6d405",
+              "page_sha256": "6b8a61ba98d582fd4e6cbf3c7733a6a85b0c0a673f15398d66a73f09b5d6d237",
+              "snippet_sha256": "be55614c436c4e4bf3e17ff5174c99056ae680e714fc3dc7e56fab10c630cfc1",
+              "verified_at": "2026-12-19T10:20:54.619703+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết phân tích kết quả trận đấu mở màn vòng playoff bóng đá đại học 2026 giữa BYU và Indiana dựa trên dữ liệu chuyên môn từ ESPN. Đồng thời, văn bản làm rõ sự thay đổi về bản quyền phát sóng truyền hình khi các trận đấu quan trọng được phân bổ sang hệ thống kênh của Turner Sports.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-19T10:20:54.620589+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "100",
+        "2026"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-19T10:20:54.621764+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 243,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1138
+        },
+        "independent_domains": [
+          "espn.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: espn.com (HTTP 202)",
+    "checked_at": "2026-12-19T10:21:17.806650+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-19T10:21:17.806650+00:00",
+      "errors": [
+        "Nguồn không truy cập được: espn.com (HTTP 202)"
+      ],
+      "stats": {
+        "paragraphs": 3,
+        "words": 243,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1138,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+            "ok": false,
+            "reason": "HTTP 202"
+          },
+          {
+            "url": "https://www.sportingnews.com/us/ncaa-football/news/cfp-games-tnt-tv-channel-live-streams-2026-college-football-playoff/826a41fc48ed8b7b23c6d405",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "espn.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "an-cam-doping-va-ranh-gioi-quyen-khan-gia-truong-hop-cua-marketa-vondrou-145de112",
+    "status": "HOLD",
+    "prepared_at": "2026-12-19T10:20:27.964409+00:00",
+    "expires_at": "2026-12-20T10:20:27.964409+00:00",
+    "source_urls": [
+      "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html",
+      "https://thanhnien.vn/khi-khan-gia-buoc-vao-ben-trong-tac-pham-nghe-thuat-185261218184407594.htm",
+      "https://dantri.com.vn/kinh-doanh/eu-de-xuat-cam-de-ai-ra-quyet-dinh-duoi-viec-nhan-vien-khong-giao-viec-ngoai-gio-20261217232941188.htm"
+    ],
+    "article": {
+      "id": "an-cam-doping-va-ranh-gioi-quyen-khan-gia-truong-hop-cua-marketa-vondrou-145de112",
+      "title": "Án cấm doping và ranh giới quyền khán giả: Trường hợp của Marketa Vondrousova",
+      "summary": "Cựu vô địch Wimbledon Marketa Vondrousova đang đối mặt với quy định nghiêm ngặt của Cơ quan Liêm chính Quần vợt Quốc tế, khiến cô không thể vào sân xem bạn trai thi đấu dù chỉ với tư cách khán giả bình thường.",
+      "category": "sports",
+      "source_name": "VnExpress - Thể thao",
+      "source_url": "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html",
+      "published_at": "2026-12-19T08:00:00+00:00",
+      "fetched_at": "2026-12-19T10:21:15.400318+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cựu vô địch Wimbledon Marketa Vondrousova đang vướng vào một cuộc tranh cãi pháp lý và đạo đức thể thao khi cô bị từ chối quyền xuất hiện tại các giải đấu với tư cách khán giả. Tay vợt người CH Czech hiện đang thụ án cấm thi đấu 4 năm, kéo dài từ tháng 6/2026 đến tháng 6/2030, sau khi bị kết luận từ chối cung cấp mẫu kiểm tra doping vào cuối năm 2025. Dù không dương tính với chất cấm, hành vi này vẫn phải chịu mức phạt tương đương với các trường hợp vi phạm doping theo quy định của Cơ quan Liêm chính Quần vợt Quốc tế (ITIA).",
+        "Điểm gây tranh cãi nằm ở phạm vi thực thi của án phạt. Vondrousova bày tỏ sự bức xúc khi không thể mua vé vào sân để cổ vũ bạn trai, tay vợt Andrew Paulson, trong lần đầu tiên anh tham dự vòng đấu chính tại Australian Open 2027. Cô khẳng định chỉ muốn ngồi ở khu vực khán đài như mọi người hâm mộ khác và không yêu cầu bất kỳ đặc quyền nào liên quan đến khu vực dành cho vận động viên. Tuy nhiên, quy định hiện hành của quần vợt thế giới nghiêm cấm người đang thụ án xuất hiện tại địa điểm tổ chức giải đấu dưới mọi hình thức.",
+        "Phía ITIA bảo vệ quan điểm này với lý do cần ngăn chặn sự phân biệt giữa việc đơn thuần xem thi đấu và các hành vi tiếp xúc, hỗ trợ hoặc làm việc với các vận động viên đang tranh tài. Ngược lại, Vondrousova đặt câu hỏi về ranh giới giữa án phạt thể thao và quyền tự do cá nhân. Cô cho rằng việc bị cấm vào sân là quá mức, đặc biệt khi cô vẫn phải tuân thủ nghĩa vụ khai báo nơi ở và sẵn sàng cho các đợt kiểm tra doping bất ngờ trong thời gian bị đình chỉ.",
+        "Hiện tại, Vondrousova đã kháng cáo án phạt lên Tòa Trọng tài Thể thao (CAS). Trong thời gian chờ phán quyết cuối cùng, án cấm vẫn giữ nguyên hiệu lực, biến trường hợp của cô thành một ví dụ điển hình cho những tranh luận về phạm vi ảnh hưởng của các quy định chống doping trong kỷ nguyên thể thao hiện đại."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Marketa Vondrousova và tranh cãi về án cấm khán giả tại các giải quần ",
+      "meta_description": "Cựu vô địch Wimbledon Marketa Vondrousova bị cấm xuất hiện tại các giải đấu dù chỉ là khán giả do án phạt doping. Bài viết phân tích quy định và tranh cãi xoay ",
+      "keywords": [
+        "Marketa Vondrousova",
+        "Wimbledon",
+        "ITIA",
+        "doping",
+        "quần vợt"
+      ],
+      "slug": "an-cam-doping-va-ranh-gioi-quyen-khan-gia-truong-hop-cua-marketa-vondrou-145de112",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 395,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html",
+        "https://thanhnien.vn/khi-khan-gia-buoc-vao-ben-trong-tac-pham-nghe-thuat-185261218184407594.htm",
+        "https://dantri.com.vn/kinh-doanh/eu-de-xuat-cam-de-ai-ra-quyet-dinh-duoi-viec-nhan-vien-khong-giao-viec-ngoai-gio-20261217232941188.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/khi-khan-gia-buoc-vao-ben-trong-tac-pham-nghe-thuat-185261218184407594.htm",
+        "https://dantri.com.vn/kinh-doanh/eu-de-xuat-cam-de-ai-ra-quyet-dinh-duoi-viec-nhan-vien-khong-giao-viec-ngoai-gio-20261217232941188.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thể thao",
+          "url": "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T08:00:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/khi-khan-gia-buoc-vao-ben-trong-tac-pham-nghe-thuat-185261218184407594.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T13:10:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/kinh-doanh/eu-de-xuat-cam-de-ai-ra-quyet-dinh-duoi-viec-nhan-vien-khong-giao-viec-ngoai-gio-20261217232941188.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T00:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Marketa Vondrousova bị cấm thi đấu 4 năm, từ tháng 6/2026 đến tháng 6/2030 do từ chối cung cấp mẫu kiểm tra doping.",
+          "source_urls": [
+            "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Vondrousova đang chịu án cấm 4 năm, từ tháng 6/2026 đến tháng 6/2030.Cô không dương tính với chất cấm, mà bị phạt vì từ chối cung cấp mẫu khi nhân viên kiểm tra doping tới nhà ngày 3/12/2025.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html",
+              "snippet": "Vondrousova đang chịu án cấm 4 năm, từ tháng 6/2026 đến tháng 6/2030.Cô không dương tính với chất cấm, mà bị phạt vì từ chối cung cấp mẫu khi nhân viên kiểm tra doping tới nhà ngày 3/12/2025.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html",
+              "page_sha256": "bfdda01d4ba05cb5917da0cc6b02fc12dd8e8120976ea4c02af301844bf4ad36",
+              "snippet_sha256": "2447523c33524c788fd72c98261651249ed323e65fe6ddd4c36ee8546bd21ab9",
+              "verified_at": "2026-12-19T10:21:15.399746+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Quy định quần vợt hiện hành cấm người đang thụ án xuất hiện tại địa điểm tổ chức giải đấu, kể cả khu vực khán giả.",
+          "source_urls": [
+            "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo quy định chống doping của quần vợt, người đang thụ án không được xuất hiện tại địa điểm tổ chức giải, kể cả khu vực dành cho khán giả có vé.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html",
+              "snippet": "Theo quy định chống doping của quần vợt, người đang thụ án không được xuất hiện tại địa điểm tổ chức giải, kể cả khu vực dành cho khán giả có vé.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html",
+              "page_sha256": "bfdda01d4ba05cb5917da0cc6b02fc12dd8e8120976ea4c02af301844bf4ad36",
+              "snippet_sha256": "f88d1a54e2e5e98e819100295ef9e00d224aa248530c36f2938fb62b712657d4",
+              "verified_at": "2026-12-19T10:21:15.399746+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Vondrousova đã kháng cáo án phạt lên Tòa Trọng tài Thể thao (CAS).",
+          "source_urls": [
+            "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Vondrousova đã kháng cáo án bốn năm lên Tòa Trọng tài Thể thao (CAS).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html",
+              "snippet": "Vondrousova đã kháng cáo án bốn năm lên Tòa Trọng tài Thể thao (CAS).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html",
+              "page_sha256": "bfdda01d4ba05cb5917da0cc6b02fc12dd8e8120976ea4c02af301844bf4ad36",
+              "snippet_sha256": "29a52c4856d1fd2691f8d5e87794b2781f7fbe992f8588f41ec744473628675b",
+              "verified_at": "2026-12-19T10:21:15.399746+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự khác biệt giữa án phạt thi đấu và lệnh cấm xuất hiện tại địa điểm tổ chức giải đấu. Đồng thời, bài phân tích đặt vấn đề về tính cân bằng giữa quy định chống doping nghiêm ngặt và quyền tự do cá nhân của vận động viên.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-19T10:21:15.400434+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2025",
+        "2026",
+        "2027",
+        "2030",
+        "4"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-19T10:21:15.402021+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 395,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1818
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-19T10:21:17.806650+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-19T10:21:17.806650+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 395,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1818,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/an-cam-khien-cuu-vo-dich-wimbledon-khong-duoc-lam-khan-gia-5157842.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]

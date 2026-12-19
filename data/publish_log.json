@@ -2382,5 +2382,30 @@
         "reason": "Candidate freshness window expired before publication"
       }
     ]
+  },
+  {
+    "slot": "2026-12-19 17:21",
+    "slot_kind": "digest",
+    "checked_at": "2026-12-19T10:21:17.806650+00:00",
+    "prepared_candidates": 6,
+    "published_count": 3,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "tinh-than-ngay-toan-quoc-khang-chien-trong-ky-nguyen-tu-chu-va-phat-trie-8503e133",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: vnexpress.net (TimeoutError: The read operation timed out)"
+      },
+      {
+        "id": "byu-khoi-au-vong-playoff-bong-a-ai-hoc-an-tuong-voi-chien-thang-truoc-in-33c0afb3",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: espn.com (HTTP 202)"
+      },
+      {
+        "id": "an-cam-doping-va-ranh-gioi-quyen-khan-gia-truong-hop-cua-marketa-vondrou-145de112",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      }
+    ]
   }
 ]
