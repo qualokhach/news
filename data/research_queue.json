@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "5c22c9d8a51099d264a9",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-19T09:41:55.177968+00:00",
     "expires_at": "2026-12-22T09:39:40.950307+00:00",
     "category_hint": "technology",
@@ -720,11 +720,12 @@
       ]
     },
     "research_ready_at": "2026-12-19T09:41:55.177992+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "meta-cho-phep-dung-du-lieu-tro-chuyen-voi-tro-ly-muse-e-ca-nhan-hoa-quan-8f30458f"
   },
   {
     "queue_id": "93936c92ed3bccdef588",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-19T09:41:50.410009+00:00",
     "expires_at": "2026-12-22T09:39:40.950307+00:00",
     "category_hint": "technology",
@@ -1318,11 +1319,12 @@
       ]
     },
     "research_ready_at": "2026-12-19T09:41:50.410031+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "su-len-ngoi-cua-thiet-ke-man-hinh-gap-kho-rong-thay-oi-thoi-quen-cam-nam-d20a289a"
   },
   {
     "queue_id": "8522c7d425fc48e005b3",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-19T09:41:48.537505+00:00",
     "expires_at": "2026-12-22T09:39:40.950307+00:00",
     "category_hint": "vietnam",
@@ -4880,7 +4882,8 @@
       ]
     },
     "research_ready_at": "2026-12-19T09:41:48.537530+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "vo-si-goc-viet-o-viet-anh-noi-dai-chuoi-bat-bai-tren-vo-ai-mma-inh-cao-5b09e9d3"
   },
   {
     "queue_id": "7bf9d0fb113026c1fbe3",
@@ -86784,5 +86787,637 @@
       "origin": "auto"
     },
     "result_reason": "Candidate freshness window expired before publication"
+  },
+  {
+    "queue_id": "meta-cho-phep-dung-du-lieu-tro-chuyen-voi-tro-ly-muse-e-ca-nhan-hoa-quan-8f30458f",
+    "status": "READY",
+    "prepared_at": "2026-12-19T09:42:27.148329+00:00",
+    "expires_at": "2026-12-19T21:42:27.148329+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+      "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+      "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss"
+    ],
+    "article": {
+      "id": "meta-cho-phep-dung-du-lieu-tro-chuyen-voi-tro-ly-muse-e-ca-nhan-hoa-quan-8f30458f",
+      "title": "Meta cho phép dùng dữ liệu trò chuyện với trợ lý Muse để cá nhân hóa quảng cáo",
+      "summary": "Meta triển khai tính năng Interests, cho phép chia sẻ tóm tắt nội dung trò chuyện từ trợ lý ảo Muse sang Facebook và Instagram để phục vụ quảng cáo cá nhân hóa từ ngày 31 tháng 3.",
+      "category": "technology",
+      "source_name": "Engadget - All",
+      "source_url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+      "published_at": "2026-12-19T02:24:49+00:00",
+      "fetched_at": "2026-12-19T09:42:31.548998+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Meta vừa chính thức công bố việc triển khai tính năng mang tên Interests, một trình kết nối tùy chọn cho phép liên kết thông tin từ trợ lý ảo cá nhân Muse với các ứng dụng khác trong hệ sinh thái như Facebook và Instagram. Mục đích của tính năng này là tận dụng các đoạn tóm tắt nội dung trò chuyện giữa người dùng với Muse để phục vụ việc hiển thị nội dung cá nhân hóa, bao gồm các quảng cáo phù hợp hơn và đề xuất mua sắm chính xác hơn theo sở thích cá nhân.",
+        "Cụ thể, các bản tóm tắt Interests sẽ tập trung liệt kê thị hiếu, sở thích và thói quen của người dùng thay vì thu thập những thông tin mang tính cá nhân cao như quan niệm tôn giáo hay xu hướng tình dục. Meta đưa ra ví dụ rằng nếu người dùng có các cuộc trò chuyện xoay quanh chủ đề đi bộ đường dài, họ có thể sẽ bắt gặp nhiều video Reels hơn về phong cảnh thiên nhiên cũng như các quảng cáo liên quan đến dụng cụ thể thao ngoài trời.",
+        "Mặc dù được thiết kế là một tính năng tùy chọn, trình kết nối này sẽ tự động bật sẵn đối với những người dùng mới bắt đầu sử dụng Muse trong thời gian tới. Đối với những ai muốn kiểm soát quyền riêng tư, Meta cung cấp tùy chọn tắt tính năng này trong phần cài đặt của Muse. Người dùng cũng có toàn quyền xem và chỉnh sửa các bản tóm tắt sở thích của mình, hoặc yêu cầu trợ lý ảo loại bỏ những nội dung mà họ không muốn chia sẻ sang các nền tảng mạng xã hội khác của công ty.",
+        "Theo thông tin từ đại diện Meta, việc giới thiệu tính năng Interests từ sớm nhằm giúp người dùng có đủ thời gian tìm hiểu cơ chế hoạt động và tự quản lý dữ liệu cá nhân trước khi hệ thống bắt đầu áp dụng để phục vụ quảng cáo mục tiêu vào thời điểm sớm nhất là ngày 31 tháng 3 tới đây. Giới lãnh đạo của công ty cũng xác nhận rằng việc tắt tính năng này sẽ ngăn chặn việc chia sẻ thông tin từ các cuộc trò chuyện mới, dù hệ thống vẫn có thể tiếp tục sử dụng dữ liệu đã được chia sẻ trước đó nếu người dùng từng bật tính năng này."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Meta dùng hội thoại Muse cá nhân hóa quảng cáo Facebook và Instagram",
+      "meta_description": "Meta ra mắt tính năng Interests để kết nối nội dung trò chuyện với trợ lý ảo Muse nhằm tối ưu hóa quảng cáo và gợi ý mua sắm trên Facebook và Instagram.",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "quảng cáo cá nhân hóa",
+        "Facebook",
+        "Instagram",
+        "trợ lý ảo"
+      ],
+      "slug": "meta-cho-phep-dung-du-lieu-tro-chuyen-voi-tro-ly-muse-e-ca-nhan-hoa-quan-8f30458f",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 420,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+        "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+        "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+        "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+        "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+        "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T02:24:49+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T18:38:15+00:00"
+        },
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T18:00:31+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-14T19:00:56+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Meta triển khai tính năng Interests nhằm chia sẻ tóm tắt trò chuyện từ trợ lý ảo Muse sang Facebook và Instagram để cá nhân hóa quảng cáo.",
+          "source_urls": [
+            "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Interests will enableMuse— or, in other words, allow Meta — to share the information you've given the AI agent in conversations with the company's other apps, like Facebook and Instagram.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+              "snippet": "Interests will enableMuse— or, in other words, allow Meta — to share the information you've given the AI agent in conversations with the company's other apps, like Facebook and Instagram.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+              "page_sha256": "c1f6ecc998b257addff00b11ff2ed78decbb95d33aa2f6b877e2abe87e08e321",
+              "snippet_sha256": "560daa630ac878b322e036c620094db4aaf12dff940ef79a43d711c422aa524c",
+              "verified_at": "2026-12-19T09:42:31.548511+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tính năng Interests tập trung vào thị hiếu, sở thích và không bao gồm thông tin nhạy cảm như tôn giáo hay xu hướng tình dục.",
+          "source_urls": [
+            "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "\"We are introducing Interests now so you have time to learn how it works and curate your interests,\" Meta says in its announcement.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+              "snippet": "\"We are introducing Interests now so you have time to learn how it works and curate your interests,\" Meta says in its announcement.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+              "page_sha256": "c1f6ecc998b257addff00b11ff2ed78decbb95d33aa2f6b877e2abe87e08e321",
+              "snippet_sha256": "8e586a3380e05f9a2ec90e869314992aa6a6e48df4baec63ce13f4016af6bdad",
+              "verified_at": "2026-12-19T09:42:31.548511+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tính năng này sẽ được bật mặc định cho người dùng mới và bắt đầu dùng để phục vụ quảng cáo cá nhân hóa không sớm hơn ngày 31 tháng 3.",
+          "source_urls": [
+            "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Meta said at the time that it created Muse to be accessible and to need \"no technical experience\" to use, and we found that to be largely true upon testing.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+              "snippet": "Meta said at the time that it created Muse to be accessible and to need \"no technical experience\" to use, and we found that to be largely true upon testing.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+              "page_sha256": "c1f6ecc998b257addff00b11ff2ed78decbb95d33aa2f6b877e2abe87e08e321",
+              "snippet_sha256": "77e75487c1c1bbcd00a372bbb1ee457c21a4b1848004cac1f05c67341e73c4b9",
+              "verified_at": "2026-12-19T09:42:31.548511+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ cơ chế hoạt động của tính năng Interests mới do Meta triển khai, đồng thời cung cấp thông tin chi tiết về các giới hạn dữ liệu, quyền kiểm soát của người dùng và mốc thời gian áp dụng quảng cáo cá nhân hóa.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-12-19T09:42:31.549094+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-12-19T09:42:31.550242+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 420,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1895
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "engadget.com",
+          "techcrunch.com",
+          "theverge.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "su-len-ngoi-cua-thiet-ke-man-hinh-gap-kho-rong-thay-oi-thoi-quen-cam-nam-d20a289a",
+    "status": "READY",
+    "prepared_at": "2026-12-19T09:42:27.148329+00:00",
+    "expires_at": "2026-12-20T09:42:27.148329+00:00",
+    "source_urls": [
+      "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+      "https://www.sciencedaily.com/releases/2026/12/261210215153.htm"
+    ],
+    "article": {
+      "id": "su-len-ngoi-cua-thiet-ke-man-hinh-gap-kho-rong-thay-oi-thoi-quen-cam-nam-d20a289a",
+      "title": "Sự lên ngôi của thiết kế màn hình gập khổ rộng thay đổi thói quen cầm nắm smartphone",
+      "summary": "Thị trường điện thoại thông minh đang chứng kiến sự chuyển dịch rõ rệt sang các thiết kế màn hình gập khổ rộng, đặt ra những tiêu chuẩn mới về trải nghiệm người dùng và công thái học.",
+      "category": "technology",
+      "source_name": "Ars Technica - All",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+      "published_at": "2026-12-18T15:47:52+00:00",
+      "fetched_at": "2026-12-19T09:42:36.423011+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong nhiều năm qua, các dòng điện thoại thông minh Android màn hình gập thường thiết kế theo dạng hình vuông khi mở ra để chạy hai ứng dụng song song. Tuy nhiên, xu hướng này đang thay đổi khi các hãng chuyển sang kiểu dáng rộng hơn, lấy cảm hứng từ các thiết bị như iPhone Duo của Apple với tỷ lệ khoảng 1.41:1.",
+        "Việc mở rộng kích thước màn hình mang lại nhiều lợi ích thiết thực cho người dùng, đặc biệt trong việc đọc tài liệu, sách điện tử và xem video đỡ bị mất chi tiết. Đơn cử như mẫu Z Fold 8 của Samsung đã áp dụng tỷ lệ mới này và ghi nhận mức tiêu thụ khả quan hơn so với các thế hệ Z Fold trước đó nhờ cải thiện trải nghiệm ứng dụng.",
+        "Mặc dù các thiết bị lớn hơn thường gây cảm giác khó cầm nắm bằng một tay, giới chuyên môn cho rằng các giả định cũ về thiết kế di động có thể cần phải được xem lại. Khi kích thước thiết bị vượt qua các tiêu chuẩn truyền thống, thói quen tương tác của người dùng di động cũng bắt buộc phải thích ứng theo.",
+        "Sự thành công bước đầu của các dòng máy gập khổ rộng được dự báo sẽ thu hút thêm nhiều nhà sản xuất khác tham gia thị trường. Điều này đánh dấu bước chuyển mình lớn của ngành công nghiệp di động khi các thiết bị hai tay dần trở thành xu hướng chủ đạo thay vì những mẫu máy thanh dọc quen thuộc."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Điện thoại màn hình gập khổ rộng và xu hướng thiết kế hai tay",
+      "meta_description": "Khám phá cách các dòng điện thoại màn hình gập khổ rộng như Samsung Z Fold 8 và iPhone Duo đang định hình lại thói quen sử dụng thiết bị di động của người dùng.",
+      "keywords": [
+        "màn hình gập",
+        "smartphone",
+        "Z Fold 8",
+        "iPhone Duo",
+        "công thái học"
+      ],
+      "slug": "su-len-ngoi-cua-thiet-ke-man-hinh-gap-kho-rong-thay-oi-thoi-quen-cam-nam-d20a289a",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 271,
+      "display_source": true,
+      "source_urls": [
+        "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+        "https://www.sciencedaily.com/releases/2026/12/261210215153.htm"
+      ],
+      "source_links": [
+        "https://www.sciencedaily.com/releases/2026/12/261210215153.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Ars Technica - All",
+          "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+          "domain": "arstechnica.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "arstechnica.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T15:47:52+00:00"
+        },
+        {
+          "name": "ScienceDaily - All",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sciencedaily.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T12:27:29+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Các dòng điện thoại gập Android trước đây thường có dạng hình vuông khi mở ra để chạy hai ứng dụng.",
+          "source_urls": [
+            "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Making Android foldables wider instantly fixes some of these issues.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+              "snippet": "Making Android foldables wider instantly fixes some of these issues.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+              "page_sha256": "17a545a28cd888b6665ebee6374b9ccbe9bce82694418821daad36ccaf124422",
+              "snippet_sha256": "24751b0689487ce319cf48ece2b82a22365df541e746578a490573bc524f50b4",
+              "verified_at": "2026-12-19T09:42:36.422569+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "iPhone Duo của Apple áp dụng tỷ lệ 1.41:1, mang lại lợi ích khi đọc tài liệu và xem video.",
+          "source_urls": [
+            "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Apple took a different approach with the iPhone Duo, which has a wider 1.41:1 ratio, or about the same as a sheet of A4 paper.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+              "snippet": "Apple took a different approach with the iPhone Duo, which has a wider 1.41:1 ratio, or about the same as a sheet of A4 paper.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+              "page_sha256": "17a545a28cd888b6665ebee6374b9ccbe9bce82694418821daad36ccaf124422",
+              "snippet_sha256": "0e12f20bc5335209ab812111b48dd22a73ed8df26a6e19c046b05f765f5daa77",
+              "verified_at": "2026-12-19T09:42:36.422569+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Samsung phát triển Z Fold 8 dựa trên hình dáng dự kiến của iPhone và ghi nhận sức tiêu thụ tốt hơn các đời Z Fold cũ.",
+          "source_urls": [
+            "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official"
+          ],
+          "importance": "core",
+          "evidence_snippet": "In the run-up to the iPhone Duo’s anticipated release, Samsung developed the Z Fold 8 based on the iPhone’s expected shape.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+              "snippet": "In the run-up to the iPhone Duo’s anticipated release, Samsung developed the Z Fold 8 based on the iPhone’s expected shape.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+              "page_sha256": "17a545a28cd888b6665ebee6374b9ccbe9bce82694418821daad36ccaf124422",
+              "snippet_sha256": "7d4183a849f8db8566db0083bd4cb04d1bf0c773de270c99c95a3c9734ca213f",
+              "verified_at": "2026-12-19T09:42:36.422569+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự dịch chuyển từ thiết kế màn hình gập vuông sang khổ rộng trên thị trường điện thoại thông minh. Đồng thời, nội dung phân tích những tác động của xu hướng này đối với trải nghiệm ứng dụng và thói quen cầm nắm thiết bị của người dùng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-19T09:42:36.423084+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "1.41",
+        "8"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-19T09:42:36.423861+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 271,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1242
+        },
+        "independent_domains": [
+          "arstechnica.com",
+          "sciencedaily.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "vo-si-goc-viet-o-viet-anh-noi-dai-chuoi-bat-bai-tren-vo-ai-mma-inh-cao-5b09e9d3",
+    "status": "READY",
+    "prepared_at": "2026-12-19T09:42:27.148329+00:00",
+    "expires_at": "2026-12-20T09:42:27.148329+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
+      "https://vnexpress.net/kim-thanh-va-doi-tay-vang-lam-nen-ky-tich-cua-bong-da-nu-viet-nam-5157674.html"
+    ],
+    "article": {
+      "id": "vo-si-goc-viet-o-viet-anh-noi-dai-chuoi-bat-bai-tren-vo-ai-mma-inh-cao-5b09e9d3",
+      "title": "Võ sĩ gốc Việt Đỗ Việt Anh nối dài chuỗi bất bại trên võ đài MMA đỉnh cao",
+      "summary": "Võ sĩ gốc Việt Đỗ Việt Anh vừa giành chiến thắng quan trọng tại sự kiện ONE Fight Night 50, qua đó tiếp tục duy trì thành tích bất bại và tiến gần đến cơ hội tranh đai vô địch thế giới.",
+      "category": "sports",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
+      "published_at": "2026-12-19T07:45:00+00:00",
+      "fetched_at": "2026-12-19T09:42:49.807622+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Sáng 19-12, võ sĩ gốc Việt Đỗ Việt Anh đã đánh bại tay đấm người Brazil Antonio Cesar tại sự kiện MMA ONE Fight Night 50 diễn ra ở sân vận động Lumpinee, Bangkok, Thái Lan. Cuộc đối đầu thu hút nhiều chú ý khi cả hai đều sở hữu phong độ cao trong sự nghiệp võ thuật tổng hợp chuyên nghiệp.",
+        "Trước trận đấu, Việt Anh nắm giữ thành tích 7 trận toàn thắng, trong khi Cesar sở hữu chuỗi 10 chiến thắng liên tiếp trong 3 năm qua. Dù đối thủ trẻ tuổi người Brazil được đánh giá cao nhờ tốc độ và kỹ năng toàn diện, võ sĩ gốc Việt đã thể hiện sự vượt trội ngay trong hiệp đầu tiên bằng những đòn đánh uy lực làm đối thủ ngã sàn.",
+        "Sau ba hiệp đấu căng thẳng, cả ba trọng tài đồng thuận xử Việt Anh giành chiến thắng chung cuộc. Kết quả này nâng chuỗi trận thắng của anh trong sự nghiệp chuyên nghiệp lên con số 8, đồng thời ghi nhận trận thắng thứ 7 tại hệ thống thi đấu của ONE Championship.",
+        "Khép lại năm 2026 với 4 chiến thắng, trong đó có 3 trận hạ knock-out kỹ thuật, Đỗ Việt Anh đang trở thành ứng viên sáng giá cho suất tranh đai vô địch thế giới hạng ruồi. Chuyên trang MMA Fighting ghi nhận ONE Championship từng hé lộ trận đấu này có thể định đoạt cái tên tiếp theo tranh đai vào năm 2027."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Võ sĩ gốc Việt Đỗ Việt Anh nối dài chuỗi bất bại MMA",
+      "meta_description": "Võ sĩ gốc Việt Đỗ Việt Anh đánh bại đối thủ Brazil tại sự kiện ONE Fight Night 50, kéo dài chuỗi trận ấn tượng và hướng tới cơ hội tranh đai vô địch.",
+      "keywords": [
+        "Đỗ Việt Anh",
+        "MMA",
+        "ONE Championship",
+        "võ sĩ gốc Việt",
+        "ONE Fight Night 50"
+      ],
+      "slug": "vo-si-goc-viet-o-viet-anh-noi-dai-chuoi-bat-bai-tren-vo-ai-mma-inh-cao-5b09e9d3",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 253,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
+        "https://vnexpress.net/kim-thanh-va-doi-tay-vang-lam-nen-ky-tich-cua-bong-da-nu-viet-nam-5157674.html"
+      ],
+      "source_links": [
+        "https://vnexpress.net/kim-thanh-va-doi-tay-vang-lam-nen-ky-tich-cua-bong-da-nu-viet-nam-5157674.html"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T07:45:00+00:00"
+        },
+        {
+          "name": "VnExpress - Thể thao",
+          "url": "https://vnexpress.net/kim-thanh-va-doi-tay-vang-lam-nen-ky-tich-cua-bong-da-nu-viet-nam-5157674.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T01:17:46+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Sáng 19-12, võ sĩ gốc Việt Đỗ Việt Anh đánh bại Antonio Cesar tại sự kiện MMA ONE Fight Night 50 ở sân vận động Lumpinee, Bangkok, Thái Lan.",
+          "source_urls": [
+            "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Sáng 19-12, võ sĩ gốc Việt Đỗ Việt Anh đánh bại Antonio Cesar (Brazil) tại sự kiện MMA ONE Fight Night 50, qua đó tiến gần đến cơ hội tranh đai vô địch thế giới.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
+              "snippet": "Sáng 19-12, võ sĩ gốc Việt Đỗ Việt Anh đánh bại Antonio Cesar (Brazil) tại sự kiện MMA ONE Fight Night 50, qua đó tiến gần đến cơ hội tranh đai vô địch thế giới.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
+              "page_sha256": "b58132de535bec52ef0dd1d1255a80d753685fd2adc233346a481570f88a1323",
+              "snippet_sha256": "99ab2d43037d03ca050cf62dbedd065f3ce156d2ac1d536a5a900a82767dc528",
+              "verified_at": "2026-12-19T09:42:49.807137+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trước trận đấu, Việt Anh có 7 trận thắng và 0 thua, trong khi Cesar có 15 trận thắng, 2 thất bại và chuỗi 10 chiến thắng liên tiếp trong 3 năm.",
+          "source_urls": [
+            "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Trong khi đó Cesar có 15 trận thắng và 2 thất bại, với chuỗi 10 chiến thắng liên tiếp kéo dài suốt 3 năm.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
+              "snippet": "Trong khi đó Cesar có 15 trận thắng và 2 thất bại, với chuỗi 10 chiến thắng liên tiếp kéo dài suốt 3 năm.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
+              "page_sha256": "b58132de535bec52ef0dd1d1255a80d753685fd2adc233346a481570f88a1323",
+              "snippet_sha256": "5bcf4b6ca31a92a3298e81b160a4b5139cbf4af60ca836901971d61f824b93d6",
+              "verified_at": "2026-12-19T09:42:49.807137+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sau 3 hiệp đấu, cả 3 trọng tài xác định Việt Anh là người chiến thắng, đánh dấu trận thắng thứ 8 trong sự nghiệp chuyên nghiệp và thứ 7 tại ONE Championship.",
+          "source_urls": [
+            "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đây là chiến thắng thứ 8 của Việt Anh trong sự nghiệp MMA chuyên nghiệp, đồng thời là trận thắng thứ 7 tại hệ thống thi đấu của ONE Championship.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
+              "snippet": "Đây là chiến thắng thứ 8 của Việt Anh trong sự nghiệp MMA chuyên nghiệp, đồng thời là trận thắng thứ 7 tại hệ thống thi đấu của ONE Championship.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/vo-si-goc-viet-noi-dai-chien-tich-bat-bai-an-tuong-tren-vo-dai-mma-dinh-cao-100261219143210625.htm",
+              "page_sha256": "b58132de535bec52ef0dd1d1255a80d753685fd2adc233346a481570f88a1323",
+              "snippet_sha256": "13d1d3a8f99a183a7d2e8d849a34ed581ba3f6ac51bb54c485f159412b28e082",
+              "verified_at": "2026-12-19T09:42:49.807137+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bước ngoặt quan trọng trong sự nghiệp của võ sĩ Đỗ Việt Anh tại đấu trường quốc tế. Bối cảnh chi tiết về diễn biến trận đấu và thống kê thành tích được đặt cạnh nhau để giải thích cơ hội tranh đai.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-19T09:42:49.807686+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "2026",
+        "2027",
+        "3",
+        "4",
+        "50",
+        "7",
+        "8"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-19T09:42:49.808499+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 253,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1185
+        },
+        "independent_domains": [
+          "tuoitre.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
