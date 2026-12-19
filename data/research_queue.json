@@ -1857,7 +1857,7 @@
   },
   {
     "queue_id": "b7b74a09ccb4a38f5413",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-19T00:57:14.621272+00:00",
     "expires_at": "2026-12-22T00:54:45.716873+00:00",
     "category_hint": "vietnam",
@@ -2503,11 +2503,12 @@
       ]
     },
     "research_ready_at": "2026-12-19T00:57:14.621292+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "so-phan-dong-kinh-apple-vision-pro-ra-sao-sau-gan-3-nam-co-mat-tren-thi--d7be58ae"
   },
   {
     "queue_id": "d05edab1e76a16bd3964",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-19T00:56:48.047692+00:00",
     "expires_at": "2026-12-22T00:54:45.716873+00:00",
     "category_hint": "vietnam",
@@ -3323,11 +3324,12 @@
       ]
     },
     "research_ready_at": "2026-12-19T00:56:48.047713+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "se-nghien-cuu-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-f66009e3"
   },
   {
     "queue_id": "657107751e032baa5f13",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-19T00:56:40.763610+00:00",
     "expires_at": "2026-12-22T00:54:45.716873+00:00",
     "category_hint": "sports",
@@ -3976,7 +3978,8 @@
       ]
     },
     "research_ready_at": "2026-12-19T00:56:40.763630+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "hlv-park-hang-seo-gianh-giai-thuong-xuat-sac-tai-thai-league-2-2e4c5c1b"
   },
   {
     "queue_id": "b7c1cef02d214aaccc59",
@@ -11613,7 +11616,7 @@
   },
   {
     "queue_id": "australia-va-new-zealand-tiep-tuc-ngay-thi-au-thu-hai-tran-test-tai-adel-4bae8d39",
-    "status": "READY",
+    "status": "EXPIRED",
     "prepared_at": "2026-12-18T01:03:52.933932+00:00",
     "expires_at": "2026-12-19T01:03:52.933932+00:00",
     "source_urls": [
@@ -11805,7 +11808,8 @@
         "primary_source_present": false
       },
       "origin": "auto"
-    }
+    },
+    "result_reason": "Candidate freshness window expired before publication"
   },
   {
     "queue_id": "2be4de594a23df8f0040",
@@ -78472,7 +78476,7 @@
   },
   {
     "queue_id": "binh-si-my-bi-ket-toi-lua-ao-qua-mang-trong-vu-ca-cuoc-lat-o-ong-maduro-60f3200f",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-19T00:57:43.376222+00:00",
     "expires_at": "2026-12-20T00:57:43.376222+00:00",
     "source_urls": [
@@ -78488,7 +78492,7 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-19T00:12:39+00:00",
       "fetched_at": "2026-12-19T00:57:47.720794+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-19T01:41:46.881124+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -78648,27 +78652,37 @@
         "400.000"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-19T00:57:47.721892+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-19T01:41:46.881124+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 269,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1223
-        },
-        "independent_domains": [
-          "bbc.com",
-          "cnbc.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1223,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "cnbc.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-19 08:41"
+    },
+    "published_at": "2026-12-19T01:41:46.881124+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "san-francisco-49ers-lac-quan-ve-tinh-hinh-chan-thuong-cua-evans-va-samue-bd3620cc",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-19T00:57:43.376222+00:00",
     "expires_at": "2026-12-20T00:57:43.376222+00:00",
     "source_urls": [
@@ -78885,11 +78899,39 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: espn.com (HTTP 202)",
+    "checked_at": "2026-12-19T01:41:46.881124+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-19T01:41:46.881124+00:00",
+      "errors": [
+        "Nguồn không truy cập được: espn.com (HTTP 202)"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 266,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1244,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
+            "ok": false,
+            "reason": "HTTP 202"
+          }
+        ],
+        "independent_domains": [
+          "espn.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      }
     }
   },
   {
     "queue_id": "lao-ong-ong-nam-a-sap-bay-lua-ao-oi-mat-nguy-co-ra-chien-truong-ukraine-d068b4e7",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-19T00:57:43.376222+00:00",
     "expires_at": "2026-12-20T00:57:43.376222+00:00",
     "source_urls": [
@@ -78906,7 +78948,7 @@
       "source_url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
       "published_at": "2026-12-18T16:10:16+00:00",
       "fetched_at": "2026-12-19T00:57:57.034294+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-19T01:41:46.881124+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -79080,23 +79122,853 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-19T00:57:57.035342+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-19T01:41:46.881124+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 255,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1150
+          "body_chars": 1150,
+          "source_access": [
+            {
+              "url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "france24.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-19 08:41"
+    },
+    "published_at": "2026-12-19T01:41:46.881124+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "so-phan-dong-kinh-apple-vision-pro-ra-sao-sau-gan-3-nam-co-mat-tren-thi--d7be58ae",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-19T01:41:11.096939+00:00",
+    "expires_at": "2026-12-20T01:41:11.096939+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+      "https://dantri.com.vn/cong-nghe/apple-dang-am-tham-khai-tu-vision-pro-20261218150733212.htm",
+      "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
+      "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+    ],
+    "article": {
+      "id": "so-phan-dong-kinh-apple-vision-pro-ra-sao-sau-gan-3-nam-co-mat-tren-thi--d7be58ae",
+      "title": "Số phận dòng kính Apple Vision Pro ra sao sau gần 3 năm có mặt trên thị trường?",
+      "summary": "Sau gần 3 năm ra mắt, dòng kính thực tế ảo hỗn hợp Apple Vision Pro đang đối mặt với việc bị thu hẹp quy mô kinh doanh, khi nguồn cung tại các cửa hàng cạn kiệt và nhân viên bán hàng thừa nhận sản phẩm đã mất đi sức hút.",
+      "category": "technology",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+      "published_at": "2026-12-18T08:23:00+00:00",
+      "fetched_at": "2026-12-19T01:41:26.513775+00:00",
+      "appnho_published_at": "2026-12-19T01:41:46.881124+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ra mắt vào năm 2024 với mức giá khởi điểm từ 3.500 USD, kính thực tế ảo hỗn hợp Apple Vision Pro từng được kỳ vọng sẽ trở thành sản phẩm mang tính bước ngoặt tiếp theo sau iPhone. Tuy nhiên, sau gần ba năm triển khai trên thị trường, thiết bị này đang cho thấy những dấu hiệu chững lại rõ rệt về mặt thương mại, đi kèm với việc nhà sản xuất thu hẹp dần quy mô kinh doanh.",
+        "Theo các thông tin ghi nhận từ hoạt động khảo sát cửa hàng bán lẻ tại Mỹ, lượng hàng tồn kho của dòng sản phẩm này đã sụt giảm nghiêm trọng. Cụ thể, phần lớn các chi nhánh Apple Store hiện không còn duy trì việc trưng bày hay cung cấp sẵn thiết bị cho khách hàng mua trực tiếp, phản ánh sự thay đổi lớn trong cách phân phối và chiến lược đối với dòng phần cứng này.",
+        "Bên cạnh yếu tố nguồn cung, mức độ quan tâm từ phía người tiêu dùng cũng không đạt mức kỳ vọng ban đầu. Nhiều nhân viên làm việc tại các hệ thống bán lẻ chia sẻ rằng lượng khách hàng đến hỏi mua hoặc yêu cầu trải nghiệm thiết bị đã giảm sâu theo thời gian. Một số nhân viên nội bộ thậm chí đánh giá sản phẩm không còn giữ được sức hút ban đầu trong bối cảnh ít có các chiến dịch tiếp thị hay hỗ trợ mới từ hãng.",
+        "Trong bối cảnh doanh số không cao và phản hồi thị trường hạn chế, chiến lược phát triển phần cứng liên quan cũng chịu ảnh hưởng. Các nguồn tin cho biết đội ngũ kỹ sư từng tham gia dự án đã được điều chuyển sang các bộ phận ưu tiên khác như phát triển kính thông minh hoặc trợ lý ảo Siri. Điều này cho thấy định hướng của hãng có thể đang dịch chuyển sang những dòng sản phẩm khác dễ tiếp cận hơn với người dùng phổ thông."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Số phận kính Apple Vision Pro ra sao sau 3 năm ra mắt?",
+      "meta_description": "Tìm hiểu về thực trạng kinh doanh của kính Apple Vision Pro sau gần 3 năm ra mắt khi nguồn cung tại các cửa hàng Apple Store tại Mỹ giảm sút mạnh.",
+      "keywords": [
+        "Apple Vision Pro",
+        "kính thực tế ảo",
+        "Apple Store",
+        "công nghệ"
+      ],
+      "slug": "so-phan-dong-kinh-apple-vision-pro-ra-sao-sau-gan-3-nam-co-mat-tren-thi--d7be58ae",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 342,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+        "https://dantri.com.vn/cong-nghe/apple-dang-am-tham-khai-tu-vision-pro-20261218150733212.htm",
+        "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
+        "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/cong-nghe/apple-dang-am-tham-khai-tu-vision-pro-20261218150733212.htm",
+        "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
+        "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T08:23:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/cong-nghe/apple-dang-am-tham-khai-tu-vision-pro-20261218150733212.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T09:00:54+00:00"
+        },
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T01:25:21+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T22:59:38+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Kính Apple Vision Pro ra mắt năm 2024 với giá từ 3.500 USD.",
+          "source_urls": [
+            "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "KínhApple Vision Prora mắt năm 2024, giá từ 3.500 USD với kỳ vọng có thể trở thành \"sản phẩm quan trọng tiếp theo sau iPhone\".",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+              "snippet": "KínhApple Vision Prora mắt năm 2024, giá từ 3.500 USD với kỳ vọng có thể trở thành \"sản phẩm quan trọng tiếp theo sau iPhone\".",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+              "page_sha256": "55da59d4b610aa5f15b9aaf6fc866e331cff0bbf55c3ab3cdcada3e2bd7102c2",
+              "snippet_sha256": "018f362ce174250a150e5bc46ff0f5f89d6e58b9bb6962229a6259745f0f8c09",
+              "verified_at": "2026-12-19T01:41:26.513220+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Phần lớn các cửa hàng Apple Store tại Mỹ hiện không còn bán sẵn sản phẩm và lượng hàng tồn kho đã giảm đáng kể.",
+          "source_urls": [
+            "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Các nhân viên cửa hàng bán lẻ của Apple cho biết việc giảm lượng hàng tồn kho, cùng với việc không bổ sung hàng gần đây và không có kế hoạch bổ sung, cho thấy công ty có thể chỉ có ý định bán hết lượng hàng còn lại rồi thôi.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+              "snippet": "Các nhân viên cửa hàng bán lẻ của Apple cho biết việc giảm lượng hàng tồn kho, cùng với việc không bổ sung hàng gần đây và không có kế hoạch bổ sung, cho thấy công ty có thể chỉ có ý định bán hết lượng hàng còn lại rồi thôi.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+              "page_sha256": "55da59d4b610aa5f15b9aaf6fc866e331cff0bbf55c3ab3cdcada3e2bd7102c2",
+              "snippet_sha256": "eeeae9cfed27ba1bd00e60d31f0a95567536001faf5544658f8d0d5fdc6151a0",
+              "verified_at": "2026-12-19T01:41:26.513220+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhân viên bán hàng tại Apple Store cho biết sản phẩm đã mất đi sức hút và khách hàng ít khi đến trải nghiệm.",
+          "source_urls": [
+            "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Thi thoảng có một vài khách đến và xin dùng thử\", một nhân viên bán hàng khác tại Apple Store nói.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+              "snippet": "Thi thoảng có một vài khách đến và xin dùng thử\", một nhân viên bán hàng khác tại Apple Store nói.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+              "page_sha256": "55da59d4b610aa5f15b9aaf6fc866e331cff0bbf55c3ab3cdcada3e2bd7102c2",
+              "snippet_sha256": "6c6caa1ff4fb52076f5e07d73154b8de5be4c5eb7b049c580a53a96165755a26",
+              "verified_at": "2026-12-19T01:41:26.513220+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Apple đã điều chuyển kỹ sư sang các bộ phận sản phẩm ưu tiên cao hơn như kính thông minh và trợ lý AI Siri.",
+          "source_urls": [
+            "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Hãng đã hủy bỏ một số dự án phần mềm cho thiết bị và điều chuyển kỹ sư sang các bộ phận sản phẩm ưu tiên cao hơn, bao gồm kính thông minh và trợ lý AI Siri.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+              "snippet": "Hãng đã hủy bỏ một số dự án phần mềm cho thiết bị và điều chuyển kỹ sư sang các bộ phận sản phẩm ưu tiên cao hơn, bao gồm kính thông minh và trợ lý AI Siri.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+              "page_sha256": "55da59d4b610aa5f15b9aaf6fc866e331cff0bbf55c3ab3cdcada3e2bd7102c2",
+              "snippet_sha256": "1c1e573320d752b01529de9ecb2860441741d2f7ae667349401da11105e6f273",
+              "verified_at": "2026-12-19T01:41:26.513220+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ tình trạng kinh doanh hiện tại của Apple Vision Pro thông qua số liệu tồn kho thực tế tại các cửa hàng Apple Store và phản hồi từ nhân viên bán hàng. Đồng thời, bài phân tích bối cảnh dịch chuyển nguồn lực kỹ thuật của Apple sang các dự án ưu tiên khác.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-19T01:41:26.513844+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2024",
+        "3.500"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-19T01:41:46.881124+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 342,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1568,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "techcrunch.com",
+            "thanhnien.vn",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-19 08:41"
+    },
+    "published_at": "2026-12-19T01:41:46.881124+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "se-nghien-cuu-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-f66009e3",
+    "status": "HOLD",
+    "prepared_at": "2026-12-19T01:41:11.096939+00:00",
+    "expires_at": "2026-12-20T01:41:11.096939+00:00",
+    "source_urls": [
+      "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+      "https://dantri.com.vn/thoi-su/hieu-dung-luat-hanh-xu-dung-muc-de-giam-thieu-rui-ro-giao-thong-20261215235405561.htm",
+      "https://thanhnien.vn/khoi-to-3-bi-can-hanh-hung-canh-sat-giao-thong-18526121718365208.htm"
+    ],
+    "article": {
+      "id": "se-nghien-cuu-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-f66009e3",
+      "title": "Sẽ nghiên cứu giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
+      "summary": "Chính phủ yêu cầu Bộ Công an nghiên cứu sửa đổi quy định xử phạt vi phạm giao thông đường bộ theo hướng giảm phạt tiền với các lỗi nhẹ, không gây hậu quả, dự kiến trình ban hành trong quý I/2027.",
+      "category": "vietnam",
+      "source_name": "VnExpress - Thời sự",
+      "source_url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+      "published_at": "2026-12-18T12:39:10+00:00",
+      "fetched_at": "2026-12-19T01:41:41.251506+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Phó thủ tướng Thường trực Phạm Gia Túc vừa giao Bộ Công an chủ trì nghiên cứu sửa đổi, bổ sung Nghị định 168/2024 về xử phạt vi phạm giao thông đường bộ, đã được sửa đổi tại Nghị định 238/2026, để trình Chính phủ ban hành trong quý I/2027. Động thái này xuất phát từ chỉ đạo của Thủ tướng về việc phân loại mức độ vi phạm để áp dụng chế tài phù hợp, bảo đảm tính răn đe nhưng cũng phân hóa rõ giữa các hành vi nguy hiểm và ít nghiêm trọng.",
+        "Theo định hướng từ cơ quan chức năng, những trường hợp vi phạm nhiều lần hoặc tái phạm sẽ tiếp tục bị áp dụng mức xử phạt tối đa theo quy định. Ngược lại, đối với các hành vi vô ý, vi phạm ít nghiêm trọng lần đầu và chưa gây ra hậu quả thực tế, định hướng mới yêu cầu xem xét giảm bớt hình thức phạt tiền, thay thế bằng hình thức cảnh cáo hoặc áp dụng trừ điểm giấy phép lái xe nhằm tạo điều kiện cho người điều khiển phương tiện rút kinh nghiệm.",
+        "Cục Cảnh sát giao thông cho biết quá trình xây dựng nghị định thay thế sẽ cụ thể hóa các tình tiết thực tế. Đơn cử như lỗi không chấp hành hiệu lệnh đèn tín hiệu, cơ quan quản lý đề xuất tách bạch rõ giữa trường hợp tài xế cố tình vượt đèn đỏ với tình huống chỉ vượt qua vạch dừng rồi dừng lại ngay, không làm cản trở dòng phương tiện xung quanh. Các vi phạm không phải nguyên nhân trực tiếp gây tai nạn cũng sẽ được cân nhắc áp dụng chế tài cảnh cáo hoặc kết hợp trừ điểm nếu là lần đầu vi phạm.",
+        "Trong thời gian chờ đợi các quy định mới chính thức có hiệu lực thi hành, các mức xử phạt hiện hành vẫn giữ nguyên hiệu lực pháp lý. Đơn cử như hành vi điều khiển ô tô không chấp hành hiệu lệnh đèn tín hiệu hiện đang bị phạt tiền từ 18 đến 20 triệu đồng, còn xe máy bị phạt từ 4 đến 6 triệu đồng, đồng thời áp dụng trừ 4 điểm giấy phép lái xe đối với người có giấy phép theo đúng quy định."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ quý I/2027",
+      "meta_description": "Chính phủ chỉ đạo Bộ Công an nghiên cứu sửa đổi quy định xử phạt vi phạm giao thông, giảm áp dụng phạt tiền đối với các lỗi nhẹ, vi phạm lần đầu chưa gây hậu qu",
+      "keywords": [
+        "giảm phạt tiền lỗi giao thông",
+        "Nghị định 168",
+        "Bộ Công an",
+        "xử phạt vi phạm giao thông",
+        "quý I 2027"
+      ],
+      "slug": "se-nghien-cuu-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-f66009e3",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 393,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+        "https://dantri.com.vn/thoi-su/hieu-dung-luat-hanh-xu-dung-muc-de-giam-thieu-rui-ro-giao-thong-20261215235405561.htm",
+        "https://thanhnien.vn/khoi-to-3-bi-can-hanh-hung-canh-sat-giao-thong-18526121718365208.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/thoi-su/hieu-dung-luat-hanh-xu-dung-muc-de-giam-thieu-rui-ro-giao-thong-20261215235405561.htm",
+        "https://thanhnien.vn/khoi-to-3-bi-can-hanh-hung-canh-sat-giao-thong-18526121718365208.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thời sự",
+          "url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T12:39:10+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/thoi-su/hieu-dung-luat-hanh-xu-dung-muc-de-giam-thieu-rui-ro-giao-thong-20261215235405561.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T08:00:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/khoi-to-3-bi-can-hanh-hung-canh-sat-giao-thong-18526121718365208.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T14:07:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Phó thủ tướng Thường trực Phạm Gia Túc giao Bộ Công an nghiên cứu sửa đổi Nghị định 168 theo hướng giảm áp dụng phạt tiền với lỗi giao thông nhẹ, trình Chính phủ ban hành trong quý I/2027.",
+          "source_urls": [
+            "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Phó thủ tướng Thường trực Phạm Gia Túc giao Bộ Công an nghiên cứu sửa đổi Nghị định 168 theo hướng giảm áp dụng phạt tiền với lỗi giao thông nhẹ, trình Chính phủ ban hành trong quý I/2027.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+              "snippet": "Phó thủ tướng Thường trực Phạm Gia Túc giao Bộ Công an nghiên cứu sửa đổi Nghị định 168 theo hướng giảm áp dụng phạt tiền với lỗi giao thông nhẹ, trình Chính phủ ban hành trong quý I/2027.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+              "page_sha256": "01d779247724f486cba13d6bb1d0bb0bd9ca3b7edac09e8f1d978a1e233506c2",
+              "snippet_sha256": "c48d478593e52f67d617514122a52e3cb1113e1c44664467ddf50c502df280cf",
+              "verified_at": "2026-12-19T01:41:41.250920+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bộ Công an được giao nghiên cứu sửa đổi, bổ sung Nghị định 168/2024 về xử phạt vi phạm giao thông đường bộ, đã được sửa đổi, bổ sung tại Nghị định 238/2026.",
+          "source_urls": [
+            "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Theo thông báo của Văn phòng Chính phủ ngày 18/12, Bộ Công an được giao nghiên cứu sửa đổi, bổ sung Nghị định 168/2024 về xử phạt vi phạm giao thông đường bộ, đã được sửa đổi, bổ sung tại Nghị định 238/2026, theo chỉ đạo của Thủ tướng về phân loại mức độ vi phạm và áp dụng hình thức xử phạt phù hợp.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+              "snippet": "Theo thông báo của Văn phòng Chính phủ ngày 18/12, Bộ Công an được giao nghiên cứu sửa đổi, bổ sung Nghị định 168/2024 về xử phạt vi phạm giao thông đường bộ, đã được sửa đổi, bổ sung tại Nghị định 238/2026, theo chỉ đạo của Thủ tướng về phân loại mức độ vi phạm và áp dụng hình thức xử phạt phù hợp.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+              "page_sha256": "01d779247724f486cba13d6bb1d0bb0bd9ca3b7edac09e8f1d978a1e233506c2",
+              "snippet_sha256": "09a6c3ff306675df1cdf14ee35c2c7f2bde736502a2de76a147ad16ad0e0820b",
+              "verified_at": "2026-12-19T01:41:41.250920+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Với hành vi vô ý vi phạm, vi phạm ít nghiêm trọng lần đầu chưa gây hậu quả, cần giảm áp dụng hình thức phạt tiền, thay bằng cảnh cáo hoặc trừ điểm giấy phép lái xe.",
+          "source_urls": [
+            "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Với hành vi vô ý vi phạm, vi phạm ít nghiêm trọng lần đầu chưa gây hậu quả, cần giảm áp dụng hình thức phạt tiền, thay bằng cảnh cáo hoặc trừ điểm giấy phép lái xe.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+              "snippet": "Với hành vi vô ý vi phạm, vi phạm ít nghiêm trọng lần đầu chưa gây hậu quả, cần giảm áp dụng hình thức phạt tiền, thay bằng cảnh cáo hoặc trừ điểm giấy phép lái xe.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+              "page_sha256": "01d779247724f486cba13d6bb1d0bb0bd9ca3b7edac09e8f1d978a1e233506c2",
+              "snippet_sha256": "ef2556c76394200247541d97d7fa7d950d9f960993024d176d575ca3fce537bf",
+              "verified_at": "2026-12-19T01:41:41.250920+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Cục Cảnh sát giao thông đề xuất phân biệt trường hợp tài xế cố tình vượt đèn đỏ với trường hợp vượt vạch dừng nhưng sau đó dừng lại, không gây cản trở giao thông.",
+          "source_urls": [
+            "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Chẳng hạn với lỗi không chấp hành hiệu lệnh đèn tín hiệu giao thông, Cục đề xuất phân biệt trường hợp tài xế cố tình vượt đèn đỏ với trường hợp vượt vạch dừng nhưng sau đó dừng lại, không gây cản trở giao thông.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+              "snippet": "Chẳng hạn với lỗi không chấp hành hiệu lệnh đèn tín hiệu giao thông, Cục đề xuất phân biệt trường hợp tài xế cố tình vượt đèn đỏ với trường hợp vượt vạch dừng nhưng sau đó dừng lại, không gây cản trở giao thông.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+              "page_sha256": "01d779247724f486cba13d6bb1d0bb0bd9ca3b7edac09e8f1d978a1e233506c2",
+              "snippet_sha256": "18242017149f21c841dd954d8fab724b9467b01cd0385fa939f9e14eefecce30",
+              "verified_at": "2026-12-19T01:41:41.250920+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Theo quy định hiện hành, người lái ôtô không chấp hành hiệu lệnh đèn tín hiệu giao thông bị phạt 18-20 triệu đồng, người điều khiển xe máy bị phạt 4-6 triệu đồng, đồng thời bị trừ 4 điểm giấy phép lái xe nếu có giấy phép.",
+          "source_urls": [
+            "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Theo quy định hiện hành, người lái ôtô không chấp hành hiệu lệnh đèn tín hiệu giao thông bị phạt 18-20 triệu đồng, người điều khiển xe máy bị phạt 4-6 triệu đồng, đồng thời bị trừ 4 điểm giấy phép lái xe nếu có giấy phép theo quy định.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+              "snippet": "Theo quy định hiện hành, người lái ôtô không chấp hành hiệu lệnh đèn tín hiệu giao thông bị phạt 18-20 triệu đồng, người điều khiển xe máy bị phạt 4-6 triệu đồng, đồng thời bị trừ 4 điểm giấy phép lái xe nếu có giấy phép theo quy định.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+              "page_sha256": "01d779247724f486cba13d6bb1d0bb0bd9ca3b7edac09e8f1d978a1e233506c2",
+              "snippet_sha256": "d05cb74d62bc5d58eca4d71242730fbc2b37924250184099ca18261dc8bc690a",
+              "verified_at": "2026-12-19T01:41:41.250920+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ lộ trình xây dựng và ban hành quy định mới về giảm phạt tiền đối với lỗi giao thông nhẹ trong quý I/2027 theo chỉ đạo của Chính phủ. Đồng thời, bài phân tích cụ thể các tiêu chí phân loại mức độ vi phạm từ Cục Cảnh sát giao thông và đối chiếu với khung xử phạt hiện hành.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-19T01:41:41.251586+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "168",
+        "18",
+        "20",
+        "2024",
+        "2026",
+        "2027",
+        "238",
+        "4",
+        "6"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-19T01:41:41.252501+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 393,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1770
         },
         "independent_domains": [
-          "aljazeera.com",
-          "france24.com",
-          "theguardian.com"
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-19T01:41:46.881124+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-19T01:41:46.881124+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 393,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1770,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "hlv-park-hang-seo-gianh-giai-thuong-xuat-sac-tai-thai-league-2-2e4c5c1b",
+    "status": "HOLD",
+    "prepared_at": "2026-12-19T01:41:11.096939+00:00",
+    "expires_at": "2026-12-20T01:41:11.096939+00:00",
+    "source_urls": [
+      "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+      "https://dantri.com.vn/the-gioi/thai-lan-nong-36c-giua-mua-dong-20261218152255733.htm",
+      "https://thanhnien.vn/hlv-park-hang-seo-ghi-dau-an-tai-thai-lan-185261215201035483.htm"
+    ],
+    "article": {
+      "id": "hlv-park-hang-seo-gianh-giai-thuong-xuat-sac-tai-thai-league-2-2e4c5c1b",
+      "title": "HLV Park Hang-seo giành giải thưởng xuất sắc tại Thai League 2",
+      "summary": "Chiến lược gia người Hàn Quốc Park Hang-seo vừa được vinh danh là Huấn luyện viên hay nhất tháng 11 tại Thai League 2 sau chuỗi trận bất bại ấn tượng cùng CLB Kanchanaburi.",
+      "category": "sports",
+      "source_name": "VnExpress - Thể thao",
+      "source_url": "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+      "published_at": "2026-12-18T13:03:11+00:00",
+      "fetched_at": "2026-12-19T01:41:45.399719+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Huấn luyện viên Park Hang-seo chính thức được vinh danh là nhà cầm quân xuất sắc nhất tháng tại giải hạng Hai Thái Lan (Thai League 2). Thành tích này đến sau chuỗi trận thăng hoa của CLB Kanchanaburi dưới sự dẫn dắt của chiến lược gia người Hàn Quốc, đưa đội bóng tiến gần hơn đến mục tiêu thăng hạng.",
+        "Trong tháng 11, Kanchanaburi duy trì chuỗi trận bất bại với ba chiến thắng và hai trận hòa. Tính rộng hơn trên mọi mặt trận, đội bóng này đã có mạch 10 trận bất bại liên tiếp từ giữa tháng 10, trong đó giành tới 7 chiến thắng. Sự lột xác về mặt phong độ giúp CLB vươn lên vị trí nhì bảng tại Thai League 2 sau 15 vòng đấu, chỉ kém đội đầu bảng Khon Kaen United đúng 2 điểm.",
+        "Bên cạnh kết quả chuyên môn, sự hiện diện của ông Park còn tạo hiệu ứng mạnh mẽ về mặt khán giả khi các trận đấu sân nhà liên tục thu hút lượng lớn người hâm mộ đến sân cổ vũ. Dù từng trải qua giai đoạn khởi đầu chật vật và vướng vào một số tranh cãi, nhà cầm quân sinh năm 1959 đang dần khẳng định dấu ấn chuyên môn và giúp Kanchanaburi nắm giữ lợi thế trong cuộc đua giành vé lên chơi tại Thai League 1 mùa giải tới."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "HLV Park Hang-seo giành giải HLV hay nhất tháng ở Thái Lan",
+      "meta_description": "HLV Park Hang-seo nhận giải thưởng HLV hay nhất tháng 11 tại Thai League 2 nhờ phong độ thăng hoa cùng CLB Kanchanaburi.",
+      "keywords": [
+        "Park Hang-seo",
+        "Thai League 2",
+        "Kanchanaburi",
+        "bóng đá Thái Lan"
+      ],
+      "slug": "hlv-park-hang-seo-gianh-giai-thuong-xuat-sac-tai-thai-league-2-2e4c5c1b",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 236,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+        "https://dantri.com.vn/the-gioi/thai-lan-nong-36c-giua-mua-dong-20261218152255733.htm",
+        "https://thanhnien.vn/hlv-park-hang-seo-ghi-dau-an-tai-thai-lan-185261215201035483.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/the-gioi/thai-lan-nong-36c-giua-mua-dong-20261218152255733.htm",
+        "https://thanhnien.vn/hlv-park-hang-seo-ghi-dau-an-tai-thai-lan-185261215201035483.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thể thao",
+          "url": "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T13:03:11+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-gioi/thai-lan-nong-36c-giua-mua-dong-20261218152255733.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T08:51:52+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/hlv-park-hang-seo-ghi-dau-an-tai-thai-lan-185261215201035483.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T01:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "HLV Park Hang-seo trở thành HLV người Hàn Quốc đầu tiên giành giải tháng ở Thai League 2 khi giúp Kanchanaburi FC thăng hoa.",
+          "source_urls": [
+            "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Thái LanÔng Park Hang-seo trở thành HLV người Hàn Quốc đầu tiên giành giải tháng ở Thai League 2, khi giúp Kanchanaburi FC thăng hoa.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+              "snippet": "Thái LanÔng Park Hang-seo trở thành HLV người Hàn Quốc đầu tiên giành giải tháng ở Thai League 2, khi giúp Kanchanaburi FC thăng hoa.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+              "page_sha256": "887bd8c7ef6f139bf9b068c042271ec0d0a0f5079c2fe4d0b46f26d3b61fe137",
+              "snippet_sha256": "3b923285d8f84ef108a3a9660b29e42e448b0bdad8617ad0929e324613b617cd",
+              "verified_at": "2026-12-19T01:41:45.399329+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đội bóng thắng ba và hòa hai trong tháng 11, nằm trong chuỗi 10 trận bất bại với 7 chiến thắng.",
+          "source_urls": [
+            "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Thành tích này nằm trong chuỗi 10 trận bất bại, với 7 chiến thắng, từ trận thắng Police Tero 1-0 ngày 13/10 đến hạ Muangthong United 2-1 hôm 13/12.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+              "snippet": "Thành tích này nằm trong chuỗi 10 trận bất bại, với 7 chiến thắng, từ trận thắng Police Tero 1-0 ngày 13/10 đến hạ Muangthong United 2-1 hôm 13/12.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+              "page_sha256": "887bd8c7ef6f139bf9b068c042271ec0d0a0f5079c2fe4d0b46f26d3b61fe137",
+              "snippet_sha256": "da683895ade83e7296428135ce0688b98a449c494c6e760f4b1e7dc202f442d1",
+              "verified_at": "2026-12-19T01:41:45.399329+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Kanchanaburi đứng thứ nhì trên bảng xếp hạng Thai League 2 và áp sát đội dẫn đầu Khon Kaen United sau 15 vòng đấu.",
+          "source_urls": [
+            "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "HLV Park Hang-seo (thứ hai từ trái sang) nhận giải thưởng HLV hay nhất tháng 11/2026 của Thai League 2, trước trận Kanchanaburi thắng Muangthong United 2-1 ở vòng 15 ngày 13/12/2026.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+              "snippet": "HLV Park Hang-seo (thứ hai từ trái sang) nhận giải thưởng HLV hay nhất tháng 11/2026 của Thai League 2, trước trận Kanchanaburi thắng Muangthong United 2-1 ở vòng 15 ngày 13/12/2026.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+              "page_sha256": "887bd8c7ef6f139bf9b068c042271ec0d0a0f5079c2fe4d0b46f26d3b61fe137",
+              "snippet_sha256": "7114b3c1cddc4f926442e182e176223a24205fba60e1984ac3d6b9c5d5236fe0",
+              "verified_at": "2026-12-19T01:41:45.399329+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ mốc thành tích và bối cảnh vươn lên của CLB Kanchanaburi dưới triều đại HLV Park Hang-seo. Đồng thời, bài phản ánh sức hút khán giả và tác động từ các yếu tố chuyên môn đến cục diện bảng xếp hạng Thai League 2.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-19T01:41:45.399773+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "10",
+        "15",
+        "1959",
+        "2",
+        "7"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-19T01:41:45.400467+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 236,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1093
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-19T01:41:46.881124+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-19T01:41:46.881124+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 3,
+        "words": 236,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1093,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]

@@ -2352,5 +2352,35 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-19 08:41",
+    "slot_kind": "regular",
+    "checked_at": "2026-12-19T01:41:46.881124+00:00",
+    "prepared_candidates": 7,
+    "published_count": 3,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "se-nghien-cuu-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-f66009e3",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      },
+      {
+        "id": "hlv-park-hang-seo-gianh-giai-thuong-xuat-sac-tai-thai-league-2-2e4c5c1b",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      },
+      {
+        "id": "san-francisco-49ers-lac-quan-ve-tinh-hinh-chan-thuong-cua-evans-va-samue-bd3620cc",
+        "status": "HOLD",
+        "reason": "Nguồn không truy cập được: espn.com (HTTP 202)"
+      },
+      {
+        "id": "australia-va-new-zealand-tiep-tuc-ngay-thi-au-thu-hai-tran-test-tai-adel-4bae8d39",
+        "status": "EXPIRED",
+        "reason": "Candidate freshness window expired before publication"
+      }
+    ]
   }
 ]
