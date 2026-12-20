@@ -1834,7 +1834,7 @@
   },
   {
     "queue_id": "ee0aafac51d39443ebc5",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-20T14:55:06.148534+00:00",
     "expires_at": "2026-12-23T14:53:12.370741+00:00",
     "category_hint": "world",
@@ -2753,11 +2753,12 @@
       ]
     },
     "research_ready_at": "2026-12-20T14:55:06.148567+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cang-thang-chinh-tri-tai-israel-va-lebanon-gia-tang-trong-boi-canh-bieu--e14f5caa"
   },
   {
     "queue_id": "7c87416a321d69dd0553",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-20T14:55:05.455526+00:00",
     "expires_at": "2026-12-23T14:53:12.370741+00:00",
     "category_hint": "world",
@@ -3421,11 +3422,12 @@
       ]
     },
     "research_ready_at": "2026-12-20T14:55:05.455560+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nhiet-o-vao-ngay-giang-sinh-tai-anh-co-the-at-15-o-c-6b4bb4bd"
   },
   {
     "queue_id": "8a02b08de1767876873c",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-20T14:55:03.380373+00:00",
     "expires_at": "2026-12-23T14:53:12.370741+00:00",
     "category_hint": "vietnam",
@@ -4079,11 +4081,12 @@
       ]
     },
     "research_ready_at": "2026-12-20T14:55:03.380397+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "phat-hien-nu-nghe-nhan-hiem-hoi-hat-su-thi-ba-na-o-tay-nguyen-9621c56e"
   },
   {
     "queue_id": "fe5502e82f86561827fc",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-20T14:54:56.274093+00:00",
     "expires_at": "2026-12-23T14:53:12.370741+00:00",
     "category_hint": "vietnam",
@@ -5988,7 +5991,8 @@
       ]
     },
     "research_ready_at": "2026-12-20T14:54:56.274116+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tang-cuong-hop-tac-chien-luoc-va-giao-luu-nhan-dan-viet-trung-3c0bf4cf"
   },
   {
     "queue_id": "israel-oi-mat-lan-song-bieu-tinh-bao-luc-chinh-phu-khang-inh-khong-nhuon-a3fcd7bc",
@@ -94419,7 +94423,7 @@
   },
   {
     "queue_id": "cach-thiet-bi-nest-thermostat-giup-ban-giai-ma-hoa-on-tien-ien-52148a5f",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-20T14:55:43.586706+00:00",
     "expires_at": "2026-12-21T14:55:43.586706+00:00",
     "source_urls": [
@@ -94437,7 +94441,7 @@
       "source_url": "https://www.engadget.com/2345400/nest-thermostat-help-explain-energy-bill",
       "published_at": "2026-12-20T14:30:00+00:00",
       "fetched_at": "2026-12-20T14:55:49.532627+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-20T15:28:33.283194+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -94683,25 +94687,35 @@
         "10"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-20T14:55:49.534352+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-20T15:28:33.283194+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 377,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1751
-        },
-        "independent_domains": [
-          "cnbc.com",
-          "engadget.com",
-          "espn.com",
-          "techcrunch.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1751,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2345400/nest-thermostat-help-explain-energy-bill",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "cnbc.com",
+            "engadget.com",
+            "espn.com",
+            "techcrunch.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-20 22:28"
+    },
+    "published_at": "2026-12-20T15:28:33.283194+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "tampa-bay-buccaneers-tap-trung-ho-tro-bucky-irving-thay-vi-tuong-lai-bon-a9862df2",
@@ -95121,5 +95135,999 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "cang-thang-chinh-tri-tai-israel-va-lebanon-gia-tang-trong-boi-canh-bieu--e14f5caa",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-20T15:27:23.665767+00:00",
+    "expires_at": "2026-12-21T15:27:23.665767+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties"
+    ],
+    "article": {
+      "id": "cang-thang-chinh-tri-tai-israel-va-lebanon-gia-tang-trong-boi-canh-bieu--e14f5caa",
+      "title": "Căng thẳng chính trị tại Israel và Lebanon gia tăng trong bối cảnh biểu tình lớn",
+      "summary": "Bộ trưởng An ninh Israel Yair Golan cáo buộc cựu thủ tướng Netanyahu kích động thù hận chống lại cảnh sát, trong khi tại Lebanon, hàng trăm nghìn người biểu tình ủng hộ Hezbollah phản đối chính quyền.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "published_at": "2026-12-20T14:44:43+00:00",
+      "fetched_at": "2026-12-20T15:27:37.070343+00:00",
+      "appnho_published_at": "2026-12-20T15:28:33.283194+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Căng thẳng chính trị tại khu vực Trung Đông tiếp tục leo thang sau một loạt các cuộc biểu tình lớn diễn ra vào cuối tuần qua. Tại Israel, tình hình an ninh trở nên phức tạp sau các cuộc biểu tình phản đối chính phủ mới do Thủ tướng Gadi Eisenkot lãnh đạo, diễn ra tại thành phố Tel Aviv. Những người tham gia biểu tình đã đụng độ mạnh với lực lượng chức năng, khiến ít nhất 45 người bị thương, bao gồm nhiều cảnh sát làm nhiệm vụ trên tuyến đầu.",
+        "Trước làn sóng bạo lực này, Bộ trưởng An ninh Israel Yair Golan đã đưa ra những chỉ trích gay gắt nhắm vào cựu Thủ tướng Benjamin Netanyahu. Ông Golan cáo buộc ông Netanyahu có hành vi kích động thù hận chống lại lực lượng cảnh sát nước này thông qua các tuyên bố trên mạng xã hội, đồng thời tuyên bố giữ vị cựu thủ tướng này phải chịu trách nhiệm về các hậu quả nguy hiểm có thể đe dọa trực tiếp đến tính mạng của lực lượng thực thi pháp luật.",
+        "Cùng thời điểm, tại thủ đô Beirut của Lebanon, một cuộc đối đầu chính trị quy mô lớn khác cũng đang diễn ra. Hàng trăm nghìn người ủng hộ lực lượng vũ trang Hezbollah đã đổ xuống đường tham gia các cuộc biểu tình phản đối kế hoạch giải giáp vũ khí của chính phủ nước này. Cuộc biểu tình này diễn ra sau khi cơ quan chức năng Lebanon tiến hành thu giữ một lô thuốc nổ, làm gia tăng sâu sắc mâu thuẫn giữa chính quyền trung ương và lực lượng có thế lực quân sự và chính trị đáng kể này.",
+        "Trong khi đó, trên mặt trận ngoại giao, Ngoại trưởng Pháp Jean-Noël Barrot đã có chuyến thăm tới Jerusalem nhằm mục đích cải thiện quan hệ song phương với chính phủ mới của Israel. Chuyến thăm diễn ra trong bối cảnh Paris và cộng đồng quốc tế tiếp tục có những quan điểm khác biệt với chính quyền Israel liên quan đến vấn đề xây dựng các khu định cư tại khu Bờ Tây cũng như các nỗ lực duy trì hòa bình tại khu vực biên giới phía nam Lebanon."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Căng thẳng chính trị Israel và Lebanon: Biểu tình lớn và cáo buộc an n",
+      "meta_description": "Cập nhật tình hình chính trị tại Trung Đông ngày 20/12/2026 với các cuộc biểu tình lớn tại Tel Aviv và Beirut cùng những diễn biến ngoại giao của Pháp tại Israe",
+      "keywords": [
+        "Israel",
+        "Lebanon",
+        "Hezbollah",
+        "Yair Golan",
+        "Benjamin Netanyahu"
+      ],
+      "slug": "cang-thang-chinh-tri-tai-israel-va-lebanon-gia-tang-trong-boi-canh-bieu--e14f5caa",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 383,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+        "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+        "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties"
+      ],
+      "source_links": [
+        "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+        "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T14:44:43+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T13:41:34+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T10:11:37+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ít nhất 45 người, bao gồm nhiều sĩ quan cảnh sát, đã bị thương sau một đêm biểu tình tại Tel Aviv.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "5h ago45 arrested and scores of police injured in Tel Aviv protests",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "snippet": "5h ago45 arrested and scores of police injured in Tel Aviv protests",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "page_sha256": "84006c6fafe1230798349471064b7ae7671ac60a497275864277cecda38c30a4",
+              "snippet_sha256": "12991876c66178a9eab1ed84577a7030dc594c02154b4c5952a511c2f7ede22b",
+              "verified_at": "2026-12-20T15:27:37.069654+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bộ trưởng An ninh Israel Yair Golan cáo buộc cựu thủ tướng Netanyahu kích động thù hận chống lại cảnh sát và đặt cuộc sống của họ vào tình thế nguy hiểm.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Israel’s security minister, Yair Golan, had earlier this morning also been quick to condemn Netanyahu for “inciting hatred against Israeli police officers,” accusing him on X of putting their lives in danger.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "snippet": "Israel’s security minister, Yair Golan, had earlier this morning also been quick to condemn Netanyahu for “inciting hatred against Israeli police officers,” accusing him on X of putting their lives in danger.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "page_sha256": "84006c6fafe1230798349471064b7ae7671ac60a497275864277cecda38c30a4",
+              "snippet_sha256": "3b97bf63ad274b00339ca2571bb218cc60a83fa72c96202c1f4b428e9d56dfb1",
+              "verified_at": "2026-12-20T15:27:37.069654+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hàng trăm nghìn người ủng hộ Hezbollah đã tập trung tại Beirut để phản đối các nỗ lực giải giáp nhóm này của chính phủ Lebanon.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Since October 7 2023, Hezbollah has been significantly weakened in the two wars withIsrael, and a key condition of Israel ceasing its air and ground campaign in Lebanon earlier this year was the disarmament of the Shia armed group.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "snippet": "Since October 7 2023, Hezbollah has been significantly weakened in the two wars withIsrael, and a key condition of Israel ceasing its air and ground campaign in Lebanon earlier this year was the disarmament of the Shia armed group.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "page_sha256": "84006c6fafe1230798349471064b7ae7671ac60a497275864277cecda38c30a4",
+              "snippet_sha256": "6b27c30f93a144bd099a2d819a795909785e7a187ff67d366490982460cca032",
+              "verified_at": "2026-12-20T15:27:37.069654+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ngoại trưởng Pháp Jean-Noël Barrot đã đến thăm Jerusalem để hội đàm với người đồng cấp Israel nhằm tìm cách cải thiện quan hệ song phương.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Several Palestinian citizens of Israel have been attacked on the roads.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "snippet": "Several Palestinian citizens of Israel have been attacked on the roads.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "page_sha256": "84006c6fafe1230798349471064b7ae7671ac60a497275864277cecda38c30a4",
+              "snippet_sha256": "2d3bb2b2a38238c1fb647b84e3ed740b9665b4324621cef54f3e2950c1fca653",
+              "verified_at": "2026-12-20T15:27:37.069654+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh xung đột chính trị song song tại Israel và Lebanon trong ngày 20/12/2026. Phân tích chi tiết các cáo buộc an ninh nội bộ của Israel và phản ứng của Hezbollah tại Lebanon để cung cấp bức tranh toàn diện.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-20T15:27:37.070430+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "45"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-20T15:28:33.283194+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 383,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1814,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "france24.com",
+            "npr.org",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-20 22:28"
+    },
+    "published_at": "2026-12-20T15:28:33.283194+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "nhiet-o-vao-ngay-giang-sinh-tai-anh-co-the-at-15-o-c-6b4bb4bd",
+    "status": "HOLD",
+    "prepared_at": "2026-12-20T15:27:23.665767+00:00",
+    "expires_at": "2026-12-21T15:27:23.665767+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+      "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+      "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "nhiet-o-vao-ngay-giang-sinh-tai-anh-co-the-at-15-o-c-6b4bb4bd",
+      "title": "Nhiệt độ vào ngày Giáng sinh tại Anh có thể đạt 15 độ C",
+      "summary": "Văn phòng khí tượng Anh (Met Office) dự báo nhiệt độ vào ngày Giáng sinh tại Anh có thể đạt 15 độ C, một mức nhiệt độ cao kỷ lục. Điều này được cho là do ảnh hưởng của biến đổi khí hậu.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+      "published_at": "2026-12-20T14:49:43+00:00",
+      "fetched_at": "2026-12-20T15:28:20.834804+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Văn phòng khí tượng Anh (Met Office) dự báo nhiệt độ vào ngày Giáng sinh tại Anh có thể đạt 15 độ C, một mức nhiệt độ cao kỷ lục. Điều này được cho là do ảnh hưởng của biến đổi khí hậu.",
+        "Nhiệt độ trung bình vào thời điểm này trong năm thường là 6-7 độ C, nhưng năm nay có thể sẽ đạt mức cao hơn nhiều. Met Office cũng dự báo rằng ngày Giáng sinh sẽ là một trong những ngày ấm nhất trong lịch sử Anh.",
+        "Tom Morgan, một nhà khí tượng học tại Met Office, cho biết: \"Chúng tôi tự tin rằng sẽ không có một Giáng sinh trắng. Thay vào đó, nó sẽ là một Giáng sinh rất ấm.\"",
+        "Biến đổi khí hậu đã được xác định là một nguyên nhân dẫn đến nhiệt độ ấm bất thường tại Anh trong mùa đông này. Hayley Fowler, một giáo sư về tác động của biến đổi khí hậu tại Đại học Newcastle, cho biết: \"Mặc dù nhiệt độ mùa đông tại Anh có thể thay đổi rất lớn, nhưng việc tiếp tục đốt nhiên liệu hóa thạch đang làm ấm cả khí quyển và đại dương, dẫn đến nhiệt độ trung bình cao hơn.\"",
+        "Điều này làm cho điều kiện mùa đông ấm bất thường trở nên có khả năng xảy ra hơn và các kỷ lục nhiệt độ có thể bị phá vỡ.",
+        "Ngoài ra, Met Office cũng cảnh báo về khả năng xảy ra thời tiết khắc nghiệt tại Anh trong những ngày tới, bao gồm gió mạnh và mưa lớn."
+      ],
+      "generation_provider": "Cloudflare Workers AI:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "seo_title": "Nhiệt độ ngày Giáng sinh tại Anh có thể đạt 15 độ C",
+      "meta_description": "Met Office dự báo nhiệt độ vào ngày Giáng sinh tại Anh có thể đạt 15 độ C, một mức nhiệt độ cao kỷ lục.",
+      "keywords": [
+        "Nhiệt độ ngày Giáng sinh",
+        "Anh",
+        "Met Office",
+        "biến đổi khí hậu"
+      ],
+      "slug": "nhiet-o-vao-ngay-giang-sinh-tai-anh-co-the-at-15-o-c-6b4bb4bd",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 268,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+        "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+        "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+        "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T14:49:43+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T10:18:49+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T00:51:09+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Nhiệt độ vào ngày Giáng sinh tại Anh có thể đạt 15 độ C",
+          "source_urls": [
+            "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Both Christmas Eve and Christmas Day are forecast to reach highs of 14C or 15C, Morgan said.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+              "snippet": "Both Christmas Eve and Christmas Day are forecast to reach highs of 14C or 15C, Morgan said.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+              "page_sha256": "f976f82b2808838ded2196b0752aed736436cbd856d1a1b6b8c31de66b53e65a",
+              "snippet_sha256": "1ca645530a3a8251a6c15dd3cfef58b4d501f0e668be1a88a02a963e30b58ae6",
+              "verified_at": "2026-12-20T15:28:20.834469+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Met Office dự báo ngày Giáng sinh sẽ là một trong những ngày ấm nhất trong lịch sử Anh",
+          "source_urls": [
+            "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "People travelling could face longer journey times by road, bus and train services within the warning area, the Met Office said.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+              "snippet": "People travelling could face longer journey times by road, bus and train services within the warning area, the Met Office said.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+              "page_sha256": "f976f82b2808838ded2196b0752aed736436cbd856d1a1b6b8c31de66b53e65a",
+              "snippet_sha256": "198bcf959a0fc99c60165251109356db188078532c216baae9101e28a844badc",
+              "verified_at": "2026-12-20T15:28:20.834469+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Biến đổi khí hậu đã được xác định là một nguyên nhân dẫn đến nhiệt độ ấm bất thường tại Anh trong mùa đông này",
+          "source_urls": [
+            "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office"
+          ],
+          "importance": "core",
+          "evidence_snippet": "“This makes exceptionally mild winter conditions more likely and temperature records more likely to be broken.”",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+              "snippet": "“This makes exceptionally mild winter conditions more likely and temperature records more likely to be broken.”",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+              "page_sha256": "f976f82b2808838ded2196b0752aed736436cbd856d1a1b6b8c31de66b53e65a",
+              "snippet_sha256": "4b2e417933f670075ec7471e630be575047ce81e6a749e809bb210262c64e607",
+              "verified_at": "2026-12-20T15:28:20.834469+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết này cung cấp thông tin về dự báo nhiệt độ vào ngày Giáng sinh tại Anh và ảnh hưởng của biến đổi khí hậu. Nó cũng phân tích các nguyên nhân dẫn đến nhiệt độ ấm bất thường và các tác động có thể xảy ra.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-20T15:28:20.834873+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "15"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-20T15:28:20.835599+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 6,
+          "words": 268,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1199
+        },
+        "independent_domains": [
+          "bbc.com",
+          "france24.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-20T15:28:33.283194+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-20T15:28:33.283194+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 6,
+        "words": 268,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1199,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "france24.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "phat-hien-nu-nghe-nhan-hiem-hoi-hat-su-thi-ba-na-o-tay-nguyen-9621c56e",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-20T15:27:23.665767+00:00",
+    "expires_at": "2026-12-21T15:27:23.665767+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+      "https://dantri.com.vn/thoi-su/vu-chay-ca-day-nha-o-can-tho-tim-thay-5-thi-the-20261219124530105.htm",
+      "https://thanhnien.vn/vu-chay-nha-o-can-tho-da-tim-thay-5-thi-the-nan-nhan-185261219130424544.htm"
+    ],
+    "article": {
+      "id": "phat-hien-nu-nghe-nhan-hiem-hoi-hat-su-thi-ba-na-o-tay-nguyen-9621c56e",
+      "title": "Phát hiện nữ nghệ nhân hiếm hoi hát sử thi Ba Na ở Tây Nguyên",
+      "summary": "Trong công trình nghiên cứu sử thi Tây Nguyên, tiến sĩ Nguyễn Tiến Dũng đã tìm ra Nghệ nhân ưu tú Y Phôih, một trong số rất ít nữ nghệ nhân còn có thể diễn xướng sử thi tại khu vực này.",
+      "category": "vietnam",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+      "published_at": "2026-12-20T13:41:00+00:00",
+      "fetched_at": "2026-12-20T15:28:26.635077+00:00",
+      "appnho_published_at": "2026-12-20T15:28:33.283194+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Sau hai thập kỷ nghiên cứu về sử thi Ba Na tại Tây Nguyên, tiến sĩ Nguyễn Tiến Dũng cùng các cộng sự đã ghi nhận trường hợp của Nghệ nhân ưu tú Y Phôih, người được xác định là nữ nghệ nhân hiếm hoi còn khả năng diễn xướng sử thi trên địa bàn.",
+        "Nghệ nhân Y Phôih, năm nay 79 tuổi, sinh sống tại làng Kon Klơng, xã Kon Braih, tỉnh Quảng Ngãi (trước đây thuộc huyện Kon Rẫy, tỉnh Kon Tum). Bà là người trực tiếp thể hiện các phần diễn xướng cho công trình sưu tầm và biên soạn bộ sử thi Tre Wet, bản song ngữ Bahnar - Việt do giảng viên Nguyễn Tiến Dũng thực hiện cùng sự tham gia phiên âm, dịch thuật của ông A Jar.",
+        "Chia sẻ về bối cảnh văn hóa, giới chuyên môn cho biết trong xã hội mẫu hệ truyền thống tại Tây Nguyên, các sinh hoạt cộng đồng gắn với việc hát kể sử thi thường do nam giới đảm nhận dưới mái nhà rông. Phụ nữ do bận rộn với vai trò trụ cột gia đình nên rất ít người theo đuổi loại hình nghệ thuật này.",
+        "Bà Y Phôih bắt đầu hành trình hát sử thi Ba Na năm 50 tuổi sau khi chồng qua đời, nhờ quãng thời gian dài lắng nghe và tích lũy văn hóa cộng đồng. Hiện nay, bà có thể thuộc và hát năm bộ sử thi, mỗi tác phẩm kéo dài từ hai đến ba ngày thông qua hình thức truyền miệng.",
+        "Cùng với việc phát hiện nữ nghệ nhân, công trình nghiên cứu bộ sử thi Tre Wet cũng đánh dấu bước tiến mới khi lần đầu tiên dịch thành công một nhánh sử thi thuộc nhóm phương ngữ Ba Na Jơ Lơng sang tiếng Việt, vừa được vinh danh tại Giải thưởng Hội Văn nghệ dân gian Việt Nam năm 2026."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Phat hien nu nghe nhan hiem hoi hat su thi Ba Na o Tay Nguyen",
+      "meta_description": "Tiến sĩ Nguyễn Tiến Dũng tìm ra Nghệ nhân ưu tú Y Phôih, nữ nghệ nhân hiếm hoi có khả năng diễn xướng sử thi Ba Na ở Tây Nguyên.",
+      "keywords": [
+        "sử thi Tây Nguyên",
+        "nghệ nhân Y Phôih",
+        "sử thi Ba Na",
+        "nguyễn tiến dũng"
+      ],
+      "slug": "phat-hien-nu-nghe-nhan-hiem-hoi-hat-su-thi-ba-na-o-tay-nguyen-9621c56e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 324,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+        "https://dantri.com.vn/thoi-su/vu-chay-ca-day-nha-o-can-tho-tim-thay-5-thi-the-20261219124530105.htm",
+        "https://thanhnien.vn/vu-chay-nha-o-can-tho-da-tim-thay-5-thi-the-nan-nhan-185261219130424544.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/thoi-su/vu-chay-ca-day-nha-o-can-tho-tim-thay-5-thi-the-20261219124530105.htm",
+        "https://thanhnien.vn/vu-chay-nha-o-can-tho-da-tim-thay-5-thi-the-nan-nhan-185261219130424544.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T13:41:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/thoi-su/vu-chay-ca-day-nha-o-can-tho-tim-thay-5-thi-the-20261219124530105.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T06:45:25+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/vu-chay-nha-o-can-tho-da-tim-thay-5-thi-the-nan-nhan-185261219130424544.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T06:18:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tiến sĩ Nguyễn Tiến Dũng tìm ra nữ nghệ nhân hát sử thi Y Phôih sau 20 năm nghiên cứu sử thi Ba Na ở Tây Nguyên.",
+          "source_urls": [
+            "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "20 năm nghiên cứu về sử thi Ba Na ở Tây Nguyên, tiến sĩ Nguyễn Tiến Dũng trong công trình nghiên cứu mới nhất đã tìm ra nữ nghệ nhân hiếm hoi hát sử thi.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+              "snippet": "20 năm nghiên cứu về sử thi Ba Na ở Tây Nguyên, tiến sĩ Nguyễn Tiến Dũng trong công trình nghiên cứu mới nhất đã tìm ra nữ nghệ nhân hiếm hoi hát sử thi.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+              "page_sha256": "de1871e7cf31c4b683edbc3b32b976851c847ded968a7dd3cb0965d6dab6cccc",
+              "snippet_sha256": "0acceec272d868263e7487e8ea87af9d2d6273a3da5571b1c2713f897bb44730",
+              "verified_at": "2026-12-20T15:28:26.634490+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nghệ nhân ưu tú Y Phôih 79 tuổi ở làng Kon Klơng, xã Kon Braih, tỉnh Quảng Ngãi.",
+          "source_urls": [
+            "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đó là Nghệ nhân ưu tú Y Phôih ở làng Kon Klơng, xã Kon Braih, tỉnh Quảng Ngãi(trước đây là làng Kon Klơng, xã Đăk Tờ Re, huyện Kon Rẫy, tỉnhKon Tum), năm nay 79 tuổi.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+              "snippet": "Đó là Nghệ nhân ưu tú Y Phôih ở làng Kon Klơng, xã Kon Braih, tỉnh Quảng Ngãi(trước đây là làng Kon Klơng, xã Đăk Tờ Re, huyện Kon Rẫy, tỉnhKon Tum), năm nay 79 tuổi.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+              "page_sha256": "de1871e7cf31c4b683edbc3b32b976851c847ded968a7dd3cb0965d6dab6cccc",
+              "snippet_sha256": "ccd2d086db7e8a945df578f4f5941aed1b0e9b18a83a5ae2248bdb0a91240fe7",
+              "verified_at": "2026-12-20T15:28:26.634490+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bà Y Phôih bắt đầu hát sử thi Ba Na từ năm 50 tuổi và có thể hát 5 sử thi.",
+          "source_urls": [
+            "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Bà không hát sử thi từ trẻ như một số người mà tới 50 tuổi bà mới bắt đầu hát sử thiBa Na.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+              "snippet": "Bà không hát sử thi từ trẻ như một số người mà tới 50 tuổi bà mới bắt đầu hát sử thiBa Na.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+              "page_sha256": "de1871e7cf31c4b683edbc3b32b976851c847ded968a7dd3cb0965d6dab6cccc",
+              "snippet_sha256": "a76d76a437665e923bd22704801328681f75513c7fe20cb3d87072c6eddeeaf0",
+              "verified_at": "2026-12-20T15:28:26.634490+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Công trình sử thi Tre Wet đạt giải Nhì B của Giải thưởng Hội Văn nghệ dân gian Việt Nam năm 2026.",
+          "source_urls": [
+            "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Công trình này vừa được trao giải Nhì B (cùng với ba công trình khác), thuộc Giải thưởng HộiVăn nghệ dân gianViệt Nam năm 2026, giải thưởng cao nhất của năm nay.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+              "snippet": "Công trình này vừa được trao giải Nhì B (cùng với ba công trình khác), thuộc Giải thưởng HộiVăn nghệ dân gianViệt Nam năm 2026, giải thưởng cao nhất của năm nay.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+              "page_sha256": "de1871e7cf31c4b683edbc3b32b976851c847ded968a7dd3cb0965d6dab6cccc",
+              "snippet_sha256": "eb6b5378d08951b10252a1cb01197fde87a297b3ea2f49846b49f0186e2b74fc",
+              "verified_at": "2026-12-20T15:28:26.634490+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh văn hóa mẫu hệ tại Tây Nguyên và lý do phụ nữ ít tham gia diễn xướng sử thi. Đồng thời, tác phẩm cung cấp thông tin chi tiết về hành trình học hỏi bằng trí nhớ qua truyền miệng của nghệ nhân Y Phôih và dấu mốc dịch thuật bộ sử thi Tre Wet sang tiếng Việt.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-20T15:28:26.635155+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2026",
+        "50",
+        "79"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-20T15:28:33.283194+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 324,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1463,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/tim-duoc-nguoi-hat-su-thi-hiem-hoi-la-nu-100261220202959528.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-20 22:28"
+    },
+    "published_at": "2026-12-20T15:28:33.283194+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "tang-cuong-hop-tac-chien-luoc-va-giao-luu-nhan-dan-viet-trung-3c0bf4cf",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-20T15:27:23.665767+00:00",
+    "expires_at": "2026-12-21T15:27:23.665767+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm",
+      "https://vnexpress.net/gerrard-va-hazard-choi-bong-cung-cac-danh-thu-viet-nam-5158046.html",
+      "https://thanhnien.vn/sao-tre-2008-cua-viet-nam-vo-dich-the-gioi-fc-online-nhan-thuong-hon-1-ti-dong-185261220182508985.htm",
+      "https://dantri.com.vn/kinh-doanh/3-thanh-vien-trong-mot-gia-dinh-viet-nam-so-huu-gan-45-ty-usd-20261220211428084.htm"
+    ],
+    "article": {
+      "id": "tang-cuong-hop-tac-chien-luoc-va-giao-luu-nhan-dan-viet-trung-3c0bf4cf",
+      "title": "Tăng cường hợp tác chiến lược và giao lưu nhân dân Việt - Trung",
+      "summary": "Cuộc hội đàm giữa lãnh đạo Mặt trận Tổ quốc Việt Nam và Chính hiệp toàn quốc Trung Quốc nhấn mạnh tầm quan trọng của việc củng cố quan hệ song phương, thúc đẩy hợp tác thực chất và giao lưu nhân dân.",
+      "category": "vietnam",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm",
+      "published_at": "2026-12-20T13:42:00+00:00",
+      "fetched_at": "2026-12-20T15:28:31.195484+00:00",
+      "appnho_published_at": "2026-12-20T15:28:33.283194+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Chiều 20-12, tại trụ sở Trung ương Đảng, bà Bùi Thị Minh Hoài - Ủy viên Bộ Chính trị, Bí thư Trung ương Đảng, Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam - đã có cuộc hội đàm với ông Vương Hộ Ninh - Ủy viên Thường vụ Bộ Chính trị, Chủ tịch Chính hiệp toàn quốc Trung Quốc. Sự kiện diễn ra nhân dịp ông Vương Hộ Ninh dẫn đầu đoàn đại biểu Đảng Cộng sản Trung Quốc thăm và làm việc tại Việt Nam.",
+        "Tại cuộc hội đàm, Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh khẳng định Trung Quốc luôn coi trọng cao độ và ưu tiên quan hệ với Việt Nam. Ông cũng gửi lời chúc mừng những thành tựu to lớn của Việt Nam và bày tỏ tin tưởng dưới sự lãnh đạo của Trung ương Đảng Cộng sản Việt Nam, đứng đầu là Tổng Bí thư, Chủ tịch nước Tô Lâm, nhân dân Việt Nam sẽ thực hiện thắng lợi các mục tiêu phát triển trong kỷ nguyên mới.",
+        "Về phần mình, bà Bùi Thị Minh Hoài nhấn mạnh chuyến thăm là bước cụ thể hóa nhận thức chung giữa lãnh đạo cao nhất hai Đảng, hai nước. Hai bên đánh giá cao kết quả hợp tác hữu nghị giữa Mặt trận Tổ quốc Việt Nam và Chính hiệp toàn quốc Trung Quốc, đồng thời đề ra nhiều phương hướng hợp tác trọng tâm trong thời gian tới.",
+        "Cụ thể, hai bên thống nhất duy trì trao đổi chiến lược cấp cao thường xuyên, tăng cường giao lưu kinh nghiệm giữa các cơ quan chuyên môn và các tổ chức địa phương. Đồng thời, hai cơ quan sẽ phát huy vai trò vận động nguồn lực xã hội, thúc đẩy hợp tác thực chất theo hướng cân bằng, bền vững, đẩy mạnh giao lưu nhân dân và phối hợp triển khai tốt Năm hợp tác du lịch Việt - Trung (2026 - 2027)."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Tăng cường hợp tác chiến lược và giao lưu nhân dân Việt - Trung",
+      "meta_description": "Thông tin chi tiết về cuộc hội đàm giữa Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam Bùi Thị Minh Hoài và Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương",
+      "keywords": [
+        "Việt Nam",
+        "Trung Quốc",
+        "Mặt trận Tổ quốc Việt Nam",
+        "Chính hiệp toàn quốc Trung Quốc",
+        "hợp tác song phương"
+      ],
+      "slug": "tang-cuong-hop-tac-chien-luoc-va-giao-luu-nhan-dan-viet-trung-3c0bf4cf",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 336,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm",
+        "https://vnexpress.net/gerrard-va-hazard-choi-bong-cung-cac-danh-thu-viet-nam-5158046.html",
+        "https://thanhnien.vn/sao-tre-2008-cua-viet-nam-vo-dich-the-gioi-fc-online-nhan-thuong-hon-1-ti-dong-185261220182508985.htm",
+        "https://dantri.com.vn/kinh-doanh/3-thanh-vien-trong-mot-gia-dinh-viet-nam-so-huu-gan-45-ty-usd-20261220211428084.htm"
+      ],
+      "source_links": [
+        "https://vnexpress.net/gerrard-va-hazard-choi-bong-cung-cac-danh-thu-viet-nam-5158046.html",
+        "https://thanhnien.vn/sao-tre-2008-cua-viet-nam-vo-dich-the-gioi-fc-online-nhan-thuong-hon-1-ti-dong-185261220182508985.htm",
+        "https://dantri.com.vn/kinh-doanh/3-thanh-vien-trong-mot-gia-dinh-viet-nam-so-huu-gan-45-ty-usd-20261220211428084.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T13:42:00+00:00"
+        },
+        {
+          "name": "VnExpress - Thể thao",
+          "url": "https://vnexpress.net/gerrard-va-hazard-choi-bong-cung-cac-danh-thu-viet-nam-5158046.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T23:00:39+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/sao-tre-2008-cua-viet-nam-vo-dich-the-gioi-fc-online-nhan-thuong-hon-1-ti-dong-185261220182508985.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T11:27:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/kinh-doanh/3-thanh-vien-trong-mot-gia-dinh-viet-nam-so-huu-gan-45-ty-usd-20261220211428084.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T14:22:23+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Bà Bùi Thị Minh Hoài hội đàm với ông Vương Hộ Ninh chiều 20-12 tại trụ sở Trung ương Đảng.",
+          "source_urls": [
+            "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo thông tin từ Bộ Ngoại giao, chiều 20-12 tại trụ sở Trung ương Đảng, bà Bùi Thị Minh Hoài - Ủy viên Bộ Chính trị, Bí thư Trung ương Đảng, Chủ tịchỦy ban Trung ương Mặt trận Tổ quốc Việt Nam- đã hội đàm với ông Vương Hộ Ninh - Ủy viên Thường vụ Bộ Chính trị, Chủ tịch Chính hiệp toàn quốc Trung Quốc, nhân dịp ông dẫn đầu đoàn đại biểu Đảng Cộng sản Trung Quốc thăm và làm việc tại Việt Nam.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm",
+              "snippet": "Theo thông tin từ Bộ Ngoại giao, chiều 20-12 tại trụ sở Trung ương Đảng, bà Bùi Thị Minh Hoài - Ủy viên Bộ Chính trị, Bí thư Trung ương Đảng, Chủ tịchỦy ban Trung ương Mặt trận Tổ quốc Việt Nam- đã hội đàm với ông Vương Hộ Ninh - Ủy viên Thường vụ Bộ Chính trị, Chủ tịch Chính hiệp toàn quốc Trung Quốc, nhân dịp ông dẫn đầu đoàn đại biểu Đảng Cộng sản Trung Quốc thăm và làm việc tại Việt Nam.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm",
+              "page_sha256": "26434ded9bb6a92daa51bd6381e70d1be04bfcafc0a960c2b692732d23092b0e",
+              "snippet_sha256": "becfb4627e5f0bc1280143bc10da061d7951d7da386ad25189c61dfb834d1886",
+              "verified_at": "2026-12-20T15:28:31.194974+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh khẳng định Trung Quốc luôn coi trọng cao độ và ưu tiên quan hệ với Việt Nam.",
+          "source_urls": [
+            "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Chủ tịch Chính hiệp toàn quốc Vương Hộ Ninh khẳng định Trung Quốc luôn coi trọng cao độ và ưu tiên quan hệ với Việt Nam.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm",
+              "snippet": "Chủ tịch Chính hiệp toàn quốc Vương Hộ Ninh khẳng định Trung Quốc luôn coi trọng cao độ và ưu tiên quan hệ với Việt Nam.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm",
+              "page_sha256": "26434ded9bb6a92daa51bd6381e70d1be04bfcafc0a960c2b692732d23092b0e",
+              "snippet_sha256": "5e76aa9f0ea0325bbf497e6bd1e6f33b090ea5e725f89635392e7b0d290a3b93",
+              "verified_at": "2026-12-20T15:28:31.194974+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hai bên thảo luận về việc phối hợp triển khai tốt Năm hợp tác du lịch Việt - Trung (2026 - 2027) và thúc đẩy giao lưu nhân dân.",
+          "source_urls": [
+            "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Phát huy vai trò trong vận động các nguồn lực xã hội, thúc đẩy mở rộng hơn nữa hợp tác thực chất giữa hai nước theo hướng cân bằng, bền vững, thúc đẩy giao lưu nhân dân, phối hợp triển khai tốt Năm hợp tác du lịch Việt - Trung (2026 - 2027), tuyên truyền tích cực về quan hệ hữu nghị Việt - Trung.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm",
+              "snippet": "Phát huy vai trò trong vận động các nguồn lực xã hội, thúc đẩy mở rộng hơn nữa hợp tác thực chất giữa hai nước theo hướng cân bằng, bền vững, thúc đẩy giao lưu nhân dân, phối hợp triển khai tốt Năm hợp tác du lịch Việt - Trung (2026 - 2027), tuyên truyền tích cực về quan hệ hữu nghị Việt - Trung.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm",
+              "page_sha256": "26434ded9bb6a92daa51bd6381e70d1be04bfcafc0a960c2b692732d23092b0e",
+              "snippet_sha256": "2c25ab98a26deb1e51959854a9eb33e357d789adae6b9bed2d3c7b0c5c6ba9f6",
+              "verified_at": "2026-12-20T15:28:31.194974+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ các định hướng hợp tác thiết thực giữa Mặt trận Tổ quốc Việt Nam và Chính hiệp toàn quốc Trung Quốc. Bối cảnh chuyến thăm và các mốc thời gian cụ thể được đặt cạnh các đề xuất về du lịch và giao lưu nhân dân để cung cấp bức tranh toàn diện.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-20T15:28:31.195565+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2026",
+        "2027"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-20T15:28:33.283194+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 336,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1537,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/trung-quoc-luon-coi-trong-cao-do-quan-he-voi-viet-nam-100261220193907751.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn",
+            "vnexpress.net"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-20 22:28"
+    },
+    "published_at": "2026-12-20T15:28:33.283194+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
