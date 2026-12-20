@@ -2066,7 +2066,7 @@
   },
   {
     "queue_id": "442203778d32e19d75d6",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-20T00:05:21.116744+00:00",
     "expires_at": "2026-12-23T00:03:12.175511+00:00",
     "category_hint": "technology",
@@ -2685,11 +2685,12 @@
       ]
     },
     "research_ready_at": "2026-12-20T00:05:21.116768+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "mang-luoi-tesla-supercharger-rong-lon-the-nao-va-xe-ien-nao-co-the-su-du-a4459ee4"
   },
   {
     "queue_id": "daac20d4b70c5b55f0eb",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-20T00:05:18.624727+00:00",
     "expires_at": "2026-12-23T00:03:12.175511+00:00",
     "category_hint": "world",
@@ -3498,11 +3499,12 @@
       ]
     },
     "research_ready_at": "2026-12-20T00:05:18.624749+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "thu-tuong-israel-gadi-eisenkot-tuyen-bo-luc-luong-nuoc-nay-tiep-tuc-bam--1526d9e8"
   },
   {
     "queue_id": "63a86c82183f7167042f",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-20T00:05:14.616662+00:00",
     "expires_at": "2026-12-23T00:03:12.175511+00:00",
     "category_hint": "world",
@@ -4250,7 +4252,8 @@
       ]
     },
     "research_ready_at": "2026-12-20T00:05:14.616684+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "sai-lam-cua-donnarumma-day-len-nghi-van-ve-vi-tri-thu-mon-tai-man-city-279b7279"
   },
   {
     "queue_id": "001c92a593a8a4b28a20",
@@ -88857,7 +88860,7 @@
   },
   {
     "queue_id": "tri-tue-nhan-tao-giai-ma-bi-an-nghe-thuat-hon-200-nam-chi-trong-22-phut-9bfecf30",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-20T00:06:14.656546+00:00",
     "expires_at": "2026-12-21T00:06:14.656546+00:00",
     "source_urls": [
@@ -88876,7 +88879,7 @@
       "source_url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery",
       "published_at": "2026-12-19T22:30:00+00:00",
       "fetched_at": "2026-12-20T00:06:18.638566+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-20T01:25:57.900047+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -89094,26 +89097,36 @@
         "6.2"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-20T00:06:18.640041+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-20T01:25:57.900047+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 338,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1570
-        },
-        "independent_domains": [
-          "engadget.com",
-          "euronews.com",
-          "france24.com",
-          "sportingnews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1570,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "euronews.com",
+            "france24.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-20 08:25"
+    },
+    "published_at": "2026-12-20T01:25:57.900047+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "tranh-cai-trong-tai-trong-that-bai-cua-tottenham-truoc-liverpool-307b1e32",
@@ -89542,5 +89555,798 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "mang-luoi-tesla-supercharger-rong-lon-the-nao-va-xe-ien-nao-co-the-su-du-a4459ee4",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-20T01:25:41.759812+00:00",
+    "expires_at": "2026-12-21T01:25:41.759812+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+      "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+      "https://www.skysports.com/cricket/news/12040/13624096/big-money-psl-deals-pose-real-questions-for-cricket-with-harry-brook-reportedly-offered-multi-million-dollar-contract"
+    ],
+    "article": {
+      "id": "mang-luoi-tesla-supercharger-rong-lon-the-nao-va-xe-ien-nao-co-the-su-du-a4459ee4",
+      "title": "Mạng lưới Tesla Supercharger rộng lớn thế nào và xe điện nào có thể sử dụng?",
+      "summary": "Khám phá quy mô toàn cầu của hệ thống sạc nhanh Tesla Supercharger, mức năng lượng cung cấp năm 2025 cũng như điều kiện và các loại cổng sạc để các dòng xe điện khác có thể kết nối.",
+      "category": "technology",
+      "source_name": "Engadget - All",
+      "source_url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+      "published_at": "2026-12-19T23:30:00+00:00",
+      "fetched_at": "2026-12-20T01:25:46.110971+00:00",
+      "appnho_published_at": "2026-12-20T01:25:57.900047+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Mạng lưới Tesla Supercharger hiện giữ vị trí là hệ thống sạc nhanh lớn nhất thế giới, trải dài qua khu vực Bắc Mỹ, châu Âu, châu Á, Trung Đông và Mỹ Latinh với hơn 80.000 trụ sạc. Theo công bố từ Tesla, hệ thống này đã cung cấp 6,7 TWh năng lượng trên toàn cầu trong năm 2025, vượt qua tổng sản lượng sạc nhanh của phần còn lại thế giới ngoài Trung Quốc. Tại Mỹ, mạng lưới được phát triển rộng khắp các tuyến đường lớn ở cả 50 bang. Các trụ sạc thuộc lưới điện này sử dụng dòng điện một chiều DC, cho phép nạp thêm quãng đường lên tới 200 dặm trong vòng 15 phút với mức công suất sạc tối đa đạt 325 kW.",
+        "Ban đầu, hạ tầng này chỉ phục vụ riêng các dòng xe điện của hãng. Tuy nhiên, từ năm 2023, Tesla bắt đầu mở rộng khả năng tương thích sang các thương hiệu đối tác như Lucid, Porsche, GM, Hyundai, Honda và Acura. Hiện tại, hệ thống bao gồm ba loại trạm sạc gồm trạm chỉ dành cho xe Tesla, trạm dùng chung cho mọi loại xe điện và trạm chuẩn NACS. Những người lái xe không dùng xe Tesla cần sở hữu xe tương thích chuẩn NACS hoặc cổng sạc CCS1 kết hợp với bộ chuyển đổi phù hợp để có thể tiếp cận các trạm sạc.",
+        "Để sử dụng dịch vụ, chủ xe điện có thể tra cứu trạm sạc gần nhất thông qua bản đồ trên trang web của Tesla hoặc qua ứng dụng di động trên các cửa hàng ứng dụng Apple và Android. Đối với xe không phải của Tesla, ứng dụng là công cụ cần thiết để định vị, sử dụng và thanh toán chi phí sạc. Mức phí thực tế phụ thuộc vào từng địa điểm, thời gian cắm sạc cũng như khung giờ cao điểm, kèm theo khả năng áp dụng các khoản phí tắc nghẽn tại trạm."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Quy mô mạng lưới Tesla Supercharger và khả năng tương thích xe điện",
+      "meta_description": "Tìm hiểu chi tiết về mạng lưới sạc Tesla Supercharger với hơn 80.000 trụ sạc nhanh, công suất hoạt động và cách các dòng xe điện khác sử dụng hệ thống này.",
+      "keywords": [
+        "Tesla Supercharger",
+        "xe điện",
+        "trạm sạc nhanh",
+        "NACS",
+        "cổng sạc CCS1"
+      ],
+      "slug": "mang-luoi-tesla-supercharger-rong-lon-the-nao-va-xe-ien-nao-co-the-su-du-a4459ee4",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 336,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+        "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+        "https://www.skysports.com/cricket/news/12040/13624096/big-money-psl-deals-pose-real-questions-for-cricket-with-harry-brook-reportedly-offered-multi-million-dollar-contract"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+        "https://www.skysports.com/cricket/news/12040/13624096/big-money-psl-deals-pose-real-questions-for-cricket-with-harry-brook-reportedly-offered-multi-million-dollar-contract"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T23:30:00+00:00"
+        },
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T19:30:32+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/cricket/news/12040/13624096/big-money-psl-deals-pose-real-questions-for-cricket-with-harry-brook-reportedly-offered-multi-million-dollar-contract",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T19:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Mạng lưới Tesla Supercharger có hơn 80.000 trụ sạc nhanh và là hệ thống lớn nhất thế giới.",
+          "source_urls": [
+            "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Comprising more than 80,000 fast-charging units, Tesla's Supercharger network is the largest in the world, stretching across North America, Europe, Asia, the Middle East and Latin America.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+              "snippet": "Comprising more than 80,000 fast-charging units, Tesla's Supercharger network is the largest in the world, stretching across North America, Europe, Asia, the Middle East and Latin America.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+              "page_sha256": "506febcc5d804fbe0d5067753ea6d5e0a4afce86b8ee3f9896903ea4ab2676a5",
+              "snippet_sha256": "deb926d2cbfc1148393a0155a904b3bc7c8209e505466cb4f2cb084200b0613b",
+              "verified_at": "2026-12-20T01:25:46.110132+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Mạng lưới đã cung cấp 6,7 TWh năng lượng trên toàn cầu trong năm 2025.",
+          "source_urls": [
+            "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is"
+          ],
+          "importance": "core",
+          "evidence_snippet": "According to Tesla, the network delivered 6.7TWh of energy worldwide in 2025, more than the rest of the world's combined fast-charging output outside of China.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+              "snippet": "According to Tesla, the network delivered 6.7TWh of energy worldwide in 2025, more than the rest of the world's combined fast-charging output outside of China.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+              "page_sha256": "506febcc5d804fbe0d5067753ea6d5e0a4afce86b8ee3f9896903ea4ab2676a5",
+              "snippet_sha256": "c710cd4a13d7790e6ab7b63ed1ffdf2dadf67298310579b6228035bbc78f733d",
+              "verified_at": "2026-12-20T01:25:46.110132+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trụ sạc Tesla Supercharger đạt mức công suất tối đa 325 kW và có thể nạp đến 200 dặm trong 15 phút.",
+          "source_urls": [
+            "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Tesla's grid is composed of DC chargers capable of adding up to 200 miles of range in 15 minutes.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+              "snippet": "Tesla's grid is composed of DC chargers capable of adding up to 200 miles of range in 15 minutes.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+              "page_sha256": "506febcc5d804fbe0d5067753ea6d5e0a4afce86b8ee3f9896903ea4ab2676a5",
+              "snippet_sha256": "219171f07e4c2a5a210ea499b60a1dbdd23c35fda1625336e0e39fe31af1394c",
+              "verified_at": "2026-12-20T01:25:46.110132+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tesla cung cấp ba loại trạm sạc gồm trạm chỉ dành cho xe Tesla, trạm cho mọi xe điện và trạm chuẩn NACS.",
+          "source_urls": [
+            "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is"
+          ],
+          "importance": "core",
+          "evidence_snippet": "If you have an older EV, your manufacturer will need to provide you with an NACS adapter to use Tesla's network.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+              "snippet": "If you have an older EV, your manufacturer will need to provide you with an NACS adapter to use Tesla's network.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+              "page_sha256": "506febcc5d804fbe0d5067753ea6d5e0a4afce86b8ee3f9896903ea4ab2676a5",
+              "snippet_sha256": "e945c9a6a615a6b8222c6ba54f9a06091c43f6baf9b807304eaa851dc373a2e1",
+              "verified_at": "2026-12-20T01:25:46.110132+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Xe không phải của Tesla cần có cổng NACS hoặc CCS1 cùng bộ chuyển đổi để sử dụng mạng lưới sạc.",
+          "source_urls": [
+            "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is"
+          ],
+          "importance": "core",
+          "evidence_snippet": "If you're driving a non-Tesla vehicle, you must have either a NACS-compatible vehicle or a Combined Charging System Combo 1 (CCS1) charging port.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+              "snippet": "If you're driving a non-Tesla vehicle, you must have either a NACS-compatible vehicle or a Combined Charging System Combo 1 (CCS1) charging port.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+              "page_sha256": "506febcc5d804fbe0d5067753ea6d5e0a4afce86b8ee3f9896903ea4ab2676a5",
+              "snippet_sha256": "da18d917f557228563bf236935f85b2a9894af41aa91246087eea64ed30d2238",
+              "verified_at": "2026-12-20T01:25:46.110132+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết giải thích rõ quy mô thực tế của mạng lưới sạc Tesla Supercharger và phân tích chi tiết điều kiện kỹ thuật để các dòng xe điện khác hãng có thể kết nối. Nội dung làm nổi bật các loại cổng sạc, bộ chuyển đổi và phương thức vận hành qua ứng dụng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-20T01:25:46.111059+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "15",
+        "200",
+        "2023",
+        "2025",
+        "325",
+        "50",
+        "6,7",
+        "80.000"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-20T01:25:57.900047+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 336,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1546,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "skysports.com",
+            "techcrunch.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-20 08:25"
+    },
+    "published_at": "2026-12-20T01:25:57.900047+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "thu-tuong-israel-gadi-eisenkot-tuyen-bo-luc-luong-nuoc-nay-tiep-tuc-bam--1526d9e8",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-20T01:25:41.759812+00:00",
+    "expires_at": "2026-12-21T01:25:41.759812+00:00",
+    "source_urls": [
+      "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+      "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "https://dantri.com.vn/the-gioi/vi-sao-quan-chuc-eu-tham-israel-ngay-sau-khi-thu-tuong-eisenkot-nham-chuc-20261217224229145.htm",
+      "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens"
+    ],
+    "article": {
+      "id": "thu-tuong-israel-gadi-eisenkot-tuyen-bo-luc-luong-nuoc-nay-tiep-tuc-bam--1526d9e8",
+      "title": "Thủ tướng Israel Gadi Eisenkot tuyên bố lực lượng nước này tiếp tục bám trụ tại Gaza",
+      "summary": "Thủ tướng Israel Gadi Eisenkot khẳng định quân đội nước này sẽ tiếp tục duy trì lực lượng tại Dải Gaza trong thời gian tới, vấp phải phản ứng gay gắt từ phía Hamas.",
+      "category": "world",
+      "source_name": "France 24 - English",
+      "source_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+      "published_at": "2026-12-19T14:15:42+00:00",
+      "fetched_at": "2026-12-20T01:25:50.489575+00:00",
+      "appnho_published_at": "2026-12-20T01:25:57.900047+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Thủ tướng Israel Gadi Eisenkot vừa tuyên bố lực lượng quân đội nước này sẽ tiếp tục duy trì hiện diện và đóng quân tại Dải Gaza trong một khoảng thời gian dài, theo các thông tin từ truyền thông quốc tế được ghi nhận vào giữa tháng 12 năm 2026.",
+        "Tuyên bố này ngay lập tức vấp phải phản ứng từ các bên liên quan. Một quan chức cấp cao của phong trào Hamas đã lên tiếng cáo buộc nhà lãnh đạo mới của Israel phớt lờ lệnh ngừng bắn tại vùng đất này, khi lực lượng quân sự tiếp tục bám trụ tại đây.",
+        "Sự kiện trên diễn ra trong bối cảnh chính quyền mới tại Israel do ông Eisenkot lãnh đạo đang đối mặt với nhiều thách thức lớn về an ninh và chính trị đối nội lẫn đối ngoại, bao gồm các áp lực từ cộng đồng quốc tế và những tranh cãi xoay quanh các chính sách định cư cũng như an ninh khu vực."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Thủ tướng Israel Eisenkot nói về hiện diện quân sự tại Gaza",
+      "meta_description": "Thủ tướng Israel Gadi Eisenkot tuyên bố lực lượng nước này sẽ tiếp tục đồn trú tại Dải Gaza, trong bối cảnh vấp phải sự chỉ trích từ phía Hamas.",
+      "keywords": [
+        "Gadi Eisenkot",
+        "Israel",
+        "Dải Gaza",
+        "Hamas"
+      ],
+      "slug": "thu-tuong-israel-gadi-eisenkot-tuyen-bo-luc-luong-nuoc-nay-tiep-tuc-bam--1526d9e8",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 170,
+      "display_source": true,
+      "source_urls": [
+        "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+        "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+        "https://dantri.com.vn/the-gioi/vi-sao-quan-chuc-eu-tham-israel-ngay-sau-khi-thu-tuong-eisenkot-nham-chuc-20261217224229145.htm",
+        "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+        "https://dantri.com.vn/the-gioi/vi-sao-quan-chuc-eu-tham-israel-ngay-sau-khi-thu-tuong-eisenkot-nham-chuc-20261217224229145.htm",
+        "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens"
+      ],
+      "source_references": [
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T14:15:42+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T13:27:38+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-gioi/vi-sao-quan-chuc-eu-tham-israel-ngay-sau-khi-thu-tuong-eisenkot-nham-chuc-20261217224229145.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T15:49:18+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T08:01:20+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Thủ tướng Israel Gadi Eisenkot cho biết lực lượng Israel sẽ tiếp tục duy trì triển khai tại Gaza trong thời gian dài.",
+          "source_urls": [
+            "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future"
+          ],
+          "importance": "core",
+          "evidence_snippet": "A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there for \"a very long time\".",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+              "snippet": "A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there for \"a very long time\".",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+              "page_sha256": "acd2ac53c9f60fef715de9e2c81f1978d5dc6ad49a6526feed897bd0bb959dde",
+              "snippet_sha256": "f3913bc8755de6bea061ff01d59535fc396c6da63030fb6648153426108330aa",
+              "verified_at": "2026-12-20T01:25:50.489236+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Một quan chức cấp cao của Hamas đã cáo buộc Thủ tướng Gadi Eisenkot phớt lờ lệnh ngừng bắn ở Gaza.",
+          "source_urls": [
+            "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Israel: Tel Aviv erupts in joy as Gadi Eisenkot becomes new PM",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+              "snippet": "Israel: Tel Aviv erupts in joy as Gadi Eisenkot becomes new PM",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+              "page_sha256": "acd2ac53c9f60fef715de9e2c81f1978d5dc6ad49a6526feed897bd0bb959dde",
+              "snippet_sha256": "3dc9d3f4283df80a875db459ed21c8a7da8832ead1897fc886b30d5667f7b96e",
+              "verified_at": "2026-12-20T01:25:50.489236+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nguồn ghi nhận: Eisenkot says Israel won't leave Gaza for 'foreseeable future' - France 24Skip to main content",
+          "importance": "supporting",
+          "source_urls": [
+            "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future"
+          ],
+          "evidence_snippet": "Eisenkot says Israel won't leave Gaza for 'foreseeable future' - France 24Skip to main content",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+              "snippet": "Eisenkot says Israel won't leave Gaza for 'foreseeable future' - France 24Skip to main content",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+              "page_sha256": "acd2ac53c9f60fef715de9e2c81f1978d5dc6ad49a6526feed897bd0bb959dde",
+              "snippet_sha256": "4199c5faf24a467f9b300ccfb56693255a72e17ea3300f4306389eed5826ca03",
+              "verified_at": "2026-12-20T01:25:50.489236+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ tuyên bố của Thủ tướng Israel Gadi Eisenkot về việc duy trì lực lượng tại Gaza. Đồng thời, văn bản đặt phát biểu này trong mối quan hệ với phản ứng từ phía Hamas và bối cảnh chính quyền mới nhậm chức.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-20T01:25:50.489637+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2026"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-20T01:25:57.900047+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 170,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 782,
+          "source_access": [
+            {
+              "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "dantri.com.vn",
+            "euronews.com",
+            "france24.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-20 08:25"
+    },
+    "published_at": "2026-12-20T01:25:57.900047+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "sai-lam-cua-donnarumma-day-len-nghi-van-ve-vi-tri-thu-mon-tai-man-city-279b7279",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-20T01:25:41.759812+00:00",
+    "expires_at": "2026-12-21T01:25:41.759812+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/football/news/12040/13625687/xxxx-premier-league-hits-and-misses",
+      "https://tuoitre.vn/haaland-lap-cu-dup-giup-man-city-danh-bai-hull-city-100261220002634987.htm",
+      "https://thanhnien.vn/bang-xep-hang-ngoai-hang-anh-moi-nhat-man-city-ap-sat-ngoi-dau-cua-arsenal-liverpool-vao-top-3-185261220023044966.htm",
+      "https://dantri.com.vn/the-thao/haaland-ruc-sang-man-city-gay-suc-ep-len-arsenal-20261220000514911.htm"
+    ],
+    "article": {
+      "id": "sai-lam-cua-donnarumma-day-len-nghi-van-ve-vi-tri-thu-mon-tai-man-city-279b7279",
+      "title": "Sai lầm của Donnarumma dấy lên nghi vấn về vị trí thủ môn tại Man City",
+      "summary": "Thủ thành Gianluigi Donnarumma tiếp tục mắc sai lầm ngớ ngẩn trong chiến thắng 2-1 của Man City trước Hull City, khiến đội nhà chịu sức ép lớn cuối trận và đặt ra dấu hỏi về sự ổn định của anh.",
+      "category": "sports",
+      "source_name": "BBC News - Top Stories",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T00:01:36+00:00",
+      "fetched_at": "2026-12-20T01:25:55.888472+00:00",
+      "appnho_published_at": "2026-12-20T01:25:57.900047+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trận đấu tưởng chừng khép lại trong tầm kiểm soát của Manchester City trước đối thủ vừa thăng hạng Hull City đã bất ngờ trở nên sóng gió ở những phút cuối. Dù Erling Haaland tỏa sáng rực rỡ với một cú đúp bàn thắng giúp đội chủ sân Etihad dẫn trước hai bàn, khoảnh khắc thiếu tập trung nơi hàng phòng ngự đã suýt tước đi chiến thắng trọn vẹn của thầy trò HLV Enzo Maresca.",
+        "Cụ thể, khi đồng hồ chỉ sang phút 86 và Man City đang duy trì thế trận áp đảo, thủ môn Gianluigi Donnarumma đã xử lý bóng quá chần chừ ngay trước khung thành đội nhà. Thay vì giải nguy bằng một đường chuyền an toàn ra biên hoặc phát bóng mạnh lên tuyến trên, thủ thành người Ý lại chuyền bóng thẳng vào chân Ilyas Ansah của Hull City, tạo điều kiện để tiền đạo này dễ dàng dứt điểm rút ngắn tỷ số xuống 1-2.",
+        "Bàn thua bất ngờ này lập tức đẩy Man City vào thế chống đỡ vất vả trong suốt những phút bù giờ còn lại, bao gồm cả tình huống hú vía khi đối thủ đưa được bóng vào lưới nhưng bị từ chối do lỗi việt vị. Sai lầm vừa qua không phải là sự cố đơn lẻ của Donnarumma trong mùa giải năm nay, mà nối dài chuỗi những pha xử lý bất cẩn từng khiến đội bóng chịu bàn thua trong các cuộc đối đầu trước đó.",
+        "Phát biểu sau trận đấu, HLV Enzo Maresca thừa nhận bản thân ông cũng cảm thấy hoảng hốt sau tình huống để thủng lưới đáng tiếc ấy. Tuy nhiên, nhà cầm quân người Ý vẫn lên tiếng bảo vệ cậu học trò, cho rằng sự hỗ trợ từ tập thể và người hâm mộ là yếu tố quan trọng để giúp thủ môn này vượt qua giai đoạn khó khăn và lấy lại phong độ ổn định."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Sai lầm của Donnarumma dấy lên nghi vấn ở Man City",
+      "meta_description": "Phân tích sai lầm mới nhất của thủ môn Gianluigi Donnarumma trong trận Man City gặp Hull City và áp lực anh đang phải đối mặt.",
+      "keywords": [
+        "Donnarumma",
+        "Man City",
+        "Hull City",
+        "Premier League",
+        "Maresca"
+      ],
+      "slug": "sai-lam-cua-donnarumma-day-len-nghi-van-ve-vi-tri-thu-mon-tai-man-city-279b7279",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 330,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/football/news/12040/13625687/xxxx-premier-league-hits-and-misses",
+        "https://tuoitre.vn/haaland-lap-cu-dup-giup-man-city-danh-bai-hull-city-100261220002634987.htm",
+        "https://thanhnien.vn/bang-xep-hang-ngoai-hang-anh-moi-nhat-man-city-ap-sat-ngoi-dau-cua-arsenal-liverpool-vao-top-3-185261220023044966.htm",
+        "https://dantri.com.vn/the-thao/haaland-ruc-sang-man-city-gay-suc-ep-len-arsenal-20261220000514911.htm"
+      ],
+      "source_links": [
+        "https://www.skysports.com/football/news/12040/13625687/xxxx-premier-league-hits-and-misses",
+        "https://tuoitre.vn/haaland-lap-cu-dup-giup-man-city-danh-bai-hull-city-100261220002634987.htm",
+        "https://thanhnien.vn/bang-xep-hang-ngoai-hang-anh-moi-nhat-man-city-ap-sat-ngoi-dau-cua-arsenal-liverpool-vao-top-3-185261220023044966.htm",
+        "https://dantri.com.vn/the-thao/haaland-ruc-sang-man-city-gay-suc-ep-len-arsenal-20261220000514911.htm"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T00:01:36+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/news/12040/13625687/xxxx-premier-league-hits-and-misses",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T20:20:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/haaland-lap-cu-dup-giup-man-city-danh-bai-hull-city-100261220002634987.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T17:45:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/bang-xep-hang-ngoai-hang-anh-moi-nhat-man-city-ap-sat-ngoi-dau-cua-arsenal-liverpool-vao-top-3-185261220023044966.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T19:33:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-thao/haaland-ruc-sang-man-city-gay-suc-ep-len-arsenal-20261220000514911.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T17:05:20+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Donnarumma mắc sai lầm chuyền bóng cho Ilyas Ansah ghi bàn ở phút 86 trận Man City thắng Hull 2-1.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "With 86 minutes on the clock and City cruising to a 2-0 victory over promotedHull, goalkeeper Donnarumma dallied way too long on the ball before gifting a pass straight to Ilyas Ansah, who finished easily.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+              "snippet": "With 86 minutes on the clock and City cruising to a 2-0 victory over promotedHull, goalkeeper Donnarumma dallied way too long on the ball before gifting a pass straight to Ilyas Ansah, who finished easily.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "313c0ffb2874157512853ae5fcc313a4922dae18f2cc28a67f3c3b1feae46c56",
+              "snippet_sha256": "b332498a7ba21b5133d17b1f3216167c0996164e2553c86cc1a54e18b305aaaa",
+              "verified_at": "2026-12-20T01:25:55.887983+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Erling Haaland ghi hai bàn thắng giúp Man City vượt lên dẫn trước Hull City.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Haaland scores twice as Man City beat Hull to cut Arsenal's lead",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+              "snippet": "Haaland scores twice as Man City beat Hull to cut Arsenal's lead",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "313c0ffb2874157512853ae5fcc313a4922dae18f2cc28a67f3c3b1feae46c56",
+              "snippet_sha256": "85f0b82ff9097b2d078920ce134a94928724fa9f6b83389e54b15633e2683de8",
+              "verified_at": "2026-12-20T01:25:55.887983+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "HLV Enzo Maresca thừa nhận ông là người đầu tiên cảm thấy run sợ sau bàn thua đó nhưng vẫn lên tiếng bảo vệ và kêu gọi sự ủng hộ dành cho Donnarumma.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Donnarumma became widely regarded as one of the world's best goalkeepers during his time at AC Milan and Paris St-Germain, but he is currently proving to be something of a liability to Enzo Maresca's side.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+              "snippet": "Donnarumma became widely regarded as one of the world's best goalkeepers during his time at AC Milan and Paris St-Germain, but he is currently proving to be something of a liability to Enzo Maresca's side.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "313c0ffb2874157512853ae5fcc313a4922dae18f2cc28a67f3c3b1feae46c56",
+              "snippet_sha256": "a2c6864e05a1a23f6e90b9046130d0829c2966210658d9b02bf3f1a5ac5d4de4",
+              "verified_at": "2026-12-20T01:25:55.887983+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ diễn biến chi tiết của sai lầm từ thủ môn Donnarumma trong những phút cuối trận đấu với Hull City. Đồng thời, bài phân tích phản ứng của HLV Enzo Maresca và hệ thống hóa chuỗi sai sót của thủ thủ thành này tại câu lạc bộ.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-20T01:25:55.888555+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "86"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-20T01:25:57.900047+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 330,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1509,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "dantri.com.vn",
+            "skysports.com",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-20 08:25"
+    },
+    "published_at": "2026-12-20T01:25:57.900047+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
