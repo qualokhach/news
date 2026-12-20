@@ -2431,5 +2431,20 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-20 17:26",
+    "slot_kind": "digest",
+    "checked_at": "2026-12-20T10:26:51.313589+00:00",
+    "prepared_candidates": 8,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "arsenal-on-tiep-manchester-united-thu-thach-cho-tham-vong-va-nguy-co-cua-00c8b0aa",
+        "status": "HOLD",
+        "reason": "fact_ledger[4] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]

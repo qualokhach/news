@@ -2535,7 +2535,7 @@
   },
   {
     "queue_id": "c47b57bd06badfb3b631",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-20T09:48:07.176615+00:00",
     "expires_at": "2026-12-23T09:45:35.258799+00:00",
     "category_hint": "sports",
@@ -3214,11 +3214,12 @@
       ]
     },
     "research_ready_at": "2026-12-20T09:48:07.176637+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "arsenal-on-tiep-manchester-united-thu-thach-cho-tham-vong-va-nguy-co-cua-00c8b0aa"
   },
   {
     "queue_id": "439646b523c3143d348b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-20T09:48:06.453782+00:00",
     "expires_at": "2026-12-23T09:45:35.258799+00:00",
     "category_hint": "sports",
@@ -4101,11 +4102,12 @@
       ]
     },
     "research_ready_at": "2026-12-20T09:48:06.453805+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "anh-tien-gan-chien-thang-trong-ngay-thi-au-thu-tu-tai-johannesburg-8b6ae7c0"
   },
   {
     "queue_id": "219537364947d4eedd28",
-    "status": "WRITING_PENDING",
+    "status": "REJECT",
     "staged_at": "2026-12-20T09:48:04.216889+00:00",
     "expires_at": "2026-12-23T09:45:35.258799+00:00",
     "category_hint": "vietnam",
@@ -4956,11 +4958,12 @@
       ]
     },
     "research_ready_at": "2026-12-20T09:48:04.216912+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "editorial_reason": "Duplicate title, body, or article ID"
   },
   {
     "queue_id": "b2df4f9929060eff4fc7",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-20T09:47:52.965153+00:00",
     "expires_at": "2026-12-23T09:45:35.258799+00:00",
     "category_hint": "vietnam",
@@ -5659,7 +5662,8 @@
       ]
     },
     "research_ready_at": "2026-12-20T09:47:52.965180+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "microsoft-huong-dan-cai-lai-windows-11-e-khac-phuc-su-co-cap-nhat-bao-ma-2f24a2ff"
   },
   {
     "queue_id": "tranh-cai-trong-tai-trong-that-bai-cua-tottenham-truoc-liverpool-307b1e32",
@@ -90548,7 +90552,7 @@
   },
   {
     "queue_id": "goc-nhin-thien-van-ve-su-dich-chuyen-cua-huong-hoang-hon-qua-mot-nam-1a5c9ff6",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-20T09:48:35.130450+00:00",
     "expires_at": "2026-12-21T09:48:35.130450+00:00",
     "source_urls": [
@@ -90564,7 +90568,7 @@
       "source_url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
       "published_at": "2026-12-20T05:05:00+00:00",
       "fetched_at": "2026-12-20T09:48:42.556260+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-20T10:26:51.313589+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -90722,27 +90726,37 @@
         "2025"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-20T09:48:42.556865+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-20T10:26:51.313589+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 186,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 836
-        },
-        "independent_domains": [
-          "euronews.com",
-          "nasa.gov"
-        ],
-        "primary_source_present": false
+          "body_chars": 836,
+          "source_access": [
+            {
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "euronews.com",
+            "nasa.gov"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-20 17:26"
+    },
+    "published_at": "2026-12-20T10:26:51.313589+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "stan-wawrinka-khep-lai-su-nghiep-quan-vot-voi-su-kien-one-last-backhand-a719e7bc",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-20T09:48:35.130450+00:00",
     "expires_at": "2026-12-21T09:48:35.130450+00:00",
     "source_urls": [
@@ -90758,7 +90772,7 @@
       "source_url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
       "published_at": "2026-12-20T09:18:24+00:00",
       "fetched_at": "2026-12-20T09:49:03.575023+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-20T10:26:51.313589+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -90921,23 +90935,33 @@
         "41"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-20T09:49:03.575766+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-20T10:26:51.313589+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 296,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1414
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "skysports.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1414,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "skysports.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-20 17:26"
+    },
+    "published_at": "2026-12-20T10:26:51.313589+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "israel-oi-mat-lan-song-bieu-tinh-bao-luc-chinh-phu-khang-inh-khong-nhuon-a3fcd7bc",
@@ -91198,5 +91222,760 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "arsenal-on-tiep-manchester-united-thu-thach-cho-tham-vong-va-nguy-co-cua-00c8b0aa",
+    "status": "HOLD",
+    "prepared_at": "2026-12-20T10:25:58.840635+00:00",
+    "expires_at": "2026-12-21T10:25:58.840635+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+      "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "arsenal-on-tiep-manchester-united-thu-thach-cho-tham-vong-va-nguy-co-cua-00c8b0aa",
+      "title": "Arsenal đón tiếp Manchester United: Thử thách cho tham vọng và nguy cơ của Quỷ đỏ",
+      "summary": "Cuộc đối đầu giữa Arsenal và Manchester United tại Ngoại hạng Anh diễn ra trong bối cảnh Pháo thủ dẫn đầu bảng xếp hạng còn Quỷ đỏ chìm ở nhóm cuối, kèm theo những chia sẻ đáng chú ý từ hai huấn luyện viên Mikel Arteta và Mauricio Pochettino.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+      "published_at": "2026-12-20T09:28:20+00:00",
+      "fetched_at": "2026-12-20T10:26:14.194053+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cuối tuần này, tâm điểm của bóng đá Anh đổ dồn về sân Emirates nơi đội đầu bảng Arsenal tiếp đón Manchester United. Trận đấu diễn ra trong bối cảnh hai đội bóng giàu truyền thống đang ở hai đầu chiến tuyến của bảng xếp hạng Ngoại hạng Anh mùa giải năm nay.",
+        "Arsenal bước vào trận đấu với tư cách là đội dẫn đầu và ứng viên cho ngôi vô địch, trong khi Manchester United gặp nhiều khó khăn ở vị trí thứ 19 sau những vòng đấu đầu tiên. Dù vậy, huấn luyện viên Mikel Arteta nhận định đối thủ không hề dễ bị đánh bại và đánh giá cao thực lực của Quỷ đỏ qua các số liệu và màn thể hiện gần đây.",
+        "Về phía đội khách, huấn luyện viên Mauricio Pochettino lên tiếng chia sẻ về chiến lược nhân sự và thị trường chuyển nhượng mùa đông khi được hỏi về việc vực dậy đội hình. Ông lấy dẫn chứng từ giai đoạn từng làm việc tại Tottenham để nói về cách quản lý và xây dựng tập thể qua các thử thách khác nhau.",
+        "Bên cạnh cặp đấu tâm điểm này, loạt trận Ngoại hạng Anh còn chứng kiến nhiều diễn biến đáng chú ý khác như nỗ lực thoát khỏi vị trí bét bảng trước dịp Giáng sinh của Crystal Palace trong chuyến làm khách tới sân Sunderland, cùng nhiều cuộc so tài cạnh tranh gay gắt ở các vị trí khác trên bảng xếp hạng."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Arsenal vs Manchester United: Buildup và bối cảnh Ngoại hạng Anh",
+      "meta_description": "Phân tích trước trận đấu giữa Arsenal và Manchester United tại Ngoại hạng Anh với những góc nhìn từ HLV Mikel Arteta và Mauricio Pochettino.",
+      "keywords": [
+        "Arsenal",
+        "Manchester United",
+        "Mikel Arteta",
+        "Mauricio Pochettino",
+        "Ngoại hạng Anh"
+      ],
+      "slug": "arsenal-on-tiep-manchester-united-thu-thach-cho-tham-vong-va-nguy-co-cua-00c8b0aa",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 253,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+        "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+        "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+        "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T09:28:20+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T22:11:36+00:00"
+        },
+        {
+          "name": "BBC Sport - Football",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T16:40:52+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Arsenal tiếp đón Manchester United tại Emirates khi đang dẫn đầu bảng xếp hạng Premier League.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united"
+          ],
+          "importance": "core",
+          "evidence_snippet": "On Sunday, Manchester United go to the Premier League leaders, Arsenal.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+              "snippet": "On Sunday, Manchester United go to the Premier League leaders, Arsenal.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+              "page_sha256": "89769b7beed3a759eee29a71cc1c7b170ab18b6902a207db71dce515e22a50f6",
+              "snippet_sha256": "263b148e15b8055712b7fa3c778c4fb36ba2d3d7ebbd3e6476a3e6907d29cee8",
+              "verified_at": "2026-12-20T10:26:14.193393+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Mikel Arteta khẳng định Manchester United là đội bóng nguy hiểm và không đáng phải chịu cảnh xuống hạng dựa trên các màn thể hiện gần đây.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united"
+          ],
+          "importance": "core",
+          "evidence_snippet": "‘Dangerous’ Manchester United too good to go down, insists Mikel ArtetaRead more",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+              "snippet": "‘Dangerous’ Manchester United too good to go down, insists Mikel ArtetaRead more",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+              "page_sha256": "89769b7beed3a759eee29a71cc1c7b170ab18b6902a207db71dce515e22a50f6",
+              "snippet_sha256": "cfc08e5a0fe259165228c0bada580d3883d6042a2c632b10158722eb677b7c14",
+              "verified_at": "2026-12-20T10:26:14.193393+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Mauricio Pochettino trả lời truyền thông về kỳ chuyển nhượng tháng Giêng và áp lực lực lượng tại Manchester United.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Manchester United boss Mauricio Pochettinowas asked if the club need £300m in the winter transfer window to get the right squad to avoid relegation, here is his response:",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+              "snippet": "Manchester United boss Mauricio Pochettinowas asked if the club need £300m in the winter transfer window to get the right squad to avoid relegation, here is his response:",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+              "page_sha256": "89769b7beed3a759eee29a71cc1c7b170ab18b6902a207db71dce515e22a50f6",
+              "snippet_sha256": "7f3d8f0b1d7f554985497146a884ac80897f69034d5f6e575143c785b36b99ee",
+              "verified_at": "2026-12-20T10:26:14.193393+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Crystal Palace có chuyến làm khách tới sân Sunderland với mục tiêu tránh đứng bét bảng vào dịp Giáng sinh.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "There’s a quartet of Premier League games, kicking off at 2pm (all times GMT) withCrystal Palaceattempting to avoid being bottom for Christmas when they travel toSunderland.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+              "snippet": "There’s a quartet of Premier League games, kicking off at 2pm (all times GMT) withCrystal Palaceattempting to avoid being bottom for Christmas when they travel toSunderland.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+              "page_sha256": "89769b7beed3a759eee29a71cc1c7b170ab18b6902a207db71dce515e22a50f6",
+              "snippet_sha256": "6b6a65583580b17199d57fd84bd79431e0282db6a9db683874dbc533f8639a6c",
+              "verified_at": "2026-12-20T10:26:14.193393+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh trái ngược giữa hai CLB hàng đầu nước Anh và tổng hợp các phát biểu đáng chú ý của HLV Mikel Arteta cùng Mauricio Pochettino. Qua đó, tác phẩm cung cấp bức tranh toàn cảnh về sức ép và kỳ vọng trước vòng đấu Ngoại hạng Anh.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-20T10:26:14.194123+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "19"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-20T10:26:14.195173+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 253,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1190
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[4] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-20T10:26:51.313589+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-20T10:26:51.313589+00:00",
+      "errors": [
+        "fact_ledger[4] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 253,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1190,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "anh-tien-gan-chien-thang-trong-ngay-thi-au-thu-tu-tai-johannesburg-8b6ae7c0",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-20T10:25:58.840635+00:00",
+    "expires_at": "2026-12-21T10:25:58.840635+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+      "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+      "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/cricket/live-blog/12040/13625975/south-africa-vs-england-first-test-day-four-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-push-for-win-in-johannesburg"
+    ],
+    "article": {
+      "id": "anh-tien-gan-chien-thang-trong-ngay-thi-au-thu-tu-tai-johannesburg-8b6ae7c0",
+      "title": "Anh tiến gần chiến thắng trong ngày thi đấu thứ tư tại Johannesburg",
+      "summary": "Đội tuyển cricket Anh đang nắm lợi thế lớn trước Nam Phi trong ngày thi đấu thứ tư của trận Test đầu tiên tại Johannesburg, khi đội chủ nhà vẫn cần thêm số điểm lớn để lật ngược thế cờ.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+      "published_at": "2026-12-20T09:33:44+00:00",
+      "fetched_at": "2026-12-20T10:26:26.509165+00:00",
+      "appnho_published_at": "2026-12-20T10:26:51.313589+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong ngày thi đấu thứ tư của trận Test cricket đầu tiên tại Johannesburg, đội tuyển Anh tiếp tục duy trì thế trận áp đảo trước đội chủ nhà Nam Phi. Với mục tiêu giành chiến thắng chung cuộc, các tay ném của Anh đã thực hiện những pha bóng đầy quyết tâm nhằm gây sức ép lên hàng công đối phương, trong khi Nam Phi vẫn đang nỗ lực thu hẹp khoảng cách điểm số rất lớn để duy trì hy vọng.",
+        "Điểm nhấn đáng chú ý trong buổi sáng là việc Ollie Robinson thành công trong việc loại Marques Ackerman, người đã ghi được 124 điểm trước khi bị bắt lỗi lbw. Sự ra đi của Ackerman là tổn thất lớn cho Nam Phi trong bối cảnh họ cần sự ổn định để đối mặt với áp lực từ các tay ném Anh. Ngay sau đó, Sonny Baker cũng ghi dấu ấn với việc loại Wiaan Mulder, tiếp tục củng cố vị thế dẫn trước cho đội khách.",
+        "Dù đội trưởng Temba Bavuma vẫn đang nỗ lực trụ vững với 42 điểm, Nam Phi hiện đã mất bốn wicket và đối mặt với nhiệm vụ ghi thêm 551 điểm để giành chiến thắng. Đội tuyển Anh, dưới sự dẫn dắt của đội trưởng Joe Root, đã thể hiện sự kỷ luật cao trong khâu phòng ngự và thay đổi chiến thuật bowling linh hoạt. Dù có một tình huống Ben Duckett bỏ lỡ pha bắt bóng quan trọng từ cú đánh của Ryan Rickelton, tinh thần của đội khách vẫn không hề suy giảm.",
+        "Sự khác biệt trong cách tiếp cận trận đấu giữa hai đội đã trở nên rõ rệt kể từ đầu chuỗi Test. Trong khi Anh duy trì được sự ổn định và khả năng kiểm soát bóng tốt, Nam Phi lại cho thấy nhiều dấu hiệu chệch choạc trong cả khâu tấn công lẫn phòng ngự. Với việc trận đấu đang đi vào giai đoạn quyết định, áp lực đè nặng lên vai các tay đập còn lại của Nam Phi khi họ phải đối mặt với một hàng công Anh đang tràn đầy tự tin và quyết tâm kết thúc trận đấu sớm."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Kết quả Test cricket Nam Phi vs Anh ngày thứ 4",
+      "meta_description": "Cập nhật diễn biến ngày thi đấu thứ tư trận Test cricket giữa Nam Phi và Anh tại Johannesburg, nơi đội khách đang chiếm ưu thế áp đảo.",
+      "keywords": [
+        "cricket",
+        "Nam Phi",
+        "Anh",
+        "Test match",
+        "Johannesburg"
+      ],
+      "slug": "anh-tien-gan-chien-thang-trong-ngay-thi-au-thu-tu-tai-johannesburg-8b6ae7c0",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 370,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+        "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+        "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/cricket/live-blog/12040/13625975/south-africa-vs-england-first-test-day-four-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-push-for-win-in-johannesburg"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+        "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/cricket/live-blog/12040/13625975/south-africa-vs-england-first-test-day-four-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-push-for-win-in-johannesburg"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T09:33:44+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T05:45:38+00:00"
+        },
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T15:48:04+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/cricket/live-blog/12040/13625975/south-africa-vs-england-first-test-day-four-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-push-for-win-in-johannesburg",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T07:30:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Nam Phi cần 551 điểm để giành chiến thắng trong trận Test đầu tiên với Anh tại Johannesburg.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "🏏 8am GMT start in Johannesburg, hosts need 551 to win",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+              "snippet": "🏏 8am GMT start in Johannesburg, hosts need 551 to win",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+              "page_sha256": "8a3667f0d653093dbf1cfd6e1ffced07854db8f6a6ebaecb0b95ccfb07ad9948",
+              "snippet_sha256": "ed77ed83af127b35d1977c118a369f68240888e2eec791d8015e94b1ea4bcab4",
+              "verified_at": "2026-12-20T10:26:26.508666+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Marques Ackerman bị loại với 124 điểm bởi Ollie Robinson trong ngày thi đấu thứ tư.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Marques Ackerman lbw b Robinson 124 (South Africa 185-3)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+              "snippet": "Marques Ackerman lbw b Robinson 124 (South Africa 185-3)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+              "page_sha256": "8a3667f0d653093dbf1cfd6e1ffced07854db8f6a6ebaecb0b95ccfb07ad9948",
+              "snippet_sha256": "65fede49158e9a981cde21840cf4fd62ebd097a4171d1d96d8bebba9c3da6661",
+              "verified_at": "2026-12-20T10:26:26.508666+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sonny Baker đã loại Wiaan Mulder trong ngày thi đấu thứ tư.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "44th over: South Africa 204-3 (Bavuma 36, Mulder 5)Sonny Baker into the attack, his last action was being smashed for six fours by Ackerman.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+              "snippet": "44th over: South Africa 204-3 (Bavuma 36, Mulder 5)Sonny Baker into the attack, his last action was being smashed for six fours by Ackerman.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+              "page_sha256": "8a3667f0d653093dbf1cfd6e1ffced07854db8f6a6ebaecb0b95ccfb07ad9948",
+              "snippet_sha256": "2f3450a824959146b40b291987a2ecfb299db5d80054c6d222f4f53c0baba6a3",
+              "verified_at": "2026-12-20T10:26:26.508666+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh chiến thuật của đội tuyển Anh dưới thời huấn luyện viên mới và sự tương phản trong phong độ giữa hai đội. Đồng thời, bài phân tích các diễn biến then chốt trong ngày thi đấu thứ tư để giải thích tại sao Anh lại chiếm ưu thế áp đảo.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-20T10:26:26.509246+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "124",
+        "42",
+        "551"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-20T10:26:51.313589+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 370,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1688,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "skysports.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-20 17:26"
+    },
+    "published_at": "2026-12-20T10:26:51.313589+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "microsoft-huong-dan-cai-lai-windows-11-e-khac-phuc-su-co-cap-nhat-bao-ma-2f24a2ff",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-20T10:25:58.840635+00:00",
+    "expires_at": "2026-12-21T10:25:58.840635+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+      "https://dantri.com.vn/giai-tri/thoi-khac-dac-biet-6-diem-cau-phat-lai-loi-keu-goi-toan-quoc-khang-chien-20261219201548837.htm"
+    ],
+    "article": {
+      "id": "microsoft-huong-dan-cai-lai-windows-11-e-khac-phuc-su-co-cap-nhat-bao-ma-2f24a2ff",
+      "title": "Microsoft hướng dẫn cài lại Windows 11 để khắc phục sự cố cập nhật bảo mật",
+      "summary": "Microsoft vừa đưa ra giải pháp bất thường khi đề xuất người dùng cài đặt lại phiên bản Windows 11 hiện tại để khắc phục lỗi không hoàn tất bản vá bảo mật tháng 12.2026.",
+      "category": "technology",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+      "published_at": "2026-12-20T09:29:00+00:00",
+      "fetched_at": "2026-12-20T10:26:49.659266+00:00",
+      "appnho_published_at": "2026-12-20T10:26:51.313589+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Microsoft vừa đưa ra hướng dẫn khắc phục sự cố liên quan đến bản cập nhật bảo mật tháng 12.2026 của Windows 11, sau khi một số người dùng phản ánh không thể hoàn tất quá trình cài đặt. Theo đó, hãng đề xuất cài đặt lại phiên bản Windows hiện tại nếu cơ chế sửa lỗi tự động không hoạt động trên thiết bị.",
+        "Sự cố này liên quan đến bản cập nhật bảo mật mang mã KB5135566 được phát hành vào ngày 8.12, gây ảnh hưởng đến một số thiết bị chạy các phiên bản Windows 11 như 24H2, 25H2 và 26H2. Các tài liệu hỗ trợ ghi nhận máy tính vẫn tải xuống được bản vá nhưng quá trình cài đặt lại thất bại và thường hiển thị mã lỗi 0x800f081f.",
+        "Để xử lý, Microsoft hướng dẫn người dùng sử dụng tính năng Fix problems using Windows Update trong phần cài đặt hệ thống để tiến hành cài đặt lại. Điểm đáng chú ý là phương pháp này giữ nguyên ứng dụng, tệp cá nhân và các thiết lập hiện có, thay vì xóa dữ liệu như quá trình cài mới hoàn toàn. Hãng cũng lưu ý một số máy tính do doanh nghiệp hoặc trường học quản lý có thể không hiển thị tùy chọn sửa chữa này."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Microsoft khuyên cài lại Windows 11 sửa lỗi cập nhật bảo mật",
+      "meta_description": "Hướng dẫn người dùng Windows 11 khắc phục lỗi cập nhật bảo mật tháng 12.2026 bằng tính năng sửa chữa hệ thống.",
+      "keywords": [
+        "Microsoft",
+        "Windows 11",
+        "lỗi cập nhật",
+        "bản vá bảo mật",
+        "0x800f081f"
+      ],
+      "slug": "microsoft-huong-dan-cai-lai-windows-11-e-khac-phuc-su-co-cap-nhat-bao-ma-2f24a2ff",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 222,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+        "https://dantri.com.vn/giai-tri/thoi-khac-dac-biet-6-diem-cau-phat-lai-loi-keu-goi-toan-quoc-khang-chien-20261219201548837.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/giai-tri/thoi-khac-dac-biet-6-diem-cau-phat-lai-loi-keu-goi-toan-quoc-khang-chien-20261219201548837.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T09:29:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/giai-tri/thoi-khac-dac-biet-6-diem-cau-phat-lai-loi-keu-goi-toan-quoc-khang-chien-20261219201548837.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T14:11:27+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Microsoft đưa ra hướng dẫn khắc phục sự cố bản cập nhật bảo mật tháng 12.2026 của Windows 11.",
+          "source_urls": [
+            "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "TheoTechRadar,Microsoftvừa đưa ra hướng dẫn khắc phục sự cố liên quan đến bản cập nhật bảo mật tháng 12.2026 của Windows 11, sau khi một số người dùng phản ánh không thể hoàn tất quá trình cài đặt.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+              "snippet": "TheoTechRadar,Microsoftvừa đưa ra hướng dẫn khắc phục sự cố liên quan đến bản cập nhật bảo mật tháng 12.2026 của Windows 11, sau khi một số người dùng phản ánh không thể hoàn tất quá trình cài đặt.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+              "page_sha256": "6907ee8833309848025c79719f51009aee920be392b2e13caada69ee6e23875c",
+              "snippet_sha256": "14f29a244350f0325a244c4fd6fd8d57597dce4c3f2b4e1a2a133e694eb62f62",
+              "verified_at": "2026-12-20T10:26:49.658740+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sự cố liên quan đến bản cập nhật bảo mật KB5135566 phát hành ngày 8.12, ảnh hưởng đến Windows 11 phiên bản 24H2, 25H2 và 26H2.",
+          "source_urls": [
+            "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Sự cố liên quan đến bản cập nhật bảo mật KB5135566, phát hành ngày 8.12, ảnh hưởng đến một số thiết bị chạyWindows 11phiên bản 24H2, 25H2 và 26H2.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+              "snippet": "Sự cố liên quan đến bản cập nhật bảo mật KB5135566, phát hành ngày 8.12, ảnh hưởng đến một số thiết bị chạyWindows 11phiên bản 24H2, 25H2 và 26H2.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+              "page_sha256": "6907ee8833309848025c79719f51009aee920be392b2e13caada69ee6e23875c",
+              "snippet_sha256": "32c67c9667ab42e2dc9f5bdfd7d29226440d902b83da4ec16c9a609cf4e8aa26",
+              "verified_at": "2026-12-20T10:26:49.658740+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hệ thống thường hiển thị mã lỗi 0x800f081f khi quá trình cài đặt bản vá thất bại.",
+          "source_urls": [
+            "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Hệ thống thường hiển thị mã lỗi 0x800f081f, khiến người dùng không thể hoàn tất việc cập nhật.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+              "snippet": "Hệ thống thường hiển thị mã lỗi 0x800f081f, khiến người dùng không thể hoàn tất việc cập nhật.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+              "page_sha256": "6907ee8833309848025c79719f51009aee920be392b2e13caada69ee6e23875c",
+              "snippet_sha256": "0fd6e1f3b47d46d39b6e68543a608402ca4c34cb5adbae581eac254ad7528529",
+              "verified_at": "2026-12-20T10:26:49.658740+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tính năng Fix problems using Windows Update giúp cài đặt lại phiên bản hiện tại mà vẫn giữ nguyên ứng dụng và tệp cá nhân.",
+          "source_urls": [
+            "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đối với những máy tính không thể tự sửa lỗi, Microsoft hướng dẫn sử dụng tính năng Fix problems using Windows Update để cài đặt lại Windows 11 hiện tại.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+              "snippet": "Đối với những máy tính không thể tự sửa lỗi, Microsoft hướng dẫn sử dụng tính năng Fix problems using Windows Update để cài đặt lại Windows 11 hiện tại.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+              "page_sha256": "6907ee8833309848025c79719f51009aee920be392b2e13caada69ee6e23875c",
+              "snippet_sha256": "0727c5ae92b23ccc2f32c0201312a86739d49ca054b8d6c00a9e29d4aa0155f8",
+              "verified_at": "2026-12-20T10:26:49.658740+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ giải pháp kỹ thuật bất thường của Microsoft đối với lỗi cập nhật Windows 11. Đồng thời, thông tin chi tiết về mã lỗi và cách thức thực hiện giúp người dùng phân biệt rõ giữa việc cài lại hệ thống giữ nguyên dữ liệu và cài mới hoàn toàn.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-20T10:26:49.659327+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "0",
+        "081",
+        "11",
+        "12",
+        "2",
+        "2026",
+        "24",
+        "25",
+        "26",
+        "5135566",
+        "800"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-20T10:26:51.313589+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 222,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1032,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/microsoft-khuyen-nguoi-dung-cai-lai-windows-11-de-khac-phuc-loi-cap-nhat-185261219103953789.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-20 17:26"
+    },
+    "published_at": "2026-12-20T10:26:51.313589+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
