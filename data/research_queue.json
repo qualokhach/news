@@ -3376,7 +3376,7 @@
   },
   {
     "queue_id": "d6ae9ec149b38c70ac72",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-21T00:47:20.923691+00:00",
     "expires_at": "2026-12-24T00:45:09.245675+00:00",
     "category_hint": "world",
@@ -4095,11 +4095,12 @@
       ]
     },
     "research_ready_at": "2026-12-21T00:47:20.923715+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "new-zealand-ung-truoc-co-hoi-lich-su-tai-adelaide-67fba7db"
   },
   {
     "queue_id": "7bf43c8e7ad1eb3bc0a7",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-21T00:47:18.554707+00:00",
     "expires_at": "2026-12-24T00:45:09.245675+00:00",
     "category_hint": "world",
@@ -4663,7 +4664,8 @@
       ]
     },
     "research_ready_at": "2026-12-21T00:47:18.554732+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "thuong-vien-my-bo-phieu-bat-thanh-ve-ao-luat-ngan-sach-quoc-phong-c24042c0"
   },
   {
     "queue_id": "tampa-bay-buccaneers-tap-trung-ho-tro-bucky-irving-thay-vi-tuong-lai-bon-a9862df2",
@@ -91311,7 +91313,7 @@
   },
   {
     "queue_id": "xa-can-gio-chuan-bi-len-phuong-gia-tri-xay-dung-tang-134-efa2587c",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-21T00:48:13.818030+00:00",
     "expires_at": "2026-12-21T12:48:13.818030+00:00",
     "source_urls": [
@@ -91327,7 +91329,7 @@
       "source_url": "https://dantri.com.vn/bat-dong-san/xa-can-gio-chuan-bi-len-phuong-gia-tri-xay-dung-tang-134-20261220154912439.htm",
       "published_at": "2026-12-20T11:01:00+00:00",
       "fetched_at": "2026-12-21T00:48:18.136893+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-21T01:33:15.417512+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -91551,27 +91553,37 @@
         "807"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-21T00:48:18.138125+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-21T01:33:15.417512+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 391,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1744
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1744,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/bat-dong-san/xa-can-gio-chuan-bi-len-phuong-gia-tri-xay-dung-tang-134-20261220154912439.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-21 08:33"
+    },
+    "published_at": "2026-12-21T01:33:15.417512+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "wayne-rooney-va-alan-shearer-nhan-inh-manchester-united-phai-oi-mat-voi--d2216f43",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-21T00:48:13.818030+00:00",
     "expires_at": "2026-12-22T00:48:13.818030+00:00",
     "source_urls": [
@@ -91587,7 +91599,7 @@
       "source_url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-20T23:17:20+00:00",
       "fetched_at": "2026-12-21T00:48:27.266823+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-21T01:33:15.417512+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -91772,27 +91784,42 @@
         "20"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-21T00:48:27.267569+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-21T01:33:15.417512+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 243,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1170
-        },
-        "independent_domains": [
-          "bbc.com",
-          "skysports.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1170,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.skysports.com/football/news/12040/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "skysports.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-21 08:33"
+    },
+    "published_at": "2026-12-21T01:33:15.417512+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "buc-tranh-bong-a-chau-au-truoc-ky-nghi-ong-real-madrid-thang-hoa-napoli--861796cd",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-21T00:48:13.818030+00:00",
     "expires_at": "2026-12-22T00:48:13.818030+00:00",
     "source_urls": [
@@ -91811,7 +91838,7 @@
       "source_url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
       "published_at": "2026-12-20T23:51:31+00:00",
       "fetched_at": "2026-12-21T00:48:42.078479+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-21T01:33:15.417512+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -92027,25 +92054,549 @@
         "25"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-21T00:48:42.079740+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-21T01:33:15.417512+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 359,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1726
+          "body_chars": 1726,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "cbssports.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-21 08:33"
+    },
+    "published_at": "2026-12-21T01:33:15.417512+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "new-zealand-ung-truoc-co-hoi-lich-su-tai-adelaide-67fba7db",
+    "status": "HOLD",
+    "prepared_at": "2026-12-21T01:32:55.141832+00:00",
+    "expires_at": "2026-12-22T01:32:55.141832+00:00",
+    "source_urls": [
+      "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+      "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+      "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/cricket/news/12040/13625557/travis-head-takes-historic-century-at-the-adelaide-oval-with-australia-and-new-zealand-evenly-poised-in-second-test"
+    ],
+    "article": {
+      "id": "new-zealand-ung-truoc-co-hoi-lich-su-tai-adelaide-67fba7db",
+      "title": "New Zealand đứng trước cơ hội lịch sử tại Adelaide",
+      "summary": "Đội tuyển cricket New Zealand đang tiến gần đến chiến thắng đầu tiên trước Australia sau 15 năm, khi bước vào ngày thi đấu cuối cùng của trận Test thứ hai với mục tiêu phòng ngự quyết liệt.",
+      "category": "sports",
+      "source_name": "Al Jazeera - All",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+      "published_at": "2026-12-20T10:59:25+00:00",
+      "fetched_at": "2026-12-21T01:33:07.923980+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Đội tuyển cricket New Zealand đang đứng trước ngưỡng cửa lịch sử khi bước vào ngày thi đấu thứ năm của trận Test thứ hai gặp Australia tại Adelaide Oval. Sau khi tuyên bố đóng hiệp đấu thứ hai ở mức 329-8 vào cuối ngày thứ tư, đội khách đã đặt ra mục tiêu 351 run cho Australia. Đây là một thử thách cực đại đối với đội chủ nhà, bởi kỷ lục truy đuổi run thành công cao nhất tại sân vận động này chỉ là 315 run, được thiết lập từ năm 1902.",
+        "Sự tự tin của New Zealand được củng cố nhờ màn trình diễn ấn tượng của các cá nhân chủ chốt. Devon Conway đã có một trận đấu xuất sắc với 86 run trong hiệp hai, cùng với Glenn Phillips đóng góp 65 run. Sự kết hợp này đã giúp đội khách tạo ra thế trận áp đảo, bất chấp những nỗ lực từ hàng công của Australia. Về phía đội chủ nhà, áp lực đè nặng lên vai Travis Head, người đã có phong độ ghi điểm ấn tượng trong suốt trận đấu, khi Australia cần thêm 342 run để giành chiến thắng.",
+        "Tuy nhiên, con đường đến chiến thắng của cả hai đội đều bị ảnh hưởng bởi tình trạng thể lực của các cầu thủ. Australia đang đối mặt với cuộc khủng hoảng chấn thương nghiêm trọng khi wicketkeeper Alex Carey gặp vấn đề ở ngón tay, trong khi Mitchell Starc bị nghi ngờ dính chấn thương gân kheo. Những tổn thất này không chỉ làm suy yếu đội hình hiện tại mà còn dấy lên lo ngại về khả năng tham dự các trận đấu tiếp theo. Ngược lại, New Zealand cũng không có được đội hình mạnh nhất do các chấn thương dài hạn của một số tay ném chủ lực.",
+        "Với điều kiện thời tiết dự báo khắc nghiệt tại Adelaide, ngày thi đấu cuối cùng hứa hẹn sẽ là một cuộc chiến về cả thể lực lẫn chiến thuật. Nếu New Zealand có thể tận dụng lợi thế về số lượng wicket cần lấy và sự suy yếu của đối thủ, họ sẽ chấm dứt chuỗi 15 năm không thắng trước đối thủ truyền kiếp bên kia biển Tasman. Ngược lại, nếu Australia trụ vững, đây sẽ là một trong những màn lội ngược dòng đáng nhớ nhất trong lịch sử cricket tại sân Adelaide."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "New Zealand hướng tới chiến thắng lịch sử trước Australia",
+      "meta_description": "New Zealand cần 10 wicket trong ngày cuối cùng để đánh bại Australia tại Adelaide, chấm dứt chuỗi 15 năm không thắng đối thủ này.",
+      "keywords": [
+        "Cricket",
+        "New Zealand",
+        "Australia",
+        "Adelaide Oval",
+        "Test match"
+      ],
+      "slug": "new-zealand-ung-truoc-co-hoi-lich-su-tai-adelaide-67fba7db",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 407,
+      "display_source": true,
+      "source_urls": [
+        "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+        "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+        "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/cricket/news/12040/13625557/travis-head-takes-historic-century-at-the-adelaide-oval-with-australia-and-new-zealand-evenly-poised-in-second-test"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+        "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/cricket/news/12040/13625557/travis-head-takes-historic-century-at-the-adelaide-oval-with-australia-and-new-zealand-evenly-poised-in-second-test"
+      ],
+      "source_references": [
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T10:59:25+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T00:34:47+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T09:05:24+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/cricket/news/12040/13625557/travis-head-takes-historic-century-at-the-adelaide-oval-with-australia-and-new-zealand-evenly-poised-in-second-test",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T08:50:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "New Zealand đặt mục tiêu 351 run cho Australia trong trận Test thứ hai tại Adelaide.",
+          "source_urls": [
+            "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "New Zealand declared their second innings closed at 329 for eight late on day four, ensuring Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+              "snippet": "New Zealand declared their second innings closed at 329 for eight late on day four, ensuring Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+              "page_sha256": "334c69ed1680762aae4c696f18de80d0b0703bdc78b32db93f779fed7f592c7b",
+              "snippet_sha256": "9a68ace19be9fc5ca917ee681b4b90f352565b14cb0aa0bea0d8a5064138cdd4",
+              "verified_at": "2026-12-21T01:33:07.923348+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Australia cần 342 run nữa để giành chiến thắng trong ngày thi đấu thứ năm.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Follow for live scores and updates from the Aus v NZ game.Photograph: Quinn Rooney/Getty ImagesView image in fullscreenTravis Head will resume at the crease on day five of the second Test as Australia seek to chase the 342 runs needed for victory over New Zealand.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+              "snippet": "Follow for live scores and updates from the Aus v NZ game.Photograph: Quinn Rooney/Getty ImagesView image in fullscreenTravis Head will resume at the crease on day five of the second Test as Australia seek to chase the 342 runs needed for victory over New Zealand.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+              "page_sha256": "f0c9c798d6c4af48e9efcb0f61f3b6489a6929aef3a46820fca6df25da56875d",
+              "snippet_sha256": "8e2284b963a8843a19a52c16784ed66d8616cb1070872e3238faa3d52fa9c4d6",
+              "verified_at": "2026-12-21T01:33:07.923348+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "New Zealand hướng tới chiến thắng đầu tiên trước Australia trong 15 năm.",
+          "source_urls": [
+            "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Share New Zealand closing in on first Test win over Australia in 15 years on social media",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+              "snippet": "Share New Zealand closing in on first Test win over Australia in 15 years on social media",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+              "page_sha256": "334c69ed1680762aae4c696f18de80d0b0703bdc78b32db93f779fed7f592c7b",
+              "snippet_sha256": "805c914e93e6967c0e048719776d2cdbd468cfa12e25fb9a78e85b6d67f1518b",
+              "verified_at": "2026-12-21T01:33:07.923348+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh lịch sử của chuỗi 15 năm không thắng giữa hai đội và phân tích tác động của các chấn thương lên cục diện trận đấu. Đồng thời, bài viết giải thích ý nghĩa của mục tiêu 351 run so với kỷ lục lịch sử tại sân Adelaide để độc giả hiểu rõ độ khó của thử thách.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-21T01:33:07.924079+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "15",
+        "1902",
+        "315",
+        "329",
+        "342",
+        "351",
+        "65",
+        "8",
+        "86"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-21T01:33:07.925660+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 407,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1904
         },
         "independent_domains": [
           "aljazeera.com",
           "bbc.com",
-          "cbssports.com",
-          "sportingnews.com",
+          "skysports.com",
           "theguardian.com"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-21T01:33:15.417512+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-21T01:33:15.417512+00:00",
+      "errors": [
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 407,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1904,
+        "source_access": [
+          {
+            "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          },
+          {
+            "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
+  },
+  {
+    "queue_id": "thuong-vien-my-bo-phieu-bat-thanh-ve-ao-luat-ngan-sach-quoc-phong-c24042c0",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-21T01:32:55.141832+00:00",
+    "expires_at": "2026-12-22T01:32:55.141832+00:00",
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
+    ],
+    "article": {
+      "id": "thuong-vien-my-bo-phieu-bat-thanh-ve-ao-luat-ngan-sach-quoc-phong-c24042c0",
+      "title": "Thượng viện Mỹ bỏ phiếu bất thành về Đạo luật Ngân sách Quốc phòng",
+      "summary": "Thượng viện Mỹ không đạt đủ số phiếu cần thiết để thông qua Đạo luật Ủy quyền Quốc phòng trị giá 1,15 nghìn tỷ USD, đứng trước nguy cơ phá vỡ chuỗi liên tục 65 năm thông qua văn kiện này.",
+      "category": "world",
+      "source_name": "Al Jazeera - All",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "published_at": "2026-12-20T20:01:23+00:00",
+      "fetched_at": "2026-12-21T01:33:13.448326+00:00",
+      "appnho_published_at": "2026-12-21T01:33:15.417512+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Thượng viện Mỹ đã từ chối thông qua đạo luật thiết lập chính sách quốc phòng cho năm tới, bất chấp những nỗ lực phút chót từ các lãnh đạo đảng Cộng hòa nhằm đẩy nhanh tiến trình phê duyệt trước thời điểm đảng Dân chủ kiểm soát Quốc hội vào ngày 3 tháng 1.",
+        "Trong phiên bỏ phiếu thủ tục diễn ra vào cuối tuần qua, kết quả đạt 56 phiếu thuận và 42 phiếu chống, thấp hơn mức 65-vote hoặc ngưỡng 60 phiếu cần thiết để vượt qua quy định cản trở tranh luận filibuster và thông qua dự luật trị giá 1,15 nghìn tỷ USD này.",
+        "Động thái trên diễn ra sau một chuỗi nỗ lực kéo dài xuyên đêm do Lãnh đạo đa số Thượng viện John Thune cùng Chủ tịch Ủy ban Quân vụ Roger Wicker thúc đẩy. Đây cũng là thất bại thứ tư trong tháng này đối với văn kiện chính sách của Lầu Năm Góc sau ba lần bị Hạ viện bác bỏ trước đó.",
+        "Phần lớn các nghị sĩ Dân chủ đã bỏ phiếu phản đối do yêu cầu đưa vào các điều khoản hạn chế ngân sách đối với chiến dịch quân sự tại Iran, trong khi Tổng thống Donald Trump cảnh báo có thể phủ quyết nếu dự luật gắn liền với những ràng buộc này.",
+        "Nếu không thể tìm được tiếng nói chung trong thời gian tới, Quốc hội Mỹ có nguy cơ lần đầu tiên phá vỡ chuỗi 65 năm liên tục thông qua Đạo luật Ủy quyền Quốc phòng (NDAA) kể từ khi văn kiện này bắt đầu được ban hành vào năm 1961."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Thượng viện Mỹ thất bại trong việc thông qua ngân sách quốc phòng NDAA",
+      "meta_description": "Thượng viện Mỹ không thông qua dự luật chính sách quốc phòng 1,15 nghìn tỷ USD, đối mặt nguy cơ gián đoạn chuỗi truyền thống 65 năm trước khi quốc hội mới nhậm ",
+      "keywords": [
+        "Thượng viện Mỹ",
+        "NDAA",
+        "ngân sách quốc phòng",
+        "Quốc hội Mỹ",
+        "chiến tranh Iran"
+      ],
+      "slug": "thuong-vien-my-bo-phieu-bat-thanh-ve-ao-luat-ngan-sach-quoc-phong-c24042c0",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 278,
+      "display_source": true,
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+        "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
+      ],
+      "source_references": [
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T20:01:23+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-15T23:23:42+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Thượng viện Mỹ không tiến hành thông qua đạo luật thiết lập chính sách quốc phòng trị giá 1,15 nghìn tỷ USD trước khi đảng Dân chủ kiểm soát Quốc hội vào ngày 3 tháng 1.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "list 3 of 3US House rejects $1.15 trillion defence bill for third time",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+              "snippet": "list 3 of 3US House rejects $1.15 trillion defence bill for third time",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+              "page_sha256": "5c5690d8261f47f075b3154f4fd0db19fefd7aa1b4319e29ce635a7d4190a227",
+              "snippet_sha256": "8551a3b3ec9153fcdf206e9f0445136bb4b96327d415642f6216686cc4113ae6",
+              "verified_at": "2026-12-21T01:33:13.447795+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Phiên bỏ phiếu thủ tục đạt kết quả 56-42, thiếu bốn phiếu so với ngưỡng 60 phiếu cần thiết để vượt qua quy định cản trở thông qua dự luật.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The 56-42 procedural vote — with 51 Republicans, four Democrats and one independent voting to advance it, and 41 Democrats and one independent voting against — fell just four votes shy of the 60-vote threshold needed to overcome a filibuster and pass the bill.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+              "snippet": "The 56-42 procedural vote — with 51 Republicans, four Democrats and one independent voting to advance it, and 41 Democrats and one independent voting against — fell just four votes shy of the 60-vote threshold needed to overcome a filibuster and pass the bill.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+              "page_sha256": "5c5690d8261f47f075b3154f4fd0db19fefd7aa1b4319e29ce635a7d4190a227",
+              "snippet_sha256": "cfed9f5d26dfc00e42819846067e5be2cfe8c1bec52080f5a34eff7c70f97aaa",
+              "verified_at": "2026-12-21T01:33:13.447795+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đảng Dân chủ muốn áp đặt các hạn chế tài chính đối với chiến dịch quân sự của Tổng thống Donald Trump tại Iran, quốc gia đã đóng cửa Eo biển Hormuz.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The Democrats want binding restrictions on funding that would limit President Donald Trump’s ability to wage military operations in thewar on Iran,which began almost 10 months ago and has since sent shockwaves through theglobal economyfollowing Tehran’s closure of the Strait of Hormuz.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+              "snippet": "The Democrats want binding restrictions on funding that would limit President Donald Trump’s ability to wage military operations in thewar on Iran,which began almost 10 months ago and has since sent shockwaves through theglobal economyfollowing Tehran’s closure of the Strait of Hormuz.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+              "page_sha256": "5c5690d8261f47f075b3154f4fd0db19fefd7aa1b4319e29ce635a7d4190a227",
+              "snippet_sha256": "84f0a86c3eef945ce8f2482acc6b4fdd0400075bf3bd07b85d0bad1cef612405",
+              "verified_at": "2026-12-21T01:33:13.447795+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đạo luật Ủy quyền Quốc phòng (NDAA) đã được thông qua mỗi năm kể từ khi ra đời vào năm 1961.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The NDAA has passed every year since its inception 65 years ago in 1961.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+              "snippet": "The NDAA has passed every year since its inception 65 years ago in 1961.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+              "page_sha256": "5c5690d8261f47f075b3154f4fd0db19fefd7aa1b4319e29ce635a7d4190a227",
+              "snippet_sha256": "fc4cf364da746c5861c9b8c8de66d8dbe9f715f37be7c619c50db22029258bab",
+              "verified_at": "2026-12-21T01:33:13.447795+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh chiến sự Iran ảnh hưởng trực tiếp đến sự bế tắc của ngân sách quốc phòng Mỹ. Đồng thời, phân tích chi tiết kết quả bỏ phiếu thủ tục tại Thượng viện và hệ quả đối với chuỗi 65 năm thông qua văn kiện NDAA.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-21T01:33:13.448404+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1,15",
+        "1961",
+        "42",
+        "56",
+        "60",
+        "65"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-21T01:33:15.417512+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 278,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1265,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-21 08:33"
+    },
+    "published_at": "2026-12-21T01:33:15.417512+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
