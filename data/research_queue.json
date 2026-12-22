@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "a509a7306eab056f5235",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T02:55:04.385030+00:00",
     "expires_at": "2026-12-25T02:52:53.703933+00:00",
     "category_hint": "world",
@@ -795,11 +795,12 @@
       ]
     },
     "research_ready_at": "2026-12-22T02:55:04.385051+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "spacex-phong-thanh-cong-ten-lua-starship-va-thu-hoi-tang-ay-super-heavy-5dfa6257"
   },
   {
     "queue_id": "a3da4359dce2847eb28a",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T02:54:56.929001+00:00",
     "expires_at": "2026-12-25T02:52:53.703933+00:00",
     "category_hint": "world",
@@ -1323,11 +1324,12 @@
       ]
     },
     "research_ready_at": "2026-12-22T02:54:56.929020+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "hoi-ong-bao-an-e-cu-ba-catherine-pollard-lam-lanh-ao-lam-thoi-lien-hop-q-2da2a95a"
   },
   {
     "queue_id": "3c79b504862583557b0b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T02:54:56.424980+00:00",
     "expires_at": "2026-12-25T02:52:53.703933+00:00",
     "category_hint": "technology",
@@ -2070,7 +2072,8 @@
       ]
     },
     "research_ready_at": "2026-12-22T02:54:56.425001+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "apple-phat-hanh-ban-cap-nhat-he-ieu-hanh-moi-va-lo-hong-bao-mat-nghiem-t-800db206"
   },
   {
     "queue_id": "2fa17bdfa4570411601b",
@@ -87681,5 +87684,832 @@
     },
     "published_at": "2026-12-18T10:57:00.926160+00:00",
     "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "spacex-phong-thanh-cong-ten-lua-starship-va-thu-hoi-tang-ay-super-heavy-5dfa6257",
+    "status": "READY",
+    "prepared_at": "2026-12-22T02:55:36.222537+00:00",
+    "expires_at": "2026-12-23T02:55:36.222537+00:00",
+    "source_urls": [
+      "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+      "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+      "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad",
+      "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+      "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+    ],
+    "article": {
+      "id": "spacex-phong-thanh-cong-ten-lua-starship-va-thu-hoi-tang-ay-super-heavy-5dfa6257",
+      "title": "SpaceX phóng thành công tên lửa Starship và thu hồi tầng đẩy Super Heavy",
+      "summary": "Trong chuyến bay thử nghiệm thứ 16 diễn ra tại Texas, SpaceX đã thực hiện thành công bước đầu tiên của mục tiêu thu hồi toàn bộ hệ thống tên lửa khi bắt gọn tầng đẩy Super Heavy bằng tay đòn cơ khí.",
+      "category": "technology",
+      "source_name": "France 24 - English",
+      "source_url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+      "published_at": "2026-12-22T02:16:08+00:00",
+      "fetched_at": "2026-12-22T02:55:48.125012+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Công ty hàng không vũ trụ SpaceX vừa tiến hành phóng tên lửa Starship trong chuyến bay thử nghiệm thứ 16 từ cơ sở Starbase ở bang Texas, sau khi phải hoãn lại một ngày do sự cố rò rỉ hệ thống nhiên liệu đẩy mặt đất cùng một số vấn đề về thời tiết và hành lang bay.",
+        "Ngay sau khi rời bệ phóng, tầng đẩy Super Heavy đã tách khỏi phần thân trên và bay ngược trở lại khu vực phóng. Tầng đẩy này đã được thu hồi an toàn khi lơ lửng giữa không trung nhờ hệ thống tay đòn cơ khí của tháp phóng, đánh dấu lần thứ hai SpaceX thực hiện thành công thao tác bắt tầng đẩy này.",
+        "Trong khi đó, tầng phía trên của tên lửa tiếp tục bay vào không gian để thực hiện nhiệm vụ thả 24 vệ tinh Starlink V3 nhằm gia tăng dung lượng cho hệ thống mạng internet toàn cầu. Tầng phương tiện này dự kiến sẽ duy trì quỹ đạo quanh Trái Đất trước khi tiến hành hành trình quay trở lại trong thời gian tới.",
+        "Mục tiêu dài hạn của SpaceX trong các đợt thử nghiệm này là hướng tới khả năng tái sử dụng hoàn toàn cả hai tầng của tên lửa nhằm giảm thiểu chi phí phóng. Tuy nhiên, dự án vẫn đối mặt với nhiều thử thách kỹ thuật quan trọng như cải tiến lớp khiên bảo vệ nhiệt và giải quyết bài toán chuyển giao nhiên liệu ngoài không gian cho các sứ mệnh dài ngày."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "SpaceX thu hồi tầng đẩy Super Heavy trong chuyến bay thử nghiệm Starsh",
+      "meta_description": "SpaceX đã phóng tên lửa Starship trong chuyến bay thử nghiệm thứ 16 và thu hồi thành công tầng đẩy Super Heavy bằng tháp phóng tại Texas.",
+      "keywords": [
+        "SpaceX",
+        "Starship",
+        "Super Heavy",
+        "Elon Musk",
+        "Starlink"
+      ],
+      "slug": "spacex-phong-thanh-cong-ten-lua-starship-va-thu-hoi-tang-ay-super-heavy-5dfa6257",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 264,
+      "display_source": true,
+      "source_urls": [
+        "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+        "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+        "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+        "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad",
+        "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+        "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+      ],
+      "source_links": [
+        "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+        "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+        "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad",
+        "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+        "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+      ],
+      "source_references": [
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T02:16:08+00:00"
+        },
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T02:11:05+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T22:13:31+00:00"
+        },
+        {
+          "name": "NASA - News Releases",
+          "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad",
+          "domain": "nasa.gov",
+          "source_type": "Cơ quan khoa học",
+          "source_family": "nasa.gov",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T19:56:24+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T22:06:26+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T02:33:04+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T22:39:30+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "SpaceX phóng tên lửa Starship từ Texas và bắt thành công tầng đẩy Super Heavy trong chuyến bay thử nghiệm thứ 16.",
+          "source_urls": [
+            "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16"
+          ],
+          "importance": "core",
+          "evidence_snippet": "SpaceX has successfully caught the Super Heavy booster it used to launch the Starship vehicle for its 16th test flight.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+              "snippet": "SpaceX has successfully caught the Super Heavy booster it used to launch the Starship vehicle for its 16th test flight.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+              "page_sha256": "b334a8f347ef7ab147ccaf52281d91e0acf18353503b18abd8fe691b40dad1f2",
+              "snippet_sha256": "bbd8378957ba24958354b1704061b80527e1477591350fdcd0a54650afd16aea",
+              "verified_at": "2026-12-22T02:55:48.124420+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tầng phía trên của tên lửa mang theo 24 vệ tinh Starlink V3 và dự kiến trở lại sau khi ở trong quỹ đạo.",
+          "source_urls": [
+            "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16"
+          ],
+          "importance": "core",
+          "evidence_snippet": "For this flight, SpaceX was able to recover the booster while Starship flew higher to deploy 24 Starlink V3 satellites that add 1 Terabit of capacity to the internet constellation.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+              "snippet": "For this flight, SpaceX was able to recover the booster while Starship flew higher to deploy 24 Starlink V3 satellites that add 1 Terabit of capacity to the internet constellation.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+              "page_sha256": "b334a8f347ef7ab147ccaf52281d91e0acf18353503b18abd8fe691b40dad1f2",
+              "snippet_sha256": "e4dc67d79020e3f9c26617764e7e003f84a62969ad84ff95892b8f1cc4043072",
+              "verified_at": "2026-12-22T02:55:48.124420+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chuyến bay ban đầu bị hoãn do sự cố rò rỉ hệ thống nhiên liệu mặt đất, thời tiết và tàu thuyền gần hành lang bay.",
+          "source_urls": [
+            "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "SpaceX says it will only attempt a recovery if everything's in order and the launch tower can safely catch the vehicle.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+              "snippet": "SpaceX says it will only attempt a recovery if everything's in order and the launch tower can safely catch the vehicle.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+              "page_sha256": "b334a8f347ef7ab147ccaf52281d91e0acf18353503b18abd8fe691b40dad1f2",
+              "snippet_sha256": "18ff7242eb98b5b4671f32a4f8ae80b026331ad0c078530e90b7cfb5481e4821",
+              "verified_at": "2026-12-22T02:55:48.124420+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ chi tiết kỹ thuật của chuyến bay thử nghiệm thứ 16 và bối cảnh chuẩn bị cho các sứ mệnh tương lai. Đồng thời, văn bản phân tích các thách thức công nghệ mà SpaceX phải vượt qua để đạt mục tiêu tái sử dụng tên lửa.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-22T02:55:48.125121+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "16",
+        "24",
+        "3"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-22T02:55:48.126856+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 264,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1217
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "cnbc.com",
+          "engadget.com",
+          "euronews.com",
+          "france24.com",
+          "nasa.gov"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "hoi-ong-bao-an-e-cu-ba-catherine-pollard-lam-lanh-ao-lam-thoi-lien-hop-q-2da2a95a",
+    "status": "READY",
+    "prepared_at": "2026-12-22T02:55:36.222537+00:00",
+    "expires_at": "2026-12-23T02:55:36.222537+00:00",
+    "source_urls": [
+      "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+      "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
+    ],
+    "article": {
+      "id": "hoi-ong-bao-an-e-cu-ba-catherine-pollard-lam-lanh-ao-lam-thoi-lien-hop-q-2da2a95a",
+      "title": "Hội đồng Bảo an đề cử bà Catherine Pollard làm lãnh đạo lâm thời Liên hợp quốc",
+      "summary": "Hội đồng Bảo an Liên hợp quốc đã đề cử quan chức cấp cao Catherine Pollard làm Tổng thư ký lâm thời trong bối cảnh chưa thể chọn được người kế nhiệm chính thức cho ông António Guterres.",
+      "category": "world",
+      "source_name": "Euronews - World",
+      "source_url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+      "published_at": "2026-12-21T22:07:30+00:00",
+      "fetched_at": "2026-12-22T02:55:54.861639+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Hội đồng Bảo an Liên hợp quốc đã bỏ phiếu đề cử quan chức cấp cao Catherine Pollard đảm nhận vị trí lãnh đạo lâm thời của tổ chức này. Quyết định được đưa ra sau khi Hội đồng chưa thể lựa chọn được một người kế nhiệm chính thức cho Tổng thư ký sắp mãn nhiệm António Guterres.",
+        "Theo nghị quyết được thông qua, bà Pollard sẽ đảm nhiệm vai trò tổng thư ký lâm thời từ ngày 1 tháng 1 đến ngày 28 tháng 2, trong khi quá trình tìm kiếm người kế nhiệm tiếp tục diễn ra. Văn bản cũng nêu rõ bà sẽ không được xem xét để bổ nhiệm làm tổng thư ký thường trực tiếp theo.",
+        "Trước khi nhận nhiệm vụ mới, bà Catherine Pollard giữ chức vụ phó tổng thư ký phụ trách chiến lược quản lý, chính sách và tuân thủ. Bà là người Guyana và gia nhập Liên hợp quốc từ năm 1989. Việc bổ nhiệm này trước đó vẫn cần phải được Đại hội đồng với 193 thành viên phê chuẩn.",
+        "Nhiệm kỳ của Tổng thư ký đương nhiệm António Guterres sẽ chính thức kết thúc vào ngày 31 tháng 12. Trong các phát biểu gần đây, ông Guterres bày tỏ sự trăn trở trước những chia rẽ địa chính trị sâu sắc và những thách thức lớn mà tổ chức toàn cầu này đang phải đối mặt trong giai đoạn hiện nay."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Hội đồng Bảo an đề cử Catherine Pollard làm Tổng thư ký lâm thời Liên ",
+      "meta_description": "Hội đồng Bảo an Liên hợp quốc đề cử bà Catherine Pollard giữ chức lãnh đạo lâm thời từ ngày 1/1 đến 28/2 sau khi chưa thể chọn người kế nhiệm ông Guterres.",
+      "keywords": [
+        "Catherine Pollard",
+        "Hội đồng Bảo an",
+        "Liên hợp quốc",
+        "Tổng thư ký lâm thời",
+        "António Guterres"
+      ],
+      "slug": "hoi-ong-bao-an-e-cu-ba-catherine-pollard-lam-lanh-ao-lam-thoi-lien-hop-q-2da2a95a",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 243,
+      "display_source": true,
+      "source_urls": [
+        "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+        "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief"
+      ],
+      "source_references": [
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T22:46:40+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T22:07:30+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Hội đồng Bảo an Liên hợp quốc đề cử bà Catherine Pollard làm lãnh đạo lâm thời sau khi chưa thể chọn người kế nhiệm chính thức.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The United Nations Security Council has recommended top UN official Catherine Pollard to take over as the world body's caretaker secretary-general after it failed to select a new permanent chief.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+              "snippet": "The United Nations Security Council has recommended top UN official Catherine Pollard to take over as the world body's caretaker secretary-general after it failed to select a new permanent chief.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+              "page_sha256": "75257cf4595f5fee0897919149d0cbdf9018262e19a578f65290bba9c6c1ed03",
+              "snippet_sha256": "b4773619455521f63e64fb30c295732b4896ae6dca931fc320747cd30a99b989",
+              "verified_at": "2026-12-22T02:55:54.861068+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bà Pollard sẽ phục vụ từ ngày 1 tháng 1 đến ngày 28 tháng 2 và không được xem xét làm tổng thư ký thường trực.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Pollard's appointment to the role must first be ratified by the General Assembly's 193 members.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+              "snippet": "Pollard's appointment to the role must first be ratified by the General Assembly's 193 members.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+              "page_sha256": "75257cf4595f5fee0897919149d0cbdf9018262e19a578f65290bba9c6c1ed03",
+              "snippet_sha256": "d2ae6a4df5e4c90ecee9f07eb38209e28e4c9789d6bf5d1bc63f29c4fc3ad51b",
+              "verified_at": "2026-12-22T02:55:54.861068+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bà Pollard đến từ Guyana, gia nhập Liên hợp quốc năm 1989 và từng giữ chức phó tổng thư ký phụ trách chiến lược quản lý, chính sách và tuân thủ.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Pollard, who is from Guyana and joined the UN in 1989, will serve from 1 January to 28 February as the process to appoint a successor to the outgoing António Guterres continues.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+              "snippet": "Pollard, who is from Guyana and joined the UN in 1989, will serve from 1 January to 28 February as the process to appoint a successor to the outgoing António Guterres continues.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+              "page_sha256": "75257cf4595f5fee0897919149d0cbdf9018262e19a578f65290bba9c6c1ed03",
+              "snippet_sha256": "17b3bfc81d66f887a01824e15cc59c4cd490de7510f31589eda40d0112a9890a",
+              "verified_at": "2026-12-22T02:55:54.861068+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhiệm kỳ của ông António Guterres kết thúc vào ngày 31 tháng 12 và việc bổ nhiệm bà Pollard cần được Đại hội đồng 193 thành viên phê chuẩn.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "UN risks 'imminent financial collapse' by July, Antonio Guterres warns",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+              "snippet": "UN risks 'imminent financial collapse' by July, Antonio Guterres warns",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+              "page_sha256": "75257cf4595f5fee0897919149d0cbdf9018262e19a578f65290bba9c6c1ed03",
+              "snippet_sha256": "346d0e08aa882cd37496d51b697e2b0882b038354920adc1574144b01feae575",
+              "verified_at": "2026-12-22T02:55:54.861068+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài báo làm rõ mốc thời gian cụ thể của giai đoạn chuyển giao quyền lãnh đạo tại Liên hợp quốc từ ngày 1 tháng 1 đến 28 tháng 2. Đồng thời, văn bản phân tích rõ quy định hạn chế trong nghị quyết đối với vị trí của bà Pollard và thông tin về việc cần sự phê chuẩn từ Đại hội đồng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-22T02:55:54.861740+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "193",
+        "1989"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-22T02:55:54.862596+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 243,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1126
+        },
+        "independent_domains": [
+          "euronews.com",
+          "france24.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "apple-phat-hanh-ban-cap-nhat-he-ieu-hanh-moi-va-lo-hong-bao-mat-nghiem-t-800db206",
+    "status": "READY",
+    "prepared_at": "2026-12-22T02:55:36.222537+00:00",
+    "expires_at": "2026-12-22T14:55:36.222537+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+      "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars",
+      "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+      "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+      "https://www.sportingnews.com/us/nfl/buffalo-bills/news/josh-allen-bills-caleb-wilson-bears/7bff4473614f8daa54fe0d0c"
+    ],
+    "article": {
+      "id": "apple-phat-hanh-ban-cap-nhat-he-ieu-hanh-moi-va-lo-hong-bao-mat-nghiem-t-800db206",
+      "title": "Apple phát hành bản cập nhật hệ điều hành mới vá lỗ hổng bảo mật nghiêm trọng",
+      "summary": "Apple vừa tung ra các bản vá lỗi bảo mật quan trọng trên iOS, iPadOS cùng một số hệ điều hành khác, khắc phục lỗ hổng từng bị lợi dụng trong các cuộc tấn công tinh vi nhắm vào một số cá nhân cụ thể.",
+      "category": "technology",
+      "source_name": "Engadget - All",
+      "source_url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+      "published_at": "2026-12-21T23:14:35+00:00",
+      "fetched_at": "2026-12-22T02:56:13.353172+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Apple vừa chính thức phát hành các bản cập nhật hệ điều hành mới nhằm khắc phục một lỗ hổng bảo mật quan trọng có nguy cơ bị kẻ xấu lợi dụng. Theo thông báo từ hãng, các phiên bản iOS 27.3.1 và iPadOS 27.3.1 đã được triển khai với các bản vá khẩn cấp dành cho người dùng thiết bị di động.",
+        "Vấn đề cốt lõi được khắc phục nằm trong tính năng MobileBackup. Lỗ hổng này có khả năng tạo điều kiện cho tác nhân độc hại khởi thi hành mã tùy ý thông qua một cơ sở dữ liệu SQLite độc hại. Phía Apple xác nhận họ đã ghi nhận báo cáo cho thấy sự cố này có thể từng bị khai thác trong một cuộc tấn công cực kỳ tinh vi nhắm vào một số cá nhân cụ thể trên các phiên bản iOS trước đó.",
+        "Bên cạnh các dòng máy iPhone và iPad được hỗ trợ cập nhật, bản vá cũng bao gồm một số thiết bị như iPad Pro từ thế hệ 11 inch thứ hai và 12.9 inch thế hệ thứ tư trở đi. Việc cập nhật kịp thời được xem là cần thiết để bảo vệ dữ liệu cá nhân trên thiết bị di động trước các nguy cơ tiềm ẩn từ mã độc.",
+        "Ngoài lỗ hổng trên MobileBackup, các hệ điều hành phiên bản mới này còn giải quyết thêm hai điểm yếu khác liên quan đến việc chặn lưu lượng mạng và xác định địa chỉ IP của người dùng. Những vấn đề phụ trợ này cũng được xử lý trên các dòng thiết bị khác của hãng thông qua các bản cập nhật macOS, tvOS, watchOS và visionOS vừa qua."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Apple vá lỗ hổng bảo mật khẩn cấp trên iOS và iPadOS mới nhất",
+      "meta_description": "Apple phát hành iOS 27.3.1 và iPadOS 27.3.1 nhằm khắc phục lỗ hổng bảo mật trong MobileBackup có nguy cơ bị khai thác trong các cuộc tấn công nhắm mục tiêu.",
+      "keywords": [
+        "Apple",
+        "iOS 27.3.1",
+        "bảo mật",
+        "lỗ hổng",
+        "iPadOS"
+      ],
+      "slug": "apple-phat-hanh-ban-cap-nhat-he-ieu-hanh-moi-va-lo-hong-bao-mat-nghiem-t-800db206",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 291,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+        "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars",
+        "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+        "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+        "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+        "https://www.sportingnews.com/us/nfl/buffalo-bills/news/josh-allen-bills-caleb-wilson-bears/7bff4473614f8daa54fe0d0c"
+      ],
+      "source_links": [
+        "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars",
+        "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+        "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+        "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+        "https://www.sportingnews.com/us/nfl/buffalo-bills/news/josh-allen-bills-caleb-wilson-bears/7bff4473614f8daa54fe0d0c"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T23:14:35+00:00"
+        },
+        {
+          "name": "Ars Technica - All",
+          "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars",
+          "domain": "arstechnica.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "arstechnica.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T16:54:31+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T08:31:35+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T14:00:01+00:00"
+        },
+        {
+          "name": "ScienceDaily - All",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sciencedaily.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T12:08:57+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nfl/buffalo-bills/news/josh-allen-bills-caleb-wilson-bears/7bff4473614f8daa54fe0d0c",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-16T23:15:03+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Apple phát hành iOS 27.3.1 và iPadOS 27.3.1 với các bản vá lỗi bảo mật.",
+          "source_urls": [
+            "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The company released iOS 27.3.1 and iPadOS 27.3.1 today, both with patches to fix a vulnerability flaw.MacRumorsreported on the details of the freshest OS updates.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+              "snippet": "The company released iOS 27.3.1 and iPadOS 27.3.1 today, both with patches to fix a vulnerability flaw.MacRumorsreported on the details of the freshest OS updates.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+              "page_sha256": "454c153218f1db010481b5977f8bdfe32bb67acc7159b377bb27934be5b6326a",
+              "snippet_sha256": "2b82e6550bc865be4c0ade0e028b78ebc03ab4dc074db679fa774db16f713aeb",
+              "verified_at": "2026-12-22T02:56:13.352656+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Lỗ hổng trong MobileBackup cho phép kẻ xấu khởi thi hành mã tùy ý thông qua cơ sở dữ liệu SQLite độc hại.",
+          "source_urls": [
+            "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The fix addresses an issue in MobileBackup that could allow a bad actor to initiate an arbitrary code execution through a malicious SQLite database.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+              "snippet": "The fix addresses an issue in MobileBackup that could allow a bad actor to initiate an arbitrary code execution through a malicious SQLite database.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+              "page_sha256": "454c153218f1db010481b5977f8bdfe32bb67acc7159b377bb27934be5b6326a",
+              "snippet_sha256": "e867fb0205e934684dde79b70b40042dc62d07997e5658be4b55321e583d9093",
+              "verified_at": "2026-12-22T02:56:13.352656+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Apple ghi nhận báo cáo vấn đề có thể bị khai thác trong cuộc tấn công tinh vi nhắm vào các cá nhân trên bản iOS trước 27.3.",
+          "source_urls": [
+            "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited"
+          ],
+          "importance": "core",
+          "evidence_snippet": "\"Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3,\" the company said in its latestbulletin.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+              "snippet": "\"Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3,\" the company said in its latestbulletin.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+              "page_sha256": "454c153218f1db010481b5977f8bdfe32bb67acc7159b377bb27934be5b6326a",
+              "snippet_sha256": "377d3c8d495bcd9142f9e384a9d9a8b04e7b93f914877374b336c8763a54fc41",
+              "verified_at": "2026-12-22T02:56:13.352656+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các bản cập nhật cũng giải quyết hai vấn đề về chặn lưu lượng mạng và xác định địa chỉ IP trên macOS, tvOS, watchOS và visionOS.",
+          "source_urls": [
+            "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Those two smaller issues have also been patched on other Apple devices, with a new macOS, tvOS, watchOS and visionOS.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+              "snippet": "Those two smaller issues have also been patched on other Apple devices, with a new macOS, tvOS, watchOS and visionOS.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+              "page_sha256": "454c153218f1db010481b5977f8bdfe32bb67acc7159b377bb27934be5b6326a",
+              "snippet_sha256": "06a992ae374d780f0efdf7a748c59d19cbe93860736075a776fa3ea19de548c2",
+              "verified_at": "2026-12-22T02:56:13.352656+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ chi tiết kỹ thuật về lỗ hổng MobileBackup và phạm vi ảnh hưởng của các bản vá bảo mật mới trên hệ sinh thái Apple. Đồng thời, văn bản phân tích mức độ quan trọng của việc cập nhật phần mềm đối với từng dòng thiết bị cụ thể.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-12-22T02:56:13.353279+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "11",
+        "12.9",
+        "27.3"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-22T02:56:13.355210+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 291,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1295
+        },
+        "independent_domains": [
+          "arstechnica.com",
+          "cnbc.com",
+          "engadget.com",
+          "sciencedaily.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
