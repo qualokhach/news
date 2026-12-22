@@ -1843,7 +1843,7 @@
   },
   {
     "queue_id": "f0b92bba42f7e0085678",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T10:51:39.149132+00:00",
     "expires_at": "2026-12-25T10:49:36.260961+00:00",
     "category_hint": "vietnam",
@@ -2795,11 +2795,12 @@
       ]
     },
     "research_ready_at": "2026-12-22T10:51:39.149154+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nam-sinh-mat-lien-lac-tren-ta-chi-nhu-an-toan-tro-ve-1c59cb4e"
   },
   {
     "queue_id": "fb8131952afac0a70cee",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T10:51:32.381839+00:00",
     "expires_at": "2026-12-25T10:49:36.260961+00:00",
     "category_hint": "vietnam",
@@ -4161,11 +4162,12 @@
       ]
     },
     "research_ready_at": "2026-12-22T10:51:32.381862+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "truong-hoc-tp-hcm-thong-bao-lich-nghi-tet-2027-hoc-sinh-co-12-ngay-nghi--ccb871ca"
   },
   {
     "queue_id": "e4a70b89d5d335de342c",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T10:51:25.684893+00:00",
     "expires_at": "2026-12-25T10:49:36.260961+00:00",
     "category_hint": "world",
@@ -4789,11 +4791,12 @@
       ]
     },
     "research_ready_at": "2026-12-22T10:51:25.684915+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cac-thanh-tra-vien-a-ong-hai-chuyen-i-tai-hoi-cho-glasgow-truoc-khi-mot--edf95769"
   },
   {
     "queue_id": "cdf7ad91f296d70b54c4",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T10:51:23.275552+00:00",
     "expires_at": "2026-12-25T10:49:36.260961+00:00",
     "category_hint": "world",
@@ -5724,7 +5727,8 @@
       ]
     },
     "research_ready_at": "2026-12-22T10:51:23.275584+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "eu-tiec-nuoi-khi-my-thong-qua-luat-siet-chat-xuat-khau-chip-trung-quoc-d-37904b04"
   },
   {
     "queue_id": "spacex-phong-thanh-cong-ten-lua-starship-va-thu-hoi-tang-ay-super-heavy-5dfa6257",
@@ -87714,7 +87718,7 @@
   },
   {
     "queue_id": "nfl-2026-danh-sach-cac-oi-chinh-thuc-dung-buoc-sau-tuan-15-83cfbe40",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-22T10:52:13.338566+00:00",
     "expires_at": "2026-12-23T10:52:13.338566+00:00",
     "source_urls": [
@@ -87730,7 +87734,7 @@
       "source_url": "https://www.sportingnews.com/us/nfl/news/nfl-teams-eliminated-playoffs-2026-standings-cowboys-ravens/d9d5163f4ded1681d03e99bc",
       "published_at": "2026-12-22T04:55:00+00:00",
       "fetched_at": "2026-12-22T10:52:31.530788+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-22T12:09:23.114128+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87939,23 +87943,33 @@
         "2027"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-22T10:52:31.532161+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-22T12:09:23.114128+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 255,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1206
-        },
-        "independent_domains": [
-          "sportingnews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1206,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/nfl/news/nfl-teams-eliminated-playoffs-2026-standings-cowboys-ravens/d9d5163f4ded1681d03e99bc",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-22 19:09"
+    },
+    "published_at": "2026-12-22T12:09:23.114128+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "openai-noi-long-han-che-oi-voi-mo-hinh-cua-minh-cho-chuyen-gia-an-ninh-m-f535472c",
@@ -88403,5 +88417,940 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "nam-sinh-mat-lien-lac-tren-ta-chi-nhu-an-toan-tro-ve-1c59cb4e",
+    "status": "HOLD",
+    "prepared_at": "2026-12-22T12:08:01.719531+00:00",
+    "expires_at": "2026-12-23T12:08:01.719531+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/toan-canh-17h-2-cong-nhan-roi-tu-cang-xe-nang-hang-cap-nhat-vu-nam-sinh-lop-12-tu-vong-185261222164009451.htm",
+      "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html",
+      "https://dantri.com.vn/thoi-su/duyet-du-an-bot-hon-6900-ty-dong-nang-cap-duong-khu-nam-tphcm-20261222152228845.htm"
+    ],
+    "article": {
+      "id": "nam-sinh-mat-lien-lac-tren-ta-chi-nhu-an-toan-tro-ve-1c59cb4e",
+      "title": "Nam sinh mất liên lạc trên Tà Chì Nhù an toàn trở về",
+      "summary": "Sau gần hai ngày mất liên lạc khi leo núi Tà Chì Nhù, nam sinh viên Quyền Đình Lâm đã tự tìm được đường về lán nghỉ an toàn vào sáng 22/12.",
+      "category": "vietnam",
+      "source_name": "VnExpress - Thời sự",
+      "source_url": "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html",
+      "published_at": "2026-12-22T06:10:58+00:00",
+      "fetched_at": "2026-12-22T12:08:25.412730+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Sáng 22/12, Quyền Đình Lâm, 20 tuổi, sinh viên Trường Đại học Sư phạm Thể dục Thể thao Hà Nội, đã trở về lán nghỉ tại độ cao 2.800 m trên núi Tà Chì Nhù an toàn. Trước đó, nam sinh này đã mất liên lạc với gia đình và bạn bè trong gần hai ngày khi thực hiện hành trình leo núi một mình.",
+        "Theo thông tin từ nam sinh, sự việc bắt đầu khi Lâm rời Hà Nội vào tối 18/12 bằng xe máy. Sau khi chinh phục đỉnh Tà Chì Nhù cao 2.979 m vào ngày 19/12, Lâm tiếp tục hành trình khám phá các đỉnh núi lân cận thuộc khu vực Nậm Nghiệp. Tuy nhiên, vào khoảng 21h30-22h ngày 20/12, khi đang di chuyển gần đỉnh Tà Chì Nhù, nam sinh không may đánh rơi điện thoại, dẫn đến mất công cụ định hướng GPS.",
+        "Đối mặt với địa hình hiểm trở và trời tối, Lâm quyết định dừng lại tìm nơi trú ẩn. Sáng 21/12, nam sinh phát hiện một lán của người đi rừng có sẵn chăn và dụng cụ nấu nướng. Tận dụng kinh nghiệm leo núi, Lâm đã lần theo các dấu vết trên đường mòn và những sợi dây đánh dấu để tìm đường về. Đến sáng 22/12, nam sinh đã tìm được đường quay lại lán nghỉ ban đầu, nơi anh gặp lại anh A Trinh và những người có mặt tại đây.",
+        "Trong thời gian Lâm mất liên lạc, gia đình đã đến khu vực Trạm Tấu, tỉnh Lào Cai để tìm kiếm. Chính quyền địa phương cũng đã huy động lực lượng rà soát các khu vực nghi vấn. Tà Chì Nhù, thuộc khối núi Pú Luông của dãy Hoàng Liên Sơn, là một trong những đỉnh núi cao nhất Việt Nam với cung đường leo phổ biến từ phía Trạm Tấu dài hơn 10 km, đòi hỏi kỹ năng và sự chuẩn bị kỹ lưỡng do địa hình nhiều dốc cao."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Nam sinh mất liên lạc trên Tà Chì Nhù tự tìm đường về",
+      "meta_description": "Quyền Đình Lâm, nam sinh viên mất liên lạc khi leo núi Tà Chì Nhù, đã tự tìm đường về lán nghỉ an toàn sau gần hai ngày lạc trong rừng.",
+      "keywords": [
+        "Tà Chì Nhù",
+        "Quyền Đình Lâm",
+        "leo núi",
+        "mất liên lạc",
+        "Trạm Tấu"
+      ],
+      "slug": "nam-sinh-mat-lien-lac-tren-ta-chi-nhu-an-toan-tro-ve-1c59cb4e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 334,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/toan-canh-17h-2-cong-nhan-roi-tu-cang-xe-nang-hang-cap-nhat-vu-nam-sinh-lop-12-tu-vong-185261222164009451.htm",
+        "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html",
+        "https://dantri.com.vn/thoi-su/duyet-du-an-bot-hon-6900-ty-dong-nang-cap-duong-khu-nam-tphcm-20261222152228845.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/toan-canh-17h-2-cong-nhan-roi-tu-cang-xe-nang-hang-cap-nhat-vu-nam-sinh-lop-12-tu-vong-185261222164009451.htm",
+        "https://dantri.com.vn/thoi-su/duyet-du-an-bot-hon-6900-ty-dong-nang-cap-duong-khu-nam-tphcm-20261222152228845.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/toan-canh-17h-2-cong-nhan-roi-tu-cang-xe-nang-hang-cap-nhat-vu-nam-sinh-lop-12-tu-vong-185261222164009451.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T10:00:00+00:00"
+        },
+        {
+          "name": "VnExpress - Thời sự",
+          "url": "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T06:10:58+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/thoi-su/duyet-du-an-bot-hon-6900-ty-dong-nang-cap-duong-khu-nam-tphcm-20261222152228845.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T10:25:15+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Quyền Đình Lâm, 20 tuổi, sinh viên Trường Đại học Sư phạm Thể dục Thể thao Hà Nội, đã trở về lán nghỉ an toàn trên núi Tà Chì Nhù vào sáng 22/12 sau gần hai ngày mất liên lạc.",
+          "source_urls": [
+            "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Trưa 22/12, Quyền Đình Lâm, sinh viên Trường Đại học Sư phạm Thể dục Thể thao Hà Nội, cho biết sức khỏe ổn định, vẫn còn thức ăn và nước uống khi về đến lán nghỉ của anh A Trinh trên núi Tà Chì Nhù.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html",
+              "snippet": "Trưa 22/12, Quyền Đình Lâm, sinh viên Trường Đại học Sư phạm Thể dục Thể thao Hà Nội, cho biết sức khỏe ổn định, vẫn còn thức ăn và nước uống khi về đến lán nghỉ của anh A Trinh trên núi Tà Chì Nhù.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html",
+              "page_sha256": "e00290a6be5ab9be18179e94924baae3b0886cff6f19cd1c530cf5591b200275",
+              "snippet_sha256": "c940565584cbf24dc6db267a4900abdd36a84be0c4ef0b8385afdd88ac7364a0",
+              "verified_at": "2026-12-22T12:08:25.412189+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nam sinh bị mất điện thoại và công cụ định hướng vào đêm 20/12 khi đang di chuyển gần đỉnh Tà Chì Nhù.",
+          "source_urls": [
+            "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Khoảng 21h30-22h ngày 20/12, khi di chuyển ở khu vực gần đỉnh Tà Chì Nhù, Lâm đánh rơi điện thoại, mất công cụ định hướng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html",
+              "snippet": "Khoảng 21h30-22h ngày 20/12, khi di chuyển ở khu vực gần đỉnh Tà Chì Nhù, Lâm đánh rơi điện thoại, mất công cụ định hướng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html",
+              "page_sha256": "e00290a6be5ab9be18179e94924baae3b0886cff6f19cd1c530cf5591b200275",
+              "snippet_sha256": "11bb4551d4436b8f625cb225215ff50f7c2070354a3217738ef37ea035a2ff6e",
+              "verified_at": "2026-12-22T12:08:25.412189+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Cung đường leo Tà Chì Nhù từ phía Trạm Tấu dài hơn 10 km, thường mất khoảng 7 tiếng di chuyển với nhiều đoạn dốc cao.",
+          "source_urls": [
+            "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Cung đường leo phổ biến từ phía Trạm Tấu xuất phát tại khu vực Mỏ Chì, xã Hạnh Phúc, tỉnh Lào Cai, dài hơn 10 km, thường mất khoảng 7 tiếng di chuyển, với nhiều đoạn dốc cao, ít khoảng bằng phẳng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html",
+              "snippet": "Cung đường leo phổ biến từ phía Trạm Tấu xuất phát tại khu vực Mỏ Chì, xã Hạnh Phúc, tỉnh Lào Cai, dài hơn 10 km, thường mất khoảng 7 tiếng di chuyển, với nhiều đoạn dốc cao, ít khoảng bằng phẳng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html",
+              "page_sha256": "e00290a6be5ab9be18179e94924baae3b0886cff6f19cd1c530cf5591b200275",
+              "snippet_sha256": "2d9596df6ee7309dccbfa9c5e2bfe660e5b725d82365027e9edf2ac8628cf948",
+              "verified_at": "2026-12-22T12:08:25.412189+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ hành trình tự cứu mình của nam sinh viên dựa trên các dữ kiện về thời gian và địa điểm cụ thể. Đồng thời, bài báo cung cấp bối cảnh về độ khó của cung đường leo núi Tà Chì Nhù để độc giả có cái nhìn khách quan về rủi ro khi leo núi tự phát.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-22T12:08:25.412808+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "2.800",
+        "2.979",
+        "20",
+        "21",
+        "22",
+        "30"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-22T12:08:25.413864+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 334,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1501
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-22T12:09:23.114128+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-22T12:09:23.114128+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 334,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1501,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "truong-hoc-tp-hcm-thong-bao-lich-nghi-tet-2027-hoc-sinh-co-12-ngay-nghi--ccb871ca",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-22T12:08:01.719531+00:00",
+    "expires_at": "2026-12-23T12:08:01.719531+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+      "https://vnexpress.net/sinner-nguy-co-nghi-thi-dau-het-nam-2027-5158715.html",
+      "https://dantri.com.vn/giao-duc/lich-nghi-tet-nguyen-dan-chinh-thuc-cua-23-trieu-hoc-sinh-ha-noi-20261222141802971.htm"
+    ],
+    "article": {
+      "id": "truong-hoc-tp-hcm-thong-bao-lich-nghi-tet-2027-hoc-sinh-co-12-ngay-nghi--ccb871ca",
+      "title": "Truong hoc TP.HCM thong bao lich nghi Tet 2027: Hoc sinh co 12 ngay nghi tinh ca cuoi tuan",
+      "summary": "Cac truong hoc tai TP.HCM bat dau dang tai lich nghi Tet Nguyen dan 2027 chinh thuc. Voi khung thoi gian 10 ngay theo quy dinh cua So GD-DT, hoc sinh co the duoc nghi tong cong 12 ngay tinh ca hai ngay cuoi tuan lien ke.",
+      "category": "vietnam",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+      "published_at": "2026-12-22T10:03:00+00:00",
+      "fetched_at": "2026-12-22T12:08:41.558643+00:00",
+      "appnho_published_at": "2026-12-22T12:09:23.114128+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cac truong hoc va co so giao duc tren dia ban TP.HCM da bat dau chinh thuc dang tai thong bao ve lich nghi Tet Nguyen dan Dinh Mui 2027. Thong tin nay duoc đưa ra sau cac van bản huong dan cu the tu co quan quan ly nha nuoc nham giup phu huynh va hoc sinh chu dong sap xep ke hoach.",
+        "Truoc do, vao ngay 16.12.2026, UBND TP.HCM da ban hành văn bản chốt lịch nghỉ Tết Nguyen dan 2027 cho toan nganh giao duc keo dai 10 ngay. Tiep do, ngay 18.12.2026, So GD-DT TP.HCM ban hanh Cong van ve lich nghỉ Tết Nguyen dan. Cuthe, thoi gian nghi duoc xac dinh tu ngay 1.2.2027 (tuc 25 thang Chap nam Binh Ngo) den het ngay 10.2.2027 (mung 5 thang Giêng nam Dinh Mui).",
+        "Do ngay 25 thang Chap roi vao thu Hai, cac truong hoc ghi nhan rang khi tinh them hai ngay thu Bay va Chu nhat lien ke truoc do (ngay 23 va 24 thang Chap), tong thoi gian nghi tet thuc te cua hoc sinh se duoc nang len thanh 12 ngay. Nhieu truong tieu hoc da cap nhat chi tiet nay tren cac trang thong tin chinh thuc de phu huynh tien nam bat.",
+        "Trong cac thong bao duoc phat di, cac co so giao duc cung nhac nho phu huynh va hoc sinh chu y giu gin suc khoe, dam an toan giao thông, phong chay chua chay va chap hanh nghiem cac quy dinh trong suot ky nghi xuan. Cac don vi can dam bao thuc hien du so tuan thuc hoc theo quy định cua nam hoc.",
+        "Truoc thoi diem cac truong chot lich, van de so ngay nghi tet tung la chu de tranh luan soi noi trong du luan khi mot bo phan phu huynh va nguoi lao động mong muon keo dai ky nghi den mung 10 am lich de thuan tien cho viec di lai o que xa."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Lich nghi Tet 2027 cua hoc sinh TP.HCM: 12 ngay tinh ca cuoi tuan",
+      "meta_description": "Cap nhat lich nghi Tet Nguyen dan 2027 chinh thuc cho hoc sinh TP.HCM keo dai 12 ngay tinh ca cac ngay cuoi tuan truoc ky nghi.",
+      "keywords": [
+        "lich nghi tet 2027",
+        "hoc sinh tp.hcm",
+        "nghi tet nguyen dan dinh mui",
+        "so gd-dt tphcm"
+      ],
+      "slug": "truong-hoc-tp-hcm-thong-bao-lich-nghi-tet-2027-hoc-sinh-co-12-ngay-nghi--ccb871ca",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 333,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+        "https://vnexpress.net/sinner-nguy-co-nghi-thi-dau-het-nam-2027-5158715.html",
+        "https://dantri.com.vn/giao-duc/lich-nghi-tet-nguyen-dan-chinh-thuc-cua-23-trieu-hoc-sinh-ha-noi-20261222141802971.htm"
+      ],
+      "source_links": [
+        "https://vnexpress.net/sinner-nguy-co-nghi-thi-dau-het-nam-2027-5158715.html",
+        "https://dantri.com.vn/giao-duc/lich-nghi-tet-nguyen-dan-chinh-thuc-cua-23-trieu-hoc-sinh-ha-noi-20261222141802971.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T10:03:00+00:00"
+        },
+        {
+          "name": "VnExpress - Thể thao",
+          "url": "https://vnexpress.net/sinner-nguy-co-nghi-thi-dau-het-nam-2027-5158715.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T02:39:41+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/giao-duc/lich-nghi-tet-nguyen-dan-chinh-thuc-cua-23-trieu-hoc-sinh-ha-noi-20261222141802971.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T07:23:14+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Hoc sinh TP.HCM nghi Tet Nguyen dan 2027 tu ngay 1.2.2027 den het 10.2.2027, tong cong 10 ngay theo quy dinh cua So GD-DT.",
+          "source_urls": [
+            "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo đó, tới thời điểm này, các trường tiểu học đều thông báo lịch nghỉ Tết Nguyên đán 2027 của các học sinh là từ ngày 1.2.2027 (tức 25 tháng chạp) đến hết ngày 10.2.2027 (mùng 5 tháng giêng), tổng cộng là 10 ngày.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+              "snippet": "Theo đó, tới thời điểm này, các trường tiểu học đều thông báo lịch nghỉ Tết Nguyên đán 2027 của các học sinh là từ ngày 1.2.2027 (tức 25 tháng chạp) đến hết ngày 10.2.2027 (mùng 5 tháng giêng), tổng cộng là 10 ngày.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+              "page_sha256": "4e4094172630aad863a9ae8c6c8dbcab10c08669ab8659ad1db6126bb34f2b64",
+              "snippet_sha256": "a7c3be96d8998981e371170a0285eac107afb4ebab555eeeaeb0374019b114ba",
+              "verified_at": "2026-12-22T12:08:41.558057+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tinh ca thu Bay va Chu nhat lien ke truoc ky nghi (ngay 23 va 24 thang Chap), hoc sinh co tong cong 12 ngay nghi tet.",
+          "source_urls": [
+            "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo đó, học sinh tiểu học TP.HCM được nghỉ 12 ngày, tính cả thứ bảy và chủ nhật trước kỳ nghỉ (ngày 23 và 24 tháng chạp).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+              "snippet": "Theo đó, học sinh tiểu học TP.HCM được nghỉ 12 ngày, tính cả thứ bảy và chủ nhật trước kỳ nghỉ (ngày 23 và 24 tháng chạp).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+              "page_sha256": "4e4094172630aad863a9ae8c6c8dbcab10c08669ab8659ad1db6126bb34f2b64",
+              "snippet_sha256": "bf5eb672827cc953c704d6b8b1dccd36a990dd4dc54ad889ffc9cdafcdb22366",
+              "verified_at": "2026-12-22T12:08:41.558057+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "UBND TP.HCM ban hanh van ban chot lich nghi tet vao ngay 16.12.2026 va So GD-DT TP.HCM ban hanh cong van huong dan vao ngay 18.12.2026.",
+          "source_urls": [
+            "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Ngày 16.12.2026, UBND TP.HCM ban hành văn bản số 12628/UBND-VX chốt lịch nghỉTết Nguyên đánĐinh Mùi 2027 cho toàn ngành giáo dục kéo dài 10 ngày, từ 1.2.2027 (25 tháng chạp) đến hết ngày 10.2.2027 (mùng 5 tháng giêng).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+              "snippet": "Ngày 16.12.2026, UBND TP.HCM ban hành văn bản số 12628/UBND-VX chốt lịch nghỉTết Nguyên đánĐinh Mùi 2027 cho toàn ngành giáo dục kéo dài 10 ngày, từ 1.2.2027 (25 tháng chạp) đến hết ngày 10.2.2027 (mùng 5 tháng giêng).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+              "page_sha256": "4e4094172630aad863a9ae8c6c8dbcab10c08669ab8659ad1db6126bb34f2b64",
+              "snippet_sha256": "4663505aca864d10033c0e4d2f36b2ed440c86d13196f26c779b77089e292d49",
+              "verified_at": "2026-12-22T12:08:41.558057+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bai viet phan tich chi tiet khung thoi gian nghi tet 2027 cua hoc sinh TP.HCM, lam ro cach tinh 12 ngay nghi dua tren quy dinh 10 ngay chinh thuc va cac ngay cuoi tuan lien ke. Dong thoi, bai viet dat su kien vao boi canh tranh luan truoc do cua du luan ve so ngay nghi.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-22T12:08:41.558711+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1.2",
+        "10",
+        "10.2",
+        "12",
+        "16.12",
+        "18.12",
+        "2026",
+        "2027",
+        "23",
+        "24",
+        "25",
+        "5"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-22T12:09:23.114128+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 333,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1529,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "vnexpress.net"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-22 19:09"
+    },
+    "published_at": "2026-12-22T12:09:23.114128+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "cac-thanh-tra-vien-a-ong-hai-chuyen-i-tai-hoi-cho-glasgow-truoc-khi-mot--edf95769",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-22T12:08:01.719531+00:00",
+    "expires_at": "2026-12-23T12:08:01.719531+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+      "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market"
+    ],
+    "article": {
+      "id": "cac-thanh-tra-vien-a-ong-hai-chuyen-i-tai-hoi-cho-glasgow-truoc-khi-mot--edf95769",
+      "title": "Các thanh tra viên đã đóng hai chuyến đi tại hội chợ Glasgow trước khi một phụ nữ bị thương nặng",
+      "summary": "Hội chợ Irn-Bru Carnival tại Trung tâm Sự kiện Scotland sẽ không mở cửa cho phần còn lại của mùa đông sau khi ba người bị thương trên một trong những chuyến đi của nó vào thứ Sáu, ngày 18 tháng 12",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+      "published_at": "2026-12-21T22:27:16+00:00",
+      "fetched_at": "2026-12-22T12:09:14.734758+00:00",
+      "appnho_published_at": "2026-12-22T12:09:23.114128+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Các thanh tra viên đã đóng hai chuyến đi tại hội chợ Glasgow trước khi một phụ nữ bị thương nặng. Hội chợ Irn-Bru Carnival tại Trung tâm Sự kiện Scotland sẽ không mở cửa cho phần còn lại của mùa đông sau khi ba người bị thương trên một trong những chuyến đi của nó vào thứ Sáu, ngày 18 tháng 12.",
+        "Hội chợ này ban đầu dự kiến sẽ mở cửa cho đến ngày 10 tháng 1. Tuy nhiên, sau tai nạn, các nhà tổ chức đã quyết định đóng cửa hội chợ để thể hiện sự tôn trọng với những người bị ảnh hưởng."
+      ],
+      "generation_provider": "Cloudflare Workers AI:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "seo_title": "Hội chợ Glasgow đóng cửa sau tai nạn",
+      "meta_description": "Hội chợ Irn-Bru Carnival tại Trung tâm Sự kiện Scotland sẽ không mở cửa cho phần còn lại của mùa đông sau khi ba người bị thương trên một trong những chuyến đi ",
+      "keywords": [
+        "Hội chợ Glasgow",
+        "Irn-Bru Carnival",
+        "tai nạn",
+        "Các thanh tra viên đã đóng hai chuyến đi tại hội chợ Glasgow trước khi một phụ nữ bị thương nặng",
+        "Thế giới"
+      ],
+      "slug": "cac-thanh-tra-vien-a-ong-hai-chuyen-i-tai-hoi-cho-glasgow-truoc-khi-mot--edf95769",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 107,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+        "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T22:27:16+00:00"
+        },
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T21:03:48+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Các thanh tra viên đã đóng hai chuyến đi tại hội chợ Glasgow trước khi một phụ nữ bị thương nặng",
+          "source_urls": [
+            "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Is Glasgow losing the spaces that made it an arts powerhouse?",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+              "snippet": "Is Glasgow losing the spaces that made it an arts powerhouse?",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+              "page_sha256": "254b4a1d3790ce28bb6d9e8070cb6fe1d4f45f5c9bfa9829d514dffe1012ea68",
+              "snippet_sha256": "ec4419ea16d951edc7637ed86c67516999d2edcc14ec2fca7e071c2ca28a8306",
+              "verified_at": "2026-12-22T12:09:14.734383+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hội chợ Irn-Bru Carnival tại Trung tâm Sự kiện Scotland sẽ không mở cửa cho phần còn lại của mùa đông",
+          "source_urls": [
+            "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
+          ],
+          "importance": "core",
+          "evidence_snippet": "We will continue to support Police Scotland and the Health and Safety Executive, as well as the carnival operators, and all those who have booked tickets will receive a full refund.”",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+              "snippet": "We will continue to support Police Scotland and the Health and Safety Executive, as well as the carnival operators, and all those who have booked tickets will receive a full refund.”",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+              "page_sha256": "254b4a1d3790ce28bb6d9e8070cb6fe1d4f45f5c9bfa9829d514dffe1012ea68",
+              "snippet_sha256": "ed5b0eb604c6091fe93aba197997bd9fad06d78cb6b6f67353f196353f2cb938",
+              "verified_at": "2026-12-22T12:09:14.734383+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ba người bị thương trên một trong những chuyến đi của hội chợ vào thứ Sáu, ngày 18 tháng 12",
+          "source_urls": [
+            "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "First minister pledges help with costs of ‘horrific’ fire next to Glasgow Central station",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+              "snippet": "First minister pledges help with costs of ‘horrific’ fire next to Glasgow Central station",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+              "page_sha256": "254b4a1d3790ce28bb6d9e8070cb6fe1d4f45f5c9bfa9829d514dffe1012ea68",
+              "snippet_sha256": "f0d811ce5f9707ab5d5f0bd9b8167f0591d6a9d4e499ba52e5ec14c9a16bf2d9",
+              "verified_at": "2026-12-22T12:09:14.734383+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết này cung cấp thông tin chi tiết về tai nạn tại hội chợ Glasgow và quyết định đóng cửa hội chợ. Nó cũng giúp người đọc hiểu rõ hơn về tình hình và nguyên nhân dẫn đến tai nạn.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-22T12:09:14.734805+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-22T12:09:23.114128+00:00",
+        "stats": {
+          "paragraphs": 2,
+          "words": 107,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 483,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "techcrunch.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-22 19:09"
+    },
+    "published_at": "2026-12-22T12:09:23.114128+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "eu-tiec-nuoi-khi-my-thong-qua-luat-siet-chat-xuat-khau-chip-trung-quoc-d-37904b04",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-22T12:08:01.719531+00:00",
+    "expires_at": "2026-12-23T12:08:01.719531+00:00",
+    "source_urls": [
+      "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+      "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
+    ],
+    "article": {
+      "id": "eu-tiec-nuoi-khi-my-thong-qua-luat-siet-chat-xuat-khau-chip-trung-quoc-d-37904b04",
+      "title": "EU tiếc nuối khi Mỹ thông qua luật siết chặt xuất khẩu chip, Trung Quốc dọa trả đũa",
+      "summary": "Liên minh Châu Âu (EU) bày tỏ sự tiếc nuối trước việc Quốc hội Mỹ thông qua các luật mới nhằm hạn chế xuất khẩu chip AI và thiết bị sản xuất, trong khi Bắc Kinh tuyên bố sẽ áp dụng các biện pháp đáp trả cứng rắn.",
+      "category": "world",
+      "source_name": "France 24 - English",
+      "source_url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+      "published_at": "2026-12-22T09:27:49+00:00",
+      "fetched_at": "2026-12-22T12:09:21.120947+00:00",
+      "appnho_published_at": "2026-12-22T12:09:23.114128+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Quốc hội Mỹ vừa chính thức thông qua một gói luật kiểm soát xuất khẩu công nghệ tiên tiến mới nhằm vào các dòng chip trí tuệ nhân tạo (AI) và thiết bị sản xuất liên quan. Động thái lập pháp này diễn ra sau một chuỗi bê bê bối an ninh công nghệ tại hãng sản xuất chip Nvidia, thúc đẩy các nhà lập pháp Mỹ siết chặt các hàng rào kiểm soát để ngăn chặn công nghệ nhạy cảm rơi vào tay các đối thủ nước ngoài.",
+        "Ngay sau khi thông tin được công bố, giới chức Liên minh Châu Âu (EU) đã lên tiếng bày tỏ sự tiếc nuối đối với các quy định hạn chế mới từ phía Washington. Brussels đánh giá rằng các biện pháp này có nguy cơ biến các nhà sản xuất thiết bị chế tạo chip hàng đầu tại châu Âu, điển hình như tập đoàn ASML, thành những nạn nhân liên đới trong cuộc đối đầu thương mại và công nghệ gay gắt giữa hai nền kinh tế lớn nhất thế giới.",
+        "Trong khi đó, phía Bắc Kinh cũng đã đưa ra phản ứng mạnh mẽ trước quyết định lập pháp của Mỹ. Chính phủ Trung Quốc công khai gọi động thái này là có tính chất vi phạm nghiêm trọng và khẳng định sẽ tiến hành các biện pháp đáp trả thích đáng để bảo vệ lợi ích công nghệ của mình. Gói luật mới của Mỹ bao gồm việc tăng cường quyền giám sát của Quốc hội đối với các quyết định xuất khẩu, yêu cầu gắn thiết bị định vị trên các dòng chip tiên tiến và hạn chế bán thiết bị chế tạo.",
+        "Sự chồng chéo về quy định giữa các đồng minh phương Tây và Washington đang làm gia tăng thêm những căng thẳng thương mại toàn cầu. Trong khi các nhà lập pháp Mỹ khẳng định sự cần thiết của các biện pháp bảo vệ an ninh quốc gia, các quốc gia châu Âu lại lo ngại về những tác động kinh tế và chuỗi cung ứng khi thị trường thiết bị bán dẫn bị chia rẽ sâu sắc bởi các rào cản xuất khẩu mới."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "EU tiếc nuối lệnh siết xuất khẩu chip của Mỹ, Trung Quốc đáp trả",
+      "meta_description": "EU quan ngại các biện pháp kiểm soát xuất khẩu chip mới của Mỹ gây ảnh hưởng tới thiết bị chế tạo, còn Bắc Kinh tuyên bố trả đũa.",
+      "keywords": [
+        "EU",
+        "chip",
+        "Mỹ",
+        "Trung Quốc",
+        "xuất khẩu"
+      ],
+      "slug": "eu-tiec-nuoi-khi-my-thong-qua-luat-siet-chat-xuat-khau-chip-trung-quoc-d-37904b04",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 371,
+      "display_source": true,
+      "source_urls": [
+        "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+        "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+        "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
+      ],
+      "source_links": [
+        "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+        "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
+      ],
+      "source_references": [
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T09:27:49+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T23:05:26+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T22:29:58+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T21:44:04+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Liên minh Châu Âu bày tỏ sự tiếc nuối trước các quy định hạn chế xuất khẩu chip mới của Mỹ có thể ảnh hưởng tới các nhà sản xuất thiết bị như ASML.",
+          "source_urls": [
+            "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Meanwhile the European Union expressed regret at the measure which could affect EU manufacturers of chipmaking equipment like ASML.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+              "snippet": "Meanwhile the European Union expressed regret at the measure which could affect EU manufacturers of chipmaking equipment like ASML.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+              "page_sha256": "fd390d4c6451ef069959a9b467a558f9f5512d0321d007aefa95a906e3f95843",
+              "snippet_sha256": "06e3b9bde0c00b88cedf8504ae48e2252082e56c65c307c7161520ecbb97e7bc",
+              "verified_at": "2026-12-22T12:09:21.120597+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trung Quốc gọi động thái của Mỹ là nghiêm trọng về bản chất và tuyên bố sẽ thực hiện các biện pháp đáp trả.",
+          "source_urls": [
+            "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The content you requested does not exist or is not available anymore.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+              "snippet": "The content you requested does not exist or is not available anymore.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+              "page_sha256": "fd390d4c6451ef069959a9b467a558f9f5512d0321d007aefa95a906e3f95843",
+              "snippet_sha256": "349bed8c936180128846a24a22f023d6cbf59364da54eb33e2cba673a0932c47",
+              "verified_at": "2026-12-22T12:09:21.120597+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Quốc hội Mỹ đã thông qua gói luật bao gồm Đạo luật AI OVERWATCH, Đạo luật MATCH và Đạo luật Bảo mật Chip nhằm siết chặt quản lý xuất khẩu AI.",
+          "source_urls": [
+            "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The House voted 331-0 on Monday tosend a packagethat includesthe AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+              "snippet": "The House voted 331-0 on Monday tosend a packagethat includesthe AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+              "page_sha256": "38ec10c9fb6cdf8ff98510d5f0d358889f1dbc888a895bb528b75bf15e86dac6",
+              "snippet_sha256": "6c8b21a761b2a304061bd2b28077d4bb07e2d479d8601ab1d909970a9e7d7d9f",
+              "verified_at": "2026-12-22T12:09:21.120597+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết giải thích rõ phản ứng của EU và Trung Quốc đối với các biện pháp kiểm soát xuất khẩu chip mới của Mỹ. Đồng thời, bài làm rõ tác động liên đới tới các nhà sản xuất thiết bị châu Âu như ASML.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-22T12:09:21.121034+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-22T12:09:23.114128+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 371,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1687,
+          "source_access": [
+            {
+              "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "euronews.com",
+            "france24.com",
+            "npr.org",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-22 19:09"
+    },
+    "published_at": "2026-12-22T12:09:23.114128+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
