@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "2b5b7bf2e6200fb772dc",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T16:15:22.330334+00:00",
     "expires_at": "2026-12-25T16:13:16.121709+00:00",
     "category_hint": "sports",
@@ -800,13 +800,14 @@
       ]
     },
     "research_ready_at": "2026-12-22T16:15:22.330356+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "manchester-city-ket-thuc-phien-toa-phuc-tham-cho-phan-quyet-ve-vi-pham-q-aa78e83c"
   },
   {
     "queue_id": "c43f58e7685d488bf96b",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-22T16:15:14.675370+00:00",
-    "expires_at": "2026-12-25T16:13:16.121709+00:00",
+    "expires_at": "2026-12-25T16:15:55.119432+00:00",
     "category_hint": "vietnam",
     "lead_title": "MSB ra mắt thẻ tín dụng dành cho chủ hộ kinh doanh",
     "source_urls": [
@@ -1656,11 +1657,14 @@
       ]
     },
     "research_ready_at": "2026-12-22T16:15:14.675393+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.1-flash-lite: Gemini/gemini-3.1-flas",
+    "write_attempts": 0,
+    "next_write_after": "2026-12-22T18:15:55.119432+00:00"
   },
   {
     "queue_id": "692cdc5b18a1e66a42ac",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T16:15:00.973829+00:00",
     "expires_at": "2026-12-25T16:13:16.121709+00:00",
     "category_hint": "world",
@@ -2192,7 +2196,8 @@
       ]
     },
     "research_ready_at": "2026-12-22T16:15:00.973851+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "iran-dua-uae-ra-hoi-dong-bao-an-lien-hop-quoc-sau-phat-bieu-ve-cac-cuoc--dbbdfd49"
   },
   {
     "queue_id": "7be7844aa29156116cd3",
@@ -87207,6 +87212,412 @@
         ],
         "primary_source_present": false
       }
+    }
+  },
+  {
+    "queue_id": "manchester-city-ket-thuc-phien-toa-phuc-tham-cho-phan-quyet-ve-vi-pham-q-aa78e83c",
+    "status": "READY",
+    "prepared_at": "2026-12-22T16:15:55.119432+00:00",
+    "expires_at": "2026-12-23T16:15:55.119432+00:00",
+    "source_urls": [
+      "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+      "https://www.skysports.com/football/news/12040/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
+      "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "manchester-city-ket-thuc-phien-toa-phuc-tham-cho-phan-quyet-ve-vi-pham-q-aa78e83c",
+      "title": "Manchester City: Kết thúc phiên tòa phúc thẩm, chờ phán quyết về vi phạm quy định tài chính",
+      "summary": "Manchester City đã kết thúc phiên tòa phúc thẩm về việc vi phạm quy định tài chính của Premier League. Câu lạc bộ đang chờ đợi phán quyết từ hội đồng phúc thẩm.",
+      "category": "sports",
+      "source_name": "ESPN - Top News",
+      "source_url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+      "published_at": "2026-12-22T16:03:11+00:00",
+      "fetched_at": "2026-12-22T16:16:49.552532+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Manchester City đã kết thúc phiên tòa phúc thẩm về việc vi phạm quy định tài chính của Premier League. Câu lạc bộ đang chờ đợi phán quyết từ hội đồng phúc thẩm.",
+        "Theo nguồn tin từ ESPN, phiên tòa phúc thẩm đã kết thúc vào thứ Hai và hội đồng phúc thẩm sẽ đưa ra phán quyết trong vòng 30 ngày. Tuy nhiên, do kỳ nghỉ lễ Giáng sinh, phán quyết có thể bị chậm trễ.",
+        "Manchester City đã bị kết luận vi phạm quy định tài chính của Premier League sau khi một ủy ban độc lập tìm thấy câu lạc bộ đã sử dụng một loạt các thỏa thuận \"giả\" để tăng doanh thu tài trợ trong suốt chín mùa giải. Câu lạc bộ đã phủ nhận mọi hành vi sai trái và cho rằng quyết định của ủy ban độc lập là \"không an toàn về mặt pháp lý\".",
+        "Câu lạc bộ đã lập luận rằng các thỏa thuận tài trợ của họ đã được tài trợ bởi chính phủ Abu Dhabi, chứ không phải bởi chủ sở hữu của câu lạc bộ, Abu Dhabi United Group (ADUG). Tuy nhiên, ủy ban độc lập đã từ chối lập luận này và cho rằng nó đã được \"sáng tạo\" sau khi sự việc đã xảy ra.",
+        "Nếu phán quyết của hội đồng phúc thẩm giữ nguyên, Manchester City có thể phải đối mặt với các hình phạt nghiêm trọng, bao gồm cả việc bị trừ điểm hoặc bị cấm tham gia các giải đấu châu Âu."
+      ],
+      "generation_provider": "Cloudflare Workers AI:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "seo_title": "Manchester City: Kết thúc phiên tòa phúc thẩm, chờ phán quyết về vi ph",
+      "meta_description": "Manchester City đã kết thúc phiên tòa phúc thẩm về việc vi phạm quy định tài chính của Premier League. Câu lạc bộ đang chờ đợi phán quyết từ hội đồng phúc thẩm.",
+      "keywords": [
+        "Manchester City",
+        "Premier League",
+        "vi phạm quy định tài chính",
+        "Thể thao",
+        "tin tức thể thao"
+      ],
+      "slug": "manchester-city-ket-thuc-phien-toa-phuc-tham-cho-phan-quyet-ve-vi-pham-q-aa78e83c",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 259,
+      "display_source": true,
+      "source_urls": [
+        "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+        "https://www.skysports.com/football/news/12040/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
+        "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.skysports.com/football/news/12040/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
+        "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T16:03:11+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/news/12040/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T22:30:00+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T21:09:37+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Manchester City đã kết thúc phiên tòa phúc thẩm về việc vi phạm quy định tài chính của Premier League.",
+          "source_urls": [
+            "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league"
+          ],
+          "importance": "core",
+          "evidence_snippet": "City contend no deals were subsidized by owner funding and were instead part-funded by the Abu Dhabi government, and that all payments to the club in question were therefore permissible under Premier League rules.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+              "snippet": "City contend no deals were subsidized by owner funding and were instead part-funded by the Abu Dhabi government, and that all payments to the club in question were therefore permissible under Premier League rules.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+              "page_sha256": "98ca48ac4fd2b1ba4456625b56d227ab5d382b6353a2b102f3ff0284d8dd1b53",
+              "snippet_sha256": "cf0f82a3f7517684785921e0caf9cefb2627ee5c02d8ee49c08a58900cf8c035",
+              "verified_at": "2026-12-22T16:16:49.551943+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hội đồng phúc thẩm sẽ đưa ra phán quyết trong vòng 30 ngày.",
+          "source_urls": [
+            "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Premier League rules state that the three-person appeal board must publish its decision within 30 days of the hearing concluding.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+              "snippet": "Premier League rules state that the three-person appeal board must publish its decision within 30 days of the hearing concluding.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+              "page_sha256": "98ca48ac4fd2b1ba4456625b56d227ab5d382b6353a2b102f3ff0284d8dd1b53",
+              "snippet_sha256": "1a4165d34781047b467302b395f909e4a43b58458210a3c283de6ca350b60848",
+              "verified_at": "2026-12-22T16:16:49.551943+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Manchester City đã bị kết luận vi phạm quy định tài chính của Premier League sau khi một ủy ban độc lập tìm thấy câu lạc bộ đã sử dụng một loạt các thỏa thuận \"giả\" để tăng doanh thu tài trợ trong suốt chín mùa giải.",
+          "source_urls": [
+            "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Man City fight guilty verdict in Premier League rule breaches case",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+              "snippet": "Man City fight guilty verdict in Premier League rule breaches case",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+              "page_sha256": "98ca48ac4fd2b1ba4456625b56d227ab5d382b6353a2b102f3ff0284d8dd1b53",
+              "snippet_sha256": "9e6162a23bff7aa03f0c8bfb8d77ca3dbeeb42ea4efb554fa1649bba2c19de52",
+              "verified_at": "2026-12-22T16:16:49.551943+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết này cung cấp thông tin chi tiết về phiên tòa phúc thẩm của Manchester City và các diễn biến liên quan đến việc vi phạm quy định tài chính của Premier League. Nó cũng phân tích các lập luận của câu lạc bộ và các quyết định của ủy ban độc lập, giúp độc giả hiểu rõ hơn về tình hình hiện tại của câu lạc bộ. Ngoài ra, bài viết cũng đề cập đến các hình phạt có thể xảy ra nếu phán quyết của hội đồng phúc thẩm giữ nguyên, giúp độc giả nắm bắt được các hậu quả tiềm ẩn của việc vi phạm quy định tài chính.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-22T16:16:49.552647+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "30"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-22T16:16:49.553839+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 259,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1169
+        },
+        "independent_domains": [
+          "bbc.com",
+          "espn.com",
+          "skysports.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "iran-dua-uae-ra-hoi-dong-bao-an-lien-hop-quoc-sau-phat-bieu-ve-cac-cuoc--dbbdfd49",
+    "status": "READY",
+    "prepared_at": "2026-12-22T16:15:55.119432+00:00",
+    "expires_at": "2026-12-23T16:15:55.119432+00:00",
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+      "https://www.france24.com/en/un-security-council-picks-interim-chief"
+    ],
+    "article": {
+      "id": "iran-dua-uae-ra-hoi-dong-bao-an-lien-hop-quoc-sau-phat-bieu-ve-cac-cuoc--dbbdfd49",
+      "title": "Iran dua UAE ra Hoi dong Bao an Lien Hop Quoc sau phat bieu ve cac cuoc khong tich",
+      "summary": "Iran tuyen bo se dua UAE ra Hoi dong Bao an Lien Hop Quoc sau khi mot quan chuc nuoc nay thua nhan tham gia cac cuoc tan cong, dong thoi doiboi thuong thiet hai.",
+      "category": "world",
+      "source_name": "Al Jazeera - All",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+      "published_at": "2026-12-22T10:18:30+00:00",
+      "fetched_at": "2026-12-22T16:23:25.247748+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Thứ Hai, 22/12/2026, Thứ trưởng Ngoại giao Iran Kazem Gharibabadi cho biết nước này có kế hoạch đưa Các tiểu vương quốc Ả Rập Thống nhất (UAE) ra Hội đồng Bảo an Liên hợp quốc. Động thái này diễn ra sau khi một quan chức cấp cao của UAE đưa ra tuyên bố về việc quốc gia này tham gia vào các cuộc xung đột liên quan đến Mỹ và Israel nhắm vào Iran.",
+        "Theo ông Gharibabadi, Iran quy trách nhiệm cho UAE đối với các thiệt hại do các cuộc tấn công gây ra và yêu cầu bồi thường. Phía Tehran cho biết sẽ sử dụng lời thừa nhận từ cựu tư lệnh không quân kiêm cố vấn văn phòng tổng thống UAE làm bằng chứng trước cơ quan quốc tế về cái mà họ gọi là vi phạm luật pháp quốc tế.",
+        "Trước đó, Khalid Abdullah Al Buainain Al Mazrouei đã đưa ra những phát biểu trên một chương trình podcast về việc UAE thực hiện các cuộc không tich sâu bên trong lãnh thổ Iran. Mặc dù cuộc phỏng vấn sau đó đã bị gỡ bỏ, Bộ Ngoại giao Iran khẳng định đây là bằng chứng rõ ràng và đã gửi công hàm ngoại giao chính thức phản đối tới chính quyền Abu Dhabi."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Iran dua UAE ra Hoi dong Bao an Lien Hop Quoc",
+      "meta_description": "Iran cho biet se dua UAE ra Hoi dong Bao an Lien Hop Quoc sau tuyen bo cua quan chuc nuoc nay ve cac cuoc khong tich.",
+      "keywords": [
+        "Iran",
+        "UAE",
+        "Hoi dong Bao an Lien Hop Quoc",
+        "khong tich"
+      ],
+      "slug": "iran-dua-uae-ra-hoi-dong-bao-an-lien-hop-quoc-sau-phat-bieu-ve-cac-cuoc--dbbdfd49",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 217,
+      "display_source": true,
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+        "https://www.france24.com/en/un-security-council-picks-interim-chief"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/un-security-council-picks-interim-chief"
+      ],
+      "source_references": [
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T10:18:30+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T09:29:05+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Iran plans to refer the United Arab Emirates to the United Nations Security Council after an Emirati official admitted his country participated in the war.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Iran plans to refer the United Arab Emirates to the United Nations Security Council after an Emirati official admitted his country participated in theUnited States and Israel’s war on Iran ,according to Deputy Foreign Minister Kazem Gharibabadi.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+              "snippet": "Iran plans to refer the United Arab Emirates to the United Nations Security Council after an Emirati official admitted his country participated in theUnited States and Israel’s war on Iran ,according to Deputy Foreign Minister Kazem Gharibabadi.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+              "page_sha256": "52146633817f67eb93908c0f65b887b228c772d314e44025abb914a3eb096b81",
+              "snippet_sha256": "722379cfa2189e9f47bf81cd5413f05deef2e0e967c164826d174393f16d6062",
+              "verified_at": "2026-12-22T16:23:25.247302+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Kazem Gharibabadi stated that Iran holds the UAE responsible for compensation for damage caused by the attacks.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "He said on Monday that Iran holds the UAE responsible for compensation for damage caused by the attacks.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+              "snippet": "He said on Monday that Iran holds the UAE responsible for compensation for damage caused by the attacks.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+              "page_sha256": "52146633817f67eb93908c0f65b887b228c772d314e44025abb914a3eb096b81",
+              "snippet_sha256": "2c006daacbf1763396590d4303641788930effb805094af728b248fe47b71587",
+              "verified_at": "2026-12-22T16:23:25.247302+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Khalid Abdullah Al Buainain Al Mazrouei stated that the UAE struck targets deep inside Iran during the war.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Khalid Abdullah Al Buainain Al Mazrouei, a former commander of the Emirati air and defence force and current adviser to the UAE’s president, told the Emirati show Podcast 71 that the UAE struck targets deep inside Iran, including in Tehran, during the ongoing war.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+              "snippet": "Khalid Abdullah Al Buainain Al Mazrouei, a former commander of the Emirati air and defence force and current adviser to the UAE’s president, told the Emirati show Podcast 71 that the UAE struck targets deep inside Iran, including in Tehran, during the ongoing war.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+              "page_sha256": "52146633817f67eb93908c0f65b887b228c772d314e44025abb914a3eb096b81",
+              "snippet_sha256": "b53acb40fff3c7fb2db5754cef2d34eabc341768ed822f303d4ef9942704b544",
+              "verified_at": "2026-12-22T16:23:25.247302+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bai bao lam ro dong thai ngoai giao moi cua Iran khi phat giac quan he cang thang voi UAE tai Lien Hop Quoc. Phan tich nay cung cap boi canh cu the ve tuyen bo cua quan chuc UAE va phan ung chinh thuc tu Tehran dua tren cac thong tin da duoc xac minh.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-22T16:23:25.247826+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-12-22T16:23:25.248611+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 217,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1013
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "france24.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
     }
   }
 ]
