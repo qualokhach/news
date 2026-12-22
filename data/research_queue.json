@@ -2201,7 +2201,7 @@
   },
   {
     "queue_id": "7be7844aa29156116cd3",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T16:15:00.071643+00:00",
     "expires_at": "2026-12-25T16:13:16.121709+00:00",
     "category_hint": "world",
@@ -2900,11 +2900,12 @@
       ]
     },
     "research_ready_at": "2026-12-22T16:15:00.071665+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ao-luat-bao-ve-the-thao-ai-hoc-nhung-thay-oi-quan-trong-oi-voi-ncaa-441748fd"
   },
   {
     "queue_id": "7b11210c625f9a5c00ef",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T16:14:57.398487+00:00",
     "expires_at": "2026-12-25T16:13:16.121709+00:00",
     "category_hint": "technology",
@@ -3513,11 +3514,12 @@
       ]
     },
     "research_ready_at": "2026-12-22T16:14:57.398514+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cach-kiem-soat-va-toi-uu-chi-phi-ang-ky-ung-dung-tren-iphone-45bbcdeb"
   },
   {
     "queue_id": "abec917c1a7822a18dc6",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T16:14:56.576610+00:00",
     "expires_at": "2026-12-25T16:13:16.121709+00:00",
     "category_hint": "technology",
@@ -4126,11 +4128,12 @@
       ]
     },
     "research_ready_at": "2026-12-22T16:14:56.576628+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "hop-chat-tu-hai-san-la-co-tiem-nang-ao-nguoc-lao-hoa-940c7085"
   },
   {
     "queue_id": "openai-noi-long-han-che-oi-voi-mo-hinh-cua-minh-cho-chuyen-gia-an-ninh-m-f535472c",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-22T10:52:13.338566+00:00",
     "expires_at": "2026-12-22T22:52:13.338566+00:00",
     "source_urls": [
@@ -4149,7 +4152,7 @@
       "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
       "published_at": "2026-12-21T21:35:40+00:00",
       "fetched_at": "2026-12-22T10:53:19.069514+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-22T17:17:17.677018+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -4363,26 +4366,36 @@
         "6.2"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-22T10:53:19.071097+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-22T17:17:17.677018+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 212,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 958
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "cnbc.com",
-          "engadget.com",
-          "techcrunch.com",
-          "theverge.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 958,
+          "source_access": [
+            {
+              "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "cnbc.com",
+            "engadget.com",
+            "techcrunch.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-23 00:17"
+    },
+    "published_at": "2026-12-22T17:17:17.677018+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "meta-nang-cap-ai-muse-cac-tro-ly-ao-gio-ay-co-the-tro-chuyen-voi-nhau-6dce9df1",
@@ -87216,7 +87229,7 @@
   },
   {
     "queue_id": "manchester-city-ket-thuc-phien-toa-phuc-tham-cho-phan-quyet-ve-vi-pham-q-aa78e83c",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-22T16:15:55.119432+00:00",
     "expires_at": "2026-12-23T16:15:55.119432+00:00",
     "source_urls": [
@@ -87428,11 +87441,40 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: espn.com (HTTP 202)",
+    "checked_at": "2026-12-22T17:17:17.677018+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-22T17:17:17.677018+00:00",
+      "errors": [
+        "Nguồn không truy cập được: espn.com (HTTP 202)"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 259,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1169,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+            "ok": false,
+            "reason": "HTTP 202"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "espn.com",
+          "skysports.com"
+        ],
+        "primary_source_present": false
+      }
     }
   },
   {
     "queue_id": "iran-dua-uae-ra-hoi-dong-bao-an-lien-hop-quoc-sau-phat-bieu-ve-cac-cuoc--dbbdfd49",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-22T16:15:55.119432+00:00",
     "expires_at": "2026-12-23T16:15:55.119432+00:00",
     "source_urls": [
@@ -87448,7 +87490,7 @@
       "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
       "published_at": "2026-12-22T10:18:30+00:00",
       "fetched_at": "2026-12-22T16:23:25.247748+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-22T17:17:17.677018+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87602,22 +87644,660 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-22T16:23:25.248611+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-22T17:17:17.677018+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 217,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1013
+          "body_chars": 1013,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "france24.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-23 00:17"
+    },
+    "published_at": "2026-12-22T17:17:17.677018+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "ao-luat-bao-ve-the-thao-ai-hoc-nhung-thay-oi-quan-trong-oi-voi-ncaa-441748fd",
+    "status": "HOLD",
+    "prepared_at": "2026-12-22T17:16:18.350495+00:00",
+    "expires_at": "2026-12-23T17:16:18.350495+00:00",
+    "source_urls": [
+      "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+      "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "ao-luat-bao-ve-the-thao-ai-hoc-nhung-thay-oi-quan-trong-oi-voi-ncaa-441748fd",
+      "title": "Đạo luật Bảo vệ Thể thao Đại học: Những thay đổi quan trọng đối với NCAA",
+      "summary": "Đạo luật Bảo vệ Thể thao Đại học (PCSA) vừa được Thượng viện Mỹ thông qua, mở ra khung pháp lý mới cho việc quản lý vận động viên và tài chính trong thể thao đại học.",
+      "category": "sports",
+      "source_name": "ESPN - Top News",
+      "source_url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+      "published_at": "2026-12-21T17:10:16+00:00",
+      "fetched_at": "2026-12-22T17:16:36.101029+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Đạo luật Bảo vệ Thể thao Đại học (PCSA) đã chính thức nhận được sự chấp thuận cuối cùng từ Thượng viện Mỹ vào sáng Chủ nhật vừa qua. Dự luật này hiện đang được trình lên Tổng thống Donald Trump để ký ban hành, đánh dấu một bước ngoặt trong nỗ lực của NCAA nhằm thiết lập khung pháp lý liên bang cho ngành thể thao đại học sau nhiều năm đối mặt với các thách thức pháp lý.",
+        "Điểm cốt lõi của đạo luật là việc cấp cho NCAA quyền miễn trừ chống độc quyền, cho phép tổ chức này ban hành các quy định kiểm soát thu nhập của vận động viên. Theo đó, các vận động viên đại học sẽ bị giới hạn chỉ được chuyển nhượng một lần mà không bị phạt, trừ một số trường hợp ngoại lệ như huấn luyện viên rời đi hoặc đội tuyển bị giải thể. Ngoài ra, đạo luật áp dụng quy định mới về thời hạn thi đấu trong vòng 5 năm, bắt đầu từ khi vận động viên 19 tuổi hoặc năm đầu tiên nhập học.",
+        "Về mặt tài chính, PCSA cho phép các trường đại học tăng đáng kể mức chi trả trực tiếp cho vận động viên. Cụ thể, các trường có thể chi khoảng 50 triệu USD mỗi năm, bao gồm quỹ giữ chân vận động viên trị giá 22,5 triệu USD và 5 triệu USD dành riêng cho các môn thể thao không tạo ra doanh thu. Các quy định về chuyển nhượng và quỹ giữ chân sẽ có hiệu lực ngay lập tức, trong khi các biện pháp nhằm đóng các lỗ hổng tài chính khác dự kiến sẽ áp dụng từ tháng 1 năm 2028."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Đạo luật Bảo vệ Thể thao Đại học (PCSA) có hiệu lực: Tác động đến NCAA",
+      "meta_description": "Tìm hiểu chi tiết về Đạo luật Bảo vệ Thể thao Đại học (PCSA) vừa được thông qua, bao gồm các quy định mới về chuyển nhượng, lương vận động viên và quyền miễn tr",
+      "keywords": [
+        "PCSA",
+        "NCAA",
+        "thể thao đại học",
+        "luật thể thao",
+        "chuyển nhượng vận động viên"
+      ],
+      "slug": "ao-luat-bao-ve-the-thao-ai-hoc-nhung-thay-oi-quan-trong-oi-voi-ncaa-441748fd",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 294,
+      "display_source": true,
+      "source_urls": [
+        "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+        "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T17:10:16+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T14:01:45+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Đạo luật Bảo vệ Thể thao Đại học (PCSA) đã được Thượng viện Mỹ thông qua và đang chờ Tổng thống ký.",
+          "source_urls": [
+            "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The PCSA grants the NCAA an exemption to create several rules that limit the earning potential of college athletes.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+              "snippet": "The PCSA grants the NCAA an exemption to create several rules that limit the earning potential of college athletes.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+              "page_sha256": "244f379faace661962c893227640f35f74933a33b546a1b03580abdf9bd34b04",
+              "snippet_sha256": "4434b4405b5d1f97ab72aaeabb2ba52905bb9bf602d2d6bf2511178217d0e471",
+              "verified_at": "2026-12-22T17:16:36.100336+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đạo luật giới hạn vận động viên chỉ được chuyển nhượng một lần mà không bị phạt, với một số ngoại lệ.",
+          "source_urls": [
+            "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained"
+          ],
+          "importance": "core",
+          "evidence_snippet": "That could create a full year in 2027 when schools have expanded spending power wi",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+              "snippet": "That could create a full year in 2027 when schools have expanded spending power wi",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+              "page_sha256": "244f379faace661962c893227640f35f74933a33b546a1b03580abdf9bd34b04",
+              "snippet_sha256": "53fc32ba9935b39586ef48fefcb2fe738c873da709f4f64b6c3c5ce40f8dc2aa",
+              "verified_at": "2026-12-22T17:16:36.100336+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đạo luật cho phép các trường chi khoảng 50 triệu USD mỗi năm cho vận động viên, bao gồm quỹ giữ chân và quỹ cho môn thể thao không doanh thu.",
+          "source_urls": [
+            "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The new law will allow schools to spend roughly $50 million each year by adding a $22.5 million retention fund for schools to pay returning athletes and an additional $5 million reserved for athletes in non-revenue sports.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+              "snippet": "The new law will allow schools to spend roughly $50 million each year by adding a $22.5 million retention fund for schools to pay returning athletes and an additional $5 million reserved for athletes in non-revenue sports.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+              "page_sha256": "244f379faace661962c893227640f35f74933a33b546a1b03580abdf9bd34b04",
+              "snippet_sha256": "220f1bbf612c12dc9da1ba77f06b84f7412f96ab2a51515ab95ff602bf51a59b",
+              "verified_at": "2026-12-22T17:16:36.100336+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ các thay đổi cụ thể về quyền lợi tài chính và giới hạn chuyển nhượng của vận động viên dưới luật mới. Đồng thời, bài phân tích sự khác biệt về thời điểm áp dụng các quy định khác nhau trong đạo luật để độc giả nắm bắt lộ trình thực thi.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-22T17:16:36.101140+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "19",
+        "2028",
+        "22,5",
+        "5",
+        "50"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-22T17:16:36.102403+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 294,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1326
         },
         "independent_domains": [
-          "aljazeera.com",
-          "france24.com"
+          "bbc.com",
+          "espn.com"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: espn.com (HTTP 202)",
+    "checked_at": "2026-12-22T17:17:17.677018+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-22T17:17:17.677018+00:00",
+      "errors": [
+        "Nguồn không truy cập được: espn.com (HTTP 202)"
+      ],
+      "stats": {
+        "paragraphs": 3,
+        "words": 294,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1326,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+            "ok": false,
+            "reason": "HTTP 202"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "espn.com"
+        ],
+        "primary_source_present": false
+      }
     }
+  },
+  {
+    "queue_id": "cach-kiem-soat-va-toi-uu-chi-phi-ang-ky-ung-dung-tren-iphone-45bbcdeb",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-22T17:16:18.350495+00:00",
+    "expires_at": "2026-12-23T17:16:18.350495+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs",
+      "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222"
+    ],
+    "article": {
+      "id": "cach-kiem-soat-va-toi-uu-chi-phi-ang-ky-ung-dung-tren-iphone-45bbcdeb",
+      "title": "Cách kiểm soát và tối ưu chi phí đăng ký ứng dụng trên iPhone",
+      "summary": "Người dùng iPhone có thể dễ dàng quản lý, hủy bỏ hoặc thay đổi các gói đăng ký ứng dụng thông qua bảng điều khiển ẩn trong cài đặt tài khoản, giúp tránh các khoản phí không mong muốn từ các gói dùng thử tự động gia hạn.",
+      "category": "technology",
+      "source_name": "Engadget - All",
+      "source_url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs",
+      "published_at": "2026-12-22T14:45:00+00:00",
+      "fetched_at": "2026-12-22T17:16:58.889318+00:00",
+      "appnho_published_at": "2026-12-22T17:17:17.677018+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Việc quên hủy các gói đăng ký ứng dụng sau thời gian dùng thử miễn phí là nguyên nhân phổ biến khiến hóa đơn thẻ tín dụng của người dùng tăng cao ngoài ý muốn. Tuy nhiên, người dùng iPhone có thể chủ động kiểm soát chi tiêu bằng cách truy cập vào bảng điều khiển quản lý đăng ký được tích hợp sẵn trong hệ điều hành iOS.",
+        "Để truy cập, người dùng chỉ cần mở ứng dụng 'Cài đặt' (Settings), nhấn vào mục 'Tài khoản Apple' (Apple Account) và chọn 'Đăng ký' (Subscriptions). Một cách khác là truy cập trực tiếp từ App Store bằng cách nhấn vào ảnh đại diện ở góc trên bên phải màn hình. Tại đây, hệ thống sẽ hiển thị danh sách các gói đang hoạt động (Active) và đã hết hạn (Inactive).",
+        "Trong giao diện này, người dùng có thể xem chi tiết giá cả, ngày gia hạn và thực hiện hủy đăng ký ngay lập tức mà không cần phải mở từng ứng dụng riêng lẻ. Một số ứng dụng thậm chí có thể đưa ra ưu đãi đặc biệt để giữ chân người dùng khi họ thực hiện thao tác hủy. Ngoài ra, người dùng cũng có thể thay đổi gói dịch vụ hoặc nâng cấp/hạ cấp kế hoạch sử dụng trực tiếp tại đây.",
+        "Cần lưu ý rằng bảng điều khiển này chỉ quản lý các đăng ký được thanh toán thông qua Apple, bao gồm các dịch vụ của hãng như iCloud+ hoặc các giao dịch mua trong ứng dụng. Các dịch vụ đăng ký trực tiếp qua website của nhà cung cấp hoặc ứng dụng cài đặt ngoài (sideloaded) sẽ không xuất hiện trong danh sách này và người dùng phải tự thực hiện hủy theo hướng dẫn riêng của từng dịch vụ."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Cách quản lý và hủy đăng ký ứng dụng trên iPhone để tiết kiệm tiền",
+      "meta_description": "Hướng dẫn chi tiết cách tìm và quản lý các gói đăng ký ứng dụng trên iPhone để tránh lãng phí tiền bạc vào các dịch vụ không còn nhu cầu sử dụng.",
+      "keywords": [
+        "iPhone",
+        "quản lý đăng ký",
+        "tiết kiệm tiền",
+        "App Store",
+        "hủy đăng ký"
+      ],
+      "slug": "cach-kiem-soat-va-toi-uu-chi-phi-ang-ky-ung-dung-tren-iphone-45bbcdeb",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 306,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs",
+        "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222"
+      ],
+      "source_links": [
+        "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T14:45:00+00:00"
+        },
+        {
+          "name": "MIT News - Latest",
+          "url": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222",
+          "domain": "mit.edu",
+          "source_type": "Chưa phân loại",
+          "source_family": "mit.edu",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Người dùng iPhone có thể quản lý các gói đăng ký thông qua mục 'Đăng ký' trong cài đặt tài khoản Apple hoặc App Store.",
+          "source_urls": [
+            "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs"
+          ],
+          "importance": "core",
+          "evidence_snippet": "On your iPhone, open theSettingsapp and tap yourApple Account(it may show your photo or your initials).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs",
+              "snippet": "On your iPhone, open theSettingsapp and tap yourApple Account(it may show your photo or your initials).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs",
+              "page_sha256": "69b3bffb17e17bdb5b61ecb6c1c9f2d868b13e36a8495a0c6f7aac14d5b61df3",
+              "snippet_sha256": "4532b92c56a38d4504cb860bf9e2ad99281e081159eea49e863aa8ced306f904",
+              "verified_at": "2026-12-22T17:16:58.888818+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bảng điều khiển đăng ký trên iOS chỉ hiển thị các dịch vụ được thanh toán qua Apple, không bao gồm các dịch vụ đăng ký trực tiếp qua website hoặc ứng dụng cài đặt ngoài.",
+          "source_urls": [
+            "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs"
+          ],
+          "importance": "core",
+          "evidence_snippet": "If you subscribed to something like Netflix or Spotify directly through their websites, those subscriptions won't show up here.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs",
+              "snippet": "If you subscribed to something like Netflix or Spotify directly through their websites, those subscriptions won't show up here.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs",
+              "page_sha256": "69b3bffb17e17bdb5b61ecb6c1c9f2d868b13e36a8495a0c6f7aac14d5b61df3",
+              "snippet_sha256": "d88a9fe7cf4d7cc738cc3b0faa114a8d7bc6e513395579133761adb37f05d592",
+              "verified_at": "2026-12-22T17:16:58.888818+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Người dùng có thể hủy đăng ký, thay đổi gói dịch vụ hoặc xem ngày gia hạn trực tiếp từ giao diện quản lý đăng ký trên iPhone.",
+          "source_urls": [
+            "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "From there, it is easy to find and manage your subscriptions from your iPhone (it works on the iPad, too).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs",
+              "snippet": "From there, it is easy to find and manage your subscriptions from your iPhone (it works on the iPad, too).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs",
+              "page_sha256": "69b3bffb17e17bdb5b61ecb6c1c9f2d868b13e36a8495a0c6f7aac14d5b61df3",
+              "snippet_sha256": "32422c733880b9e8d6d66779f05f98abe9bfc373f226fdb85e9d198c00965da7",
+              "verified_at": "2026-12-22T17:16:58.888818+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết giải quyết vấn đề quản lý tài chính cá nhân thông qua công cụ kỹ thuật số có sẵn trên thiết bị. Nội dung làm rõ giới hạn của tính năng quản lý đăng ký trên iOS để người dùng tránh nhầm lẫn về phạm vi áp dụng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-22T17:16:58.889438+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-22T17:17:17.677018+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 306,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1436,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "mit.edu"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-23 00:17"
+    },
+    "published_at": "2026-12-22T17:17:17.677018+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "hop-chat-tu-hai-san-la-co-tiem-nang-ao-nguoc-lao-hoa-940c7085",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-22T17:16:18.350495+00:00",
+    "expires_at": "2026-12-23T17:16:18.350495+00:00",
+    "source_urls": [
+      "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered"
+    ],
+    "article": {
+      "id": "hop-chat-tu-hai-san-la-co-tiem-nang-ao-nguoc-lao-hoa-940c7085",
+      "title": "Hợp chất từ hải sản lạ có tiềm năng đảo ngược lão hóa",
+      "summary": "Các nhà khoa học phát hiện hợp chất plasmalogen trong loài hải sản sea squirt có khả năng cải thiện trí nhớ và phục hồi các dấu hiệu lão hóa ở chuột thí nghiệm.",
+      "category": "technology",
+      "source_name": "ScienceDaily - All",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "published_at": "2026-12-22T15:37:12+00:00",
+      "fetched_at": "2026-12-22T17:17:15.109454+00:00",
+      "appnho_published_at": "2026-12-22T17:17:17.677018+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Một nhóm nghiên cứu quốc tế, bao gồm các nhà khoa học từ Đại học Stanford, vừa công bố những phát hiện đầy hứa hẹn về khả năng đảo ngược các dấu hiệu lão hóa thông qua việc sử dụng hợp chất tự nhiên có trong loài hải sản sea squirt (Ascidiacea). Loài sinh vật này, vốn được tiêu thụ như một món đặc sản tại Hàn Quốc và Nhật Bản, chứa hàm lượng cao plasmalogen – một loại chất béo đặc biệt đóng vai trò quan trọng trong cấu trúc màng tế bào.",
+        "Trong các thử nghiệm kéo dài hai tháng trên chuột già, nhóm nghiên cứu đã bổ sung plasmalogen chiết xuất từ sea squirt vào chế độ ăn của chúng. Kết quả cho thấy những thay đổi đáng kể về cả nhận thức lẫn ngoại hình. Cụ thể, các con chuột được bổ sung hợp chất này đã cải thiện khả năng ghi nhớ và học tập trong bài kiểm tra mê cung nước Morris, với hành vi gần giống với những con chuột trẻ hơn. Bên cạnh đó, các nhà khoa học ghi nhận sự phục hồi của các kết nối thần kinh và giảm viêm não ở nhóm chuột thí nghiệm.",
+        "Không chỉ dừng lại ở chức năng não bộ, sự thay đổi về thể chất cũng rất rõ rệt. Chỉ sau khoảng ba tuần, những con chuột bắt đầu mọc lớp lông mới màu đen, dày và bóng mượt hơn so với nhóm đối chứng. Giáo sư Lei Fu, tác giả chính của nghiên cứu, nhận định rằng plasmalogen không chỉ ngăn chặn sự suy giảm nhận thức mà còn có tiềm năng đảo ngược các tổn thương do lão hóa gây ra. Mặc dù kết quả trên chuột rất khả quan, các nhà nghiên cứu vẫn đang tiếp tục tìm hiểu sâu hơn về tiềm năng ứng dụng của hợp chất này đối với con người trong tương lai."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Hợp chất từ hải sản sea squirt giúp đảo ngược lão hóa ở chuột",
+      "meta_description": "Nghiên cứu mới từ Stanford cho thấy plasmalogen chiết xuất từ hải sản sea squirt có thể cải thiện trí nhớ và phục hồi các dấu hiệu lão hóa ở chuột.",
+      "keywords": [
+        "lão hóa",
+        "plasmalogen",
+        "sea squirt",
+        "nghiên cứu khoa học",
+        "trí nhớ"
+      ],
+      "slug": "hop-chat-tu-hai-san-la-co-tiem-nang-ao-nguoc-lao-hoa-940c7085",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 326,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+        "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered"
+      ],
+      "source_references": [
+        {
+          "name": "ScienceDaily - All",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sciencedaily.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T15:37:12+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T22:38:28+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Các nhà khoa học từ Đại học Stanford và các tổ chức khác đã phát hiện hợp chất plasmalogen trong loài sea squirt có thể đảo ngược dấu hiệu lão hóa ở chuột.",
+          "source_urls": [
+            "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "To find out, the international research team administered purified plasmalogens extracted from sea squirts to older female mice for two months.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+              "snippet": "To find out, the international research team administered purified plasmalogens extracted from sea squirts to older female mice for two months.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+              "page_sha256": "1d5bcf1cf7fad70c557cecbc37839807b0c08c5633d06761ea559c206aa9f158",
+              "snippet_sha256": "35bb10fde6ca6a25f58ec21d844ed4d3553b57f386cd81dd287c7afe8fc73fee",
+              "verified_at": "2026-12-22T17:17:15.108746+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Thử nghiệm trên chuột cho thấy việc bổ sung plasmalogen giúp cải thiện trí nhớ, giảm viêm não và kích thích mọc lông mới dày, bóng hơn.",
+          "source_urls": [
+            "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The changes observed in mice receiving plasmalogens suggested that supplementation could help preserve these critical connections and support the formation of new ones.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+              "snippet": "The changes observed in mice receiving plasmalogens suggested that supplementation could help preserve these critical connections and support the formation of new ones.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+              "page_sha256": "1d5bcf1cf7fad70c557cecbc37839807b0c08c5633d06761ea559c206aa9f158",
+              "snippet_sha256": "cc59ef04187b5efe463cb363fcd4fe7d8a3b6dc4c54c1df45920cd588e112520",
+              "verified_at": "2026-12-22T17:17:15.108746+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Plasmalogen là loại chất béo quan trọng trong màng tế bào, có xu hướng giảm dần khi con người già đi và liên quan đến các bệnh thoái hóa thần kinh.",
+          "source_urls": [
+            "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The older animals receiving plasmalogens performed much better than those that received no supplements.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+              "snippet": "The older animals receiving plasmalogens performed much better than those that received no supplements.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+              "page_sha256": "1d5bcf1cf7fad70c557cecbc37839807b0c08c5633d06761ea559c206aa9f158",
+              "snippet_sha256": "a242baed5c5088341bfc79cf40b195f76998e529b0c324000e3da9cc61d7d190",
+              "verified_at": "2026-12-22T17:17:15.108746+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ cơ chế sinh học của plasmalogen trong việc duy trì màng tế bào và kết nối thần kinh. Đồng thời, bài báo đặt kết quả nghiên cứu trong bối cảnh so sánh giữa chuột già và chuột trẻ để làm nổi bật tác động thực tế của hợp chất.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-22T17:17:15.109564+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-22T17:17:17.677018+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 326,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1498,
+          "source_access": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "sciencedaily.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-23 00:17"
+    },
+    "published_at": "2026-12-22T17:17:17.677018+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
