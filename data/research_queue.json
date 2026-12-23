@@ -1881,7 +1881,7 @@
   },
   {
     "queue_id": "1d34db5b2deb20d153a1",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T16:02:51.816310+00:00",
     "expires_at": "2026-12-26T16:00:44.586295+00:00",
     "category_hint": "sports",
@@ -3363,11 +3363,12 @@
       ]
     },
     "research_ready_at": "2026-12-23T16:02:51.816331+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "leandro-paredes-gianh-giai-vv-hay-nhat-argentina-nam-2026-c365604e"
   },
   {
     "queue_id": "cdac5ae172d4e675a28f",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T16:02:36.459589+00:00",
     "expires_at": "2026-12-26T16:00:44.586295+00:00",
     "category_hint": "vietnam",
@@ -4684,11 +4685,12 @@
       ]
     },
     "research_ready_at": "2026-12-23T16:02:36.459610+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "se-ra-soat-nguoi-so-huu-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-ao-0030f316"
   },
   {
     "queue_id": "00564f43037ed833a99a",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T16:02:32.233862+00:00",
     "expires_at": "2026-12-26T16:00:44.586295+00:00",
     "category_hint": "vietnam",
@@ -5504,11 +5506,12 @@
       ]
     },
     "research_ready_at": "2026-12-23T16:02:32.233883+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ngan-hang-ho-tro-xoa-no-cho-gia-inh-co-vo-chong-tu-nan-khi-lat-ghe-c7d5a910"
   },
   {
     "queue_id": "89afa054f91fcb410cca",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T16:02:25.366678+00:00",
     "expires_at": "2026-12-26T16:00:44.586295+00:00",
     "category_hint": "world",
@@ -6072,7 +6075,8 @@
       ]
     },
     "research_ready_at": "2026-12-23T16:02:25.366696+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "loat-vu-trom-huy-chuong-gay-chan-ong-du-luan-anh-9c0c22a3"
   },
   {
     "queue_id": "cabcd24fe9987a42afc9",
@@ -6689,7 +6693,7 @@
   },
   {
     "queue_id": "con-gai-maradona-va-nguoi-ham-mo-phan-ung-ve-phan-quyet-3181adbc",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-23T11:01:23.502875+00:00",
     "expires_at": "2026-12-24T11:01:23.502875+00:00",
     "source_urls": [
@@ -6706,7 +6710,7 @@
       "source_url": "https://www.euronews.com/2026/12/23/he-can-now-rest-in-peace-maradonas-daughters-and-fans-react-to-verdict",
       "published_at": "2026-12-23T10:55:42+00:00",
       "fetched_at": "2026-12-23T11:02:28.811883+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-23T16:54:05.733203+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -6886,24 +6890,34 @@
         "60"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-23T11:02:28.812769+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-23T16:54:05.733203+00:00",
         "stats": {
           "paragraphs": 6,
           "words": 224,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 992
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "euronews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 992,
+          "source_access": [
+            {
+              "url": "https://www.euronews.com/2026/12/23/he-can-now-rest-in-peace-maradonas-daughters-and-fans-react-to-verdict",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "euronews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-23 23:54"
+    },
+    "published_at": "2026-12-23T16:54:05.733203+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "0bbd3f1481762eb1989b",
@@ -88750,7 +88764,7 @@
   },
   {
     "queue_id": "meo-cong-nghe-giup-i-qua-cua-an-ninh-san-bay-nhanh-hon-trong-mua-le-hoi-62c3f300",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-23T16:03:24.247352+00:00",
     "expires_at": "2026-12-24T16:03:24.247352+00:00",
     "source_urls": [
@@ -88767,7 +88781,7 @@
       "source_url": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season",
       "published_at": "2026-12-23T15:45:00+00:00",
       "fetched_at": "2026-12-23T16:03:46.942182+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-23T16:54:05.733203+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -88972,28 +88986,38 @@
         "65"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-23T16:03:46.943492+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-23T16:54:05.733203+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 354,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1602
-        },
-        "independent_domains": [
-          "bbc.com",
-          "engadget.com",
-          "techcrunch.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1602,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "engadget.com",
+            "techcrunch.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-23 23:54"
+    },
+    "published_at": "2026-12-23T16:54:05.733203+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "friend-thay-oi-chien-luoc-thiet-bi-ai-eo-co-co-gia-thue-bao-999-usd-moi--32d63173",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-23T16:03:24.247352+00:00",
     "expires_at": "2026-12-24T16:03:24.247352+00:00",
     "source_urls": [
@@ -89010,7 +89034,7 @@
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
       "published_at": "2026-12-23T15:45:35+00:00",
       "fetched_at": "2026-12-23T16:04:03.826580+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-23T16:54:05.733203+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -89194,28 +89218,43 @@
         "999"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-23T16:04:03.827821+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-23T16:54:05.733203+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 389,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1758
-        },
-        "independent_domains": [
-          "bbc.com",
-          "techcrunch.com",
-          "theverge.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1758,
+          "source_access": [
+            {
+              "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "techcrunch.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-23 23:54"
+    },
+    "published_at": "2026-12-23T16:54:05.733203+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "su-hoai-nghi-quanh-chuoi-tran-thang-sat-nut-ky-luc-cua-denver-broncos-tr-d8e6f901",
-    "status": "READY",
+    "status": "HOLD",
     "prepared_at": "2026-12-23T16:03:24.247352+00:00",
     "expires_at": "2026-12-24T16:03:24.247352+00:00",
     "source_urls": [
@@ -89404,6 +89443,941 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: espn.com (HTTP 202)",
+    "checked_at": "2026-12-23T16:54:05.733203+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-23T16:54:05.733203+00:00",
+      "errors": [
+        "Nguồn không truy cập được: espn.com (HTTP 202)"
+      ],
+      "stats": {
+        "paragraphs": 3,
+        "words": 238,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1086,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026",
+            "ok": false,
+            "reason": "HTTP 202"
+          }
+        ],
+        "independent_domains": [
+          "espn.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      }
     }
+  },
+  {
+    "queue_id": "leandro-paredes-gianh-giai-vv-hay-nhat-argentina-nam-2026-c365604e",
+    "status": "HOLD",
+    "prepared_at": "2026-12-23T16:53:07.025562+00:00",
+    "expires_at": "2026-12-24T16:53:07.025562+00:00",
+    "source_urls": [
+      "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+      "https://tuoitre.vn/tac-pham-nao-doat-giai-nhat-cuoc-van-dong-sang-tac-ky-niem-50-nam-thanh-pho-mang-ten-bac-100261222150211486.htm"
+    ],
+    "article": {
+      "id": "leandro-paredes-gianh-giai-vv-hay-nhat-argentina-nam-2026-c365604e",
+      "title": "Leandro Paredes giành giải VĐV hay nhất Argentina năm 2026",
+      "summary": "Tiền vệ Leandro Paredes vượt qua Lionel Messi và nhiều ứng viên sáng giá để lần đầu tiên độc chiếm giải thưởng Olimpia Vàng, vinh danh VĐV xuất sắc nhất năm của thể thao Argentina.",
+      "category": "sports",
+      "source_name": "VnExpress - Thể thao",
+      "source_url": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+      "published_at": "2026-12-23T03:59:02+00:00",
+      "fetched_at": "2026-12-23T16:53:18.888098+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tại đêm gala trao giải Olimpia 2026 diễn ra vào tối 21/12 tại nhà hát Tango Porteno ở thủ đô Buenos Aires, tiền vệ Leandro Paredes đã được xướng tên ở giải thưởng cao nhất. Cụ thể, anh vượt qua kỷ lục gia 4 lần đoạt giải Lionel Messi cùng nhiều gương mặt nổi bật khác để độc chiếm danh hiệu Olimpia Vàng, giải thưởng thường niên danh giá nhất vinh danh vận động viên xuất sắc trong năm của Argentina.",
+        "Trong hạng mục bóng đá, Paredes và Messi cùng nhận chiếc cup Olimpia Bạc với tư cách hai cầu thủ xuất sắc nhất, trong khi Enzo Fernandez là cái tên thứ ba nằm trong danh sách đề cử. Tuy nhiên, ở phần công bố giải thưởng quan trọng cuối cùng của đêm hội, phần thắng đã thuộc về tiền vệ đội trưởng đang khoác áo Boca Juniors.",
+        "Năm 2026 ghi nhận một mùa giải bận rộn và thành công của cầu thủ 32 tuổi trên cả hai mặt trận câu lạc bộ lẫn đội tuyển quốc gia. Cùng Boca Juniors, anh giành hai danh hiệu Copa Sudamericana và Copa Argentina. Trong màu áo đội tuyển Argentina, anh tiếp tục đồng hành vào đến trận chung kết World Cup thứ hai liên tiếp và giành ngôi á quân.",
+        "Giải thưởng Olimpia do Hiệp hội Nhà báo Thể thao Argentina tổ chức bình chọn hàng năm vào tháng 12, ra đời từ năm 1954 và bước sang kỳ thứ 73. Qua nhiều thập kỷ, giải thưởng này đã tôn vinh nhiều tượng đài thể thao lớn của quốc gia Nam Mỹ này như Juan Manuel Fangio, Diego Maradona hay Gabriela Sabatini."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Paredes vượt Messi giành giải VĐV hay nhất Argentina 2026",
+      "meta_description": "Leandro Paredes giành giải Olimpia Vàng 2026 sau một năm thành công cùng Boca Juniors và đội tuyển quốc gia Argentina.",
+      "keywords": [
+        "Leandro Paredes",
+        "Lionel Messi",
+        "Olimpia Vàng",
+        "Argentina",
+        "thể thao"
+      ],
+      "slug": "leandro-paredes-gianh-giai-vv-hay-nhat-argentina-nam-2026-c365604e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 280,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+        "https://tuoitre.vn/tac-pham-nao-doat-giai-nhat-cuoc-van-dong-sang-tac-ky-niem-50-nam-thanh-pho-mang-ten-bac-100261222150211486.htm"
+      ],
+      "source_links": [
+        "https://tuoitre.vn/tac-pham-nao-doat-giai-nhat-cuoc-van-dong-sang-tac-ky-niem-50-nam-thanh-pho-mang-ten-bac-100261222150211486.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thể thao",
+          "url": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T03:59:02+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/tac-pham-nao-doat-giai-nhat-cuoc-van-dong-sang-tac-ky-niem-50-nam-thanh-pho-mang-ten-bac-100261222150211486.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T09:38:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Leandro Paredes độc chiếm giải thưởng Olimpia Vàng 2026 tại Buenos Aires tối 21/12.",
+          "source_urls": [
+            "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Leandro Paredes với hai giải thưởng Olimpia Bạc và Olimpia Vàng ở đêm gala trao giải Olimpia 2026 ở nhà hát Tango Porteno, Buenos Aires, Argentina ngày 21/12/2026.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+              "snippet": "Leandro Paredes với hai giải thưởng Olimpia Bạc và Olimpia Vàng ở đêm gala trao giải Olimpia 2026 ở nhà hát Tango Porteno, Buenos Aires, Argentina ngày 21/12/2026.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+              "page_sha256": "a327d661322e96e6f0b38d4116ab8c4a69fc20a194023601d023fa98991073ea",
+              "snippet_sha256": "467d759dddc6584440372e4feae0a2aa499440f27340c2212facb468d114696a",
+              "verified_at": "2026-12-23T16:53:18.887339+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Paredes và Messi cùng nhận cup Olimpia Bạc ở hạng mục bóng đá trước khi Paredes giành giải Vàng.",
+          "source_urls": [
+            "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Tối 21/12, tại nhà hát Tango Porteno ở trung tâm thủ đô Buenos Aires, hạng mục bóng đá của giải Olimpia có hai người giành chiến thắng là Paredes và Messi, cả hai cùng nhận chiếc cup Olimpia Bạc.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+              "snippet": "Tối 21/12, tại nhà hát Tango Porteno ở trung tâm thủ đô Buenos Aires, hạng mục bóng đá của giải Olimpia có hai người giành chiến thắng là Paredes và Messi, cả hai cùng nhận chiếc cup Olimpia Bạc.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+              "page_sha256": "a327d661322e96e6f0b38d4116ab8c4a69fc20a194023601d023fa98991073ea",
+              "snippet_sha256": "327bb132581282b804a734ef96dd0a6fe86727d6bffad04e593ea4ed4dd30716",
+              "verified_at": "2026-12-23T16:53:18.887339+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trong năm 2026, Paredes vô địch Copa Sudamericana, Copa Argentina cùng Boca và giành á quân World Cup cùng ĐTQG.",
+          "source_urls": [
+            "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Leandro Paredes cùng nhận giải Cầu thủ bóng đá hay nhất với Lionel Messi, nhưng độc chiếm Olimpia Vàng – giải thưởng dành cho VĐV Argentina xuất sắc của năm, sau mùa giải bội thu cùng Boca Juniors và á quân World Cup 2026.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+              "snippet": "Leandro Paredes cùng nhận giải Cầu thủ bóng đá hay nhất với Lionel Messi, nhưng độc chiếm Olimpia Vàng – giải thưởng dành cho VĐV Argentina xuất sắc của năm, sau mùa giải bội thu cùng Boca Juniors và á quân World Cup 2026.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+              "page_sha256": "a327d661322e96e6f0b38d4116ab8c4a69fc20a194023601d023fa98991073ea",
+              "snippet_sha256": "b64ef3c2676bc145eed2d749dc9a51aedee13ad6757136f25506e82dac68bde4",
+              "verified_at": "2026-12-23T16:53:18.887339+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ chi tiết cuộc đua danh hiệu Olimpia Vàng giữa các ngôi sao thể thao Argentina trong năm 2026. Bối cảnh lịch sử của giải thưởng và thành tích cụ thể của Paredes tại CLB lẫn ĐTQG được tổng hợp mạch lạc.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T16:53:18.888176+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1954",
+        "2026",
+        "32",
+        "4",
+        "73"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-23T16:53:18.889464+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 280,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1365
+        },
+        "independent_domains": [
+          "tuoitre.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-23T16:54:05.733203+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-23T16:54:05.733203+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 280,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1365,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "tuoitre.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "se-ra-soat-nguoi-so-huu-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-ao-0030f316",
+    "status": "HOLD",
+    "prepared_at": "2026-12-23T16:53:07.025562+00:00",
+    "expires_at": "2026-12-24T16:53:07.025562+00:00",
+    "source_urls": [
+      "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+      "https://thanhnien.vn/bat-tam-giam-2-bi-can-lua-dao-ban-hon-20-ha-dat-rung-o-phu-quoc-185261223185951831.htm"
+    ],
+    "article": {
+      "id": "se-ra-soat-nguoi-so-huu-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-ao-0030f316",
+      "title": "Sẽ rà soát người sở hữu nhiều tài khoản ngân hàng nghi liên quan lừa đảo",
+      "summary": "Ngân hàng Nhà nước cho biết những cá nhân sở hữu lượng lớn tài khoản ngân hàng có dấu hiệu nghi vấn lừa đảo sẽ được mời đến quầy để xác minh danh tính và dòng tiền.",
+      "category": "technology",
+      "source_name": "VnExpress - Kinh doanh",
+      "source_url": "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+      "published_at": "2026-12-23T11:32:01+00:00",
+      "fetched_at": "2026-12-23T16:53:24.667634+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngân hàng Nhà nước dự định yêu cầu những cá nhân mở số lượng lớn tài khoản tại các ngân hàng và ví điện tử, có dấu hiệu nghi ngờ lừa đảo hoặc gian lận, phải trực tiếp đến quầy giao dịch để xác minh danh tính.",
+        "Thông tin này được ông Phạm Anh Tuấn, Vụ trưởng Thanh toán thuộc Ngân hàng Nhà nước, chia sẻ tại một cuộc họp báo. Đại diện cơ quan quản lý cho biết Việt Nam hiện có hơn 100 triệu dân, với hơn 72 triệu người trưởng thành, nhưng hệ thống ghi nhận tới 183 triệu hồ sơ khách hàng cá nhân. Trong bối cảnh các nhóm tội phạm lợi dụng tài khoản để hoạt động phi pháp, việc làm rõ nguyên nhân sở hữu quá nhiều tài khoản là bước đi cần thiết nhằm siết chặt quản lý.",
+        "Theo định hướng sắp tới, nhóm đối tượng này sẽ phải thực hiện các thủ tục đối chiếu căn cước công dân, số điện thoại và làm rõ dòng tiền theo quy định phòng chống rửa tiền. Nhà điều hành cũng đang hoàn thiện hành lang pháp lý để thay thế bốn thông tư liên quan đến tài khoản, thẻ và hoạt động thanh toán, qua đó yêu cầu khách hàng tuân thủ các bước xác thực sinh trắc học nghiêm ngặt hơn trước.",
+        "Bên cạnh đó, hệ thống cảnh báo SIMO kết nối với 27 đơn vị hiện đã phát cảnh báo cho gần 9 triệu lượt giao dịch với tổng số tiền 12.000 tỷ đồng có dấu hiệu đáng ngờ. Ngành ngân hàng tiếp tục thúc đẩy các tổ chức cung ứng dịch vụ thanh toán kết nối vào hệ thống này nhằm bảo vệ an toàn tài sản cho người dân trong giai đoạn thanh toán số phát triển mạnh."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Rà soát người sở hữu nhiều tài khoản ngân hàng nghi lừa đảo",
+      "meta_description": "Ngân hàng Nhà nước chuẩn bị rà soát và yêu cầu xác minh trực tiếp tại quầy đối với những cá nhân mở số lượng lớn tài khoản nghi liên quan đến hoạt động lừa đảo.",
+      "keywords": [
+        "Ngân hàng Nhà nước",
+        "tài khoản ngân hàng",
+        "lừa đảo",
+        "xác minh danh tính",
+        "thanh toán không dùng tiền mặt"
+      ],
+      "slug": "se-ra-soat-nguoi-so-huu-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-ao-0030f316",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 308,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+        "https://thanhnien.vn/bat-tam-giam-2-bi-can-lua-dao-ban-hon-20-ha-dat-rung-o-phu-quoc-185261223185951831.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/bat-tam-giam-2-bi-can-lua-dao-ban-hon-20-ha-dat-rung-o-phu-quoc-185261223185951831.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Kinh doanh",
+          "url": "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T11:32:01+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/bat-tam-giam-2-bi-can-lua-dao-ban-hon-20-ha-dat-rung-o-phu-quoc-185261223185951831.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T13:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ông Phạm Anh Tuấn, Vụ trưởng Thanh toán Ngân hàng Nhà nước cho biết người sở hữu số lượng lớn tài khoản ngân hàng nghi liên quan lừa đảo sẽ được mời đến quầy để xác minh giấy tờ và dòng tiền.",
+          "source_urls": [
+            "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Lãnh đạo Vụ thanh toán cho biết, người có số lượng lớn tài khoản ngân hàng nghi liên quan lừa đảo sẽ được mời đến quầy để xác minh giấy tờ, dòng tiền.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+              "snippet": "Lãnh đạo Vụ thanh toán cho biết, người có số lượng lớn tài khoản ngân hàng nghi liên quan lừa đảo sẽ được mời đến quầy để xác minh giấy tờ, dòng tiền.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+              "page_sha256": "81a7ab8b695b1f125a47a6d89fd13ce2e159b9ccc5d506b962cb9c5d6540eee0",
+              "snippet_sha256": "300dc27eb044b9245a72b120916b09bb2e69740e691e0c340a6a0749a53b2709",
+              "verified_at": "2026-12-23T16:53:24.667121+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Việt Nam có hơn 100 triệu dân, trong đó trên 72 triệu người trưởng thành, nhưng hiện có tới 183 triệu hồ sơ khách hàng cá nhân.",
+          "source_urls": [
+            "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Ông Tuấn cho biết, Việt Nam có hơn 100 triệu dân, trong đó trên 72 triệu người trưởng thành, nhưng hiện có tới 183 triệu hồ sơ khách hàng cá nhân.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+              "snippet": "Ông Tuấn cho biết, Việt Nam có hơn 100 triệu dân, trong đó trên 72 triệu người trưởng thành, nhưng hiện có tới 183 triệu hồ sơ khách hàng cá nhân.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+              "page_sha256": "81a7ab8b695b1f125a47a6d89fd13ce2e159b9ccc5d506b962cb9c5d6540eee0",
+              "snippet_sha256": "e537722d557fed1de206b984562d9211eb9bb992045b7422932174bf3c44a261",
+              "verified_at": "2026-12-23T16:53:24.667121+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hệ thống SIMO đã kết nối với 27 đơn vị, cảnh báo gần 9 triệu lượt giao dịch tương đương ngừng giao dịch 12.000 tỷ đồng.",
+          "source_urls": [
+            "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Tính đến nay, 27 đơn vị đã kết nối với hệ thống này, với gần 9 triệu lượt giao dịch được cảnh báo, tương đương ngừng giao dịch 12.000 tỷ đồng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+              "snippet": "Tính đến nay, 27 đơn vị đã kết nối với hệ thống này, với gần 9 triệu lượt giao dịch được cảnh báo, tương đương ngừng giao dịch 12.000 tỷ đồng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+              "page_sha256": "81a7ab8b695b1f125a47a6d89fd13ce2e159b9ccc5d506b962cb9c5d6540eee0",
+              "snippet_sha256": "1f2dbf50f5206e4ddb4f603a0b7b66810426e153a7c4361df398ab09322c8eb1",
+              "verified_at": "2026-12-23T16:53:24.667121+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô dữ liệu khách hàng cá nhân so với dân số trưởng thành và các biện pháp kỹ thuật cụ thể mà Ngân hàng Nhà nước triển khai. Đồng thời, văn bản phân tích bối cảnh gia tăng giao dịch phi tiền mặt và hệ thống cảnh báo rủi ro SIMO.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T16:53:24.667718+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "100",
+        "12.000",
+        "183",
+        "27",
+        "72",
+        "9"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-23T16:53:24.668706+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 308,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1410
+        },
+        "independent_domains": [
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-23T16:54:05.733203+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-23T16:54:05.733203+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 308,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1410,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/se-ra-soat-nguoi-co-qua-nhieu-tai-khoan-ngan-hang-nghi-lien-quan-lua-dao-5159382.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "ngan-hang-ho-tro-xoa-no-cho-gia-inh-co-vo-chong-tu-nan-khi-lat-ghe-c7d5a910",
+    "status": "HOLD",
+    "prepared_at": "2026-12-23T16:53:07.025562+00:00",
+    "expires_at": "2026-12-24T16:53:07.025562+00:00",
+    "source_urls": [
+      "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html",
+      "https://thanhnien.vn/toan-canh-17h-khong-co-camera-van-bi-phat-nguoi-vi-sao-thuc-hu-tin-cuop-ngan-hang-o-nha-trang-185261223162537153.htm",
+      "https://dantri.com.vn/kinh-doanh/vn-index-giam-ve-sat-1600-diem-co-phieu-ngan-hang-bi-ban-manh-20261223155504686.htm"
+    ],
+    "article": {
+      "id": "ngan-hang-ho-tro-xoa-no-cho-gia-inh-co-vo-chong-tu-nan-khi-lat-ghe-c7d5a910",
+      "title": "Ngân hàng hỗ trợ xóa nợ cho gia đình có vợ chồng tử nạn khi lật ghe",
+      "summary": "Ngân hàng Chính sách xã hội chi nhánh Quảng Ngãi đang hoàn tất thủ tục xóa khoản vay 50 triệu đồng cho vợ chồng anh Trần Văn Bình và chị Nguyễn Thị Hiếu sau tai nạn lật ghe thương tâm.",
+      "category": "vietnam",
+      "source_name": "VnExpress - Thời sự",
+      "source_url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html",
+      "published_at": "2026-12-23T12:36:15+00:00",
+      "fetched_at": "2026-12-23T16:53:48.927737+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngày 23/12, lãnh đạo Ngân hàng Chính sách xã hội chi nhánh tỉnh Quảng Ngãi đã đến thăm hỏi và chia buồn cùng gia đình anh Trần Văn Bình (39 tuổi) và chị Nguyễn Thị Hiếu (36 tuổi), trú tại thôn Đồng A, xã Sơn Linh. Đây là hai nạn nhân không may tử nạn trong vụ lật ghe xảy ra trên sông Trà Khúc vào chiều 16/12 vừa qua.",
+        "Theo thông tin từ phía ngân hàng, đơn vị đang phối hợp chặt chẽ với chính quyền địa phương để hoàn thiện các hồ sơ cần thiết nhằm xóa khoản vay 50 triệu đồng của vợ chồng anh Bình. Hồ sơ này hiện đã được trình lên cấp có thẩm quyền để ra quyết định cuối cùng. Bên cạnh việc hỗ trợ xóa nợ, đại diện ngân hàng cũng đã trao số tiền 10 triệu đồng để giúp đỡ người thân chăm sóc bốn người con nhỏ của nạn nhân.",
+        "Hoàn cảnh của gia đình anh Bình được chính quyền địa phương xác định thuộc diện hộ cận nghèo. Anh Bình vốn làm nghề sửa xe máy và tranh thủ đánh bắt cá trên sông để cải thiện thu nhập. Sự ra đi đột ngột của hai vợ chồng đã để lại bốn con nhỏ, trong đó người con thứ hai không may bị khuyết tật. Trước tình cảnh khó khăn này, chính quyền xã Sơn Linh đã dừng các chương trình nghệ thuật dự kiến tổ chức vào ngày 17/12 để chia sẻ mất mát với gia đình.",
+        "Hiện nay, nhiều tổ chức và cá nhân đã chung tay hỗ trợ gia đình nạn nhân. Chính quyền địa phương đang vận động người thân hai bên nội, ngoại đưa các cháu vào Trung tâm Công tác xã hội tỉnh để được chăm sóc tốt hơn. Số tiền hỗ trợ nhận được, sau khi trừ các chi phí cần thiết, dự kiến sẽ được chia đều vào bốn sổ tiết kiệm riêng biệt cho từng cháu, nhằm đảm bảo tương lai lâu dài cho các em."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Ngân hàng xóa nợ cho vợ chồng tử nạn khi lật ghe tại Quảng Ngãi",
+      "meta_description": "Ngân hàng Chính sách xã hội chi nhánh Quảng Ngãi hỗ trợ xóa khoản vay 50 triệu đồng và trao quà cho gia đình có vợ chồng tử nạn khi lật ghe trên sông Trà Khúc.",
+      "keywords": [
+        "xóa nợ",
+        "Quảng Ngãi",
+        "lật ghe",
+        "Ngân hàng Chính sách xã hội",
+        "tai nạn sông nước"
+      ],
+      "slug": "ngan-hang-ho-tro-xoa-no-cho-gia-inh-co-vo-chong-tu-nan-khi-lat-ghe-c7d5a910",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 346,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html",
+        "https://thanhnien.vn/toan-canh-17h-khong-co-camera-van-bi-phat-nguoi-vi-sao-thuc-hu-tin-cuop-ngan-hang-o-nha-trang-185261223162537153.htm",
+        "https://dantri.com.vn/kinh-doanh/vn-index-giam-ve-sat-1600-diem-co-phieu-ngan-hang-bi-ban-manh-20261223155504686.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/toan-canh-17h-khong-co-camera-van-bi-phat-nguoi-vi-sao-thuc-hu-tin-cuop-ngan-hang-o-nha-trang-185261223162537153.htm",
+        "https://dantri.com.vn/kinh-doanh/vn-index-giam-ve-sat-1600-diem-co-phieu-ngan-hang-bi-ban-manh-20261223155504686.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Thời sự",
+          "url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T12:36:15+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/toan-canh-17h-khong-co-camera-van-bi-phat-nguoi-vi-sao-thuc-hu-tin-cuop-ngan-hang-o-nha-trang-185261223162537153.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T10:00:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/kinh-doanh/vn-index-giam-ve-sat-1600-diem-co-phieu-ngan-hang-bi-ban-manh-20261223155504686.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T09:28:08+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ngân hàng Chính sách xã hội chi nhánh Quảng Ngãi đang làm thủ tục xóa khoản vay 50 triệu đồng cho vợ chồng tử nạn khi lật ghe.",
+          "source_urls": [
+            "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Quảng NgãiNgân hàng Chính sách xã hội hỗ trợ 10 triệu đồng, làm thủ tục xóa khoản vay 50 triệu đồng của vợ chồng tử nạn trên sông Trà Khúc, để lại bốn con nhỏ.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html",
+              "snippet": "Quảng NgãiNgân hàng Chính sách xã hội hỗ trợ 10 triệu đồng, làm thủ tục xóa khoản vay 50 triệu đồng của vợ chồng tử nạn trên sông Trà Khúc, để lại bốn con nhỏ.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html",
+              "page_sha256": "a01fba17867b9dbe2d5b956649e64a90dfc3a18abd4e7962108fa03a8c66de0e",
+              "snippet_sha256": "a71ee7d39be503aa910f669dca5c634c6e8d0e043eb58a81e49b4a4563b37c51",
+              "verified_at": "2026-12-23T16:53:48.927322+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Vợ chồng anh Trần Văn Bình và chị Nguyễn Thị Hiếu tử nạn khi đi ghe thả lưới trên sông Trà Khúc vào chiều 16/12.",
+          "source_urls": [
+            "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Chiều 16/12, vợ chồng anh Bình đi ghe thả lưới trên sông Trà Khúc, đoạn qua thôn Đồng A.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html",
+              "snippet": "Chiều 16/12, vợ chồng anh Bình đi ghe thả lưới trên sông Trà Khúc, đoạn qua thôn Đồng A.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html",
+              "page_sha256": "a01fba17867b9dbe2d5b956649e64a90dfc3a18abd4e7962108fa03a8c66de0e",
+              "snippet_sha256": "62669dde6cd4fd3a10aa6efc9aaa5914d15d4bcdddc0c4165c5e28f616ce0d11",
+              "verified_at": "2026-12-23T16:53:48.927322+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Gia đình nạn nhân thuộc hộ cận nghèo, có bốn con nhỏ, trong đó người con thứ hai bị khuyết tật.",
+          "source_urls": [
+            "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Theo chính quyền địa phương, vợ chồng anh Bình thuộc hộ cận nghèo, có bốn con, lớn nhất 12 tuổi, trong đó người con thứ hai bị khuyết tật.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html",
+              "snippet": "Theo chính quyền địa phương, vợ chồng anh Bình thuộc hộ cận nghèo, có bốn con, lớn nhất 12 tuổi, trong đó người con thứ hai bị khuyết tật.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html",
+              "page_sha256": "a01fba17867b9dbe2d5b956649e64a90dfc3a18abd4e7962108fa03a8c66de0e",
+              "snippet_sha256": "362d986b37b2d893f68da0bee4787392ff1659c3f2acede89374348c3dd4e0a9",
+              "verified_at": "2026-12-23T16:53:48.927322+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy trình hỗ trợ tài chính của ngân hàng đối với các hộ cận nghèo gặp rủi ro bất khả kháng. Đồng thời, bài báo cung cấp bối cảnh về hoàn cảnh gia đình nạn nhân và các phương án chăm sóc trẻ mồ côi tại địa phương.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T16:53:48.927822+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "36",
+        "39",
+        "50"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-23T16:53:48.928932+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 346,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1561
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-23T16:54:05.733203+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-23T16:54:05.733203+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 346,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1561,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "loat-vu-trom-huy-chuong-gay-chan-ong-du-luan-anh-9c0c22a3",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-23T16:53:07.025562+00:00",
+    "expires_at": "2026-12-24T16:53:07.025562+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+      "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge"
+    ],
+    "article": {
+      "id": "loat-vu-trom-huy-chuong-gay-chan-ong-du-luan-anh-9c0c22a3",
+      "title": "Loạt vụ trộm huy chương gây chấn động dư luận Anh",
+      "summary": "Trong những ngày cận kề Giáng sinh, hai nhân vật nổi tiếng tại Anh là cựu Bộ trưởng Lực lượng Vũ trang Al Carns và vận động viên Olympic Alice Sharpe đã trở thành nạn nhân của các vụ trộm cắp huy chương, gây ra làn sóng phẫn nộ trong dư luận.",
+      "category": "world",
+      "source_name": "BBC News - Top Stories",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T15:59:02+00:00",
+      "fetched_at": "2026-12-23T16:54:03.589671+00:00",
+      "appnho_published_at": "2026-12-23T16:54:05.733203+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cựu Bộ trưởng Lực lượng Vũ trang Anh, đồng thời là Nghị sĩ vùng Birmingham Selly Oak, ông Al Carns, vừa thông báo về vụ đột nhập nghiêm trọng tại nhà riêng của đối tác ở Dorset vào đêm thứ Ba. Theo chia sẻ của vị cựu quan chức, kẻ trộm đã phá cửa sổ để vào nhà và lục soát toàn bộ các tủ đồ. Những vật phẩm bị mất bao gồm toàn bộ huy chương quân sự danh giá như Huân chương Phục vụ Xuất sắc (DSO), Huân chương Chữ thập Quân sự (Military Cross), Huân chương OBE, cùng một số đồng hồ cao cấp có khắc ký hiệu SBS. Ông Carns bày tỏ sự đau xót, khẳng định những kỷ vật này là minh chứng cho 24 năm phục vụ trong quân đội và có giá trị tinh thần không thể đong đếm.",
+        "Trước đó, vận động viên Olympic người Ireland, Alice Sharpe, cũng đã lên tiếng về việc bị mất trộm huy chương tại Cambridge. Trong lúc đỗ xe gần Vườn Bách thảo Đại học Cambridge vào thứ Hai, chiếc xe của cô đã bị đập vỡ cửa kính. Kẻ gian đã lấy đi một chiếc ba lô chứa nhiều huy chương thế giới và châu Âu. Sự việc xảy ra trong bối cảnh các vận động viên và cựu quân nhân liên tiếp trở thành mục tiêu của tội phạm, gây ra làn sóng phẫn nộ. Lãnh đạo Đảng Bảo thủ Kemi Badenoch đã lên tiếng chỉ trích hành vi trộm cắp huy chương của các cựu binh là hành động đáng ghê tởm từ những kẻ suy đồi đạo đức. Hiện tại, cả ông Carns và cô Sharpe đều đang kêu gọi cộng đồng chia sẻ thông tin để sớm tìm lại những kỷ vật vô giá này."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Cựu Bộ trưởng Anh và vận động viên Olympic bị trộm huy chương",
+      "meta_description": "Cựu Bộ trưởng Lực lượng Vũ trang Al Carns và vận động viên Olympic Alice Sharpe vừa bị mất trộm các huy chương danh giá, dấy lên làn sóng chỉ trích mạnh mẽ tại ",
+      "keywords": [
+        "Al Carns",
+        "Alice Sharpe",
+        "trộm huy chương",
+        "Anh",
+        "tội phạm"
+      ],
+      "slug": "loat-vu-trom-huy-chuong-gay-chan-ong-du-luan-anh-9c0c22a3",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 304,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T15:59:02+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T10:32:43+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Cựu Bộ trưởng Lực lượng Vũ trang Al Carns bị mất trộm huy chương tại nhà riêng ở Dorset vào đêm thứ Ba.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "In his social media post, Carns added: \"They also took an Omega with SBS on it and a Bremont with SBS engraved on the back.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+              "snippet": "In his social media post, Carns added: \"They also took an Omega with SBS on it and a Bremont with SBS engraved on the back.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "82666ce1886aca7e238a717d5f01fad728bd933d00eae52205cb438eb7a8e877",
+              "snippet_sha256": "cf8213b19382e3e6417b6321a4c5d0e6f835d1c50002a9626e45cfe6caca1996",
+              "verified_at": "2026-12-23T16:54:03.589312+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Vận động viên Olympic Alice Sharpe bị mất trộm huy chương từ xe hơi tại Cambridge vào thứ Hai.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge"
+          ],
+          "importance": "core",
+          "evidence_snippet": "In a post on social media, Alice Sharpe, who competed in the 2024 Olympics in Paris, said two silver world championship medals, two European medals and several World Cup medals were taken.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
+              "snippet": "In a post on social media, Alice Sharpe, who competed in the 2024 Olympics in Paris, said two silver world championship medals, two European medals and several World Cup medals were taken.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
+              "page_sha256": "6a75b894b6c3c26dd7a2a643565d7791b83df1fd01d1e51e4a2cc4f7b753550a",
+              "snippet_sha256": "a3156087c21392c69818c28cfbf7086684a06caee1f77324ef99f67ff77b1df2",
+              "verified_at": "2026-12-23T16:54:03.589312+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Lãnh đạo Đảng Bảo thủ Kemi Badenoch đã lên tiếng chỉ trích vụ trộm của ông Al Carns là hành động đáng ghê tởm.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Conservative Party leader Kemi Badenoch said the theft was appalling on many levels and a grotesque act from the morally bankrupt.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+              "snippet": "Conservative Party leader Kemi Badenoch said the theft was appalling on many levels and a grotesque act from the morally bankrupt.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "82666ce1886aca7e238a717d5f01fad728bd933d00eae52205cb438eb7a8e877",
+              "snippet_sha256": "f701280c08ba1c11260dd2960d4c4f6ea998babe42c99c429c5e2d45bdda84d3",
+              "verified_at": "2026-12-23T16:54:03.589312+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết kết nối hai sự kiện trộm cắp huy chương riêng biệt để làm nổi bật xu hướng tội phạm nhắm vào các nhân vật có tầm ảnh hưởng. Nội dung làm rõ tác động tinh thần của các vụ trộm đối với nạn nhân trong dịp lễ Giáng sinh.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T16:54:03.589753+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "24"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-23T16:54:05.733203+00:00",
+        "stats": {
+          "paragraphs": 2,
+          "words": 304,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1378,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-23 23:54"
+    },
+    "published_at": "2026-12-23T16:54:05.733203+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
