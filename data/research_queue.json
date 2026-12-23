@@ -1895,7 +1895,7 @@
   },
   {
     "queue_id": "596f81feea48acee821d",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T01:49:31.734256+00:00",
     "expires_at": "2026-12-26T01:46:24.893895+00:00",
     "category_hint": "sports",
@@ -2520,13 +2520,14 @@
       ]
     },
     "research_ready_at": "2026-12-23T01:49:31.734277+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nba-chinh-thuc-mo-rong-quy-mo-las-vegas-on-oi-bong-thu-31-2eae6a3c"
   },
   {
     "queue_id": "aaebd66fd4205bc6f1d8",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-23T01:49:29.723695+00:00",
-    "expires_at": "2026-12-26T01:46:24.893895+00:00",
+    "expires_at": "2026-12-26T02:55:15.886393+00:00",
     "category_hint": "sports",
     "lead_title": "Gennaro Gattuso's comeback reaches new heights with Lazio's 2-1 Supercoppa Italiana win over Inter",
     "source_urls": [
@@ -3103,11 +3104,14 @@
       ]
     },
     "research_ready_at": "2026-12-23T01:49:29.723719+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.5-flash-lite: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệ",
+    "write_attempts": 1,
+    "next_write_after": "2026-12-23T06:55:15.886393+00:00"
   },
   {
     "queue_id": "11315b6c51c5a3cba1cb",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T01:49:26.696212+00:00",
     "expires_at": "2026-12-26T01:46:24.893895+00:00",
     "category_hint": "vietnam",
@@ -4472,11 +4476,12 @@
       ]
     },
     "research_ready_at": "2026-12-23T01:49:26.696235+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "inh-anh-hoang-huong-toi-muc-tieu-bao-ve-ngoi-vo-ich-giai-bong-ban-xuat-s-f5ef4fa6"
   },
   {
     "queue_id": "f0a9306d4043d2bd3d8e",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T01:48:44.662060+00:00",
     "expires_at": "2026-12-26T01:46:24.893895+00:00",
     "category_hint": "vietnam",
@@ -5097,7 +5102,8 @@
       ]
     },
     "research_ready_at": "2026-12-23T01:48:44.662083+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "one-era-chuan-bi-gioi-thieu-giai-oan-1-phan-khu-central-district-vao-cuo-84ebb47d"
   },
   {
     "queue_id": "2b5b7bf2e6200fb772dc",
@@ -87604,7 +87610,7 @@
   },
   {
     "queue_id": "nasa-len-lich-i-bo-ngoai-khong-gian-khan-cap-e-sua-he-thong-lam-mat-tram-bc38aad9",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-23T01:50:03.711073+00:00",
     "expires_at": "2026-12-24T01:50:03.711073+00:00",
     "source_urls": [
@@ -87620,7 +87626,7 @@
       "source_url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
       "published_at": "2026-12-22T21:57:06+00:00",
       "fetched_at": "2026-12-23T01:50:13.381728+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-23T03:01:16.852570+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87775,23 +87781,33 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-23T01:50:13.382732+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-23T03:01:16.852570+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 254,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1122
-        },
-        "independent_domains": [
-          "arstechnica.com",
-          "nasa.gov"
-        ],
-        "primary_source_present": false
+          "body_chars": 1122,
+          "source_access": [
+            {
+              "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "arstechnica.com",
+            "nasa.gov"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-23 10:01"
+    },
+    "published_at": "2026-12-23T03:01:16.852570+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "thoi-tiet-am-bat-thuong-e-doa-xo-o-cac-ky-luc-nhiet-o-dip-giang-sinh-tai-b99728fb",
@@ -88233,5 +88249,731 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "nba-chinh-thuc-mo-rong-quy-mo-las-vegas-on-oi-bong-thu-31-2eae6a3c",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-23T02:55:15.886393+00:00",
+    "expires_at": "2026-12-24T02:55:15.886393+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/nba/news/12040/13626934/nba-las-vegas-awarded-an-nba-franchise-with-new-team-joining-from-2029-30-season",
+      "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
+    ],
+    "article": {
+      "id": "nba-chinh-thuc-mo-rong-quy-mo-las-vegas-on-oi-bong-thu-31-2eae6a3c",
+      "title": "NBA chính thức mở rộng quy mô, Las Vegas đón đội bóng thứ 31",
+      "summary": "Giải bóng rổ nhà nghề Mỹ (NBA) vừa thông qua kế hoạch mở rộng, chính thức trao quyền sở hữu đội bóng thứ 31 cho nhóm đầu tư tại Las Vegas, dự kiến bắt đầu thi đấu từ mùa giải 2029-30.",
+      "category": "sports",
+      "source_name": "BBC Sport - All",
+      "source_url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T23:50:17+00:00",
+      "fetched_at": "2026-12-23T02:55:34.256552+00:00",
+      "appnho_published_at": "2026-12-23T03:01:16.852570+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Giải bóng rổ nhà nghề Mỹ (NBA) vừa chính thức xác nhận việc mở rộng quy mô giải đấu với sự góp mặt của một đội bóng mới đặt trụ sở tại Las Vegas. Quyết định này được đưa ra sau khi Hội đồng quản trị NBA bỏ phiếu nhất trí thông qua hồ sơ dự thầu từ nhóm đầu tư do bà Nancy Walton Laurie, người thừa kế tập đoàn Walmart, và chồng là ông Bill Laurie dẫn đầu.",
+        "Theo thông tin từ giải đấu, đội bóng mới này sẽ trở thành nhượng quyền thương mại thứ 31 của NBA và dự kiến bắt đầu tham gia tranh tài từ mùa giải 2029-30. Đây được xem là đợt mở rộng quan trọng nhất của giải đấu kể từ khi Charlotte Bobcats gia nhập vào năm 2004. Để phục vụ cho sự hiện diện của đội bóng, nhóm chủ sở hữu cam kết xây dựng một nhà thi đấu hiện đại chuyên biệt cho bóng rổ tại Las Vegas.",
+        "Về khía cạnh tài chính, dù NBA không công bố con số chính thức, các báo cáo cho biết tổng giá trị của thương vụ này lên tới 13 tỷ USD. Trong đó, phí nhượng quyền thương mại ước tính là 10,5 tỷ USD, cùng với khoản đầu tư 2,5 tỷ USD dành riêng cho việc xây dựng cơ sở hạ tầng thi đấu mới. Ông Bill Laurie, cựu chủ sở hữu đội khúc côn cầu St Louis Blues, từng có nhiều nỗ lực mua lại các đội bóng NBA trong quá khứ trước khi thành công với dự án tại Las Vegas lần này.",
+        "Ủy viên NBA Adam Silver đánh giá cao tiềm năng của thị trường Las Vegas, nơi vốn đã là điểm đến thể thao năng động với sự hiện diện của các đội bóng thuộc giải NFL, NHL và WNBA. Bên cạnh Las Vegas, giới quan sát cũng kỳ vọng NBA sẽ sớm xem xét việc đưa bóng rổ trở lại Seattle, thành phố đã vắng bóng đội bóng chuyên nghiệp kể từ khi SuperSonics chuyển đến Oklahoma City vào năm 2008. Hiện tại, các bên liên quan đang tập trung vào lộ trình chuẩn bị cơ sở vật chất để sẵn sàng cho cột mốc ra mắt vào năm 2029."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "NBA mở rộng đội bóng tại Las Vegas từ mùa 2029-30",
+      "meta_description": "NBA phê duyệt đội bóng mới tại Las Vegas do vợ chồng Nancy và Bill Laurie sở hữu, đánh dấu bước ngoặt mở rộng giải đấu lớn nhất kể từ năm 2004.",
+      "keywords": [
+        "NBA",
+        "Las Vegas",
+        "Nancy Walton Laurie",
+        "Bill Laurie",
+        "mở rộng NBA"
+      ],
+      "slug": "nba-chinh-thuc-mo-rong-quy-mo-las-vegas-on-oi-bong-thu-31-2eae6a3c",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 384,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/nba/news/12040/13626934/nba-las-vegas-awarded-an-nba-franchise-with-new-team-joining-from-2029-30-season",
+        "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
+      ],
+      "source_links": [
+        "https://www.skysports.com/nba/news/12040/13626934/nba-las-vegas-awarded-an-nba-franchise-with-new-team-joining-from-2029-30-season",
+        "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
+      ],
+      "source_references": [
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T23:50:17+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/nba/news/12040/13626934/nba-las-vegas-awarded-an-nba-franchise-with-new-team-joining-from-2029-30-season",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T23:39:00+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T01:09:34+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "NBA phê duyệt đội bóng mới tại Las Vegas với giá trị thương vụ khoảng 13 tỷ USD.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The NBA has approved a new Las Vegas-based franchise after accepting a bid worth a reported $13bn in total from a group led by Walmart heiress Nancy Walton Laurie and her husband Bill Laurie.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+              "snippet": "The NBA has approved a new Las Vegas-based franchise after accepting a bid worth a reported $13bn in total from a group led by Walmart heiress Nancy Walton Laurie and her husband Bill Laurie.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "59ab291a66eb59a3947817eead4d2ba392e05425b2095a88beeecfb0a564180d",
+              "snippet_sha256": "eb3d97ef428c8593b3b495b5adb56db2021005875a36f7024f7aeee9e4819ef9",
+              "verified_at": "2026-12-23T02:55:34.256113+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đội bóng dự kiến bắt đầu thi đấu từ mùa giải 2029-30.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The team ​are set to begin playing in the 2029-30 season and will be the NBA’s 31st franchise, marking the ⁠league’s most significant expansion since the Charlotte Bobcats joined in 2004.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+              "snippet": "The team ​are set to begin playing in the 2029-30 season and will be the NBA’s 31st franchise, marking the ⁠league’s most significant expansion since the Charlotte Bobcats joined in 2004.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+              "page_sha256": "6d8d4ef0122a7a8e418a398d60c468488b5ec6c42e300895a19b381df7c62f20",
+              "snippet_sha256": "ff9fc3955d47741d2ed820cd3247e27a114bdc4a954fdeb4797a775223fc7ec1",
+              "verified_at": "2026-12-23T02:55:34.256113+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhóm sở hữu do Nancy Walton Laurie và chồng Bill Laurie dẫn đầu.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Las Vegas landed anNBAexpansion franchise on Tuesday after the league’s Board of ⁠Governors voted unanimously to award the team to an ownership group led by Walmart heiress Nancy Laurie and ⁠her husband, Bill ⁠Laurie.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+              "snippet": "Las Vegas landed anNBAexpansion franchise on Tuesday after the league’s Board of ⁠Governors voted unanimously to award the team to an ownership group led by Walmart heiress Nancy Laurie and ⁠her husband, Bill ⁠Laurie.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+              "page_sha256": "6d8d4ef0122a7a8e418a398d60c468488b5ec6c42e300895a19b381df7c62f20",
+              "snippet_sha256": "79d20b1f1321d4f54eb505acdcd50728d1b8551f0d517676485a47690c6ed4c1",
+              "verified_at": "2026-12-23T02:55:34.256113+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô tài chính khổng lồ của thương vụ thông qua việc tách biệt phí nhượng quyền và chi phí xây dựng hạ tầng. Đồng thời, bài viết đặt sự kiện này vào bối cảnh lịch sử mở rộng của NBA để độc giả thấy rõ tầm quan trọng của quyết định.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T02:55:34.256633+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10,5",
+        "13",
+        "2,5",
+        "2004",
+        "2008",
+        "2029",
+        "30",
+        "31"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-23T03:01:16.852570+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 384,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1731,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "skysports.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-23 10:01"
+    },
+    "published_at": "2026-12-23T03:01:16.852570+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "inh-anh-hoang-huong-toi-muc-tieu-bao-ve-ngoi-vo-ich-giai-bong-ban-xuat-s-f5ef4fa6",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-23T02:55:15.886393+00:00",
+    "expires_at": "2026-12-24T02:55:15.886393+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+      "https://tuoitre.vn/chung-khoan-2026-co-phieu-duoc-16-cong-ty-chung-khoan-khuyen-nghi-giam-manh-hon-vn-index-10026122215333622.htm"
+    ],
+    "article": {
+      "id": "inh-anh-hoang-huong-toi-muc-tieu-bao-ve-ngoi-vo-ich-giai-bong-ban-xuat-s-f5ef4fa6",
+      "title": "Đinh Anh Hoàng hướng tới mục tiêu bảo vệ ngôi vô địch giải bóng bàn xuất sắc quốc gia 2026",
+      "summary": "Giải bóng bàn tay vợt xuất sắc quốc gia 2026 khởi tranh từ ngày 22 đến 28.12 tại Cao Bằng, ghi nhận sự góp mặt của nhiều tên tuổi lớn. Tay vợt nam số 1 Đinh Anh Hoàng bước vào giải đấu với mục tiêu nỗ lực bảo vệ ngôi vương ở nội dung đơn nam.",
+      "category": "sports",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+      "published_at": "2026-12-22T12:52:00+00:00",
+      "fetched_at": "2026-12-23T03:01:09.725179+00:00",
+      "appnho_published_at": "2026-12-23T03:01:16.852570+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Giải bóng bàn tay vợt xuất sắc quốc gia 2026 chính thức diễn ra từ ngày 22 đến 28.12 tại tỉnh Cao Bằng, quy tụ những gương mặt hàng đầu của bộ môn này trong nước. Tâm điểm của giải đấu năm nay dồn vào tay vợt nam số 1 Việt Nam Đinh Anh Hoàng, người đang thi đấu cho màu áo CAND-T&T với quyết tâm nỗ lực bảo vệ thành công ngôi vô địch đơn nam.",
+        "Theo thể thức quy định từ Bộ môn bóng bàn thuộc Cục Thể dục thể thao Việt Nam và Liên đoàn Bóng bàn Việt Nam, giải đấu chọn lọc qua các kết quả trong năm 2026 để trao suất tranh tài cho 20 gương mặt nam và 20 gương mặt nữ xuất sắc nhất. Giai đoạn 1 của giải áp dụng hình thức bốc thăm đấu vòng bảng, trước khi bước vào giai đoạn 2 với các trận đấu loại trực tiếp nhằm tìm ra nhà vô địch chung cuộc ở cả hai nội dung đơn nam và đơn nữ.",
+        "Trên hành trình bảo vệ ngôi vị số một của mình tại nội dung đơn nam, Đinh Anh Hoàng sẽ phải đối mặt với sự cạnh tranh quyết liệt từ nhiều tay vợt kỳ cựu và giàu kinh nghiệm như Đoàn Bá Tuấn Anh, Nguyễn Anh Tú, Bùi Thế Nghĩa, Lê Đình Đức, Vũ Mạnh Huy hay Ngô An Minh cùng nhiều vận động viên khác. Trong khi đó, ở nội dung đơn nữ, giải đấu ghi nhận sự góp mặt của các tay vợt tên tuổi như đương kim vô địch quốc gia Trần Mai Ngọc, cùng nhiều gương mặt quen thuộc của làng bóng bàn Việt Nam như Mai Hoàng Mỹ Trang, Nguyễn Thị Nga và Nguyễn Khoa Diệu Khánh."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Đinh Anh Hoàng bảo vệ ngôi vô địch giải bóng bàn xuất sắc quốc gia 202",
+      "meta_description": "Cập nhật thông tin về Giải bóng bàn xuất sắc quốc gia 2026 tại Cao Bằng và hành trình bảo vệ ngôi vô địch của tay vợt nam số 1 Đinh Anh Hoàng.",
+      "keywords": [
+        "Đinh Anh Hoàng",
+        "giải bóng bàn xuất sắc quốc gia 2026",
+        "bóng bàn Việt Nam",
+        "Cao Bằng"
+      ],
+      "slug": "inh-anh-hoang-huong-toi-muc-tieu-bao-ve-ngoi-vo-ich-giai-bong-ban-xuat-s-f5ef4fa6",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 299,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+        "https://tuoitre.vn/chung-khoan-2026-co-phieu-duoc-16-cong-ty-chung-khoan-khuyen-nghi-giam-manh-hon-vn-index-10026122215333622.htm"
+      ],
+      "source_links": [
+        "https://tuoitre.vn/chung-khoan-2026-co-phieu-duoc-16-cong-ty-chung-khoan-khuyen-nghi-giam-manh-hon-vn-index-10026122215333622.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T12:52:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/chung-khoan-2026-co-phieu-duoc-16-cong-ty-chung-khoan-khuyen-nghi-giam-manh-hon-vn-index-10026122215333622.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T09:15:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Giải bóng bàn xuất sắc quốc gia 2026 diễn ra từ ngày 22 đến 28.12 tại Cao Bằng.",
+          "source_urls": [
+            "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Quỳnh Anh22/12/2026 19:52 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Giải diễn ra từ 22 đến 28.12 tại Cao Bằng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+              "snippet": "Quỳnh Anh22/12/2026 19:52 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Giải diễn ra từ 22 đến 28.12 tại Cao Bằng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+              "page_sha256": "2d7f509aadaae74ee8120ee1a32fb61af7660f0b53414d5b040f520632c68e86",
+              "snippet_sha256": "e388a88643f7dae2c95918f6a8490e494e43821234e332324726c9748be58fb2",
+              "verified_at": "2026-12-23T03:01:09.724652+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đinh Anh Hoàng thuộc biên chế CAND-T&T nỗ lực bảo vệ thành công ngôi vô địch nội dung đơn nam.",
+          "source_urls": [
+            "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đinh Anh Hoàng (CAND-T&T) nỗ lực bảo vệ thành công ngôi vô địch.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+              "snippet": "Đinh Anh Hoàng (CAND-T&T) nỗ lực bảo vệ thành công ngôi vô địch.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+              "page_sha256": "2d7f509aadaae74ee8120ee1a32fb61af7660f0b53414d5b040f520632c68e86",
+              "snippet_sha256": "2943b180aeb141b4e36613dfddb666a45f36c14a9bea460447e1091c7ca33fd1",
+              "verified_at": "2026-12-23T03:01:09.724652+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Giải đấu tranh tài ở 2 nội dung đơn nam và đơn nữ với giai đoạn 1 đấu vòng bảng và giai đoạn 2 đấu loại trực tiếp.",
+          "source_urls": [
+            "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Giai đoạn 2 sẽ thi đấu loại trực tiếp để tranh ngôi vô địch nam, nữ chung cuộc.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+              "snippet": "Giai đoạn 2 sẽ thi đấu loại trực tiếp để tranh ngôi vô địch nam, nữ chung cuộc.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+              "page_sha256": "2d7f509aadaae74ee8120ee1a32fb61af7660f0b53414d5b040f520632c68e86",
+              "snippet_sha256": "5881781b0297673ec5a48e5f3360cfba6c19717dcf899b054a08ffd36e0739a2",
+              "verified_at": "2026-12-23T03:01:09.724652+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bộ môn bóng bàn Cục TDTT Việt Nam và Liên đoàn Bóng bàn Việt Nam quy định kết quả trong năm 2026 để trao suất cho 20 gương mặt nam và 20 gương mặt nữ dự giải.",
+          "source_urls": [
+            "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Bộ môn bóng bàn (Cục TDTT Việt Nam) và Liên đoàn Bóng bàn Việt Nam quy định cụ thể các kết quả thi đấu trong năm 2026 để trao suất cho 20 gương mặt nam, 20 gương mặt nữ dự giải bóng bàn tay vợt xuất sắc quốc gia lần này.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+              "snippet": "Bộ môn bóng bàn (Cục TDTT Việt Nam) và Liên đoàn Bóng bàn Việt Nam quy định cụ thể các kết quả thi đấu trong năm 2026 để trao suất cho 20 gương mặt nam, 20 gương mặt nữ dự giải bóng bàn tay vợt xuất sắc quốc gia lần này.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+              "page_sha256": "2d7f509aadaae74ee8120ee1a32fb61af7660f0b53414d5b040f520632c68e86",
+              "snippet_sha256": "5bd2bd62da93f594697724e429bbab7630598e10dd79863f3657d905dac61f9b",
+              "verified_at": "2026-12-23T03:01:09.724652+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết cung cấp thông tin cập nhật chi tiết về thời gian, địa điểm, thể thức thi đấu và danh sách các đối thủ cạnh tranh tại Giải bóng bàn xuất sắc quốc gia 2026. Qua đó, tác phẩm làm nổi bật áp lực và thử thách đối với nhà vô địch Đinh Anh Hoàng trong hành trình bảo vệ ngôi vương.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T03:01:09.725255+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "20",
+        "2026",
+        "28.12"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-23T03:01:16.852570+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 299,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1330,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/dinh-anh-hoang-se-bao-ve-thanh-cong-ngoi-vo-dich-giai-bong-ban-xuat-sac-quoc-gia-2026-185261222193821189.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-23 10:01"
+    },
+    "published_at": "2026-12-23T03:01:16.852570+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "one-era-chuan-bi-gioi-thieu-giai-oan-1-phan-khu-central-district-vao-cuo-84ebb47d",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-23T02:55:15.886393+00:00",
+    "expires_at": "2026-12-23T14:55:15.886393+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+      "https://dantri.com.vn/noi-vu/ca-mau-tap-huan-nang-cao-kien-thuc-ve-binh-dang-gioi-20261219191802595.htm",
+      "https://tuoitre.vn/he-lo-the-thuc-vong-loai-world-cup-2030-khu-vuc-chau-a-100261218155717995.htm"
+    ],
+    "article": {
+      "id": "one-era-chuan-bi-gioi-thieu-giai-oan-1-phan-khu-central-district-vao-cuo-84ebb47d",
+      "title": "One Era chuẩn bị giới thiệu giai đoạn 1 phân khu Central District vào cuối tháng 12",
+      "summary": "Dự án One Era tại cực Đông TP.HCM chuẩn bị ra mắt giai đoạn 1 phân khu Central District vào ngày 26.12, thu hút sự chú ý trong bối cảnh nguồn cung nhà liền thổ khan hiếm.",
+      "category": "vietnam",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+      "published_at": "2026-12-23T01:00:00+00:00",
+      "fetched_at": "2026-12-23T03:01:14.844462+00:00",
+      "appnho_published_at": "2026-12-23T03:01:16.852570+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Vào ngày 26.12 tới đây, chủ đầu tư sẽ chính thức giới thiệu giai đoạn 1 phân khu Central District thuộc dự án One Era đến nhóm khách hàng đã đăng ký sở hữu sản phẩm từ trước khi dự án được công bố. Sự kiện này diễn ra trong bối cảnh quỹ nhà liền thổ được quy hoạch đồng bộ tại thị trường TP.HCM đang rơi vào tình trạng khan hiếm nguồn cung, thu hút sự quan tâm lớn của giới đầu tư.",
+        "Tọa lạc ngay giao điểm của các tuyến giao thông chiến lược như Đại lộ Bình Dương, Nguyễn Thị Minh Khai, Mỹ Phước - Tân Vạn, Vành đai 3 và Thủ Khoa Huân tại phường Thuận Giao, dự án One Era có quy mô khoảng 50 ha gồm 4 phân khu. Kim Oanh Group đóng vai trò chủ đầu tư, trong khi Kinera là đơn vị phát triển. Ngoài ra, khu vực này còn được bao quanh bởi các tuyến metro tương lai như Thủ Dầu Một - Suối Tiên, Thủ Dầu Một - Tao Đàn và Đông Thạnh - Hiệp Phước nối dài.",
+        "Giai đoạn 1 của phân khu Central District bao gồm các dòng sản phẩm townhouse và shophouse với số lượng giới hạn và diện tích đa dạng. Phân khu này nằm kế cận kênh đào Suối Cát, trường Mầm non quốc tế KindUp, trường Liên cấp VAS Saigon, Trung tâm Chăm sóc sức khỏe Meret và công viên One Park. Theo kế hoạch, chủ đầu tư dự kiến bàn giao phân khu Central District vào quý 4/2028, trùng thời điểm nhiều công trình hạ tầng giao thông lớn hoàn thiện để tạo động lực gia tăng giá trị.",
+        "Bên cạnh đó, dự án còn quy tụ nhiều đơn vị tư vấn và phát triển quốc tế như Tập đoàn Longfor làm đối tác chiến lược, Surbana Jurong quy hoạch, DPA kiến trúc, CPG cảnh quan, Ong & Ong nội thất, Aurecon hạ tầng kỹ thuật và Savills quản lý vận hành. Về chính sách tài chính, khách hàng quan tâm có thể tiếp cận gói vay lên đến 70% giá trị hợp đồng với mức lãi suất 0% trong 24 tháng, cố định 6,9% trong 12 tháng tiếp theo sau khi nhận nhà cùng thời gian ân hạn nợ gốc 36 tháng."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "One Era giới thiệu phân khu Central District vào ngày 26.12",
+      "meta_description": "Tìm hiểu thông tin về sự kiện giới thiệu giai đoạn 1 phân khu Central District thuộc dự án One Era diễn ra vào ngày 26.12 tới đây.",
+      "keywords": [
+        "One Era",
+        "Central District",
+        "Kim Oanh Group",
+        "bất động sản TP.HCM",
+        "nhà liền thổ"
+      ],
+      "slug": "one-era-chuan-bi-gioi-thieu-giai-oan-1-phan-khu-central-district-vao-cuo-84ebb47d",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 390,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+        "https://dantri.com.vn/noi-vu/ca-mau-tap-huan-nang-cao-kien-thuc-ve-binh-dang-gioi-20261219191802595.htm",
+        "https://tuoitre.vn/he-lo-the-thuc-vong-loai-world-cup-2030-khu-vuc-chau-a-100261218155717995.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/noi-vu/ca-mau-tap-huan-nang-cao-kien-thuc-ve-binh-dang-gioi-20261219191802595.htm",
+        "https://tuoitre.vn/he-lo-the-thuc-vong-loai-world-cup-2030-khu-vuc-chau-a-100261218155717995.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T01:00:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/noi-vu/ca-mau-tap-huan-nang-cao-kien-thuc-ve-binh-dang-gioi-20261219191802595.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-20T06:56:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/he-lo-the-thuc-vong-loai-world-cup-2030-khu-vuc-chau-a-100261218155717995.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-18T09:12:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ngày 26.12, One Era sẽ chính thức giới thiệu giai đoạn 1 phân khu Central District đến nhóm khách hàng đã đăng ký sở hữu sản phẩm từ trước khi dự án được công bố.",
+          "source_urls": [
+            "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Ngày 26.12, One Era sẽ chính thức giới thiệu giai đoạn 1 phân khu Central District đến nhóm khách hàng đã đăng ký sở hữu sản phẩm từ trước khi dự án được công bố.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+              "snippet": "Ngày 26.12, One Era sẽ chính thức giới thiệu giai đoạn 1 phân khu Central District đến nhóm khách hàng đã đăng ký sở hữu sản phẩm từ trước khi dự án được công bố.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+              "page_sha256": "8e94ac73eb176f7c95191c3d0aeccc87100347e375722a2b3f08bdd11606aebe",
+              "snippet_sha256": "29e49528ca4f7df4e880750ae346123faffdff08deb8a79148a143ff13f873a8",
+              "verified_at": "2026-12-23T03:01:14.843775+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "One Era có quy mô khoảng 50 ha chia làm 4 phân khu do Kim Oanh Group làm chủ đầu tư, Kinera là nhà phát triển, tọa lạc tại phường Thuận Giao.",
+          "source_urls": [
+            "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Tọa lạc ngay giao điểm của hệ thống hạ tầng chiến lược gồm Đại lộ Bình Dương (Quốc lộ 13), Nguyễn Thị Minh Khai, Mỹ Phước - Tân Vạn, Vành đai 3 và Thủ Khoa Huân (P.Thuận Giao), One Era có quy mô khoảng 50 ha chia làm 4 phân khu do Kim Oanh Group làm chủ đầu tư, Kinera là nhà phát triển.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+              "snippet": "Tọa lạc ngay giao điểm của hệ thống hạ tầng chiến lược gồm Đại lộ Bình Dương (Quốc lộ 13), Nguyễn Thị Minh Khai, Mỹ Phước - Tân Vạn, Vành đai 3 và Thủ Khoa Huân (P.Thuận Giao), One Era có quy mô khoảng 50 ha chia làm 4 phân khu do Kim Oanh Group làm chủ đầu tư, Kinera là nhà phát triển.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+              "page_sha256": "8e94ac73eb176f7c95191c3d0aeccc87100347e375722a2b3f08bdd11606aebe",
+              "snippet_sha256": "c92a2c4508b445d3d80e4ac7d83ac2df1e0c3e23062ee382e09489656731f2c9",
+              "verified_at": "2026-12-23T03:01:14.843775+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Central District dự kiến bàn giao vào quý 4/2028, cùng thời điểm các công trình giao thông hoàn chỉnh.",
+          "source_urls": [
+            "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Chủ đầu tư cho biết, Central District dự kiến bàn giao vào quý 4/2028, cùng thời điểm hàng loạt công trình giao thông đã hoàn chỉnh, tạo cú hích gia tăng giá trị rất lớn cho dự án.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+              "snippet": "Chủ đầu tư cho biết, Central District dự kiến bàn giao vào quý 4/2028, cùng thời điểm hàng loạt công trình giao thông đã hoàn chỉnh, tạo cú hích gia tăng giá trị rất lớn cho dự án.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+              "page_sha256": "8e94ac73eb176f7c95191c3d0aeccc87100347e375722a2b3f08bdd11606aebe",
+              "snippet_sha256": "fafac7fc858f84f211230fb28537e5f1e2512b0f3a5bbbb05a488f2473b7a3cf",
+              "verified_at": "2026-12-23T03:01:14.843775+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Khách hàng được hỗ trợ vay đến 70% hợp đồng với lãi suất 0% trong 24 tháng, sau khi nhận nhà cố định 6,9% trong 12 tháng và ân hạn nợ gốc 36 tháng.",
+          "source_urls": [
+            "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Khách hàng còn được hưởng nhiều ưu đãi như vay đến 70% hợp đồng với lãi suất 0% trong 24 tháng, sau khi nhận nhà tiếp tục cố định chỉ 6,9% trong 12 tháng, ân hạn nợ gốc 36 tháng cùng nhiều ưu đãi bất ngờ sẽ công bố trong sự kiện.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+              "snippet": "Khách hàng còn được hưởng nhiều ưu đãi như vay đến 70% hợp đồng với lãi suất 0% trong 24 tháng, sau khi nhận nhà tiếp tục cố định chỉ 6,9% trong 12 tháng, ân hạn nợ gốc 36 tháng cùng nhiều ưu đãi bất ngờ sẽ công bố trong sự kiện.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+              "page_sha256": "8e94ac73eb176f7c95191c3d0aeccc87100347e375722a2b3f08bdd11606aebe",
+              "snippet_sha256": "b016a405001d6591fc9130872efdebbd9db504bc34e85f63351dea72b02f89d5",
+              "verified_at": "2026-12-23T03:01:14.843775+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh khan hiếm nguồn cung nhà liền thổ tại TP.HCM khi đặt cạnh quy mô phát triển và hệ thống hạ tầng chiến lược của dự án One Era. Đồng thời, văn bản tổng hợp chi tiết các mốc thời gian bàn giao, đối tác quốc tế và chính sách tài chính hỗ trợ khách hàng mà không đưa ra dự báo chủ quan.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-12-23T03:01:14.844550+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "0",
+        "12",
+        "2028",
+        "24",
+        "3",
+        "36",
+        "4",
+        "50",
+        "6,9",
+        "70"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-23T03:01:16.852570+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 390,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1798,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/one-era-chinh-thuc-gioi-thieu-phan-khu-central-district-185261222221302137.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-23 10:01"
+    },
+    "published_at": "2026-12-23T03:01:16.852570+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
