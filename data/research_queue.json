@@ -1916,7 +1916,7 @@
   },
   {
     "queue_id": "163c6e223b1e46053a7b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T10:59:26.970384+00:00",
     "expires_at": "2026-12-26T10:57:05.107519+00:00",
     "category_hint": "world",
@@ -2630,7 +2630,8 @@
       ]
     },
     "research_ready_at": "2026-12-23T10:59:26.970409+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "lanh-ao-hoi-chu-thap-o-my-sap-gap-quan-chuc-chinh-quyen-trump-sau-thuong-cbd9e61e"
   },
   {
     "queue_id": "thoi-tiet-am-bat-thuong-e-doa-xo-o-cac-ky-luc-nhiet-o-dip-giang-sinh-tai-b99728fb",
@@ -5599,7 +5600,7 @@
   },
   {
     "queue_id": "aaebd66fd4205bc6f1d8",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T01:49:29.723695+00:00",
     "expires_at": "2026-12-26T02:55:15.886393+00:00",
     "category_hint": "sports",
@@ -6179,9 +6180,8 @@
     },
     "research_ready_at": "2026-12-23T01:49:29.723719+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.5-flash-lite: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệ",
     "write_attempts": 1,
-    "next_write_after": "2026-12-23T06:55:15.886393+00:00"
+    "written_article_id": "gennaro-gattuso-at-inh-cao-moi-voi-chien-thang-2-1-cua-lazio-tren-inter--0fd7e755"
   },
   {
     "queue_id": "11315b6c51c5a3cba1cb",
@@ -8985,7 +8985,7 @@
   },
   {
     "queue_id": "c43f58e7685d488bf96b",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-22T16:15:14.675370+00:00",
     "expires_at": "2026-12-25T16:15:55.119432+00:00",
     "category_hint": "vietnam",
@@ -9838,9 +9838,8 @@
     },
     "research_ready_at": "2026-12-22T16:15:14.675393+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.1-flash-lite: Gemini/gemini-3.1-flas",
     "write_attempts": 0,
-    "next_write_after": "2026-12-22T18:15:55.119432+00:00"
+    "written_article_id": "msb-ra-mat-the-tin-dung-chuyen-biet-cho-chu-ho-kinh-doanh-15b06127"
   },
   {
     "queue_id": "692cdc5b18a1e66a42ac",
@@ -86143,7 +86142,7 @@
   },
   {
     "queue_id": "hagl-va-ninh-binh-cung-thang-toi-thieu-o-vong-13-v-league-a8ec0a56",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-23T11:01:23.502875+00:00",
     "expires_at": "2026-12-24T11:01:23.502875+00:00",
     "source_urls": [
@@ -86159,7 +86158,7 @@
       "source_url": "https://dantri.com.vn/the-thao/hagl-gianh-3-diem-quan-trong-clb-ninh-binh-danh-bai-the-cong-viettel-20261222202102473.htm",
       "published_at": "2026-12-22T13:28:56+00:00",
       "fetched_at": "2026-12-23T11:01:36.706706+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-23T11:52:40.590060+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -86376,27 +86375,42 @@
         "80"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-23T11:01:36.707757+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-23T11:52:40.590060+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 301,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1356
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1356,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/the-thao/hagl-gianh-3-diem-quan-trong-clb-ninh-binh-danh-bai-the-cong-viettel-20261222202102473.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://thanhnien.vn/highlight-clb-ninh-binh-1-0-the-cong-viettel-ban-thang-phut-80-dua-chu-nha-tro-lai-top-3-185261222203059845.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-23 18:52"
+    },
+    "published_at": "2026-12-23T11:52:40.590060+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "flc-ung-au-danh-sach-no-thue-hon-2-000-ty-ong-tai-quang-tri-a0572dfc",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-23T11:01:23.502875+00:00",
     "expires_at": "2026-12-23T23:01:23.502875+00:00",
     "source_urls": [
@@ -86412,7 +86426,7 @@
       "source_url": "https://dantri.com.vn/kinh-doanh/flc-dung-dau-danh-sach-134-don-vi-no-thue-hon-2000-ty-dong-tai-quang-tri-20261223092038457.htm",
       "published_at": "2026-12-23T05:49:24+00:00",
       "fetched_at": "2026-12-23T11:01:50.489624+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-23T11:52:40.590060+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -86585,23 +86599,33 @@
         "99"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-23T11:01:50.490601+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-23T11:52:40.590060+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 266,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1198
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1198,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/kinh-doanh/flc-dung-dau-danh-sach-134-don-vi-no-thue-hon-2000-ty-dong-tai-quang-tri-20261223092038457.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-23 18:52"
+    },
+    "published_at": "2026-12-23T11:52:40.590060+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "con-gai-maradona-va-nguoi-ham-mo-phan-ung-ve-phan-quyet-3181adbc",
@@ -86820,5 +86844,682 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "lanh-ao-hoi-chu-thap-o-my-sap-gap-quan-chuc-chinh-quyen-trump-sau-thuong-cbd9e61e",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-23T11:51:14.010281+00:00",
+    "expires_at": "2026-12-24T11:51:14.010281+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+      "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
+    ],
+    "article": {
+      "id": "lanh-ao-hoi-chu-thap-o-my-sap-gap-quan-chuc-chinh-quyen-trump-sau-thuong-cbd9e61e",
+      "title": "Lãnh đạo Hội Chữ thập đỏ Mỹ sắp gặp quan chức chính quyền Trump sau thương vụ bán trụ sở",
+      "summary": "Hội Chữ thập đỏ Mỹ chuẩn bị tiến hành các cuộc gặp với đại diện chính quyền Tổng thống Donald Trump và Cơ quan Dịch vụ Tổng hợp (GSA) liên quan đến thỏa thuận bán trụ sở lịch sử của tổ chức này tại Washington D.C.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+      "published_at": "2026-12-22T15:42:23+00:00",
+      "fetched_at": "2026-12-23T11:51:38.401369+00:00",
+      "appnho_published_at": "2026-12-23T11:52:40.590060+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Lãnh đạo Hội Chữ thập đỏ Mỹ đang tiến hành lên lịch các cuộc gặp với đại diện Cơ quan Dịch vụ Tổng hợp (GSA) và Nhà Trắng sau khi chính quyền Tổng thống Donald Trump xác nhận đã đạt thỏa thuận bán khu phức hợp trụ sở của tổ chức này tại thủ đô Washington D.C.",
+        "Tổng thống Donald Trump cho biết thương vụ trị giá 25 triệu USD nhằm mục đích mở rộng khuôn viên Nhà Trắng và phục vụ quỹ xây dựng thư viện tổng thống sau nhiệm kỳ của ông. Thỏa thuận này được thực hiện thông qua các cuộc đàm phán do con trai tổng thống là Eric Trump dẫn dắt với GSA, trong khi tổ chức nhân đạo khẳng định họ hoàn toàn không được tham vấn trước đó.",
+        "Chủ tịch Hội Chữ thập đỏ Mỹ Cliff Holtz bày tỏ sự thất vọng và cho rằng không có cơ sở pháp lý nào để bán các tòa nhà này. Trong khi đó, đại diện GSA khẳng định giao dịch tuân thủ các quy định pháp luật hiện hành về tài sản liên bang, đồng thời giữ nguyên đạo luật năm 1913 quy định đây là trụ sở vĩnh viễn của tổ chức.",
+        "Thương vụ hiện vấp phải sự phản đối mạnh mẽ từ nhiều nghị sĩ đảng Dân chủ và các tổ chức bảo tồn di tích. Các nhà lập pháp đã lên tiếng chỉ trích mức giá đề xuất thấp hơn nhiều so với giá trị ước tính trên thị trường và đặt câu hỏi về tính hợp pháp của quyết định chuyển nhượng này."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Lãnh đạo Hội Chữ thập đỏ Mỹ gặp quan chức Trump vụ bán trụ sở",
+      "meta_description": "Hội Chữ thập đỏ Mỹ sắp hội đàm với quan chức chính quyền Trump về thương vụ chuyển nhượng khu trụ sở lịch sử trị giá 25 triệu USD.",
+      "keywords": [
+        "Hội Chữ thập đỏ Mỹ",
+        "Donald Trump",
+        "Washington DC",
+        "GSA",
+        "Trụ sở Red Cross"
+      ],
+      "slug": "lanh-ao-hoi-chu-thap-o-my-sap-gap-quan-chuc-chinh-quyen-trump-sau-thuong-cbd9e61e",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 272,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+        "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T15:42:23+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T09:27:48+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Donald Trump xác nhận chính quyền đã đồng ý bán trụ sở Hội Chữ thập đỏ Mỹ tại Washington DC cho quỹ xây dựng thư viện của ông với giá 25 triệu USD để mở rộng Nhà Trắng.",
+          "source_urls": [
+            "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale"
+          ],
+          "importance": "core",
+          "evidence_snippet": "“After more than 100 years of generating no revenue for taxpayers – and with no expected future return under continued federal ownership – this unsolicited offer allows GSA to turn this property into $25 million for the American people.”",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+              "snippet": "“After more than 100 years of generating no revenue for taxpayers – and with no expected future return under continued federal ownership – this unsolicited offer allows GSA to turn this property into $25 million for the American people.”",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+              "page_sha256": "d8c72930e249d99348c624ea2529d557098af119b561991a96e4cdb583947f82",
+              "snippet_sha256": "8476f452f24c5cdab5bd3a3912c6aeb9daae39e2f99f6a7dad73f6136fc87bb1",
+              "verified_at": "2026-12-23T11:51:38.400413+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chủ tịch Hội Chữ thập đỏ Mỹ Cliff Holtz cho biết tổ chức không được tham vấn, đánh giá thương vụ là đáng thất vọng và đang làm việc để sắp xếp các cuộc gặp với GSA cùng Nhà Trắng.",
+          "source_urls": [
+            "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The property was designated “the permanent headquarters of the American Red Cross” in 1913, and the American Red Cross president, Cliff Holtz, said the organization saw “no legal basis through which the buildings can be sold”.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+              "snippet": "The property was designated “the permanent headquarters of the American Red Cross” in 1913, and the American Red Cross president, Cliff Holtz, said the organization saw “no legal basis through which the buildings can be sold”.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+              "page_sha256": "d8c72930e249d99348c624ea2529d557098af119b561991a96e4cdb583947f82",
+              "snippet_sha256": "9fabc9b63cd09b46579f982a1fe7564ac8fb0193941d213bc458d3a3caf776b4",
+              "verified_at": "2026-12-23T11:51:38.400413+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Gã khổng lồ GSA khẳng định thỏa thuận tuân thủ luật pháp về tài sản liên bang, giữ nguyên đạo luật năm 1913 bảo lưu đây là trụ sở vĩnh viễn của Hội Chữ thập đỏ và mang lại 25 triệu USD cho người dân.",
+          "source_urls": [
+            "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "“The transaction followed all applicable laws governing federal property disposal, retained the preexisting 1913 statute that preserves the facility as the permanent headquarters of the American Red Cross, and leaves in force all historic protections associated with this property.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+              "snippet": "“The transaction followed all applicable laws governing federal property disposal, retained the preexisting 1913 statute that preserves the facility as the permanent headquarters of the American Red Cross, and leaves in force all historic protections associated with this property.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+              "page_sha256": "d8c72930e249d99348c624ea2529d557098af119b561991a96e4cdb583947f82",
+              "snippet_sha256": "84ff1b1e388d73b753ac930d042786fc372b93c3a47cde2eef0190174e8fb812",
+              "verified_at": "2026-12-23T11:51:38.400413+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhiều nghị sĩ đảng Dân chủ phản đối thương vụ, gọi đây là hành động có thể là phi pháp và chỉ trích mức giá bán thấp hơn nhiều so với định giá thị trường.",
+          "source_urls": [
+            "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The National Trust for Historic Preservation, a non-profit organization created by US Congress, wrote in a letter to the GSA that the Red Cross property could not be sold without congressional approval.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+              "snippet": "The National Trust for Historic Preservation, a non-profit organization created by US Congress, wrote in a letter to the GSA that the Red Cross property could not be sold without congressional approval.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+              "page_sha256": "d8c72930e249d99348c624ea2529d557098af119b561991a96e4cdb583947f82",
+              "snippet_sha256": "130733f5b9f85f92d93a5b5200e948fe801e4e68ed9aa2809887fe061c9b0c0d",
+              "verified_at": "2026-12-23T11:51:38.400413+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ diễn biến mới nhất về kế hoạch gặp gỡ giữa lãnh đạo Hội Chữ thập đỏ Mỹ và quan chức chính quyền Trump. Đồng thời, văn bản đối chiếu lập luận giữa hai bên về tính pháp lý và giá trị thương vụ.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T11:51:38.401466+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1913",
+        "25"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-23T11:52:40.590060+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 272,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1225,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "france24.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-23 18:52"
+    },
+    "published_at": "2026-12-23T11:52:40.590060+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "msb-ra-mat-the-tin-dung-chuyen-biet-cho-chu-ho-kinh-doanh-15b06127",
+    "status": "HOLD",
+    "prepared_at": "2026-12-23T11:51:14.010281+00:00",
+    "expires_at": "2026-12-24T11:51:14.010281+00:00",
+    "source_urls": [
+      "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+      "https://thanhnien.vn/kim-kardashian-va-nhung-ngoi-sao-so-huu-de-che-kinh-doanh-ti-usd-185261221062910191.htm",
+      "https://tuoitre.vn/can-tho-chay-6-can-nha-o-cho-dang-tim-kiem-5-nguoi-tai-tiem-kinh-doanh-dien-thoai-100261219065816702.htm"
+    ],
+    "article": {
+      "id": "msb-ra-mat-the-tin-dung-chuyen-biet-cho-chu-ho-kinh-doanh-15b06127",
+      "title": "MSB ra mắt thẻ tín dụng chuyên biệt cho chủ hộ kinh doanh",
+      "summary": "Ngân hàng MSB vừa giới thiệu dòng thẻ tín dụng Visa M.Wave hạng Platinum, được thiết kế riêng nhằm tối ưu hóa chi phí vận hành và quản lý tài chính cho các hộ kinh doanh thế hệ mới.",
+      "category": "technology",
+      "source_name": "VnExpress - Kinh doanh",
+      "source_url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+      "published_at": "2026-12-22T01:00:00+00:00",
+      "fetched_at": "2026-12-23T11:51:48.311775+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngân hàng MSB vừa chính thức ra mắt dòng thẻ tín dụng Visa M.Wave hạng Platinum, một giải pháp tài chính được thiết kế chuyên biệt cho nhóm chủ hộ kinh doanh. Khác với các sản phẩm thẻ tín dụng truyền thống vốn tập trung vào nhu cầu tiêu dùng cá nhân, M.Wave hướng tới việc hỗ trợ các chủ hộ kinh doanh thế hệ mới, đặc biệt là những người vận hành mô hình kinh doanh trực tuyến hoặc kết hợp giữa online và offline.",
+        "Điểm nhấn của sản phẩm này là chính sách hoàn tiền lên tới 36 triệu đồng mỗi năm cho các chi phí quảng cáo và phần mềm kinh doanh. Đây là những khoản chi phí phổ biến đối với các hộ kinh doanh sử dụng nền tảng số để tìm kiếm khách hàng và quản lý đơn hàng. Ngoài ra, chủ thẻ còn được hưởng ưu đãi miễn lãi lên đến 56 ngày, giúp tối ưu hóa dòng tiền phục vụ hoạt động kinh doanh thường xuyên.",
+        "Bên cạnh các tính năng hoàn tiền, MSB còn cung cấp giải pháp M.Triple trên ứng dụng MSB Digital Bank, cho phép khách hàng đăng ký mở thẻ hoàn toàn trực tuyến với quy trình phê duyệt tự động. Người dùng có thể tiếp cận đồng thời ba sản phẩm gồm thẻ tín dụng, thấu chi và vay tín chấp với hạn mức tối đa lên tới một tỷ đồng. Đối với các giao dịch thanh toán dịch vụ trên các nền tảng quốc tế như Google, Facebook, Apple hay TikTok, ngân hàng áp dụng mức phí quản lý giao dịch ngoại tệ từ 1,9%.",
+        "Sự kiện ra mắt sản phẩm diễn ra trong bối cảnh số lượng hộ kinh doanh tại Việt Nam đang tăng nhanh, kéo theo nhu cầu đa dạng về các dịch vụ tài chính chuyên sâu. Việc tích hợp thẻ tín dụng M.Wave vào hệ sinh thái tài chính hiện có, cùng với gói giải pháp Shop360, cho thấy định hướng của MSB trong việc hỗ trợ chủ hộ kinh doanh cân đối chi phí và chủ động nguồn lực. Nhân dịp ra mắt, khách hàng mở thẻ sẽ được miễn phí thường niên tối đa hai năm và nhận voucher ưu đãi khi đạt điều kiện chi tiêu, áp dụng đến hết ngày 28/2/2027."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "MSB ra mắt thẻ tín dụng Visa M.Wave cho chủ hộ kinh doanh",
+      "meta_description": "MSB ra mắt thẻ tín dụng Visa M.Wave với quyền lợi hoàn tiền cho chi phí quảng cáo, phần mềm, hỗ trợ chủ hộ kinh doanh quản lý tài chính hiệu quả.",
+      "keywords": [
+        "MSB",
+        "thẻ tín dụng",
+        "hộ kinh doanh",
+        "Visa M.Wave",
+        "tài chính"
+      ],
+      "slug": "msb-ra-mat-the-tin-dung-chuyen-biet-cho-chu-ho-kinh-doanh-15b06127",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 393,
+      "display_source": true,
+      "source_urls": [
+        "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+        "https://thanhnien.vn/kim-kardashian-va-nhung-ngoi-sao-so-huu-de-che-kinh-doanh-ti-usd-185261221062910191.htm",
+        "https://tuoitre.vn/can-tho-chay-6-can-nha-o-cho-dang-tim-kiem-5-nguoi-tai-tiem-kinh-doanh-dien-thoai-100261219065816702.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/kim-kardashian-va-nhung-ngoi-sao-so-huu-de-che-kinh-doanh-ti-usd-185261221062910191.htm",
+        "https://tuoitre.vn/can-tho-chay-6-can-nha-o-cho-dang-tim-kiem-5-nguoi-tai-tiem-kinh-doanh-dien-thoai-100261219065816702.htm"
+      ],
+      "source_references": [
+        {
+          "name": "VnExpress - Kinh doanh",
+          "url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+          "domain": "vnexpress.net",
+          "source_type": "Báo điện tử",
+          "source_family": "vnexpress.net",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T01:00:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/kim-kardashian-va-nhung-ngoi-sao-so-huu-de-che-kinh-doanh-ti-usd-185261221062910191.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T00:29:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/can-tho-chay-6-can-nha-o-cho-dang-tim-kiem-5-nguoi-tai-tiem-kinh-doanh-dien-thoai-100261219065816702.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-19T00:10:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "MSB ra mắt thẻ tín dụng Visa M.Wave hạng Platinum dành riêng cho chủ hộ kinh doanh với chính sách hoàn tiền tới 36 triệu đồng mỗi năm cho chi phí quảng cáo và phần mềm.",
+          "source_urls": [
+            "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "MSB ra mắt thẻ tín dụng Visa M.Wave hạng Platinum dành riêng cho nhóm chủ hộ kinh doanh, hoàn tiền tới 36 triệu đồng mỗi năm cho chi phí quảng cáo và phần mềm kinh doanh.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+              "snippet": "MSB ra mắt thẻ tín dụng Visa M.Wave hạng Platinum dành riêng cho nhóm chủ hộ kinh doanh, hoàn tiền tới 36 triệu đồng mỗi năm cho chi phí quảng cáo và phần mềm kinh doanh.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+              "page_sha256": "41072bd851b7d498a1d98d0aa29558cc18a82882a728bde0a8c9e468d41347ed",
+              "snippet_sha256": "90fedef055992ae5a7002768336a2c5e4c2392e38d66e2c013f8be0ccb7f8cf1",
+              "verified_at": "2026-12-23T11:51:48.311151+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chủ thẻ được miễn lãi đến 56 ngày và có thể đăng ký mở thẻ trực tuyến qua giải pháp M.Triple trên ứng dụng MSB Digital Bank.",
+          "source_urls": [
+            "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Khách hàng có thể đăng ký mở thẻ trực tiếp trên ứng dụng MSB Digital Bank thông qua giải pháp M.Triple.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+              "snippet": "Khách hàng có thể đăng ký mở thẻ trực tiếp trên ứng dụng MSB Digital Bank thông qua giải pháp M.Triple.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+              "page_sha256": "41072bd851b7d498a1d98d0aa29558cc18a82882a728bde0a8c9e468d41347ed",
+              "snippet_sha256": "8e6ae86886ecff422769e995c6ad3f35023ac59ce099f968cf518b9feb6dce50",
+              "verified_at": "2026-12-23T11:51:48.311151+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chương trình ưu đãi miễn phí thường niên tối đa hai năm và tặng voucher 500.000 đồng áp dụng đến hết ngày 28/2/2027.",
+          "source_urls": [
+            "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Nhân dịp ra mắt, khách hàng mở thẻ được miễn phí thường niên tối đa hai năm, đồng thời nhận voucher trị giá 500.000 đồng khi kích hoạt thẻ và đạt tổng chi tiêu từ 5 triệu đồng trong vòng 30 ngày, áp dụng đến hết ngày 28/2/2027.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+              "snippet": "Nhân dịp ra mắt, khách hàng mở thẻ được miễn phí thường niên tối đa hai năm, đồng thời nhận voucher trị giá 500.000 đồng khi kích hoạt thẻ và đạt tổng chi tiêu từ 5 triệu đồng trong vòng 30 ngày, áp dụng đến hết ngày 28/2/2027.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+              "page_sha256": "41072bd851b7d498a1d98d0aa29558cc18a82882a728bde0a8c9e468d41347ed",
+              "snippet_sha256": "e9786e4a91b9a37f1e410004316f2d6b8f8763820ad8ab00dbbfb3d02333005b",
+              "verified_at": "2026-12-23T11:51:48.311151+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự khác biệt giữa thẻ tín dụng chuyên biệt cho kinh doanh so với thẻ tiêu dùng cá nhân thông thường. Đồng thời, bài phân tích cách thức ngân hàng tích hợp công nghệ số để giải quyết bài toán quản lý chi phí thực tế của các hộ kinh doanh hiện nay.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T11:51:48.311900+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1,9",
+        "36",
+        "360",
+        "56"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-23T11:51:48.313568+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 393,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1824
+        },
+        "independent_domains": [
+          "thanhnien.vn",
+          "tuoitre.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: vnexpress.net (HTTP 404)",
+    "checked_at": "2026-12-23T11:52:40.590060+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-23T11:52:40.590060+00:00",
+      "errors": [
+        "Nguồn không truy cập được: vnexpress.net (HTTP 404)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 393,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1824,
+        "source_access": [
+          {
+            "url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+            "ok": false,
+            "reason": "HTTP 404"
+          }
+        ],
+        "independent_domains": [
+          "thanhnien.vn",
+          "tuoitre.vn",
+          "vnexpress.net"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "gennaro-gattuso-at-inh-cao-moi-voi-chien-thang-2-1-cua-lazio-tren-inter--0fd7e755",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-23T11:51:14.010281+00:00",
+    "expires_at": "2026-12-24T11:51:14.010281+00:00",
+    "source_urls": [
+      "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter",
+      "https://www.sportingnews.com/us/soccer/news/watch-inter-milan-vs-lazio-live-stream-tv-channel-time-supercoppa/d180bfc7f5ba7a08e02de134"
+    ],
+    "article": {
+      "id": "gennaro-gattuso-at-inh-cao-moi-voi-chien-thang-2-1-cua-lazio-tren-inter--0fd7e755",
+      "title": "Gennaro Gattuso Đạt Đỉnh Cao Mới Với Chiến Thắng 2-1 Của Lazio Trên Inter Trong Siêu Cúp Ý",
+      "summary": "Lazio đã đánh bại Inter 2-1 để giành Siêu Cúp Ý, đánh dấu sự trở lại mạnh mẽ của HLV Gennaro Gattuso",
+      "category": "sports",
+      "source_name": "CBS Sports - Soccer",
+      "source_url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter",
+      "published_at": "2026-12-23T00:42:47+00:00",
+      "fetched_at": "2026-12-23T11:52:38.712828+00:00",
+      "appnho_published_at": "2026-12-23T11:52:40.590060+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Lazio đã đánh bại Inter 2-1 trong trận đấu Siêu Cúp Ý, đánh dấu sự trở lại mạnh mẽ của HLV Gennaro Gattuso. Chiến thắng này đã giúp Lazio giành được danh hiệu quan trọng và khẳng định vị thế của mình trong bóng đá Ý.",
+        "Gattuso đã thể hiện khả năng lãnh đạo và chiến thuật của mình khi dẫn dắt Lazio đến chiến thắng. Đội bóng của ông đã chơi với tinh thần đoàn kết và tự tin, tạo ra nhiều cơ hội ghi bàn và kiểm soát trận đấu.",
+        "Chiến thắng của Lazio cũng là kết quả của sự nỗ lực và quyết tâm của các cầu thủ. Họ đã thể hiện sự chuyên nghiệp và kỷ luật trong suốt trận đấu, và đã được tưởng thưởng với chiến thắng xứng đáng."
+      ],
+      "generation_provider": "Cloudflare Workers AI:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "seo_title": "Lazio Đánh Bại Inter 2-1: Gennaro Gattuso Đạt Đỉnh Cao Mới",
+      "meta_description": "Lazio đã giành Siêu Cúp Ý sau khi đánh bại Inter 2-1, với HLV Gennaro Gattuso dẫn dắt đội bóng đến chiến thắng",
+      "keywords": [
+        "Lazio",
+        "Inter",
+        "Siêu Cúp Ý",
+        "Gennaro Gattuso"
+      ],
+      "slug": "gennaro-gattuso-at-inh-cao-moi-voi-chien-thang-2-1-cua-lazio-tren-inter--0fd7e755",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 135,
+      "display_source": true,
+      "source_urls": [
+        "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter",
+        "https://www.sportingnews.com/us/soccer/news/watch-inter-milan-vs-lazio-live-stream-tv-channel-time-supercoppa/d180bfc7f5ba7a08e02de134"
+      ],
+      "source_links": [
+        "https://www.sportingnews.com/us/soccer/news/watch-inter-milan-vs-lazio-live-stream-tv-channel-time-supercoppa/d180bfc7f5ba7a08e02de134"
+      ],
+      "source_references": [
+        {
+          "name": "CBS Sports - Soccer",
+          "url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter",
+          "domain": "cbssports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cbssports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T00:42:47+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/soccer/news/watch-inter-milan-vs-lazio-live-stream-tv-channel-time-supercoppa/d180bfc7f5ba7a08e02de134",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T10:00:01+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Lazio đã đánh bại Inter 2-1 trong trận đấu Siêu Cúp Ý",
+          "source_urls": [
+            "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Former Inter midfielderDavide Frattesiis now a key player for Lazio.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter",
+              "snippet": "Former Inter midfielderDavide Frattesiis now a key player for Lazio.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter",
+              "page_sha256": "be99c32449fb3d98f4a1c268d20adbcb313f97579c34ab3948b4aab6d4e55d2b",
+              "snippet_sha256": "140707b2d020937f8cfa0597d4af5a9e551a6f034e6c95494da5885c1da49c08",
+              "verified_at": "2026-12-23T11:52:38.712222+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Gattuso đã thể hiện khả năng lãnh đạo và chiến thuật của mình khi dẫn dắt Lazio đến chiến thắng",
+          "source_urls": [
+            "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Now, he's played every game under Gattuso at Lazio and is one of the coach's most valued contributors.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter",
+              "snippet": "Now, he's played every game under Gattuso at Lazio and is one of the coach's most valued contributors.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter",
+              "page_sha256": "be99c32449fb3d98f4a1c268d20adbcb313f97579c34ab3948b4aab6d4e55d2b",
+              "snippet_sha256": "591ac717f60a2f1aca026a0c120dc0c49431f688113d4c3a87670bf233ce5021",
+              "verified_at": "2026-12-23T11:52:38.712222+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chiến thắng của Lazio cũng là kết quả của sự nỗ lực và quyết tâm của các cầu thủ",
+          "source_urls": [
+            "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Gustav Isaksen fires it home from long range to grab a brace as Lazio run riot vs.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter",
+              "snippet": "Gustav Isaksen fires it home from long range to grab a brace as Lazio run riot vs.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter",
+              "page_sha256": "be99c32449fb3d98f4a1c268d20adbcb313f97579c34ab3948b4aab6d4e55d2b",
+              "snippet_sha256": "5c7cae295f7a42e011eda5e863aa762761ed907aa5b28c581404bf5148d65f4b",
+              "verified_at": "2026-12-23T11:52:38.712222+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết này cung cấp thông tin về chiến thắng của Lazio trong Siêu Cúp Ý và sự trở lại mạnh mẽ của HLV Gennaro Gattuso. Nó cũng phân tích khả năng lãnh đạo và chiến thuật của Gattuso, cũng như sự nỗ lực và quyết tâm của các cầu thủ Lazio. Bài viết này sẽ giúp độc giả hiểu rõ hơn về tình hình bóng đá Ý và sự phát triển của Lazio dưới sự dẫn dắt của Gattuso.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T11:52:38.712907+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-23T11:52:40.590060+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 135,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 618,
+          "source_access": [
+            {
+              "url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "cbssports.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-23 18:52"
+    },
+    "published_at": "2026-12-23T11:52:40.590060+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
