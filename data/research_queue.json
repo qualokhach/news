@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "a0adf8c3cd46349bad5a",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T01:49:34.609990+00:00",
     "expires_at": "2026-12-26T01:46:24.893895+00:00",
     "category_hint": "technology",
@@ -582,11 +582,12 @@
       ]
     },
     "research_ready_at": "2026-12-23T01:49:34.610012+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nasa-len-lich-i-bo-ngoai-khong-gian-khan-cap-e-sua-he-thong-lam-mat-tram-bc38aad9"
   },
   {
     "queue_id": "2767bdacf0f0dc6c1cec",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T01:49:33.258562+00:00",
     "expires_at": "2026-12-26T01:46:24.893895+00:00",
     "category_hint": "world",
@@ -1210,11 +1211,12 @@
       ]
     },
     "research_ready_at": "2026-12-23T01:49:33.258582+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "thoi-tiet-am-bat-thuong-e-doa-xo-o-cac-ky-luc-nhiet-o-dip-giang-sinh-tai-b99728fb"
   },
   {
     "queue_id": "e123fd394bcde5136779",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-23T01:49:32.772391+00:00",
     "expires_at": "2026-12-26T01:46:24.893895+00:00",
     "category_hint": "world",
@@ -1888,7 +1890,8 @@
       ]
     },
     "research_ready_at": "2026-12-23T01:49:32.772414+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "em-bao-luc-kinh-hoang-ben-ngoai-san-villa-park-va-hanh-trinh-ieu-tra-ba--94ad7eb1"
   },
   {
     "queue_id": "596f81feea48acee821d",
@@ -87598,5 +87601,637 @@
     },
     "published_at": "2026-12-19T15:12:59.307595+00:00",
     "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "nasa-len-lich-i-bo-ngoai-khong-gian-khan-cap-e-sua-he-thong-lam-mat-tram-bc38aad9",
+    "status": "READY",
+    "prepared_at": "2026-12-23T01:50:03.711073+00:00",
+    "expires_at": "2026-12-24T01:50:03.711073+00:00",
+    "source_urls": [
+      "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+      "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
+    ],
+    "article": {
+      "id": "nasa-len-lich-i-bo-ngoai-khong-gian-khan-cap-e-sua-he-thong-lam-mat-tram-bc38aad9",
+      "title": "NASA lên lịch đi bộ ngoài không gian khẩn cấp để sửa hệ thống làm mát trạm ISS",
+      "summary": "Các phi hành gia trên Trạm Vũ trụ Quốc tế sẽ tiến hành từ hai đến ba đợt đi bộ ngoài không gian khẩn cấp trong tuần tới để khôi phục vòng làm mát chính Loop B sau sự cố ngừng hoạt động bất ngờ.",
+      "category": "technology",
+      "source_name": "NASA - News Releases",
+      "source_url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+      "published_at": "2026-12-22T21:57:06+00:00",
+      "fetched_at": "2026-12-23T01:50:13.381728+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cơ quan Hàng không và Vũ trụ Quốc gia Mỹ (NASA) vừa công bố kế hoạch thực hiện hai đến ba đợt đi bộ ngoài không gian khẩn cấp trên Trạm Vũ trụ Quốc tế (ISS) nhằm khôi phục vòng làm mát ngoài Loop B. Sự cố xảy ra khi vòng làm mát này bất ngờ ngừng hoạt động, buộc cơ quan quản lý phải nhanh chóng can thiệp để đảm bảo tính ổn định lâu dài cho trạm.",
+        "Trong thông báo cập nhật, NASA nhấn mạnh rằng toàn bộ phi hành đoàn hiện vẫn an toàn và trạm vũ trụ duy trì hoạt động ổn định nhờ vòng làm mát thứ hai là Loop A vẫn hoạt động bình thường. Tuy nhiên, việc khôi phục cả hai vòng làm mát là yếu tố then chốt để duy trì sự dự phòng an toàn, ngăn chặn nguy cơ quá nhiệt đối với các thiết bị phân phối điện.",
+        "Đợt đi bộ ngoài không gian đầu tiên được ấn định bắt đầu vào ngày 24 tháng 12. Phi hành gia NASA Anil Menon và phi hành gia Cơ quan Vũ trụ Canada Joshua Kutryk sẽ bước ra khỏi trạm để tháo dỡ các kết nối chất lỏng, cáp điện của máy bơm bị lỗi và lắp đặt cáp nhảy. Tiếp theo đó, các phi hành gia sẽ tiến hành tháo cụm bơm hỏng, lắp đặt máy bơm dự phòng mới và hoàn tất các thao tác kỹ thuật cần thiết trong các ngày tiếp theo."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "NASA lên lịch đi bộ ngoài không gian khẩn cấp sửa hệ thống làm mát ISS",
+      "meta_description": "NASA thông báo kế hoạch đi bộ ngoài không gian khẩn cấp trên Trạm Vũ trụ Quốc tế ISS sau khi vòng làm mát Loop B ngừng hoạt động.",
+      "keywords": [
+        "NASA",
+        "Trạm Vũ trụ Quốc tế",
+        "ISS",
+        "đi bộ ngoài không gian",
+        "vòng làm mát"
+      ],
+      "slug": "nasa-len-lich-i-bo-ngoai-khong-gian-khan-cap-e-sua-he-thong-lam-mat-tram-bc38aad9",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 254,
+      "display_source": true,
+      "source_urls": [
+        "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+        "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
+      ],
+      "source_links": [
+        "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue"
+      ],
+      "source_references": [
+        {
+          "name": "Ars Technica - All",
+          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+          "domain": "arstechnica.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "arstechnica.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T23:14:44+00:00"
+        },
+        {
+          "name": "NASA - News Releases",
+          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+          "domain": "nasa.gov",
+          "source_type": "Cơ quan khoa học",
+          "source_family": "nasa.gov",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T21:57:06+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Astronauts aboard the International Space Station will conduct two—or possibly even three—emergency spacewalks in orbit over the next week to restore one of the two primary cooling loops that regulate the facility’s temperature.",
+          "source_urls": [
+            "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Astronauts aboard the International Space Station will conduct two—or possibly even three—emergency spacewalks in orbit over the next week to restore one of the two primary cooling loops that regulate the facility’s temperature.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+              "snippet": "Astronauts aboard the International Space Station will conduct two—or possibly even three—emergency spacewalks in orbit over the next week to restore one of the two primary cooling loops that regulate the facility’s temperature.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+              "page_sha256": "d513b0446724ff554c690336e5bcf6e79426938ac3f7b87ed1a2ed199c721734",
+              "snippet_sha256": "2d22394a648dbdc9f2a170e392f71cf5a42788a5efd45b5c70d574152126635d",
+              "verified_at": "2026-12-23T01:50:13.381146+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Loop B unexpectedly stopped working on Monday.In an update published on Tuesday afternoon, NASA stressed that the astronauts on the station are safe and that the facility remains operational because the other external ammonia cooling loop, Loop A, is functioning fine.",
+          "source_urls": [
+            "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Loop B unexpectedly stopped working on Monday.In an update published on Tuesday afternoon, NASA stressed that the astronauts on the station are safe and that the facility remains operational because the other external ammonia cooling loop, Loop A, is functioning fine.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+              "snippet": "Loop B unexpectedly stopped working on Monday.In an update published on Tuesday afternoon, NASA stressed that the astronauts on the station are safe and that the facility remains operational because the other external ammonia cooling loop, Loop A, is functioning fine.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+              "page_sha256": "d513b0446724ff554c690336e5bcf6e79426938ac3f7b87ed1a2ed199c721734",
+              "snippet_sha256": "5707174a35a08af9281ea470755bfa641eaf5ccd216510e13637a81606b8f09e",
+              "verified_at": "2026-12-23T01:50:13.381146+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "First up are NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk, who will venture outside the station on Christmas Eve (December 24) to prepare the faulty pump for replacement.",
+          "source_urls": [
+            "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "First up are NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk, who will venture outside the station on Christmas Eve (December 24) to prepare the faulty pump for replacement.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+              "snippet": "First up are NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk, who will venture outside the station on Christmas Eve (December 24) to prepare the faulty pump for replacement.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+              "page_sha256": "d513b0446724ff554c690336e5bcf6e79426938ac3f7b87ed1a2ed199c721734",
+              "snippet_sha256": "7bdd7afe377e07ff1321585aa0d97bd9446a342985d653f8c4229aaaf7c48883",
+              "verified_at": "2026-12-23T01:50:13.381146+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ lịch trình chi tiết của các đợt đi bộ ngoài không gian khẩn cấp do NASA và Ars Technica ghi nhận. Đồng thời, nội dung phân tích rõ vai trò dự phòng của hệ thống làm mát và các bước kỹ thuật cụ thể mà phi hành đoàn phải thực hiện.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T01:50:13.381804+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-12-23T01:50:13.382732+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 254,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1122
+        },
+        "independent_domains": [
+          "arstechnica.com",
+          "nasa.gov"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "thoi-tiet-am-bat-thuong-e-doa-xo-o-cac-ky-luc-nhiet-o-dip-giang-sinh-tai-b99728fb",
+    "status": "READY",
+    "prepared_at": "2026-12-23T01:50:03.711073+00:00",
+    "expires_at": "2026-12-24T01:50:03.711073+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+      "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather"
+    ],
+    "article": {
+      "id": "thoi-tiet-am-bat-thuong-e-doa-xo-o-cac-ky-luc-nhiet-o-dip-giang-sinh-tai-b99728fb",
+      "title": "Thời tiết ấm bất thường đe dọa xô đổ các kỷ lục nhiệt độ dịp Giáng sinh tại Anh",
+      "summary": "Nhiều khu vực tại Vương quốc Anh có thể chứng kiến nhiệt độ Giáng sinh ấm kỷ lục do khối khí cận nhiệt đới tràn về, trong khi một số khu vực khác vẫn có khả năng đón Giáng sinh trắng.",
+      "category": "world",
+      "source_name": "BBC News - Top Stories",
+      "source_url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T01:32:25+00:00",
+      "fetched_at": "2026-12-23T01:50:19.829662+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Nhiều khu vực tại Vương quốc Anh đang trải qua tháng 12 ấm áp và có nguy cơ phá vỡ các kỷ lục nhiệt độ lâu năm trong dịp Giáng sinh và Giáng sinh Eve năm nay. Theo cơ quan khí tượng Met Office, nguyên nhân là do luồng không khí cận nhiệt đới xuất phát từ gần khu vực Azores bị hút vào đất nước bởi gió Tây Nam mạnh, đẩy nhiệt độ vượt xa mức trung bình theo mùa.",
+        "Gregory Wolverson, Phó kỹ sư trưởng dự báo tại Met Office, cho biết thời kỳ Giáng sinh năm nay dự kiến sẽ rất ấm áp ở nhiều nơi, đặc biệt là nhiệt độ tối thiểu vào ban đêm có khả năng phá vỡ kỷ lục. Tại Anh và xứ Wales, các mức nhiệt thấp nhất ghi nhận vào Ngày Giáng sinh trong quá khứ lần lượt là 12,4C và 11,6C thiết lập vào năm 2023, hiện đang đứng trước nguy cơ bị vượt qua.",
+        "Bên cạnh đó, các kỷ lục nhiệt độ ban ngày vào Ngày Giáng sinh Eve tại Scotland và Bắc Ireland cũng đang bị đe dọa. Bắc Ireland có thể vượt mức 14,4C ghi nhận năm 2024, trong khi kỷ lục 15,6C của Scotland thiết lập năm 1931 cũng có khả năng bị xô đổ. Một số khu vực thậm chí có thể chứng kiến nhiệt độ tăng cao hơn nữa do hiệu ứng phơn.",
+        "Tuy nhiên, thời tiết trong ngày Giáng sinh sẽ có sự phân hóa rõ rệt khi không khí lạnh di chuyển từ phía tây bắc vào cuối ngày. Trong khi miền nam và miền đông nước Anh tiếp tục duy trì điều kiện ấm áp, các trận mưa rào có thể chuyển thành tuyết hoặc mưa tuyết trên các vùng đồi núi ở Scotland, mang lại cơ hội xuất hiện một mùa Giáng sinh trắng."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Thoi tiet Anh am bat thuong co the pha vo ky luc nhiet do Giang sinh",
+      "meta_description": "Khối khí cận nhiệt đới tràn tới Vương quốc Anh khiến nhiệt độ dịp Giáng sinh tăng cao, đe dọa phá vỡ các kỷ lục nhiệt độ dài ngày.",
+      "keywords": [
+        "thời tiết Anh",
+        "nhiệt độ Giáng sinh",
+        "kỷ lục nhiệt độ",
+        "Met Office"
+      ],
+      "slug": "thoi-tiet-am-bat-thuong-e-doa-xo-o-cac-ky-luc-nhiet-o-dip-giang-sinh-tai-b99728fb",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 314,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T01:32:25+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T22:52:59+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Thời tiết ấm áp bất thường tại Anh có nguy cơ phá vỡ các kỷ lục nhiệt độ dài ngày trong dịp Giáng sinh và Giáng sinh Eve.",
+          "source_urls": [
+            "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Strong south-westerly winds will bring this mild air across the UK, with temperatures rising well above the seasonal average by Christmas Eve.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Strong south-westerly winds will bring this mild air across the UK, with temperatures rising well above the seasonal average by Christmas Eve.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "6a3475ab586c7dbf7699e36f87fbdcba8760e1fffe9ef5977d4889f4656e4b7b",
+              "snippet_sha256": "46c78702a43b323c3493b8063e3ed0b683797a4b112edaa1d08ccf51d4d820a2",
+              "verified_at": "2026-12-23T01:50:19.829172+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Gregory Wolverson từ Met Office cho biết không khí cận nhiệt đới từ gần Azores tràn vào khiến thời kỳ Giáng sinh trở nên rất ấm áp.",
+          "source_urls": [
+            "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Gregory Wolverson, deputy chief forecaster at the Met Office, said: \"The Christmas period is expected to be exceptionally mild for many parts of the UK as sub-tropical air originating from near the Azores is drawn across the country.\"",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Gregory Wolverson, deputy chief forecaster at the Met Office, said: \"The Christmas period is expected to be exceptionally mild for many parts of the UK as sub-tropical air originating from near the Azores is drawn across the country.\"",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "6a3475ab586c7dbf7699e36f87fbdcba8760e1fffe9ef5977d4889f4656e4b7b",
+              "snippet_sha256": "4a9cd07fc0e975c529d2a4ade557380d6ec50129efbc1be186bd8b7b9198e4f5",
+              "verified_at": "2026-12-23T01:50:19.829172+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các mức nhiệt tối thiểu thấp nhất ghi nhận vào Ngày Giáng sinh ở Anh và xứ Wales lần lượt là 12,4C và 11,6C thiết lập vào năm 2023.",
+          "source_urls": [
+            "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The highest minimum temperatures recorded for Christmas Day in England and Wales are 12.4C and 11.6C respectively, both set in 2023.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+              "snippet": "The highest minimum temperatures recorded for Christmas Day in England and Wales are 12.4C and 11.6C respectively, both set in 2023.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "6a3475ab586c7dbf7699e36f87fbdcba8760e1fffe9ef5977d4889f4656e4b7b",
+              "snippet_sha256": "fc938a0e9996e9fd9ce6856b9b1c1d317d5d079b0296d441dc7ceddeeecc415a",
+              "verified_at": "2026-12-23T01:50:19.829172+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh khí tượng dẫn đến hiện tượng nhiệt độ tăng cao bất thường tại Vương quốc Anh. Đồng thời, nội dung chỉ ra những mốc kỷ lục nhiệt độ trong quá khứ và sự phân hóa thời tiết giữa các vùng miền vào dịp Giáng sinh.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T01:50:19.829745+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "11,6",
+        "12,4",
+        "14,4",
+        "15,6",
+        "1931",
+        "2023",
+        "2024"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-23T01:50:19.830792+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 314,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1421
+        },
+        "independent_domains": [
+          "bbc.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "em-bao-luc-kinh-hoang-ben-ngoai-san-villa-park-va-hanh-trinh-ieu-tra-ba--94ad7eb1",
+    "status": "READY",
+    "prepared_at": "2026-12-23T01:50:03.711073+00:00",
+    "expires_at": "2026-12-24T01:50:03.711073+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+      "https://www.sportingnews.com/us/nfl/news/chiefs-patriots-live-score-highlights-monday-night-football/e148a19f46ecead547011ac6",
+      "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss"
+    ],
+    "article": {
+      "id": "em-bao-luc-kinh-hoang-ben-ngoai-san-villa-park-va-hanh-trinh-ieu-tra-ba--94ad7eb1",
+      "title": "Đêm bạo lực kinh hoàng bên ngoài sân Villa Park và hành trình điều tra ba năm",
+      "summary": "Nhìn lại vụ bạo lực bóng đá nghiêm trọng giữa cổ động viên Legia Warsaw và lực lượng cảnh sát bên ngoài sân Villa Park vào tháng 11 năm 2023, cùng công tác điều tra kéo dài ba năm qua.",
+      "category": "sports",
+      "source_name": "BBC News - Top Stories",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T01:39:26+00:00",
+      "fetched_at": "2026-12-23T01:50:28.518373+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trận đấu thuộc khuôn khổ Europa Conference League giữa Aston Villa và Legia Warsaw vào ngày 30 tháng 11 năm 2023 lẽ ra là một sự kiện bóng đá châu Âu bình thường, nhưng lại biến thành một trong những buổi tối tồi tệ nhất đối với lực lượng gìn giữ trật tự tại Birmingham. Khi đám đông cổ động viên đội khách tập trung tại bãi xe buýt đối diện khán đài Doug Ellis để nhận vé, tình hình nhanh chóng leo thang thành các cuộc đụng độ dữ dội và có tính toán nhằm vào lực lượng cảnh sát.",
+        "Cảnh sát Tây Midlands trước đó đã tỏ ra lo ngại về nguy cơ xảy ra sự cố sau vụ bạo lực từng diễn ra khi Legia Warsaw đối đầu với Leicester City hai năm trước đó, khiến nhiều sĩ quan bị thương và nhiều người bị bắt giữ. Vì lý do an ninh, câu lạc bộ Ba Lan chỉ được phân bổ 1.000 vé cho trận đấu này, bằng một nửa số lượng họ yêu cầu, điều từng khiến câu lạc bộ này chỉ trích Aston Villa vì hạn chế quyền tiếp cận của cổ động viên.",
+        "Trong suốt 90 phút bạo lực hỗn loạn, hàng trăm cảnh sát đã được huy động từ nhiều lực lượng khác nhau. Sĩ quan Andy Forbes thuộc Cảnh sát West Mercia đã bị thương nặng sau khi một quả pháo sáng rơi trúng người khiến quần áo bốc cháy, buộc anh phải lăn lộn trên mặt đất để dập lửa và sau đó phải nhập viện vì bỏng nhẹ cùng triệu chứng hít phải khói. Bên cạnh đó, một cảnh sát dắt chó nghiệp vụ tên Paul King cũng bị tấn công bằng thanh kim loại, trong khi chú chó nghiệp vụ Gus bị trúng cành cây. Tổng cộng có bốn cảnh sát, hai ngựa cảnh sát và hai chó nghiệp vụ bị thương trong sự cố này.",
+        "Bất chấp những bất ổn nghiêm trọng bên ngoài, trận đấu vẫn diễn ra bên trong sân vận động với chiến thắng 2-1 nghiêng về phía Aston Villa. Thách thức lớn nhất đối với lực lượng chức năng sau đó là xác định danh tính những kẻ có liên quan. Một nhóm sáu điều tra viên đã tham gia Chiến dịch Alindas, rà soát đoạn phim ghi lại sự việc và so sánh trang phục bị che mặt của những kẻ bạo loạn với quần áo của những nghi phạm bị tạm giữ để củng cố hồ sơ chuyển cho Cơ quan Công tố Hoàng gia.",
+        "Sau ba năm công tác điều tra và xử lý tỉ mỉ, Tòa án Crown Birmingham đã tuyên án treo đối với tám nam giới vì vai trò của họ trong vụ bạo lực. Trong khi đó, chú chó nghiệp vụ Gus sau đêm định mệnh tại Villa Park nay đã vượt qua kỳ thi để trở thành chó hỗ trợ lực lượng vũ trang, tiếp tục thực hiện các nhiệm vụ chuyên trách cùng cảnh sát."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Vu ba luc bong da ngoai san Villa Park va qua trinh dieu tra",
+      "meta_description": "Tim hieu ve vu gay roi bạo lực tram trọng ngoai san Villa Park trong tran dau giua Aston Villa va Legia Warsaw va qua trinh dieu tra ba nam.",
+      "keywords": [
+        "Villa Park",
+        "Legia Warsaw",
+        "Aston Villa",
+        "bạo lực bóng đá",
+        "cảnh sát Anh"
+      ],
+      "slug": "em-bao-luc-kinh-hoang-ben-ngoai-san-villa-park-va-hanh-trinh-ieu-tra-ba--94ad7eb1",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 510,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+        "https://www.sportingnews.com/us/nfl/news/chiefs-patriots-live-score-highlights-monday-night-football/e148a19f46ecead547011ac6",
+        "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.sportingnews.com/us/nfl/news/chiefs-patriots-live-score-highlights-monday-night-football/e148a19f46ecead547011ac6",
+        "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T01:39:26+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nfl/news/chiefs-patriots-live-score-highlights-monday-night-football/e148a19f46ecead547011ac6",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T01:49:01+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-17T12:27:16+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Cảnh sát đối mặt với tình trạng bạo lực bên ngoài sân Villa Park vào tháng 11 năm 2023.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Police faced violence outside Villa Park in November 2023",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Police faced violence outside Villa Park in November 2023",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "85913f335ecfa14dfed4945c545a94ed3bb754208ae001403ae7cd7dc3b30718",
+              "snippet_sha256": "4948e33fa3d9cb93cd58216b17a95f7aee4e675ec770b5603adc8b176b1f59b1",
+              "verified_at": "2026-12-23T01:50:28.517772+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tám nam giới đã nhận bản án treo tại Tòa án Crown Birmingham vì liên quan đến vụ bạo lực.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Eight men were handed suspended sentences for their parts in the violence at Birmingham Crown Court on Tuesday.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Eight men were handed suspended sentences for their parts in the violence at Birmingham Crown Court on Tuesday.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "85913f335ecfa14dfed4945c545a94ed3bb754208ae001403ae7cd7dc3b30718",
+              "snippet_sha256": "aa9f3d58b0234bd19cfb353a0a03d2bb49a4408e6b566dc9f32f7c4d05f5ec3d",
+              "verified_at": "2026-12-23T01:50:28.517772+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Câu lạc bộ Legia Warsaw chỉ được phân bổ 1.000 vé cho trận đấu với Aston Villa, bằng một nửa số lượng họ muốn.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "On safety grounds, the Polish club was allocated 1,000 tickets for the Aston Villa game, half the number it had wanted.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+              "snippet": "On safety grounds, the Polish club was allocated 1,000 tickets for the Aston Villa game, half the number it had wanted.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "85913f335ecfa14dfed4945c545a94ed3bb754208ae001403ae7cd7dc3b30718",
+              "snippet_sha256": "e5d30ce7fc924c9390ac8233c4f799ebd16c9a953c14f74e7eaf1786f1466579",
+              "verified_at": "2026-12-23T01:50:28.517772+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trận đấu bên trong sân vận động vẫn diễn ra và Aston Villa giành chiến thắng 2-1.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Inside the stadium, the Europa Conference League game went ahead, with Aston Villa winning 2-1.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Inside the stadium, the Europa Conference League game went ahead, with Aston Villa winning 2-1.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "85913f335ecfa14dfed4945c545a94ed3bb754208ae001403ae7cd7dc3b30718",
+              "snippet_sha256": "0221055eeb706fa2f1c098e9ee9b4b14174f8345003247b4913b7ce12b07950e",
+              "verified_at": "2026-12-23T01:50:28.517772+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh căng thẳng kéo dài từ trận đấu với Leicester City trước đó và giới hạn phân bổ vé gây tranh cãi. Đồng thời, tác phẩm phác họa chi tiết hành trình ba năm rà soát bằng chứng hình ảnh đầy khó khăn của lực lượng điều tra Anh.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-23T01:50:28.518498+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1.000",
+        "90"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-23T01:50:28.520063+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 510,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 2319
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
