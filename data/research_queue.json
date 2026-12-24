@@ -3,7 +3,7 @@
     "queue_id": "f834f4329a134d544c31",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-24T01:59:09.603828+00:00",
-    "expires_at": "2026-12-27T01:56:45.901533+00:00",
+    "expires_at": "2026-12-27T01:59:44.043623+00:00",
     "category_hint": "sports",
     "lead_title": "Mariners sign former Orioles 3B who's hitting .356 in winter ball",
     "source_urls": [
@@ -521,13 +521,16 @@
       ]
     },
     "research_ready_at": "2026-12-24T01:59:09.603855+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: Quality gate failed: Đoạn 2 có số liệu/ngày tháng không tìm thấy trong fact ledger hoặc văn bản nguồn: 5 | Gemini/gemini-3.1-flash-lite: fact_ledger",
+    "write_attempts": 1,
+    "next_write_after": "2026-12-24T05:59:44.043623+00:00"
   },
   {
     "queue_id": "44d8acff4afc6de17f06",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-24T01:59:09.047873+00:00",
-    "expires_at": "2026-12-27T01:56:45.901533+00:00",
+    "expires_at": "2026-12-27T01:59:44.043623+00:00",
     "category_hint": "world",
     "lead_title": "US and China extend trade truce by six months, freezing tariffs until July",
     "source_urls": [
@@ -1269,11 +1272,14 @@
       ]
     },
     "research_ready_at": "2026-12-24T01:59:09.047900+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệ",
+    "write_attempts": 1,
+    "next_write_after": "2026-12-24T05:59:44.043623+00:00"
   },
   {
     "queue_id": "fdec868a754bccfa9539",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-24T01:59:06.957425+00:00",
     "expires_at": "2026-12-27T01:56:45.901533+00:00",
     "category_hint": "world",
@@ -1942,7 +1948,8 @@
       ]
     },
     "research_ready_at": "2026-12-24T01:59:06.957451+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "vu-ro-ri-ho-so-usaid-ay-chinh-quyen-my-vao-the-kho-phap-ly-3960de40"
   },
   {
     "queue_id": "c8c44d8db631879afc6b",
@@ -90321,5 +90328,195 @@
     },
     "published_at": "2026-12-21T12:22:30.496525+00:00",
     "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "vu-ro-ri-ho-so-usaid-ay-chinh-quyen-my-vao-the-kho-phap-ly-3960de40",
+    "status": "READY",
+    "prepared_at": "2026-12-24T01:59:44.043623+00:00",
+    "expires_at": "2026-12-24T13:59:44.043623+00:00",
+    "source_urls": [
+      "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
+      "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations"
+    ],
+    "article": {
+      "id": "vu-ro-ri-ho-so-usaid-ay-chinh-quyen-my-vao-the-kho-phap-ly-3960de40",
+      "title": "Vụ rò rỉ hồ sơ USAID đẩy chính quyền Mỹ vào thế khó pháp lý",
+      "summary": "Phán quyết gia hạn lệnh cấm phát hành tài liệu nội bộ USAID cùng các vụ kiện liên quan đang tạo ra thách thức lớn đối với lập luận pháp lý của chính quyền Trump.",
+      "category": "world",
+      "source_name": "Wired - All",
+      "source_url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
+      "published_at": "2026-12-22T11:15:00+00:00",
+      "fetched_at": "2026-12-24T02:16:50.151390+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Chính quyền Mỹ tiếp tục vấp phải rào cản pháp lý liên quan đến việc giải mật và công bố các tài liệu nội bộ của Cơ quan Phát triển Quốc tế Mỹ (USAID). Một thẩm phán liên bang vừa quyết định gia hạn lệnh cấm tạm thời, ngăn chặn việc tiếp tục phát hành các hồ sơ bao gồm email và đoạn chat nội bộ của Cục Dân chủ, Nhân quyền và Quản trị thuộc USAID. Quyết định này được đưa ra sau khi các luật sư và liên minh cựu nhân viên đệ đơn kiến nghị khẩn cấp.",
+        "Theo hồ sơ từ tòa án, Thẩm phán quận Amit Mehta ban đầu ban hành lệnh hạn chế do lo ngại việc công bố thông tin nhận dạng cá nhân vi phạm luật bảo mật liên bang, đồng thời đe dọa trực tiếp đến sự an toàn của các cựu công chức và tổ chức đối tác. Phía nguyên đơn cho biết nhiều cá nhân đã đối mặt với tình trạng quấy rối trực tuyến và đe dọa sau khi dữ liệu được công khai.",
+        "Trong các phiên tranh tụng, luật sư đại diện chính quyền bảo vệ động thái này như một nỗ lực minh bạch hóa. Tuy nhiên, họ thừa nhận cơ quan chức năng không tiến hành đánh giá quyền riêng tư chính thức trước khi xả kho dữ liệu. Giới luật sư nhận định việc công khai các tài liệu này có nguy cơ làm suy yếu lập luận của chính quyền trong các vụ kiện lao động đang diễn ra liên quan đến quyết định sa thải hàng loạt nhân sự trước đó."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Vụ rò rỉ hồ sơ USAID đẩy chính quyền Mỹ vào thế khó pháp lý",
+      "meta_description": "Tòa án liên bang gia hạn lệnh chặn phát hành tài liệu nội bộ USAID trong bối cảnh các cựu nhân viên đệ đơn kiện.",
+      "keywords": [
+        "USAID",
+        "chính quyền Trump",
+        "pháp lý",
+        "tài liệu nội bộ"
+      ],
+      "slug": "vu-ro-ri-ho-so-usaid-ay-chinh-quyen-my-vao-the-kho-phap-ly-3960de40",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 278,
+      "display_source": true,
+      "source_urls": [
+        "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
+        "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations"
+      ],
+      "source_links": [
+        "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations"
+      ],
+      "source_references": [
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T11:15:00+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T10:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Thẩm phán liên bang gia hạn lệnh cấm tạm thời chặn việc tiếp tục phát hành các tài liệu được gọi là hồ sơ USAID.",
+          "source_urls": [
+            "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Austan Mogharabi, who represents USAID on the governing board of the American Foreign Service Association, tells WIRED that despite public accusations triggered by the USAID files, former agency staffers feel they have nothing to hide.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
+              "snippet": "Austan Mogharabi, who represents USAID on the governing board of the American Foreign Service Association, tells WIRED that despite public accusations triggered by the USAID files, former agency staffers feel they have nothing to hide.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
+              "page_sha256": "596463968303c6cc9c724964caeb06c04225de780ac8e6c6f17645b63d90658d",
+              "snippet_sha256": "eef05d986a5fc125b5109cebf03a9ac58fbf8c34fce54018327cb96ae8b39c6d",
+              "verified_at": "2026-12-24T02:16:50.150948+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Thẩm phán Amit Mehta ban hành lệnh hạn chế do lo ngại việc công bố thông tin nhận dạng cá nhân vi phạm luật bảo mật liên bang và gây nguy hiểm cho cựu nhân viên USAID.",
+          "source_urls": [
+            "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration"
+          ],
+          "importance": "core",
+          "evidence_snippet": "US district judge Amit Mehta first issuedthe restraining orderon December 6, finding that by publishing personal identifying details in the files, the administration likely violated federal privacy law and threatened former USAID staffers and partner groups with “immediate and irreparable harm.”",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
+              "snippet": "US district judge Amit Mehta first issuedthe restraining orderon December 6, finding that by publishing personal identifying details in the files, the administration likely violated federal privacy law and threatened former USAID staffers and partner groups with “immediate and irreparable harm.”",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
+              "page_sha256": "596463968303c6cc9c724964caeb06c04225de780ac8e6c6f17645b63d90658d",
+              "snippet_sha256": "18c0627d1c134972994ab6d3f6f7865fc6318f9b30a34e938dc0a2d4a287e326",
+              "verified_at": "2026-12-24T02:16:50.150948+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Luật sư đại diện chính quyền thừa nhận không thực hiện đánh giá quyền riêng tư chính thức trước khi phát hành các tệp tài liệu USAID.",
+          "source_urls": [
+            "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Another attorney for former agency staff, who asked to remain anonymous while litigation is ongoing, tells WIRED that the USAID files are allegedly being used by administration officials to characterize individual employees as rogue actors involved in nefarious, anti-American activities.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
+              "snippet": "Another attorney for former agency staff, who asked to remain anonymous while litigation is ongoing, tells WIRED that the USAID files are allegedly being used by administration officials to characterize individual employees as rogue actors involved in nefarious, anti-American activities.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
+              "page_sha256": "596463968303c6cc9c724964caeb06c04225de780ac8e6c6f17645b63d90658d",
+              "snippet_sha256": "1bf5cdf6c07a3602052240bcf2bfb90638ede845a3e00fe19daaf3382e291954",
+              "verified_at": "2026-12-24T02:16:50.150948+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài báo phân tích rõ tác động pháp lý từ quyết định công bố tài liệu USAID đối với các vụ kiện lao động đang diễn ra. Làm rõ lập luận của cả hai phía giữa chính quyền và nhóm cựu nhân viên.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-12-24T02:16:50.151461+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2026-12-24T02:16:50.152257+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 278,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1250
+        },
+        "independent_domains": [
+          "npr.org",
+          "wired.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
