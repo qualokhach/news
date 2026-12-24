@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "927f30770761b49cc8f1",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-24T15:59:39.902549+00:00",
     "expires_at": "2026-12-27T15:57:01.199169+00:00",
     "category_hint": "technology",
@@ -565,11 +565,12 @@
       ]
     },
     "research_ready_at": "2026-12-24T15:59:39.902567+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ung-dung-quan-ly-cong-viec-things-chinh-thuc-ho-tro-chatgpt-va-claude-e90c048f"
   },
   {
     "queue_id": "695ac8b5192adfe54182",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-24T15:59:39.716014+00:00",
     "expires_at": "2026-12-27T15:57:01.199169+00:00",
     "category_hint": "sports",
@@ -1280,11 +1281,12 @@
       ]
     },
     "research_ready_at": "2026-12-24T15:59:39.716034+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "iem-tin-the-thao-cuoi-nam-2026-tu-nhung-khoanh-khac-vang-en-lich-phat-so-0c219a78"
   },
   {
     "queue_id": "4dd2b23e31c6879fd199",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-24T15:59:38.548355+00:00",
     "expires_at": "2026-12-27T15:57:01.199169+00:00",
     "category_hint": "sports",
@@ -2000,7 +2002,8 @@
       ]
     },
     "research_ready_at": "2026-12-24T15:59:38.548378+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nhung-cau-hoi-lon-truoc-vong-au-boxing-day-tai-scottish-premiership-d78a47aa"
   },
   {
     "queue_id": "3b638f7cb58628aaacf5",
@@ -88969,5 +88972,685 @@
     },
     "published_at": "2026-12-22T17:17:17.677018+00:00",
     "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "ung-dung-quan-ly-cong-viec-things-chinh-thuc-ho-tro-chatgpt-va-claude-e90c048f",
+    "status": "READY",
+    "prepared_at": "2026-12-24T16:00:10.792610+00:00",
+    "expires_at": "2026-12-25T16:00:10.792610+00:00",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+    ],
+    "article": {
+      "id": "ung-dung-quan-ly-cong-viec-things-chinh-thuc-ho-tro-chatgpt-va-claude-e90c048f",
+      "title": "Ung dung quan ly cong viec Things chinh thuc ho tro ChatGPT va Claude",
+      "summary": "Ung dung Things do Cultured Code phat trien vua bo sung ho tro Model Context Protocol (MCP) dang thu nghiem, cho phép nguoi dung ket noi cac tro ly AI nhu ChatGPT va Claude de quan ly cong viec.",
+      "category": "technology",
+      "source_name": "TechCrunch - All",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "fetched_at": "2026-12-24T16:00:15.403077+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ung dung quan ly cong viec noi tieng Things, tung duoc vinh danh la Mac App of the Year 2026 cua Apple, dang mo cua cho cac tro ly tri tue nhan tao. Nha phat trien Cultured Code vua thong bao ho tro Model Context Protocol (MCP) o dang thu nghiem cong khai, cho phep nguoi dung ket noi cac ung dung AI nhu Claude va ChatGPT truc tiep vao he thong.",
+        "Voi tinh nang moi nay, nguoi dung co the yeu cau AI tao cong viec, danh sach, to chuc du an voi tieu de va ghi chu, hoac theo doi tien do hoan thanh ngay trong qua trinh tro chuyen. Ngoai ra, cac ung dung AI cung co the truy van va doc noi dung cua cac ghi chu hoac danh sach hien co trong Things. Cap nhat nay mo rong kha nang tich hop AI cua Things ra ngoai Siri cua Apple von duoc ho tro tu thang Chin.",
+        "De su dung, nguoi dung can cap nhat ung dung len phien ban Things 3.26 va thiet lap may chủ MCP. Nha phat trien cung cấp hai may chủ MCP gom mot may chủ chay tren may Mac de truy cap toan bo du lieu va mot may chủ dam may danh cho thiet bị di dong voi cac tro ly nhu ChatGPT, Claude hoac Grok. May chu dam may chi thuc hien ghi du lieu ma khong doc du lieu cua nguoi dung."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Things tich hop ChatGPT va Claude qua Model Context Protocol",
+      "meta_description": "Ung dung quan ly cong viec Things phien ban 3.26 da ho tro Model Context Protocol, cho phep nguoi dung ket noi cac tro ly AI nhu ChatGPT va Claude.",
+      "keywords": [
+        "Things",
+        "ChatGPT",
+        "Claude",
+        "Model Context Protocol",
+        "MCP",
+        "Cultured Code"
+      ],
+      "slug": "ung-dung-quan-ly-cong-viec-things-chinh-thuc-ho-tro-chatgpt-va-claude-e90c048f",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 246,
+      "display_source": true,
+      "source_urls": [
+        "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+        "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+      ],
+      "source_links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+      ],
+      "source_references": [
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T15:00:00+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T15:30:08+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ung dung Things do Cultured Code phat trien da ho tro Model Context Protocol (MCP) trong ban thu nghiem cong khai.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The companyannouncedthis week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+              "snippet": "The companyannouncedthis week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+              "page_sha256": "fffa775303d98943b10b55780fb66afdb78f365f457d5d8e93e330a8508a22c5",
+              "snippet_sha256": "3658e98dc13932b8ac1b5d9c056c11b26a15811192156b3f2a9119e2b06f600f",
+              "verified_at": "2026-12-24T16:00:15.402417+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nguoi dung co the ket noi Claude va ChatGPT de tao viec, danh sach va quan ly du an trong Things.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+          ],
+          "importance": "core",
+          "evidence_snippet": "With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+              "snippet": "With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+              "page_sha256": "fffa775303d98943b10b55780fb66afdb78f365f457d5d8e93e330a8508a22c5",
+              "snippet_sha256": "038b85ba91fb927ee107dfcd7b0321d422aa5982aae7813e97a984eda40d2ef3",
+              "verified_at": "2026-12-24T16:00:15.402417+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Co hai may chu MCP duoc cung cap gom may chu chay tren Mac de truy cap toan du lieu va may chu dam may cho thiet bi di dong.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "It’s also an example of a broader trend in productivity apps, which are opening themselves up to third-party AI agents, allowing their users to manage their tasks and projects from the AI apps they already use.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+              "snippet": "It’s also an example of a broader trend in productivity apps, which are opening themselves up to third-party AI agents, allowing their users to manage their tasks and projects from the AI apps they already use.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+              "page_sha256": "fffa775303d98943b10b55780fb66afdb78f365f457d5d8e93e330a8508a22c5",
+              "snippet_sha256": "09daf675c807fb8b84ca7e0e92f55b1e610319135cc04921a13ec438ed8dea4c",
+              "verified_at": "2026-12-24T16:00:15.402417+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nguoi dung can cap nhat len phien ban Things 3.26 de su dung tinh nang nay.",
+          "source_urls": [
+            "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "To access either MCP server, users will need to update their app to Things 3.26, then follow the setup instructions for thelocalorcloud server.After the cloud MCP server is set up, it will be available in the user’s preferred AI app across all their devices, the company notes.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+              "snippet": "To access either MCP server, users will need to update their app to Things 3.26, then follow the setup instructions for thelocalorcloud server.After the cloud MCP server is set up, it will be available in the user’s preferred AI app across all their devices, the company notes.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+              "page_sha256": "fffa775303d98943b10b55780fb66afdb78f365f457d5d8e93e330a8508a22c5",
+              "snippet_sha256": "1e5ddc8ea1397fc836e74ad20a0f6f460eb01707563c4faa6d197b59d18e3b9e",
+              "verified_at": "2026-12-24T16:00:15.402417+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bai bao phan tich ro cach Thức hoat dong cua hai may chủ MCP cuc bo va dam may trong viec bao mat du lieu nguoi dung. Dong thoi, bai lam ro xu huong tich hop tac nhan AI ben thu ba cua cac ung dung nang suat hien nay.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-24T16:00:15.403155+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2026",
+        "3.26"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-24T16:00:15.404205+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 246,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1123
+        },
+        "independent_domains": [
+          "techcrunch.com",
+          "theverge.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "iem-tin-the-thao-cuoi-nam-2026-tu-nhung-khoanh-khac-vang-en-lich-phat-so-0c219a78",
+    "status": "READY",
+    "prepared_at": "2026-12-24T16:00:10.792610+00:00",
+    "expires_at": "2026-12-25T16:00:10.792610+00:00",
+    "source_urls": [
+      "https://www.skysports.com/football/live-blog/12040/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+      "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games",
+      "https://www.sportingnews.com/us/nhl/wednesday-night-hockey"
+    ],
+    "article": {
+      "id": "iem-tin-the-thao-cuoi-nam-2026-tu-nhung-khoanh-khac-vang-en-lich-phat-so-0c219a78",
+      "title": "Điểm tin thể thao cuối năm 2026: Từ những khoảnh khắc vàng đến lịch phát sóng trực tuyến",
+      "summary": "Cuối năm 2026 đánh dấu sự bùng nổ của các nội dung thể thao trực tuyến, từ việc nhìn lại những khoảnh khắc ấn tượng nhất năm đến lịch trình thi đấu dày đặc của NFL và NHL trên các nền tảng số.",
+      "category": "sports",
+      "source_name": "Sky Sports - Football",
+      "source_url": "https://www.skysports.com/football/live-blog/12040/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "fetched_at": "2026-12-24T16:00:35.159860+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Khép lại năm 2026, người hâm mộ thể thao toàn cầu đang có dịp nhìn lại những dấu ấn đáng nhớ nhất thông qua các nền tảng truyền thông số. Sky Sports vừa công bố danh sách 25 khoảnh khắc thể thao tiêu biểu của năm, bao gồm những hình ảnh ấn tượng từ World Cup, giải Ngoại hạng Anh, cùng các màn trình diễn xuất sắc của những vận động viên như Rory McIlroy hay Luke Littler. Đây là cơ hội để khán giả hồi tưởng lại một năm đầy cảm xúc với những sự kiện đã định hình bức tranh thể thao thế giới.",
+        "Trong khi đó, không khí cuối năm tại Mỹ trở nên sôi động hơn bao giờ hết với các trận đấu NFL vào dịp Giáng sinh. Việc tổ chức các trận bóng bầu dục vào ngày lễ này đã trở thành một truyền thống kể từ năm 2020, thu hút lượng lớn khán giả theo dõi. Năm nay, người hâm mộ có thể dễ dàng tiếp cận các trận đấu thông qua nhiều dịch vụ phát trực tuyến như NFL+, Prime Video và Netflix. Các cặp đấu đáng chú ý bao gồm cuộc đối đầu giữa Packers và Bears, Bills gặp Broncos, hay trận Rams đối đầu Seahawks, mang đến một thực đơn thể thao đa dạng cho người xem không sử dụng truyền hình cáp.",
+        "Ở một diễn biến khác, giải khúc côn cầu trên băng NHL cũng đang duy trì sức hút với lịch trình 'Wednesday Night Hockey'. Sau kỳ nghỉ lễ, giải đấu sẽ trở lại vào ngày 30 tháng 12 với trận đấu giữa Bruins và Oilers. Đáng chú ý, Prime Video đã chính thức trở thành đơn vị phát sóng độc quyền các trận đấu tối thứ Tư tại Canada trong khuôn khổ thỏa thuận kéo dài 12 năm. Sự chuyển dịch này không chỉ thay đổi thói quen xem thể thao của người hâm mộ mà còn khẳng định xu hướng phát sóng trực tuyến đang dần thay thế các phương thức truyền thống, giúp người xem tiếp cận nội dung chất lượng cao mọi lúc, mọi nơi trên nhiều thiết bị khác nhau."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Tổng hợp sự kiện thể thao cuối năm 2026",
+      "meta_description": "Nhìn lại những khoảnh khắc thể thao đáng nhớ năm 2026 và cập nhật lịch phát sóng trực tuyến các trận đấu NFL, NHL dịp cuối năm.",
+      "keywords": [
+        "thể thao 2026",
+        "NFL Christmas",
+        "NHL",
+        "Sky Sports",
+        "phát sóng trực tuyến"
+      ],
+      "slug": "iem-tin-the-thao-cuoi-nam-2026-tu-nhung-khoanh-khac-vang-en-lich-phat-so-0c219a78",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 366,
+      "display_source": true,
+      "source_urls": [
+        "https://www.skysports.com/football/live-blog/12040/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+        "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games",
+        "https://www.sportingnews.com/us/nhl/wednesday-night-hockey"
+      ],
+      "source_links": [
+        "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games",
+        "https://www.sportingnews.com/us/nhl/wednesday-night-hockey"
+      ],
+      "source_references": [
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/live-blog/12040/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T15:00:00+00:00"
+        },
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T10:00:00+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nhl/wednesday-night-hockey",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T20:47:03+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Sky Sports đã công bố danh sách 25 khoảnh khắc thể thao tiêu biểu của năm 2026.",
+          "source_urls": [
+            "https://www.skysports.com/football/live-blog/12040/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Look back at Sky Sports' top 25 videos of 2026, featuring some the most-watched content by you, plus some of our favourites from another brilliant year of sport",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/live-blog/12040/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+              "snippet": "Look back at Sky Sports' top 25 videos of 2026, featuring some the most-watched content by you, plus some of our favourites from another brilliant year of sport",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/live-blog/12040/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+              "page_sha256": "0976916058f82444c67ee438b043ce205c10e0699fbb9a179feccc2efc27403e",
+              "snippet_sha256": "b5559707280f67b6a5847b3bd73f54b572041916f6d02b793de66e5eb882269d",
+              "verified_at": "2026-12-24T16:00:35.159374+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Các trận đấu NFL vào ngày Giáng sinh đã trở thành truyền thống từ năm 2020.",
+          "source_urls": [
+            "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "While NFL games taking over Christmas Day was a hot-button topic for a few years (just ask football aficionado LeBron James), they've been a fixture on the annual holiday calendar dating back to 2020.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games",
+              "snippet": "While NFL games taking over Christmas Day was a hot-button topic for a few years (just ask football aficionado LeBron James), they've been a fixture on the annual holiday calendar dating back to 2020.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games",
+              "page_sha256": "afe3a4916f5685c53da851fe9977fc4bd1b95d2171de0f5a9aec983b71e6b7a3",
+              "snippet_sha256": "4e19fb2f28dc377a6b516d494f0ca47b6209fb7bb761b4d412dd1f0e4a09c919",
+              "verified_at": "2026-12-24T16:00:35.159374+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Prime Video có thỏa thuận 12 năm để phát sóng độc quyền các trận đấu Wednesday Night Hockey tại Canada.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/nhl/wednesday-night-hockey"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Wednesday Night Hockey schedule 2026-27: Dates, times, teams, live streams to watch NHL games on Prime Canada",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nhl/wednesday-night-hockey",
+              "snippet": "Wednesday Night Hockey schedule 2026-27: Dates, times, teams, live streams to watch NHL games on Prime Canada",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nhl/wednesday-night-hockey",
+              "page_sha256": "2e7fa61509efb167e5611e1dc50c7dbd7f3e42f0929177ae70d14c8fe56e5fe9",
+              "snippet_sha256": "50ce779785ca1faaae06ad16a378c598f8359b3f8974512f16269c52bde82765",
+              "verified_at": "2026-12-24T16:00:35.159374+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp các sự kiện thể thao cuối năm 2026 từ nhiều nguồn tin khác nhau để cung cấp cái nhìn toàn diện cho độc giả. Nội dung làm rõ sự chuyển dịch của các giải đấu lớn sang nền tảng phát trực tuyến và cung cấp thông tin hữu ích về cách tiếp cận các trận đấu NFL và NHL.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-24T16:00:35.159968+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "12",
+        "2020",
+        "2026",
+        "25"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-24T16:00:35.161122+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 366,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1710
+        },
+        "independent_domains": [
+          "engadget.com",
+          "skysports.com",
+          "sportingnews.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "nhung-cau-hoi-lon-truoc-vong-au-boxing-day-tai-scottish-premiership-d78a47aa",
+    "status": "READY",
+    "prepared_at": "2026-12-24T16:00:10.792610+00:00",
+    "expires_at": "2026-12-25T16:00:10.792610+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
+      "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta"
+    ],
+    "article": {
+      "id": "nhung-cau-hoi-lon-truoc-vong-au-boxing-day-tai-scottish-premiership-d78a47aa",
+      "title": "Những câu hỏi lớn trước vòng đấu Boxing Day tại Scottish Premiership",
+      "summary": "Vòng đấu Boxing Day của giải vô địch quốc gia Scotland (Scottish Premiership) chứng kiến màn ra sân của 10 đội bóng, trong đó tâm điểm là hai đội đầu bảng Rangers và Celtic cùng cuộc đua vào top đầu.",
+      "category": "sports",
+      "source_name": "BBC Sport - Football",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T15:35:15+00:00",
+      "fetched_at": "2026-12-24T16:00:43.245553+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Vòng đấu Boxing Day của giải vô địch quốc gia Scotland mang đến nhiều câu hỏi đáng chú ý cho người hâm mộ khi có sự góp mặt của 10 đội bóng, bao gồm hai câu lạc bộ dẫn đầu bảng xếp hạng là Rangers và Celtic. Bầu không khí cuồng nhiệt của ngày lễ hội bóng đá truyền thống này đặt ra không ít thử thách cho các ứng cử viên vô địch lẫn nhóm bám đuổi.",
+        "Ở trận đấu sớm, Rangers có chuyến làm khách trên sân của Kilmarnock với mục tiêu kéo dài chuỗi 20 trận bất bại liên tiếp. Dù SVGA Rugby Park từng là nơi khó nhằn với đội bóng đầu bảng trong giai đoạn trước, đoàn quân của Rangers đã cải thiện đáng kể thành tích đối đầu gần đây. Sự thăng hoa từ những nhân tố như Kim Min-Su, Badredine Bouanani, Djeidi Gassama hay Ryan Naderi giúp huấn luyện viên Derek McInnes tự tin duy trì nhịp độ chiến thắng trước khi bước vào cuộc chạm trán quan trọng với Celtic.",
+        "Ở diễn biến khác, nhà đương kim vô địch Celtic hướng tới mục tiêu giành trọn 3 điểm trước Motherwell để áp lực lên ngôi đầu bảng. Dù đội trưởng Callum McGregors có thể vắng mặt do va chạm nhẹ, sự xuất hiện của tài năng trẻ 19 tuổi Joel van den Berg cùng kinh nghiệm từ Alex Oxlade-Chamberlain mang lại sự an tâm lớn cho tuyến giữa. Dù hàng công Celtic chưa duy trì sự áp đảo tuyệt đối như các mùa trước, đội bóng này vẫn sở hữu sức mạnh đáng gờm để duy trì vị thế cạnh tranh trực tiếp.",
+        "Bên cạnh cuộc đua vô địch, sự chú ý còn đổ dồn vào cuộc chiến giành vé dự cúp châu Âu giữa Falkirk và Dundee United khi khoảng cách trên bảng xếp hạng rất sít sao. Những thay đổi về suất tham dự cúp châu Âu mùa tới khiến cuộc đua top đầu trở nên khốc liệt hơn bao giờ hết, trong khi các đội bóng ở nửa cuối bảng xếp hạng vẫn đang chật vật tìm kiếm sự ổn định qua từng vòng đấu."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Những câu hỏi lớn trước vòng Boxing Day Scottish Premiership",
+      "meta_description": "Khám phá các điểm nóng và câu hỏi đáng chú ý trước vòng đấu Boxing Day tại Scottish Premiership với sự góp mặt của Rangers và Celtic.",
+      "keywords": [
+        "Scottish Premiership",
+        "Boxing Day",
+        "Rangers",
+        "Celtic",
+        "Bóng đá Scotland"
+      ],
+      "slug": "nhung-cau-hoi-lon-truoc-vong-au-boxing-day-tai-scottish-premiership-d78a47aa",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 366,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
+        "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta"
+      ],
+      "source_links": [
+        "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
+        "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta"
+      ],
+      "source_references": [
+        {
+          "name": "BBC Sport - Football",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T15:35:15+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T13:15:00+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T10:00:03+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Mười đội bóng Scottish Premiership ra sân trong ngày Boxing Day, bao gồm hai đội đầu bảng Rangers và Celtic.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Ten Scottish Premiership teams are in action on Boxing Day, including top two Rangers and Celtic.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Ten Scottish Premiership teams are in action on Boxing Day, including top two Rangers and Celtic.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "b048d31c475d852ea54871d7504d6037ddaa3e809cd08a94f924fa1700fe3a9b",
+              "snippet_sha256": "165f12aad5e31cb1168a38b4e61e8dba2d70b8ecea4ff0a9f9eae2f9781cb44f",
+              "verified_at": "2026-12-24T16:00:43.244854+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Rangers hướng tới việc kéo dài chuỗi 20 trận bất bại khi làm khách trên sân của Kilmarnock.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Top visits bottom, with Rangers looking to extend their unbeaten run to 20 games away to Kilmarnock.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Top visits bottom, with Rangers looking to extend their unbeaten run to 20 games away to Kilmarnock.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "b048d31c475d852ea54871d7504d6037ddaa3e809cd08a94f924fa1700fe3a9b",
+              "snippet_sha256": "6654e735b1f7f86b375ae6672d5820568349f15cdcc5dbfd3052fab4d82ef8f9",
+              "verified_at": "2026-12-24T16:00:43.244854+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Celtic hướng tới mục tiêu giành kết quả thuận lợi trước Motherwell với sự góp mặt của các trụ cột và tài năng trẻ Joel van den Berg.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "More than a decade has past since Motherwell last won at Celtic Park.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+              "snippet": "More than a decade has past since Motherwell last won at Celtic Park.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "b048d31c475d852ea54871d7504d6037ddaa3e809cd08a94f924fa1700fe3a9b",
+              "snippet_sha256": "2d8f49608a245b479ee39e430978a51578fd18e9e627741645f90a0a0cbb9de9",
+              "verified_at": "2026-12-24T16:00:43.244854+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Falkirk và Dundee United đang cạnh tranh quyết liệt cho vị trí thứ tư trong bối cảnh các suất dự cúp châu Âu có sự thay đổi.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Probably not if you're a supporter of Falkirk or Dundee United - but with a major caveat.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Probably not if you're a supporter of Falkirk or Dundee United - but with a major caveat.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "b048d31c475d852ea54871d7504d6037ddaa3e809cd08a94f924fa1700fe3a9b",
+              "snippet_sha256": "2bad295dbdc6863a2db2a93754eceb5811249ef041b73404f781f01dbda57921",
+              "verified_at": "2026-12-24T16:00:43.244854+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh phong độ và các vấn đề nhân sự của các đội bóng lớn trước vòng đấu Boxing Day. Phân tích giúp độc giả hình dung rõ cục diện cuộc đua vô địch và top đầu tại Scottish Premiership dựa trên dữ liệu thống kê từ nguồn chính thức.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-24T16:00:43.245659+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "19",
+        "20",
+        "3"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-24T16:00:43.247043+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 366,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1710
+        },
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
