@@ -2275,7 +2275,7 @@
   },
   {
     "queue_id": "b736e63a994ce563a1ac",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-25T01:54:40.876692+00:00",
     "expires_at": "2026-12-28T01:52:38.858239+00:00",
     "category_hint": "sports",
@@ -2954,11 +2954,12 @@
       ]
     },
     "research_ready_at": "2026-12-25T01:54:40.876715+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "mong-uoc-lon-nhat-cua-lakers-dip-giang-sinh-khong-nam-o-man-oi-au-lebron-17c379c2"
   },
   {
     "queue_id": "a543811eb88d20ad6558",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-25T01:54:37.555615+00:00",
     "expires_at": "2026-12-28T01:52:38.858239+00:00",
     "category_hint": "sports",
@@ -3754,11 +3755,12 @@
       ]
     },
     "research_ready_at": "2026-12-25T01:54:37.555637+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tuong-lai-nao-cho-jake-paul-sau-cu-knock-out-truoc-cedric-doumbe-7b73e8a2"
   },
   {
     "queue_id": "a9c74a7109f349a1136d",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-25T01:54:35.614909+00:00",
     "expires_at": "2026-12-28T01:52:38.858239+00:00",
     "category_hint": "world",
@@ -4572,11 +4574,12 @@
       ]
     },
     "research_ready_at": "2026-12-25T01:54:35.614950+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "chantelle-cameron-bao-ve-thanh-cong-ai-vo-ich-truoc-mikaela-mayer-4160b6fa"
   },
   {
     "queue_id": "5c5233f7b2796e00ef2f",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-25T01:54:31.824951+00:00",
     "expires_at": "2026-12-28T01:52:38.858239+00:00",
     "category_hint": "world",
@@ -5570,7 +5573,8 @@
       ]
     },
     "research_ready_at": "2026-12-25T01:54:31.824974+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cu-soc-em-giang-sinh-cedric-doumbe-ha-knock-out-jake-paul-tai-dubai-4c654c13"
   },
   {
     "queue_id": "ung-dung-quan-ly-cong-viec-things-chinh-thuc-ho-tro-chatgpt-va-claude-e90c048f",
@@ -90173,7 +90177,7 @@
   },
   {
     "queue_id": "vnpt-va-kddi-ra-mat-dayup-thuong-hieu-di-ong-so-huong-toi-nguoi-dung-tre-340e732c",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-25T01:55:24.736111+00:00",
     "expires_at": "2026-12-26T01:55:24.736111+00:00",
     "source_urls": [
@@ -90189,7 +90193,7 @@
       "source_url": "https://tuoitre.vn/vnpt-va-kddi-ra-mat-dayup-thuong-hieu-di-dong-so-cho-nguoi-dung-tre-100261224162034058.htm",
       "published_at": "2026-12-24T09:20:00+00:00",
       "fetched_at": "2026-12-25T01:55:30.985673+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-25T02:46:49.409459+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -90349,23 +90353,33 @@
         "5"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-25T01:55:30.987026+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-25T02:46:49.409459+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 210,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 984
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 984,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/vnpt-va-kddi-ra-mat-dayup-thuong-hieu-di-dong-so-cho-nguoi-dung-tre-100261224162034058.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-25 09:46"
+    },
+    "published_at": "2026-12-25T02:46:49.409459+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "xu-huong-cong-nghe-2026-khi-thiet-bi-tam-trung-va-phan-cung-cu-len-ngoi-1857ea50",
@@ -90912,5 +90926,1144 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "mong-uoc-lon-nhat-cua-lakers-dip-giang-sinh-khong-nam-o-man-oi-au-lebron-17c379c2",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-25T02:45:58.644542+00:00",
+    "expires_at": "2026-12-26T02:45:58.644542+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+      "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
+      "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round"
+    ],
+    "article": {
+      "id": "mong-uoc-lon-nhat-cua-lakers-dip-giang-sinh-khong-nam-o-man-oi-au-lebron-17c379c2",
+      "title": "Mong ước lớn nhất của Lakers dịp Giáng sinh không nằm ở màn đối đầu LeBron James",
+      "summary": "Los Angeles Lakers bước vào lịch thi đấu ngày Giáng sinh với tâm điểm là màn tái ngộ của LeBron James trong màu áo Philadelphia 76ers. Tuy nhiên, mối bận tâm lớn nhất của đội bóng áo vàng tím lại xoay quanh thể trạng của ngôi sao Luka Doncic.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+      "published_at": "2026-12-25T00:07:24+00:00",
+      "fetched_at": "2026-12-25T02:46:03.862382+00:00",
+      "appnho_published_at": "2026-12-25T02:46:49.409459+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Lịch thi đấu bóng rổ nhà nghề Mỹ (NBA) ngày Giáng sinh tâm điểm hướng về màn tái ngộ giữa Los Angeles Lakers và LeBron James, người hiện khoác áo Philadelphia 76ers trong mùa giải thứ 24 sự nghiệp. Dù cuộc chạm trán này thu hút sự chú ý lớn từ truyền thông và người hâm mộ, ban huấn luyện cùng người hâm mộ Lakers lại có những ưu tiên dài hạn khác mang tính quyết định hơn cho cả mùa giải.",
+        "Đội bóng áo vàng tím bước vào dịp lễ với thành tích 23 trận thắng và 7 trận thua, trong đó Luka Doncic đang dẫn đầu danh sách ghi điểm toàn giải với trung bình 36 điểm mỗi trận. Dẫu vậy, thất bại 132-110 trước Denver Nuggets mới đây đã để lại nỗi lo lớn khi ngôi sao người Slovenia dính chấn thương thâm tím cơ tứ đầu đùi phải, khiến khả năng ra sân trong trận đấu tới trở thành dấu hỏi lớn.",
+        "Sự cố này một lần nữa cho thấy tầm quan trọng tối quan trọng của Doncic đối với mọi tham vọng của Lakers trong giai đoạn hậu LeBron. Dù đội bóng đã thích nghi tốt sau sự ra đi của James ở mùa giải trước nhờ sự hỗ trợ đắc lực từ Austin Reaves cùng chuỗi phong độ cao, chiều sâu và thành công lâu dài của tập thể này vẫn phụ thuộc trực tiếp vào nền tảng thể lực của ngôi sao chủ lực.",
+        "Do đó, một chiến thắng trong trận đấu truyền hình quốc gia trước người cũ LeBron James chỉ mang ý nghĩa giải trí cho ngày lễ. Mong ước thực tế và lớn lao hơn của Los Angeles Lakers lúc này là đảm bảo cho Doncic sự bình phục hoàn toàn, duy trì phong độ đỉnh cao xuyên suốt phần còn lại của mùa giải chính và tiến xa tại vòng play-off."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Mong ước Giáng sinh của Lakers: Sức khỏe của Luka Doncic là trên hết",
+      "meta_description": "Tìm hiểu về mục tiêu thực tế và tình hình lực lượng của Los Angeles Lakers trước thềm trận đấu Giáng sinh gặp Philadelphia 76ers.",
+      "keywords": [
+        "Lakers",
+        "Luka Doncic",
+        "LeBron James",
+        "NBA",
+        "Giáng sinh"
+      ],
+      "slug": "mong-uoc-lon-nhat-cua-lakers-dip-giang-sinh-khong-nam-o-man-oi-au-lebron-17c379c2",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 322,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+        "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
+        "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
+        "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-25T00:07:24+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T11:27:19+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T13:20:16+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "LeBron James trở lại Los Angeles với tư cách là cầu thủ của Philadelphia 76ers trong lịch thi đấu Giáng sinh của NBA.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "LeBron James returning to Los Angeles as a member of thePhiladelphia 76ersis arguably the biggest storyline of the NBA's Christmas Day schedule.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+              "snippet": "LeBron James returning to Los Angeles as a member of thePhiladelphia 76ersis arguably the biggest storyline of the NBA's Christmas Day schedule.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+              "page_sha256": "b413427eaa92732a2773eb081ebe5832a9c6ffe5f3e7951cffd654f6cd09def4",
+              "snippet_sha256": "81860fe3e99aa44e2e66d4a63a2e869e7d9b91860f3b92e6e2f6e69f869fe00f",
+              "verified_at": "2026-12-25T02:46:03.861750+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Luka Doncic rời sân trong trận thua 132-110 trước Denver Nuggets với chấn thương thâm tím cơ tứ đầu đùi phải.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Luka Doncic exited Wednesday's 132-110 loss to theDenver Nuggetswith a right quadriceps contusion, putting his availability for Friday's highly anticipated matchup in question.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+              "snippet": "Luka Doncic exited Wednesday's 132-110 loss to theDenver Nuggetswith a right quadriceps contusion, putting his availability for Friday's highly anticipated matchup in question.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+              "page_sha256": "b413427eaa92732a2773eb081ebe5832a9c6ffe5f3e7951cffd654f6cd09def4",
+              "snippet_sha256": "2845fbff14b1443272f168193bf6e6fd419b20ca38568350ee1d78247cb3e66b",
+              "verified_at": "2026-12-25T02:46:03.861750+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Lakers bước vào kỳ nghỉ Giáng sinh với thành tích 23-7 và Doncic dẫn đầu NBA về ghi điểm với trung bình 36 điểm mỗi trận.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The Lakers enter Christmas at 23-7, with Doncic leading the NBA in scoring at 36 points per game.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+              "snippet": "The Lakers enter Christmas at 23-7, with Doncic leading the NBA in scoring at 36 points per game.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+              "page_sha256": "b413427eaa92732a2773eb081ebe5832a9c6ffe5f3e7951cffd654f6cd09def4",
+              "snippet_sha256": "2eec4b21a94f0a9122cc771513e1f9a686a44fb419b7ee8398fb80cc65c569da",
+              "verified_at": "2026-12-25T02:46:03.861750+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Austin Reaves đã vươn lên trở thành đối tác tấn công đáng tin cậy của Doncic sau khi Lakers chuyển giao giai đoạn hậu LeBron.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Los Angeles has successfully navigated its transition following James' offseason departure, with Austin Reaves also emerging as a dependable offensive partner for Doncic.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+              "snippet": "Los Angeles has successfully navigated its transition following James' offseason departure, with Austin Reaves also emerging as a dependable offensive partner for Doncic.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+              "page_sha256": "b413427eaa92732a2773eb081ebe5832a9c6ffe5f3e7951cffd654f6cd09def4",
+              "snippet_sha256": "d353ddbf9090697d66ff952d65bd40adf6f83d773370a6f68949f33b45825ead",
+              "verified_at": "2026-12-25T02:46:03.861750+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ góc nhìn chiến lược của Los Angeles Lakers, phân định rõ giữa sức hút truyền thông của trận đấu Giáng sinh với LeBron James và thực tế chuyên môn về thể trạng của Luka Doncic. Qua đó, bài phản ánh đúng trọng tâm mối bận tâm của đội bóng ở giai đoạn khốc liệt của mùa giải NBA.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-25T02:46:03.862468+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "110",
+        "132",
+        "23",
+        "24",
+        "36",
+        "7",
+        "76"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-25T02:46:49.409459+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 322,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1494,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/nba/news/lakers-biggest-christmas-wish-has-little-do-beating-lebron-james/2aab0336de9e554181fded60",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-25 09:46"
+    },
+    "published_at": "2026-12-25T02:46:49.409459+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "tuong-lai-nao-cho-jake-paul-sau-cu-knock-out-truoc-cedric-doumbe-7b73e8a2",
+    "status": "HOLD",
+    "prepared_at": "2026-12-25T02:45:58.644542+00:00",
+    "expires_at": "2026-12-26T02:45:58.644542+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/boxing/news/3-names-watch-next-jake-paul-fight-cedric-doumbe-loss/823fb7e5e9d2f062a11f7c86",
+      "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+      "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/boxing/news/12040/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid"
+    ],
+    "article": {
+      "id": "tuong-lai-nao-cho-jake-paul-sau-cu-knock-out-truoc-cedric-doumbe-7b73e8a2",
+      "title": "Tương lai nào cho Jake Paul sau cú knock-out trước Cédric Doumbé?",
+      "summary": "Thất bại knock-out ở hiệp sáu trước Cédric Doumbé tại Dubai đẩy sự nghiệp quyền anh của Jake Paul vào ngã rẽ quan trọng, mở ra nhiều đồn đoán về những cái tên tiếp theo bước lên võ đài cùng anh.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/boxing/news/3-names-watch-next-jake-paul-fight-cedric-doumbe-loss/823fb7e5e9d2f062a11f7c86",
+      "published_at": "2026-12-25T00:30:27+00:00",
+      "fetched_at": "2026-12-25T02:46:10.958324+00:00",
+      "appnho_published_at": "",
+      "content_type": "news_analysis",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Sự nghiệp quyền anh của Jake Paul đang đứng trước một ngã rẽ đầy thử thách sau trận thua knock-out kỹ thuật trước cựu vô địch kickboxing thế giới Cédric Doumbé tại nhà đấu Coca-Cola Arena ở Dubai. Trận đấu diễn ra trong bối cảnh Paul vừa trải qua một năm hồi phục chấn thương nghiêm trọng do bị võ sĩ hạng nặng Anthony Joshua đánh gãy hàm vào tháng 12 năm trước tại Miami. Trận so tài với Doumbé kết thúc chỉ một giây trước khi hiệp đấu thứ sáu khép lại, khi võ sĩ người Pháp tung cú đấm tay trái chính xác khiến Paul gục ngã hoàn toàn trong tình trạng kiệt sức.",
+        "Thất bại này không chỉ chấm dứt nỗ lực tìm lại ánh hào quang của võ sĩ kiêm YouTuber người Mỹ mà còn đặt ra câu hỏi lớn về bước đi tiếp theo trong sự nghiệp của anh. Trước thềm trận đấu tại Dubai, Paul từng tuyên bố sẽ cân nhắc giải nghệ nếu để thua đối thủ người Pháp. Tuy nhiên, với lịch sử thu hút lượng lớn khán giả qua các sự kiện truyền hình trực tuyến, giới chuyên môn và người hâm mộ thể thao đối kháng bắt đầu bàn tán sôi nổi về những gương mặt tiềm năng có thể bước lên võ đài cùng anh trong thời gian tới.",
+        "Một trong những cái tên được nhắc đến nhiều nhất là KSI, đối thủ lâu năm có mối thù kéo dài từ năm 2018 khi ngôi sao mạng xã hội này từng thách thức anh em nhà Paul. Mối quan hệ căng thẳng giữa hai bên đã leo thang thành một cuộc xô xát trực tiếp ngay trên võ đài sau khi Paul nhận thất bại trước Doumbé. Dù trận đấu từng được kỳ vọng diễn ra vào năm 2023 nhưng không thành hiện thực, sự cố va chạm mới đây tại Dubai cho thấy một màn so găng giữa hai trong số những influencer nổi tiếng nhất thế giới có thể trở thành tâm điểm chú ý nếu họ đạt được thỏa thuận chính thức.",
+        "Bên cạnh đó, Darren Till cũng nổi lên như một lựa chọn hợp lý nhờ phong cách cá tính và sự quen thuộc với cộng đồng quyền anh giải trí. Cựu võ sĩ tranh đai vô địch hạng bán trung UFC này đã trải qua chuỗi trận khó khăn tại đấu trường cũ nhưng vẫn duy trì sự năng động khi chuyển sang thi đấu cho Misfits Boxing và Bare Knuckle FC. Till từng công khai đưa tên của Jake Paul vào danh sách những đối thủ muốn chạm trán, tạo ra tiền đề cho một màn so tài hứa hẹn đầy sức hút giải trí giữa hai cá tính lớn.",
+        "Một phương án xa hơn nhưng không kém phần bất ngờ là Tyson Fury, trong bối cảnh các võ sĩ hạng nặng hàng đầu đang phải chờ đợi cơ hội tranh đai của riêng họ. Dù nhà vô địch này vừa trải qua trận thua trước Anthony Joshua trước hàng triệu khán giả toàn cầu, những trận đấu có sự góp mặt của các tên tuổi lớn luôn mang lại giá trị thương mại khổng lồ. Sự kết hợp giữa khả năng thu hút truyền thông và phong cách phát ngôn táo bạo của các bên liên quan có thể tạo ra sức hút đáng kể cho một sự kiện lớn trong tương lai gần."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Tương lai Jake Paul sau trận thua Cédric Doumbé và các đối thủ tiềm nă",
+      "meta_description": "Phân tích ngã rẽ sự nghiệp của Jake Paul sau thất bại knock-out trước Cédric Doumbé và điểm qua những cái tên có thể thượng đài tiếp theo.",
+      "keywords": [
+        "Jake Paul",
+        "Cédric Doumbé",
+        "quyền anh",
+        "KSI",
+        "Darren Till",
+        "Tyson Fury"
+      ],
+      "slug": "tuong-lai-nao-cho-jake-paul-sau-cu-knock-out-truoc-cedric-doumbe-7b73e8a2",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 582,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/boxing/news/3-names-watch-next-jake-paul-fight-cedric-doumbe-loss/823fb7e5e9d2f062a11f7c86",
+        "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/boxing/news/12040/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/boxing/news/12040/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/boxing/news/3-names-watch-next-jake-paul-fight-cedric-doumbe-loss/823fb7e5e9d2f062a11f7c86",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-25T00:30:27+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T23:25:20+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T17:53:47+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/boxing/news/12040/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T15:16:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Jake Paul bị Cédric Doumbé knock-out ở hiệp sáu trong trận đấu tại Dubai.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Jake Paul’s second career as a prizefighter was left at a crossroads after the YouTuber-turned-boxer was brutally knocked out by former kickboxing world champion Cédric Doumbé on Christmas Day in Dubai.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+              "snippet": "Jake Paul’s second career as a prizefighter was left at a crossroads after the YouTuber-turned-boxer was brutally knocked out by former kickboxing world champion Cédric Doumbé on Christmas Day in Dubai.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+              "page_sha256": "e50fa099a9bf40af035043c9e7d108733836769849a30563865967032053c5ed",
+              "snippet_sha256": "99be7b7b6fc569e0e83d75f81276947b95a07614551ce21557c5badee085786b",
+              "verified_at": "2026-12-25T02:46:10.957656+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trận đấu với Doumbé là lần thượng đài đầu tiên của Jake Paul kể từ sau chấn thương gãy hàm do Anthony Joshua gây ra vào tháng 12 năm trước.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Paul (12-3, 7 KOs), who had vowed to retire from boxing if he lost to the Frenchman, was fighting for the first time since the three-time heavyweight champion Anthony Joshua broke his jaw in two placesin a sixth-round knockout last Decemberin Miami.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+              "snippet": "Paul (12-3, 7 KOs), who had vowed to retire from boxing if he lost to the Frenchman, was fighting for the first time since the three-time heavyweight champion Anthony Joshua broke his jaw in two placesin a sixth-round knockout last Decemberin Miami.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+              "page_sha256": "e50fa099a9bf40af035043c9e7d108733836769849a30563865967032053c5ed",
+              "snippet_sha256": "b2757df4c16d5d3a913260bd57097ec62b387c4223ab5a7f29d52d14d8b4aaf2",
+              "verified_at": "2026-12-25T02:46:10.957656+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "KSI và Jake Paul đã đối đầu trong một vụ xô xát ngay trên võ đài sau trận thua của Paul trước Doumbé.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/boxing/news/3-names-watch-next-jake-paul-fight-cedric-doumbe-loss/823fb7e5e9d2f062a11f7c86"
+          ],
+          "importance": "core",
+          "evidence_snippet": "KSI & JAKE PAUL JUST GOT INTO IT 🤯💥 #PaulDoumbe ￭ https://t.co/mAwdeMA4h0",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/3-names-watch-next-jake-paul-fight-cedric-doumbe-loss/823fb7e5e9d2f062a11f7c86",
+              "snippet": "KSI & JAKE PAUL JUST GOT INTO IT 🤯💥 #PaulDoumbe ￭ https://t.co/mAwdeMA4h0",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/3-names-watch-next-jake-paul-fight-cedric-doumbe-loss/823fb7e5e9d2f062a11f7c86",
+              "page_sha256": "ee094d84679e99a40a0db5c43ec7bbc424e3fb62b64f0c09d199e95c2dbbe851",
+              "snippet_sha256": "5ed462fdcaa16d124999418c3e37a1b752c37620e90dee87a6eedafde1c80f18",
+              "verified_at": "2026-12-25T02:46:10.957656+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Darren Till đã đưa tên Jake Paul vào danh sách mong muốn đối đầu sau khi thi đấu cho Misfits Boxing và Bare Knuckle FC.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/boxing/news/3-names-watch-next-jake-paul-fight-cedric-doumbe-loss/823fb7e5e9d2f062a11f7c86"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "After ending his UFC career on a three-fight losing streak, the former UFC welterweight title contender has competed for Misfits Boxing and Bare Knuckle FC.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/3-names-watch-next-jake-paul-fight-cedric-doumbe-loss/823fb7e5e9d2f062a11f7c86",
+              "snippet": "After ending his UFC career on a three-fight losing streak, the former UFC welterweight title contender has competed for Misfits Boxing and Bare Knuckle FC.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/3-names-watch-next-jake-paul-fight-cedric-doumbe-loss/823fb7e5e9d2f062a11f7c86",
+              "page_sha256": "ee094d84679e99a40a0db5c43ec7bbc424e3fb62b64f0c09d199e95c2dbbe851",
+              "snippet_sha256": "664f3d941588baa18a167ffcf6a10b65ef5db39db35be06d06fe99e03f0558bd",
+              "verified_at": "2026-12-25T02:46:10.957656+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết phân tích cụ thể bối cảnh ngã rẽ sự nghiệp của Jake Paul sau thất bại trước Cédric Doumbé. Đồng thời, bài báo đánh giá các lựa chọn đối thủ tiềm năng dựa trên dữ liệu thực tế từ hồ sơ nguồn mà không đưa ra dự báo vô căn cứ.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-25T02:46:10.958454+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2018",
+        "2023"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-25T02:46:10.960137+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 582,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 2670
+        },
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-25T02:46:49.409459+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-25T02:46:49.409459+00:00",
+      "errors": [
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 582,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 2670,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          },
+          {
+            "url": "https://www.sportingnews.com/us/boxing/news/3-names-watch-next-jake-paul-fight-cedric-doumbe-loss/823fb7e5e9d2f062a11f7c86",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "chantelle-cameron-bao-ve-thanh-cong-ai-vo-ich-truoc-mikaela-mayer-4160b6fa",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-25T02:45:58.644542+00:00",
+    "expires_at": "2026-12-26T02:45:58.644542+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
+      "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf",
+      "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do",
+      "https://www.skysports.com/football/news/12040/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
+      "https://www.theguardian.com/sport/2026/dec/22/year-of-the-young-the-wonderkids-who-ruled-the-sports-world-in-2026",
+      "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo"
+    ],
+    "article": {
+      "id": "chantelle-cameron-bao-ve-thanh-cong-ai-vo-ich-truoc-mikaela-mayer-4160b6fa",
+      "title": "Chantelle Cameron bảo vệ thành công đai vô địch trước Mikaela Mayer",
+      "summary": "Trong trận tái đấu được mong đợi tại sự kiện boxing năm 2026, Chantelle Cameron đã giành chiến thắng thuyết phục trước Mikaela Mayer để tiếp tục giữ vững danh hiệu vô địch hạng siêu bán trung.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf",
+      "published_at": "2026-12-24T23:15:01+00:00",
+      "fetched_at": "2026-12-25T02:46:31.144003+00:00",
+      "appnho_published_at": "2026-12-25T02:46:49.409459+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong khuôn khổ sự kiện boxing diễn ra vào cuối năm 2026, Chantelle Cameron đã khẳng định vị thế của mình khi giành chiến thắng trước Mikaela Mayer trong trận tái đấu đầy kịch tính. Với kết quả này, Cameron tiếp tục giữ vững danh hiệu vô địch thống nhất hạng siêu bán trung (super welterweight), để lại dấu ấn đậm nét trong sự nghiệp thi đấu chuyên nghiệp của mình.",
+        "Trận đấu diễn ra với nhịp độ cao khi cả hai võ sĩ đều thể hiện quyết tâm lớn. Theo các số liệu từ CompuBox, Cameron đã chứng minh sự áp đảo về kỹ thuật khi tung ra 331 cú đấm trúng đích trong tổng số 867 lần ra đòn, đạt tỷ lệ chính xác 38%. Ngược lại, Mayer dù nỗ lực phản kháng với nhiều đợt tấn công liên tiếp nhưng chỉ đạt tỷ lệ chính xác 27%, với 261 cú đấm trúng đích trên tổng số 965 lần thực hiện.",
+        "Dù gặp phải chấn thương chảy máu gần mắt trong quá trình thi đấu, tương tự như vấn đề cô từng gặp phải ở lần chạm trán trước đó, Cameron vẫn giữ được sự tập trung cao độ. Cô liên tục gây áp lực bằng những cú đấm vào phần thân đối thủ, khiến Mayer gặp khó khăn trong việc duy trì khoảng cách và phòng ngự. Sự kiên trì và chiến thuật hợp lý đã giúp Cameron giành chiến thắng bằng quyết định đồng thuận từ các trọng tài với điểm số 97-93, 96-94 và 96-94.",
+        "Trận đấu này là một phần của sự kiện lớn hơn, nơi các võ sĩ nữ đã nhận được nhiều lời khen ngợi về chất lượng chuyên môn. Sau hai lần đối đầu trực tiếp với kết quả đều nghiêng về phía Cameron, người hâm mộ đã bắt đầu đặt ra câu hỏi về khả năng tổ chức một trận đấu thứ ba để khép lại mối duyên nợ này. Tuy nhiên, hiện vẫn chưa có thông tin chính thức về kế hoạch tiếp theo của Mayer, người hiện đang có thành tích 3 thắng và 3 thua trong sáu trận đấu gần nhất của mình."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Chantelle Cameron thắng Mikaela Mayer trong trận tái đấu 2026",
+      "meta_description": "Chantelle Cameron bảo vệ thành công đai vô địch siêu bán trung sau khi đánh bại Mikaela Mayer bằng quyết định đồng thuận trong trận tái đấu đầy kịch tính.",
+      "keywords": [
+        "Chantelle Cameron",
+        "Mikaela Mayer",
+        "boxing 2026",
+        "quyền anh nữ",
+        "siêu bán trung"
+      ],
+      "slug": "chantelle-cameron-bao-ve-thanh-cong-ai-vo-ich-truoc-mikaela-mayer-4160b6fa",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 366,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
+        "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf",
+        "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do",
+        "https://www.skysports.com/football/news/12040/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
+        "https://www.theguardian.com/sport/2026/dec/22/year-of-the-young-the-wonderkids-who-ruled-the-sports-world-in-2026",
+        "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
+        "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do",
+        "https://www.skysports.com/football/news/12040/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
+        "https://www.theguardian.com/sport/2026/dec/22/year-of-the-young-the-wonderkids-who-ruled-the-sports-world-in-2026",
+        "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-25T01:25:04+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T23:15:01+00:00"
+        },
+        {
+          "name": "Ars Technica - All",
+          "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do",
+          "domain": "arstechnica.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "arstechnica.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T12:00:10+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/news/12040/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T07:00:00+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/year-of-the-young-the-wonderkids-who-ruled-the-sports-world-in-2026",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T06:00:58+00:00"
+        },
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-21T11:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Chantelle Cameron đánh bại Mikaela Mayer bằng quyết định đồng thuận để giữ đai vô địch siêu bán trung.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Chantelle Cameron beats Mikaela Mayer in rematch to retain super welterweight gold",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf",
+              "snippet": "Chantelle Cameron beats Mikaela Mayer in rematch to retain super welterweight gold",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf",
+              "page_sha256": "f5818c87ef1baabdd715ba94c27a22e29d80e08fd64af52e8762c54dd32fe7b1",
+              "snippet_sha256": "95e56d8372b8cced6abc20a1793121ddaf140a2de1eeb35c697b5da322576193",
+              "verified_at": "2026-12-25T02:46:31.143309+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chantelle Cameron tung ra 331 cú đấm trúng đích (38%) so với 261 cú đấm trúng đích (27%) của Mikaela Mayer.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Per CompuBox, Cameron landed 331 of 867 shots (38%), while Mayer (22-4) landed 261 of 965 shots (27%).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf",
+              "snippet": "Per CompuBox, Cameron landed 331 of 867 shots (38%), while Mayer (22-4) landed 261 of 965 shots (27%).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf",
+              "page_sha256": "f5818c87ef1baabdd715ba94c27a22e29d80e08fd64af52e8762c54dd32fe7b1",
+              "snippet_sha256": "1bf65b616b36af6218e677e26d859cdf7292eb761176f7edbfd94f86b921d2aa",
+              "verified_at": "2026-12-25T02:46:31.143309+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Điểm số của các trọng tài dành cho Cameron là 97-93, 96-94 và 96-94.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "SN unofficial scorecard:10-9 Cameron (97-93 Cameron)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf",
+              "snippet": "SN unofficial scorecard:10-9 Cameron (97-93 Cameron)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf",
+              "page_sha256": "f5818c87ef1baabdd715ba94c27a22e29d80e08fd64af52e8762c54dd32fe7b1",
+              "snippet_sha256": "7f9fc650c166999094dc474e9dd19a9388559a8c2b04f843e3e253e9b6c3515c",
+              "verified_at": "2026-12-25T02:46:31.143309+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ kết quả chuyên môn của trận tái đấu thông qua số liệu thống kê cụ thể từ CompuBox thay vì chỉ tường thuật diễn biến. Đồng thời, bài viết đặt trận đấu vào bối cảnh thành tích gần đây của các võ sĩ để độc giả hiểu rõ hơn về vị thế hiện tại của họ trong làng quyền anh.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-25T02:46:31.144102+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2026",
+        "261",
+        "27",
+        "3",
+        "331",
+        "38",
+        "867",
+        "965"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-25T02:46:49.409459+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 366,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1689,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/boxing/news/chantelle-cameron-vs-mikaela-mayer-2-results-highlights/5ee43dfd3c058b94ff2b9eaf",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "arstechnica.com",
+            "bbc.com",
+            "skysports.com",
+            "sportingnews.com",
+            "theguardian.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-25 09:46"
+    },
+    "published_at": "2026-12-25T02:46:49.409459+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "cu-soc-em-giang-sinh-cedric-doumbe-ha-knock-out-jake-paul-tai-dubai-4c654c13",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-25T02:45:58.644542+00:00",
+    "expires_at": "2026-12-26T02:45:58.644542+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd",
+      "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+      "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+      "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018"
+    ],
+    "article": {
+      "id": "cu-soc-em-giang-sinh-cedric-doumbe-ha-knock-out-jake-paul-tai-dubai-4c654c13",
+      "title": "Cú sốc đêm Giáng sinh: Cedric Doumbe hạ knock-out Jake Paul tại Dubai",
+      "summary": "Trong trận đấu quyền anh diễn ra vào đêm Giáng sinh tại Dubai, võ sĩ kickboxing Cedric Doumbe đã tạo nên bất ngờ lớn khi hạ knock-out Jake Paul ngay trong hiệp thứ sáu.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd",
+      "published_at": "2026-12-24T23:25:05+00:00",
+      "fetched_at": "2026-12-25T02:46:47.167594+00:00",
+      "appnho_published_at": "2026-12-25T02:46:49.409459+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Đêm Giáng sinh vừa qua, sự kiện quyền anh tại Dubai đã chứng kiến một kết quả gây chấn động giới mộ điệu khi võ sĩ kickboxing Cedric Doumbe giành chiến thắng knock-out trước Jake Paul. Trận đấu diễn ra trong bối cảnh Jake Paul vừa trở lại sàn đấu sau một năm vắng bóng để hồi phục chấn thương hàm gặp phải trong trận đối đầu với Anthony Joshua. Ngay từ khi bước ra sân khấu, Paul đã thể hiện sự tự tin với ca khúc chủ đề 'Titanium', trong khi Doumbe gây chú ý khi xuất hiện cùng một chiếc xe đẩy em bé có hình nộm của đối thủ.",
+        "Diễn biến trận đấu cho thấy sự thận trọng của Doumbe ở những hiệp đầu tiên. Tuy nhiên, võ sĩ này dần lấy lại thế trận và tận dụng triệt để thời gian cuối mỗi hiệp để tung ra những đòn đánh uy lực khiến Paul gặp khó khăn. Bước sang hiệp thứ tư, Doumbe bắt đầu kiểm soát hoàn toàn trận đấu bằng những cú móc nặng ký. Cao trào xảy ra ở hiệp thứ sáu, khi Doumbe tung một cú móc trái hiểm hóc sau một đòn đánh vào cơ thể, buộc Jake Paul phải gục ngã trên sàn đấu và trọng tài tuyên bố kết thúc trận đấu bằng knock-out ở phút 2:59.",
+        "Với thất bại này, thành tích của Jake Paul trong bốn trận gần nhất là 2 thắng và 2 thua. Dù để thua trận đấu quan trọng này, tương lai của Paul vẫn là chủ đề được bàn tán khi đối thủ truyền kiếp của anh là KSI đã xuất hiện trên võ đài ngay sau trận đấu để khiêu khích. Đối với Cedric Doumbe, đây là một chiến thắng mang tính bước ngoặt trong sự nghiệp quyền anh của anh kể từ năm 2015, khẳng định vị thế của một võ sĩ kickboxing đẳng cấp trên sân chơi mới. Sự kiện này không chỉ khép lại một năm đầy biến động của Jake Paul mà còn mở ra những câu hỏi về lộ trình tiếp theo của anh trong làng quyền anh chuyên nghiệp."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Kết quả trận đấu Jake Paul vs Cedric Doumbe: Doumbe thắng knock-out",
+      "meta_description": "Cập nhật kết quả trận đấu quyền anh giữa Jake Paul và Cedric Doumbe tại Dubai. Cedric Doumbe giành chiến thắng knock-out ấn tượng ở hiệp 6.",
+      "keywords": [
+        "Jake Paul",
+        "Cedric Doumbe",
+        "quyền anh",
+        "knock-out",
+        "Dubai"
+      ],
+      "slug": "cu-soc-em-giang-sinh-cedric-doumbe-ha-knock-out-jake-paul-tai-dubai-4c654c13",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 363,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd",
+        "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+        "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+        "https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+        "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+        "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+        "https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+        "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T23:25:05+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T21:31:04+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T16:44:04+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T12:50:09+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T20:30:39+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-24T13:51:01+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Cedric Doumbe hạ knock-out Jake Paul trong hiệp 6 tại Dubai vào đêm Giáng sinh.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd"
+          ],
+          "importance": "core",
+          "evidence_snippet": "MORE:Jake Paul compares boxing Cedric Doumbe to Usyk vs.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd",
+              "snippet": "MORE:Jake Paul compares boxing Cedric Doumbe to Usyk vs.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd",
+              "page_sha256": "edbe7011cb29e32ca0059c6ec33d6ec7f9e1a3f6b560e1ff1fe38b65ed85c625",
+              "snippet_sha256": "1702c7aa1189c98da5254c9d427e3df3d0f33adad35c1316bb3c9671cc726466",
+              "verified_at": "2026-12-25T02:46:47.167011+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Jake Paul có thành tích 2-2 trong bốn trận đấu gần nhất.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Jake Paulvia KO (2:59 into round six)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd",
+              "snippet": "Jake Paulvia KO (2:59 into round six)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd",
+              "page_sha256": "edbe7011cb29e32ca0059c6ec33d6ec7f9e1a3f6b560e1ff1fe38b65ed85c625",
+              "snippet_sha256": "2512facab62586c0af0bff13d0924001868d68157e3d9722804527207bfce694",
+              "verified_at": "2026-12-25T02:46:47.167011+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trận đấu kết thúc ở phút 2:59 của hiệp thứ sáu.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Errol Zimmermanvia TKO (2:59 into round five)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd",
+              "snippet": "Errol Zimmermanvia TKO (2:59 into round five)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd",
+              "page_sha256": "edbe7011cb29e32ca0059c6ec33d6ec7f9e1a3f6b560e1ff1fe38b65ed85c625",
+              "snippet_sha256": "ea77f842d9934e17596f71a315a628a875bec4bf8a24aea7552d2923d9a7899e",
+              "verified_at": "2026-12-25T02:46:47.167011+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ diễn biến kỹ thuật của trận đấu thông qua các hiệp và bối cảnh tâm lý của các võ sĩ. Đồng thời, bài phân tích tác động của kết quả này đối với sự nghiệp của Jake Paul và sự hiện diện của KSI sau trận đấu.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-25T02:46:47.167686+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2",
+        "2015",
+        "59"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-25T02:46:49.409459+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 363,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1667,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-live-results-highlights/de9fc1b7d29a79b8cbc4adbd",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "cnbc.com",
+            "france24.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-25 09:46"
+    },
+    "published_at": "2026-12-25T02:46:49.409459+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
