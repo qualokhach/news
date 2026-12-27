@@ -1935,7 +1935,7 @@
     "queue_id": "ed47eabf9388fad4501f",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-27T10:46:17.239710+00:00",
-    "expires_at": "2026-12-30T10:44:19.076159+00:00",
+    "expires_at": "2026-12-30T11:28:05.799107+00:00",
     "category_hint": "world",
     "lead_title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
     "source_urls": [
@@ -2516,11 +2516,14 @@
       ]
     },
     "research_ready_at": "2026-12-27T10:46:17.239730+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc ",
+    "write_attempts": 1,
+    "next_write_after": "2026-12-27T15:28:05.799107+00:00"
   },
   {
     "queue_id": "8b01eaa6db12bf599a6f",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-27T10:46:12.840851+00:00",
     "expires_at": "2026-12-30T10:44:19.076159+00:00",
     "category_hint": "world",
@@ -3163,7 +3166,8 @@
       ]
     },
     "research_ready_at": "2026-12-27T10:46:12.840871+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "israel-khong-kich-gan-beirut-nham-vao-muc-tieu-cap-cao-cua-hezbollah-72a99bfa"
   },
   {
     "queue_id": "9b75a20824b8aea0ee62",
@@ -88859,7 +88863,7 @@
   },
   {
     "queue_id": "ireland-va-giac-mo-pha-vo-loi-nguyen-tai-world-cup-2027-bab44145",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-27T10:46:52.759151+00:00",
     "expires_at": "2026-12-28T10:46:52.759151+00:00",
     "source_urls": [
@@ -88876,7 +88880,7 @@
       "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T10:42:51+00:00",
       "fetched_at": "2026-12-27T10:47:12.752017+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-27T11:32:37.539307+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -89057,28 +89061,38 @@
         "4"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-27T10:47:12.753468+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-27T11:32:37.539307+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 403,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1837
-        },
-        "independent_domains": [
-          "bbc.com",
-          "cnbc.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1837,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "cnbc.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-27 18:32"
+    },
+    "published_at": "2026-12-27T11:32:37.539307+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "tri-tue-nhan-tao-co-the-a-giai-quyet-mot-trong-nhung-bai-toan-lon-nhat-c-38b5ef63",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-27T10:46:52.759151+00:00",
     "expires_at": "2026-12-28T10:46:52.759151+00:00",
     "source_urls": [
@@ -89095,7 +89109,7 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
       "published_at": "2026-12-26T17:47:54+00:00",
       "fetched_at": "2026-12-27T10:47:21.335630+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-27T11:32:37.539307+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -89273,28 +89287,38 @@
         "1859"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-27T10:47:21.336898+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-27T11:32:37.539307+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 331,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1537
-        },
-        "independent_domains": [
-          "sciencedaily.com",
-          "sportingnews.com",
-          "theverge.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1537,
+          "source_access": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "sciencedaily.com",
+            "sportingnews.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-27 18:32"
+    },
+    "published_at": "2026-12-27T11:32:37.539307+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "nghien-cuu-chatbot-ai-de-dang-tu-bo-loi-khuyen-y-te-an-toan-khi-bi-nguoi-ebd0834a",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-27T10:46:52.759151+00:00",
     "expires_at": "2026-12-28T10:46:52.759151+00:00",
     "source_urls": [
@@ -89311,7 +89335,7 @@
       "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
       "published_at": "2026-12-26T18:25:12+00:00",
       "fetched_at": "2026-12-27T10:47:40.724010+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-27T11:32:37.539307+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -89493,23 +89517,237 @@
         "95,6"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-27T10:47:40.725611+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-27T11:32:37.539307+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 447,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 2074
-        },
-        "independent_domains": [
-          "mit.edu",
-          "techcrunch.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 2074,
+          "source_access": [
+            {
+              "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "mit.edu",
+            "techcrunch.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-27 18:32"
+    },
+    "published_at": "2026-12-27T11:32:37.539307+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "israel-khong-kich-gan-beirut-nham-vao-muc-tieu-cap-cao-cua-hezbollah-72a99bfa",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-27T11:28:05.799107+00:00",
+    "expires_at": "2026-12-28T11:28:05.799107+00:00",
+    "source_urls": [
+      "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm"
+    ],
+    "article": {
+      "id": "israel-khong-kich-gan-beirut-nham-vao-muc-tieu-cap-cao-cua-hezbollah-72a99bfa",
+      "title": "Israel không kích gần Beirut, nhắm vào mục tiêu cấp cao của Hezbollah",
+      "summary": "Quân đội Israel tiến hành không kích khu vực phía nam thủ đô Beirut của Lebanon nhằm vào một chỉ huy cấp cao của Hezbollah, trong bối cảnh thỏa thuận ngừng bắn đối mặt áp lực lớn và Lebanon chìm trong căng thẳng nội bộ.",
+      "category": "world",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm",
+      "published_at": "2026-12-27T00:05:00+00:00",
+      "fetched_at": "2026-12-27T11:32:35.170646+00:00",
+      "appnho_published_at": "2026-12-27T11:32:37.539307+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Quân đội Israel thông báo đã thực hiện cuộc không kích vào ngày 26.12 nhắm vào một thành viên cấp cao thuộc cánh quân sự của Hezbollah tại khu vực phía nam thủ đô Beirut của Lebanon. Theo thông tin từ quân đội, hành động này nhằm loại bỏ cái gọi là mối đe dọa tức thời. Hãng tin Reuters ghi nhận đây là vụ tấn công gần thủ đô Beirut nhất kể từ khi thỏa thuận ngừng bắn do Mỹ làm trung gian được thiết lập vào tháng 6.",
+        "Đài phát thanh quân đội Israel xác định mục tiêu của đợt tập kích là ông Bilal Abu Issa, người được cho là đứng đầu cánh quân sự của lực lượng này. Tuy nhiên, tình trạng hiện tại của ông Abu Issa vẫn chưa được làm rõ và phía Hezbollah chưa đưa ra bình luận chính thức về sự việc. Sự kiện này đánh dấu một trong những bước leo thang quân sự đáng kể nhất giữa hai bên trong thời gian gần đây.",
+        "Diễn biến trên diễn ra khi Lebanon đang đối mặt với nhiều bất ổn nội bộ xoay quanh vấn đề giải giáp vũ khí của Hezbollah. Các cuộc biểu tình kéo dài gần một tháng tại Beirut đã gây gián đoạn giao thông và khiến Sân bay quốc tế Beirut phải hủy 36 chuyến bay trong ngày 27.12. Giới quan sát lo ngại cuộc không kích mới có thể làm sâu sắc thêm các chia rẽ chính trị và đặt thêm áp lực lên thỏa thuận ngừng bắn mong manh."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Israel không kích gần Beirut nhắm vào thủ lĩnh Hezbollah",
+      "meta_description": "Quân đội Israel thực hiện cuộc không kích gần thủ đô Beirut của Lebanon nhằm loại bỏ một chỉ huy Hezbollah, làm gia tăng căng thẳng và đe dọa thỏa thuận ngừng b",
+      "keywords": [
+        "Israel",
+        "Hezbollah",
+        "Beirut",
+        "Lebanon",
+        "không kích"
+      ],
+      "slug": "israel-khong-kich-gan-beirut-nham-vao-muc-tieu-cap-cao-cua-hezbollah-72a99bfa",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 264,
+      "display_source": true,
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+        "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-27T00:00:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-27T00:05:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Quân đội Israel thông báo không kích phía nam thủ đô Beirut ngày 26.12 nhằm vào thành viên cấp cao Hezbollah.",
+          "source_urls": [
+            "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Trí Đỗ- mtri1904@gmail.com27/12/2026 07:05 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Quân đội Israel ngày 26.12 thông báo đã tiến hành cuộc không kích nhằm vào một thành viên cấp cao thuộc cánh quân sự của Hezbollah ở khu vực phía nam thủ đô Beirut (Lebanon) để 'loại bỏ mối đe dọa tức thời'.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm",
+              "snippet": "Trí Đỗ- mtri1904@gmail.com27/12/2026 07:05 GMT+7Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.BƯỚC1Nhấp vào nút\"ThêmThanh Niêntrên Google\"hoặc mở trực tiếp đường dẫn này:https://www.google.com/preferences/source?q=thanhnien.vnBƯỚC2Tại trang vừa mở, tìm dòng\"BáoThanh Niên\"và bấm vào ô vuông bên phải.Khi ô vuông chuyển thành dấu tích xanh là bạn đã thành công rồi!LƯU Ý NHỎ:Nếu muốn kiểm tra xem cài đặt còn hiệu lực không, bạn chỉ cầnmở lại link trênlà thấy ngaydấu tích xanhvẫn đang hiển thị.Chúc bạn đọc báo vui vẻ!Quân đội Israel ngày 26.12 thông báo đã tiến hành cuộc không kích nhằm vào một thành viên cấp cao thuộc cánh quân sự của Hezbollah ở khu vực phía nam thủ đô Beirut (Lebanon) để 'loại bỏ mối đe dọa tức thời'.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm",
+              "page_sha256": "21a3b5ec61c3cf9c58303c918ae16e8c0f8c8c2445a23539877e188ac80c9cb9",
+              "snippet_sha256": "22436206981eee03765b42dee69fbeec88b58d46532da19072897721ac169b5f",
+              "verified_at": "2026-12-27T11:32:35.169805+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đài phát thanh quân đội Israel xác định mục tiêu là ông Bilal Abu Issa, đứng đầu cánh quân sự của Hezbollah, nhưng tình trạng chưa rõ và Hezbollah chưa bình luận.",
+          "source_urls": [
+            "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đài phát thanh quân đội Israel xác định mục tiêu của cuộc không kích là ông Bilal Abu Issa, người được cho là đứng đầu cánh quân sự của Hezbollah.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm",
+              "snippet": "Đài phát thanh quân đội Israel xác định mục tiêu của cuộc không kích là ông Bilal Abu Issa, người được cho là đứng đầu cánh quân sự của Hezbollah.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm",
+              "page_sha256": "21a3b5ec61c3cf9c58303c918ae16e8c0f8c8c2445a23539877e188ac80c9cb9",
+              "snippet_sha256": "d4a14a7aa70793e5d669cd336b71021eb65fd4c3e1690976a4913a430f02b127",
+              "verified_at": "2026-12-27T11:32:35.169805+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sân bay quốc tế Beirut thông báo hủy 36 chuyến bay trong ngày 27.12 giữa bối cảnh biểu tình và căng thẳng.",
+          "source_urls": [
+            "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Sân bay quốc tế Beirut thông báo hủy 36 chuyến bay trong ngày 27.12, theoThe Guardian.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm",
+              "snippet": "Sân bay quốc tế Beirut thông báo hủy 36 chuyến bay trong ngày 27.12, theoThe Guardian.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm",
+              "page_sha256": "21a3b5ec61c3cf9c58303c918ae16e8c0f8c8c2445a23539877e188ac80c9cb9",
+              "snippet_sha256": "abec3f67d27cc6c61aa71ef717c54c3d63e54848842b06bf3a0db8d2bd55435b",
+              "verified_at": "2026-12-27T11:32:35.169805+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô leo thang mới nhất thông qua vị trí địa lý của vụ không kích gần thủ đô Beirut nhất kể từ tháng sáu. Đồng thời, văn bản kết nối sự kiện quân sự với bối cảnh khủng hoảng nội bộ và quyết định hủy chuyến bay tại sân bay quốc tế Beirut.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-27T11:32:35.170772+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "12",
+        "36"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-27T11:32:37.539307+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 264,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1224,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-27 18:32"
+    },
+    "published_at": "2026-12-27T11:32:37.539307+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
