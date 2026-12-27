@@ -48381,7 +48381,7 @@
   },
   {
     "queue_id": "f834f4329a134d544c31",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-24T01:59:09.603828+00:00",
     "expires_at": "2026-12-28T16:52:38.722951+00:00",
     "category_hint": "sports",
@@ -48902,9 +48902,8 @@
     },
     "research_ready_at": "2026-12-24T01:59:09.603855+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.1-flash-lite: Qual",
     "write_attempts": 2,
-    "next_write_after": "2026-12-26T00:52:38.722951+00:00"
+    "written_article_id": "seattle-mariners-ky-hop-ong-voi-cau-thu-ky-cuu-emmanuel-rivera-fefe9e56"
   },
   {
     "queue_id": "44d8acff4afc6de17f06",
@@ -90501,7 +90500,7 @@
   },
   {
     "queue_id": "anthony-richardson-thiet-lap-ky-luc-buon-ve-so-lan-mat-bong-trong-mot-tr-a4adfcc1",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-27T01:06:31.497212+00:00",
     "expires_at": "2026-12-28T01:06:31.497212+00:00",
     "source_urls": [
@@ -90517,7 +90516,7 @@
       "source_url": "https://www.sportingnews.com/us/nfl/indianapolis-colts/news/anthony-richardson-bengals-turnovers/2a11bde58dad39a72babf1c7",
       "published_at": "2026-12-27T00:47:31+00:00",
       "fetched_at": "2026-12-27T01:06:47.479396+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-27T01:54:42.025555+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -90673,27 +90672,37 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-27T01:06:47.480295+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-27T01:54:42.025555+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 223,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1089
-        },
-        "independent_domains": [
-          "engadget.com",
-          "sportingnews.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1089,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/nfl/indianapolis-colts/news/anthony-richardson-bengals-turnovers/2a11bde58dad39a72babf1c7",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-27 08:54"
+    },
+    "published_at": "2026-12-27T01:54:42.025555+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "am-co-thuyen-lua-chon-thanh-lich-va-tinh-te-cho-phai-ep-88f8d1c7",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-27T01:06:31.497212+00:00",
     "expires_at": "2026-12-28T01:06:31.497212+00:00",
     "source_urls": [
@@ -90710,7 +90719,7 @@
       "source_url": "https://thanhnien.vn/dam-co-thuyen-kin-dao-thanh-lich-giup-quy-co-ghi-diem-185261225165933099.htm",
       "published_at": "2026-12-27T01:00:00+00:00",
       "fetched_at": "2026-12-27T01:06:52.190213+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-27T01:54:42.025555+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -90884,28 +90893,38 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-27T01:06:52.191452+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-27T01:54:42.025555+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 452,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 2015
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 2015,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/dam-co-thuyen-kin-dao-thanh-lich-giup-quy-co-ghi-diem-185261225165933099.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-27 08:54"
+    },
+    "published_at": "2026-12-27T01:54:42.025555+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "la-co-viet-nam-hoa-giai-cang-thang-khi-cong-binh-gin-giu-hoa-binh-cham-m-d09172b1",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-27T01:06:31.497212+00:00",
     "expires_at": "2026-12-28T01:06:31.497212+00:00",
     "source_urls": [
@@ -90922,7 +90941,7 @@
       "source_url": "https://thanhnien.vn/cham-mat-phien-quan-o-chau-phi-la-co-viet-nam-hoa-giai-cang-thang-185261226211818598.htm",
       "published_at": "2026-12-27T00:53:00+00:00",
       "fetched_at": "2026-12-27T01:06:57.147450+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-27T01:54:42.025555+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -91103,23 +91122,240 @@
         "5"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-27T01:06:57.148566+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-27T01:54:42.025555+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 349,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1560
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1560,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/cham-mat-phien-quan-o-chau-phi-la-co-viet-nam-hoa-giai-cang-thang-185261226211818598.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-27 08:54"
+    },
+    "published_at": "2026-12-27T01:54:42.025555+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "seattle-mariners-ky-hop-ong-voi-cau-thu-ky-cuu-emmanuel-rivera-fefe9e56",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-27T01:54:34.151459+00:00",
+    "expires_at": "2026-12-28T01:54:34.151459+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc",
+      "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "seattle-mariners-ky-hop-ong-voi-cau-thu-ky-cuu-emmanuel-rivera-fefe9e56",
+      "title": "Seattle Mariners ký hợp đồng với cầu thủ kỳ cựu Emmanuel Rivera",
+      "summary": "CLB Seattle Mariners tăng cường chiều sâu đội hình trong thời gian khóa máy giải đấu lớn bằng việc chiêu mộ cầu thủ kỳ cựu Emmanuel Rivera theo hợp đồng giải bóng đá nhỏ.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc",
+      "published_at": "2026-12-23T23:54:55+00:00",
+      "fetched_at": "2026-12-27T01:54:40.162444+00:00",
+      "appnho_published_at": "2026-12-27T01:54:42.025555+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "CLB Seattle Mariners vừa tiến hành củng cố chiều sâu đội hình nội binh trong giai đoạn giải bóng đá lớn tạm dừng hoạt động. Theo thông tin từ El Nuevo Día, đội bóng thuộc khu vực AL West đã chính thức ký kết hợp đồng giải đấu nhỏ với cầu thủ kỳ cựu Emmanuel Rivera.",
+        "Cầu thủ 30 tuổi này đã có năm năm kinh nghiệm thi đấu tại giải đấu lớn Major League Baseball và đang thể hiện phong độ ấn tượng trong màu áo đội Indios de Mayagüez tại giải mùa đông Puerto Rico. Trải qua 33 trận đấu, anh duy trì thành tích đánh bóng xuất sắc cùng năm cú home run và 22 pha lập công đưa về cho đội nhà.",
+        "Trong sự nghiệp của mình, anh từng ra mắt giải đấu lớn vào năm 2021 trong màu áo Kansas City Royals, trước khi khoác áo các đội bóng khác như Baltimore Orioles vào năm 2025 và thi đấu tại giải vô địch Mexico. Tại đội bóng mới Seattle Mariners, anh được kỳ vọng sẽ đóng vai trò là phương án dự phòng chiều sâu và hỗ trợ lực lượng tại Triple-A Tacoma khi bước vào mùa giải mới."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Seattle Mariners chiêu mộ Emmanuel Rivera gia cố chiều sâu nội binh",
+      "meta_description": "Seattle Mariners bổ sung cầu thủ kỳ cựu Emmanuel Rivera theo hợp đồng giải nhỏ nhằm tăng cường chiều sâu nội binh trong giai đoạn khóa máy.",
+      "keywords": [
+        "Seattle Mariners",
+        "Emmanuel Rivera",
+        "MLB",
+        "LBPRC",
+        "Indios de Mayagüez"
+      ],
+      "slug": "seattle-mariners-ky-hop-ong-voi-cau-thu-ky-cuu-emmanuel-rivera-fefe9e56",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 204,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc",
+        "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T23:54:55+00:00"
+        },
+        {
+          "name": "BBC Sport - Football",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T15:02:17+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Seattle Mariners đã bổ sung chiều sâu nội binh trong thời gian khóa máy và ký hợp đồng với Emmanuel Rivera theo hợp đồng giải nhỏ.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc"
+          ],
+          "importance": "core",
+          "evidence_snippet": "¡EMMANUEL “EL PULPO” RIVERA SE FUE PA’ LA CALLE!",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc",
+              "snippet": "¡EMMANUEL “EL PULPO” RIVERA SE FUE PA’ LA CALLE!",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc",
+              "page_sha256": "20cf4bba97ca52688a421abbb27d313e47db759f6be10634db18b6001e0cdd95",
+              "snippet_sha256": "aef44c1d081150f8143f0861281dabbae7202af7b800ef00ae34e8445e0c7377",
+              "verified_at": "2026-12-27T01:54:40.161971+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Emmanuel Rivera, 30 tuổi, có năm năm kinh nghiệm thi đấu tại Major League Baseball và đang chơi cho Indios de Mayagüez.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Rivera, 30, has five years of MLB experience and is swinging a hot bat this winter in the LBPRC, Puerto Rico's winter league.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc",
+              "snippet": "Rivera, 30, has five years of MLB experience and is swinging a hot bat this winter in the LBPRC, Puerto Rico's winter league.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc",
+              "page_sha256": "20cf4bba97ca52688a421abbb27d313e47db759f6be10634db18b6001e0cdd95",
+              "snippet_sha256": "fb6fa632a58efa2baf6e47cc854df728c4b0201ceb5a66de9832dcf8a8533a47",
+              "verified_at": "2026-12-27T01:54:40.161971+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trong 33 trận đấu tại giải mùa đông Puerto Rico, Rivera đạt chỉ số đánh bóng .356 với năm cú home run và 22 RBIs.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "In 33 games with the Indios de Mayagüez, Rivera is hitting .356/.407/.542 with five home runs, 22 RBIs, and a .950 OPS.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc",
+              "snippet": "In 33 games with the Indios de Mayagüez, Rivera is hitting .356/.407/.542 with five home runs, 22 RBIs, and a .950 OPS.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc",
+              "page_sha256": "20cf4bba97ca52688a421abbb27d313e47db759f6be10634db18b6001e0cdd95",
+              "snippet_sha256": "69e0f1b8f5be21b5dce6156768370a949fa3864defe5ac7a4a88353d328fac18",
+              "verified_at": "2026-12-27T01:54:40.161971+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ thông tin chuyển nhượng đáng chú ý của Seattle Mariners trong giai đoạn khóa máy của giải đấu. Bối cảnh phong độ ấn tượng của Emmanuel Rivera tại giải mùa đông Puerto Rico được đặt cạnh kinh nghiệm thi đấu năm năm tại giải lớn để làm rõ chiều sâu đội hình.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-27T01:54:40.162509+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2021",
+        "2025",
+        "22",
+        "30",
+        "33"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-27T01:54:42.025555+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 204,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 958,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/mlb/seattle-mariners/news/mariners-sign-orioles-3b-whos-hitting-356-winter-ball/08b0e19052ef56d88079fddc",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-27 08:54"
+    },
+    "published_at": "2026-12-27T01:54:42.025555+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
