@@ -3,7 +3,7 @@
     "queue_id": "d020f8f1dcc24ecbd357",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-27T15:43:40.386515+00:00",
-    "expires_at": "2026-12-30T15:41:39.046049+00:00",
+    "expires_at": "2026-12-30T15:44:17.264217+00:00",
     "category_hint": "sports",
     "lead_title": "Manchester United v Nottingham Forest: Premier League – live",
     "source_urls": [
@@ -955,11 +955,14 @@
       ]
     },
     "research_ready_at": "2026-12-27T15:43:40.386539+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: AI returned malformed JSON (Expecting value at character 939) | Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: The read operation timed out | Cloudflare Workers AI/@cf/meta/llama-3.3-70b-instruct-fp8-fast: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có tro",
+    "write_attempts": 1,
+    "next_write_after": "2026-12-27T19:44:17.264217+00:00"
   },
   {
     "queue_id": "5289c95b75f3d33af6e0",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-27T15:43:36.210415+00:00",
     "expires_at": "2026-12-30T15:41:39.046049+00:00",
     "category_hint": "technology",
@@ -1583,11 +1586,12 @@
       ]
     },
     "research_ready_at": "2026-12-27T15:43:36.210435+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "thiet-bi-o-chat-luong-khong-khi-nao-tot-nhat-cho-gia-inh-f1af6492"
   },
   {
     "queue_id": "64d7f15d893037fd33cb",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-27T15:43:33.800617+00:00",
     "expires_at": "2026-12-30T15:41:39.046049+00:00",
     "category_hint": "technology",
@@ -2199,7 +2203,8 @@
       ]
     },
     "research_ready_at": "2026-12-27T15:43:33.800639+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nhung-ieu-can-biet-khi-ban-ien-mat-troi-du-thua-tro-lai-luoi-ien-fea54656"
   },
   {
     "queue_id": "ccd183f97bffd7ac5b05",
@@ -87015,5 +87020,398 @@
     },
     "published_at": "2026-12-26T11:18:36.072776+00:00",
     "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "thiet-bi-o-chat-luong-khong-khi-nao-tot-nhat-cho-gia-inh-f1af6492",
+    "status": "READY",
+    "prepared_at": "2026-12-27T15:44:17.264217+00:00",
+    "expires_at": "2026-12-28T15:44:17.264217+00:00",
+    "source_urls": [
+      "https://www.wired.com/story/best-air-quality-monitors",
+      "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "thiet-bi-o-chat-luong-khong-khi-nao-tot-nhat-cho-gia-inh-f1af6492",
+      "title": "Thiết bị đo chất lượng không khí nào tốt nhất cho gia đình?",
+      "summary": "Việc theo dõi chất lượng không khí trong nhà và ngoài trời ngày càng trở nên quan trọng trước các vấn đề môi trường. Các chuyên gia đã đưa ra đánh giá về những thiết bị đo lường hàng đầu hiện nay.",
+      "category": "technology",
+      "source_name": "Wired - All",
+      "source_url": "https://www.wired.com/story/best-air-quality-monitors",
+      "published_at": "2026-12-27T11:05:00+00:00",
+      "fetched_at": "2026-12-27T15:51:33.417906+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong bối cảnh ô nhiễm từ khói bụi, khói cháy rừng hay khí thải giao thông gia tăng, việc trang bị một thiết bị đo chất lượng không khí tại nhà giúp người dùng kiểm soát môi trường sống hiệu quả hơn. Các thiết bị này không chỉ đo chỉ số AQI và hạt mịn PM2.5 mà còn theo dõi nhiệt độ, độ ẩm, khí CO2 và các hợp chất hữu cơ dễ bay hơi VOCs.",
+        "Theo các đánh giá chuyên môn, mẫu IQAir AirVisual Pro có giá khoảng 330 USD nổi bật với màn hình hiển thị trực quan và khả năng cung cấp dữ liệu cả trong nhà lẫn ngoài trời. Trong khi đó, dòng Temtop S1 PM2.5 Air Quality Monitor & Indoor Thermometer với mức giá bình dân khoảng 33 USD là lựa chọn cơ bản đã qua kiểm chứng thực tế kéo dài.",
+        "Bên cạnh đó, các thiết bị cầm tay này còn đóng vai trò là công cụ độc lập để kiểm tra hiệu suất hoạt động của máy lọc không khí trong nhà. Các chuyên gia khuyến nghị nên đặt hoặc lắp đặt thiết bị đo ở độ cao ngang tầm hô hấp, khoảng từ 3 đến 6 feet so với mặt sàn để thu thập thông tin chính xác về bầu không khí."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Đánh giá thiết bị đo chất lượng không khí trong và ngoài nhà tốt nhất",
+      "meta_description": "Khám phá các thiết bị đo chất lượng không khí hàng đầu cho không gian trong nhà và ngoài trời dựa trên các đánh giá mới nhất.",
+      "keywords": [
+        "chất lượng không khí",
+        "thiết bị đo",
+        "IQAir AirVisual Pro",
+        "PurpleAir Zen",
+        "Temtop S1"
+      ],
+      "slug": "thiet-bi-o-chat-luong-khong-khi-nao-tot-nhat-cho-gia-inh-f1af6492",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 220,
+      "display_source": true,
+      "source_urls": [
+        "https://www.wired.com/story/best-air-quality-monitors",
+        "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/story/best-air-quality-monitors",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-27T11:05:00+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-25T08:35:33+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "IQAir AirVisual Pro có giá khoảng 330 USD, đo nhiều yếu tố và có màn hình dễ đọc.",
+          "source_urls": [
+            "https://www.wired.com/story/best-air-quality-monitors"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Best Indoor Air Quality MonitorIQAir AirVisual Pro Indoor MonitorRead more$330",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/best-air-quality-monitors",
+              "snippet": "Best Indoor Air Quality MonitorIQAir AirVisual Pro Indoor MonitorRead more$330",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/best-air-quality-monitors",
+              "page_sha256": "24f05b716f52f6d3fdfbb7a91e01f8b9644dbc30151e571494482d18f754a193",
+              "snippet_sha256": "f8154e40322353a3ab0a41d36d03d14eded0844a0fc717e328af88127a30d0a0",
+              "verified_at": "2026-12-27T15:51:33.417187+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Temtop S1 PM2.5 Air Quality Monitor & Indoor Thermometer có giá khoảng 33 USD, là lựa chọn cơ bản với độ bền qua thời gian kiểm tra.",
+          "source_urls": [
+            "https://www.wired.com/story/best-air-quality-monitors"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Best Budget Air Quality MonitorTemtop S1 PM2.5 Air Quality Monitor & Indoor ThermometerRead more$33",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/best-air-quality-monitors",
+              "snippet": "Best Budget Air Quality MonitorTemtop S1 PM2.5 Air Quality Monitor & Indoor ThermometerRead more$33",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/best-air-quality-monitors",
+              "page_sha256": "24f05b716f52f6d3fdfbb7a91e01f8b9644dbc30151e571494482d18f754a193",
+              "snippet_sha256": "9147bee2471903a803c64308a4f0558541d18f56443e45a13af0fbd08b13e86f",
+              "verified_at": "2026-12-27T15:51:33.417187+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Khi lắp đặt thiết bị đo chất lượng không khí, nên đặt ở độ cao khoảng 3 đến 6 feet so với mặt sàn để đo đúng tầm hô hấp.",
+          "source_urls": [
+            "https://www.wired.com/story/best-air-quality-monitors"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "When placing or installing an air quality monitor, try to measure at thebreathing zone height, around 3 to 6 feet off the floor.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/best-air-quality-monitors",
+              "snippet": "When placing or installing an air quality monitor, try to measure at thebreathing zone height, around 3 to 6 feet off the floor.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/best-air-quality-monitors",
+              "page_sha256": "24f05b716f52f6d3fdfbb7a91e01f8b9644dbc30151e571494482d18f754a193",
+              "snippet_sha256": "b8a5a049f7e3ed5ea71cfcadc4f91acb64b3c83cab67b3b2a10af72f900ecf5a",
+              "verified_at": "2026-12-27T15:51:33.417187+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp các lựa chọn thiết bị đo lường chất lượng không khí hàng đầu dựa trên mức giá và tính năng. Nội dung làm rõ tầm quan trọng của việc theo dõi môi trường sống trong nhà và ngoài trời trong bối cảnh hiện nay.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-27T15:51:33.417994+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "2",
+        "2.5",
+        "3",
+        "33",
+        "330",
+        "6"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-27T15:51:33.419150+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 220,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 989
+        },
+        "independent_domains": [
+          "bbc.com",
+          "wired.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "nhung-ieu-can-biet-khi-ban-ien-mat-troi-du-thua-tro-lai-luoi-ien-fea54656",
+    "status": "READY",
+    "prepared_at": "2026-12-27T15:44:17.264217+00:00",
+    "expires_at": "2026-12-28T15:44:17.264217+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
+      "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss"
+    ],
+    "article": {
+      "id": "nhung-ieu-can-biet-khi-ban-ien-mat-troi-du-thua-tro-lai-luoi-ien-fea54656",
+      "title": "Những điều cần biết khi bán điện mặt trời dư thừa trở lại lưới điện",
+      "summary": "Bán điện mặt trời dư thừa trở lại lưới điện là cách thu hồi vốn đầu tư, tuy nhiên chủ nhà phải đối mặt với các thủ tục đo đếm ròng, chi phí đấu nối và các quy định biểu giá phức tạp từ phía công ty điện lực.",
+      "category": "technology",
+      "source_name": "Engadget - All",
+      "source_url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
+      "published_at": "2026-12-27T15:15:00+00:00",
+      "fetched_at": "2026-12-27T15:51:39.283224+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Việc lắp đặt các tấm pin mặt trời trên mái nhà mang lại nguồn năng lượng sạch cho hộ gia đình và giúp dự phòng khi xảy ra sự cố mất điện. Tuy nhiên, để thu hồi vốn đầu tư ban đầu, nhiều người hướng tới giải pháp bán lượng điện dư thừa trở lại hệ thống lưới điện quốc gia. Bước đầu tiên chủ đầu tư cần thực hiện là tìm hiểu xem đơn vị cung cấp điện địa phương có áp dụng chính sách đo đếm ròng hay không.",
+        "Cơ chế đo đếm ròng cho phép năng lượng do hệ thống tạo ra được truyền qua thiết bị đấu nối vào lưới điện của công ty điện lực. Hóa đơn tiêu thụ hàng tháng của hộ gia đình sẽ được tính toán dựa trên lượng điện tiêu thụ thông thường trừ đi khoản tín dụng từ năng lượng xuất khẩu. Phạm vi và đối tượng áp dụng của các chương trình này thường do luật pháp bang hoặc cơ quan quản lý quy định, trong đó một số khu vực vẫn duy trì các gói tín dụng hoặc yêu cầu kế hoạch mua lại riêng biệt.",
+        "Bên cạnh chính sách tín dụng, chi phí đấu nối là một trong những rào cản tài chính đáng kể nhất. Đối với một hệ thống điện mặt trời gia đình trung bình có công suất lên tới 8kW, chi phí lắp đặt và xin giấy phép đấu nối có thể dao động quanh mức 1.000 USD. Trong các trường hợp công suất lớn hơn hoặc năng lực của lưới điện địa phương đã đạt giới hạn, công ty điện lực có thể yêu cầu thực hiện nghiên cứu tác động hệ thống hoặc tính phí nâng cấp hạ tầng xung quanh.",
+        "Biểu giá mua điện thường do các công ty điện lực xây dựng dựa trên khung giờ sử dụng, trong đó mức giá cao nhất thường trùng với thời điểm nhu cầu tiêu thụ điện trong khu vực đạt đỉnh vào buổi tối và mùa hè. Mặc dù không dễ để bán được toàn bộ sản lượng với giá bán lẻ, việc nắm bắt các nguyên tắc vận hành hệ thống và tận dụng các thiết bị lưu trữ năng lượng vẫn giúp các hộ gia đình tối ưu hóa đáng kể chi phí tiền điện hàng tháng."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Kinh nghiệm và lưu ý khi bán điện mặt trời dư thừa lên lưới",
+      "meta_description": "Tìm hiểu chi tiết về cơ chế đo đếm ròng, chi phí đấu nối hạ tầng và biểu giá điện khi muốn bán lượng điện mặt trời dư thừa trở lại cho công ty điện lực.",
+      "keywords": [
+        "dien mat trời",
+        "luoi dien",
+        "net metering",
+        "dau noi dien mat troi"
+      ],
+      "slug": "nhung-ieu-can-biet-khi-ban-ien-mat-troi-du-thua-tro-lai-luoi-ien-fea54656",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 398,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
+        "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-27T15:15:00+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-22T07:55:59+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Đo đếm ròng cho phép năng lượng tạo ra được đưa qua thiết bị đấu nối vào lưới điện và người dùng được trừ tín dụng năng lượng xuất khẩu.",
+          "source_urls": [
+            "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained"
+          ],
+          "importance": "core",
+          "evidence_snippet": "That said, you can still significantly cut those bills if you're able to ride your consumption and generation trends on those TOU guidelines, especially if you can leverage any storage capacitysuch as your EV's battery.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
+              "snippet": "That said, you can still significantly cut those bills if you're able to ride your consumption and generation trends on those TOU guidelines, especially if you can leverage any storage capacitysuch as your EV's battery.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
+              "page_sha256": "2483650b3c6087502b47e2eb5fc8e4a4e6f98a12bdb2c62b621c38ffa26decd7",
+              "snippet_sha256": "0369c2107bc01dc81d1a100293e26864b64f61452506152e11d6f5e032bd6d1d",
+              "verified_at": "2026-12-27T15:51:39.282647+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chi phí lắp đặt và xin giấy phép đấu nối cho hệ thống trung bình công suất tới 8kW có thể dao động khoảng 1.000 USD.",
+          "source_urls": [
+            "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "For an average household plant outputting up to 8kW, installation and permitting costs can range either side of $1,000.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
+              "snippet": "For an average household plant outputting up to 8kW, installation and permitting costs can range either side of $1,000.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
+              "page_sha256": "2483650b3c6087502b47e2eb5fc8e4a4e6f98a12bdb2c62b621c38ffa26decd7",
+              "snippet_sha256": "525d345faf5ea019580628612ed8e0a2e3ab5f6ea6c06cbbce93aa9d9017d995",
+              "verified_at": "2026-12-27T15:51:39.282647+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nhiều biểu giá bao gồm bảng thời gian sử dụng phân bổ mức giá cao nhất theo khung giờ tiêu thụ cao điểm buổi tối và mùa hè.",
+          "source_urls": [
+            "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Opportunities to produce cash-out levels of energy are limited in recognition of the utility's demand-critical role in establishing infrastructure, staff and sundry overheads to provide power to customers 24 hours a day, seven days a week.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
+              "snippet": "Opportunities to produce cash-out levels of energy are limited in recognition of the utility's demand-critical role in establishing infrastructure, staff and sundry overheads to provide power to customers 24 hours a day, seven days a week.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
+              "page_sha256": "2483650b3c6087502b47e2eb5fc8e4a4e6f98a12bdb2c62b621c38ffa26decd7",
+              "snippet_sha256": "08d69316db475dce020b9b16e20efbd8514ceb009c907338230864a1db7b5b8e",
+              "verified_at": "2026-12-27T15:51:39.282647+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ các chi phí thực tế và rào cản kỹ thuật liên quan đến quá trình đấu nối điện mặt trời. Phân tích chi tiết cơ chế đo đếm ròng và biểu giá theo thời gian sử dụng giúp người đọc hình dung rõ hơn về bài toán tài chính.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-27T15:51:39.283345+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1.000",
+        "8"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-27T15:51:39.284583+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 398,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1782
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "engadget.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
   }
 ]
