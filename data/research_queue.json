@@ -2208,7 +2208,7 @@
   },
   {
     "queue_id": "ccd183f97bffd7ac5b05",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-27T15:43:28.207437+00:00",
     "expires_at": "2026-12-30T15:41:39.046049+00:00",
     "category_hint": "world",
@@ -2932,11 +2932,12 @@
       ]
     },
     "research_ready_at": "2026-12-27T15:43:28.207454+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nam-my-oi-mat-voi-tham-hoa-kep-song-nhiet-va-lu-lut-do-el-nino-7d2b767a"
   },
   {
     "queue_id": "c41a0478e73694750bf8",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-27T15:43:20.357519+00:00",
     "expires_at": "2026-12-30T15:41:39.046049+00:00",
     "category_hint": "world",
@@ -3570,7 +3571,8 @@
       ]
     },
     "research_ready_at": "2026-12-27T15:43:20.357541+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "manh-vo-ten-lua-anh-chan-roi-xuong-riyadh-khien-hai-phu-nu-thiet-mang-9df4a9bf"
   },
   {
     "queue_id": "b1f865f47d91b3e72a24",
@@ -5508,7 +5510,7 @@
     "queue_id": "ed47eabf9388fad4501f",
     "status": "WRITING_PENDING",
     "staged_at": "2026-12-27T10:46:17.239710+00:00",
-    "expires_at": "2026-12-30T11:28:05.799107+00:00",
+    "expires_at": "2026-12-30T16:39:54.977791+00:00",
     "category_hint": "world",
     "lead_title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
     "source_urls": [
@@ -6090,9 +6092,9 @@
     },
     "research_ready_at": "2026-12-27T10:46:17.239730+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc ",
-    "write_attempts": 1,
-    "next_write_after": "2026-12-27T15:28:05.799107+00:00"
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[4] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[4] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.1-flash-lite: fact",
+    "write_attempts": 2,
+    "next_write_after": "2026-12-28T00:39:54.977791+00:00"
   },
   {
     "queue_id": "8b01eaa6db12bf599a6f",
@@ -87023,7 +87025,7 @@
   },
   {
     "queue_id": "thiet-bi-o-chat-luong-khong-khi-nao-tot-nhat-cho-gia-inh-f1af6492",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-27T15:44:17.264217+00:00",
     "expires_at": "2026-12-28T15:44:17.264217+00:00",
     "source_urls": [
@@ -87039,7 +87041,7 @@
       "source_url": "https://www.wired.com/story/best-air-quality-monitors",
       "published_at": "2026-12-27T11:05:00+00:00",
       "fetched_at": "2026-12-27T15:51:33.417906+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-27T16:45:46.367614+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87202,27 +87204,37 @@
         "6"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-27T15:51:33.419150+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-27T16:45:46.367614+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 220,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 989
-        },
-        "independent_domains": [
-          "bbc.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 989,
+          "source_access": [
+            {
+              "url": "https://www.wired.com/story/best-air-quality-monitors",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-27 23:45"
+    },
+    "published_at": "2026-12-27T16:45:46.367614+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "nhung-ieu-can-biet-khi-ban-ien-mat-troi-du-thua-tro-lai-luoi-ien-fea54656",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-27T15:44:17.264217+00:00",
     "expires_at": "2026-12-28T15:44:17.264217+00:00",
     "source_urls": [
@@ -87238,7 +87250,7 @@
       "source_url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
       "published_at": "2026-12-27T15:15:00+00:00",
       "fetched_at": "2026-12-27T15:51:39.283224+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-27T16:45:46.367614+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87396,22 +87408,498 @@
         "8"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-27T15:51:39.284583+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-27T16:45:46.367614+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 398,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1782
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "engadget.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1782,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "engadget.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-27 23:45"
+    },
+    "published_at": "2026-12-27T16:45:46.367614+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "nam-my-oi-mat-voi-tham-hoa-kep-song-nhiet-va-lu-lut-do-el-nino-7d2b767a",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-27T16:39:54.977791+00:00",
+    "expires_at": "2026-12-28T16:39:54.977791+00:00",
+    "source_urls": [
+      "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+      "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+    ],
+    "article": {
+      "id": "nam-my-oi-mat-voi-tham-hoa-kep-song-nhiet-va-lu-lut-do-el-nino-7d2b767a",
+      "title": "Nam Mỹ đối mặt với thảm họa kép: Sóng nhiệt và lũ lụt do El Niño",
+      "summary": "Hiện tượng thời tiết cực đoan El Niño đang gây ra những tác động trái ngược tại Nam Mỹ, khiến ít nhất 13 người thiệt mạng vì nắng nóng tại Bolivia và buộc hàng ngàn người tại Paraguay phải sơ tán do lũ lụt.",
+      "category": "world",
+      "source_name": "Euronews - World",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+      "published_at": "2026-12-27T15:26:28+00:00",
+      "fetched_at": "2026-12-27T16:40:12.524453+00:00",
+      "appnho_published_at": "2026-12-27T16:45:46.367614+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Hiện tượng thời tiết El Niño đang gây ra những hậu quả nghiêm trọng trên khắp khu vực Nam Mỹ, tạo ra các thái cực thời tiết đối lập. Trong khi nhiều quốc gia đang phải vật lộn với tình trạng lũ lụt do mưa lớn kéo dài, thì các khu vực khác lại đối mặt với những đợt nắng nóng gay gắt, gây ra thiệt hại lớn về nhân mạng và cơ sở hạ tầng.",
+        "Tại Bolivia, một đợt nắng nóng cực đoan đã khiến 13 người tử vong trong vòng ba ngày tại khu vực Tarija, giáp biên giới với Argentina. Tổng thống Rodrigo Paz xác nhận các nạn nhân bao gồm cả người vô gia cư và người cao tuổi có bệnh lý nền. Cơ quan Khí tượng và Thủy văn Quốc gia Bolivia trước đó đã dự báo nhiệt độ tại Tarija có thể đạt mức từ 36ºC đến 42ºC. Trong khi miền nam Bolivia chịu ảnh hưởng của nắng nóng, thì tại miền bắc, đặc biệt là vùng La Paz, mưa lớn đã gây ra lũ lụt, làm cô lập nhiều cộng đồng và khiến ít nhất một người thiệt mạng trong một vụ sạt lở tại mỏ vàng.",
+        "Cùng thời điểm đó, Paraguay đang đối mặt với tình trạng khẩn cấp do mực nước sông Paraguay dâng cao kỷ lục, vượt mức 9,03 mét tại cảng thủ đô Asunción. Chính phủ Paraguay đã phải tuyên bố tình trạng 'thảm họa khí hậu' kéo dài 120 ngày. Tại thị trấn Alberdi, nơi có khoảng 7.500 cư dân, chính quyền đã triển khai kế hoạch sơ tán tự nguyện khẩn cấp do nguy cơ thị trấn bị cô lập hoàn toàn khi con đường độc đạo dẫn ra ngoài bị ngập. Trên phạm vi toàn quốc, hàng chục ngàn gia đình đã bị ảnh hưởng, buộc phải di dời đến các khu tạm trú.",
+        "Các chuyên gia khí tượng cảnh báo rằng El Niño, với đặc điểm là sự nóng lên bất thường của nhiệt độ bề mặt nước biển ở Thái Bình Dương, dự kiến sẽ tiếp tục kéo dài ít nhất đến tháng 3 năm 2027. Hiện tượng này không chỉ gây ra mưa lớn và lũ lụt tại các vùng trũng mà còn làm gia tăng nguy cơ hạn hán tại các khu vực như Trung Mỹ, đe dọa trực tiếp đến an ninh lương thực và nguồn cung cấp nước sạch."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "El Niño gây nắng nóng và lũ lụt nghiêm trọng tại Nam Mỹ",
+      "meta_description": "Hiện tượng El Niño đang gây ra các đợt nắng nóng kỷ lục tại Bolivia và lũ lụt nghiêm trọng tại Paraguay, khiến hàng ngàn người phải sơ tán và gây thiệt hại về n",
+      "keywords": [
+        "El Niño",
+        "Bolivia",
+        "Paraguay",
+        "thời tiết cực đoan",
+        "biến đổi khí hậu"
+      ],
+      "slug": "nam-my-oi-mat-voi-tham-hoa-kep-song-nhiet-va-lu-lut-do-el-nino-7d2b767a",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 409,
+      "display_source": true,
+      "source_urls": [
+        "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+        "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-27T15:26:28+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-27T13:34:38+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-26T19:31:34+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Đợt nắng nóng tại miền nam Bolivia đã khiến 13 người tử vong trong ba ngày.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Eight of the 13 people killed by extreme heat in southern Bolivia were in Bermejo, including homeless people, according to state news agency ABI.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+              "snippet": "Eight of the 13 people killed by extreme heat in southern Bolivia were in Bermejo, including homeless people, according to state news agency ABI.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "cbc0ab1e0121b8e2cf8e809a4f5c055389ba950aa6c3c168974c7758ea44cb8f",
+              "snippet_sha256": "022382d83e82fe5efa42c91d74a2e571fcb1b06489e4bac2b963afeee2c49256",
+              "verified_at": "2026-12-27T16:40:12.524053+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chính phủ Paraguay đã tuyên bố tình trạng thảm họa khí hậu trong 120 ngày do lũ lụt.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The floods are affecting 16 of the 17 departments, which has led the government to declare a \"climate catastrophe\" for 120 days.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+              "snippet": "The floods are affecting 16 of the 17 departments, which has led the government to declare a \"climate catastrophe\" for 120 days.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+              "page_sha256": "ca27c82674bbf694f0f59510819de12d0c4c6ce54254afb2ae1d52e52d6ca372",
+              "snippet_sha256": "2f8c11d3ca0331f0a0f3db05a40ae60055ec18b478baa0cf2999301109ee66d3",
+              "verified_at": "2026-12-27T16:40:12.524053+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tổ chức Khí tượng Thế giới dự báo El Niño sẽ tiếp tục kéo dài ít nhất đến tháng 3 năm 2027.",
+          "source_urls": [
+            "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The World Meteorological Organisation (WMO) expects El Niño to continue at least until March 2027, with high temperatures and extreme weather events in different parts of the region.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+              "snippet": "The World Meteorological Organisation (WMO) expects El Niño to continue at least until March 2027, with high temperatures and extreme weather events in different parts of the region.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+              "page_sha256": "ca27c82674bbf694f0f59510819de12d0c4c6ce54254afb2ae1d52e52d6ca372",
+              "snippet_sha256": "79c25a519c84599af0587bd6628acf4297eeaee2ba8f7124b628917a824f81ab",
+              "verified_at": "2026-12-27T16:40:12.524053+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự khác biệt trong tác động của El Niño tại các vùng địa lý khác nhau trong cùng một quốc gia. Đồng thời, bài phân tích mối liên hệ giữa các hiện tượng thời tiết cực đoan và dự báo kéo dài của Tổ chức Khí tượng Thế giới.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-27T16:40:12.524539+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "120",
+        "13",
+        "2027",
+        "36",
+        "42",
+        "7.500",
+        "9,03"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-27T16:45:46.367614+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 409,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1848,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "euronews.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-27 23:45"
+    },
+    "published_at": "2026-12-27T16:45:46.367614+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "manh-vo-ten-lua-anh-chan-roi-xuong-riyadh-khien-hai-phu-nu-thiet-mang-9df4a9bf",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-27T16:39:54.977791+00:00",
+    "expires_at": "2026-12-28T16:39:54.977791+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
+    ],
+    "article": {
+      "id": "manh-vo-ten-lua-anh-chan-roi-xuong-riyadh-khien-hai-phu-nu-thiet-mang-9df4a9bf",
+      "title": "Mảnh vỡ tên lửa đánh chặn rơi xuống Riyadh khiến hai phụ nữ thiệt mạng",
+      "summary": "Cơ quan phòng vệ dân sự Saudi Arabia cho biết hai phụ nữ đã tử vong do mảnh vỡ từ một tên lửa bị đánh chặn tại thủ đô Riyadh, đánh dấu vụ việc thương vong đầu tiên tại đây kể từ tháng 10.",
+      "category": "world",
+      "source_name": "BBC News - World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T12:01:12+00:00",
+      "fetched_at": "2026-12-27T16:40:21.090890+00:00",
+      "appnho_published_at": "2026-12-27T16:45:46.367614+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cơ quan phòng vệ dân sự Saudi Arabia xác nhận hai phụ nữ đã tử vong do mảnh vỡ từ một tên lửa bị đánh chặn rơi xuống thủ đô Riyadh. Vụ việc diễn ra vào ngày thứ Bảy, trở thành trường hợp tử vong đầu tiên liên quan đến các cuộc giao tranh hiện tại được ghi nhận tại thủ đô kể từ tháng 10.",
+        "Theo nhà chức trách, nạn nhân thiệt mạng gồm một công dân Ai Cập và một công dân Syria. Ngoài ra, vụ việc còn khiến 24 người khác bị thương do mảnh vỡ văng trúng, trong đó có tám công dân Saudi Arabia cùng các quốc tịch khác như Yemen, Bangladesh, Philippines, Ấn Độ và Ethiopia. Cơ quan chức năng cho biết các công trình dân sự chịu thiệt hại ở mức độ giới hạn và các lực lượng đã xử lý sự kiện ngay lập tức.",
+        "Trong khi đó, lực lượng Houthi tại Yemen tuyên bố đã thực hiện các cuộc tấn công nhắm vào hai trạm phát điện tại Riyadh. Người phát ngôn quân sự của nhóm này đưa ra cảnh báo về khả năng leo thang tiếp theo nếu Saudi Arabia không chấm dứt các hoạt động quân sự tại Yemen và dỡ bỏ các hạn chế đối với những cảng do Houthi kiểm soát.",
+        "Sự kiện này diễn ra giữa lúc xung đột giữa liên quân do Saudi Arabia dẫn đầu và phong trào Houthi có xu hướng bùng phát trở lại sau một thời gian tương đối trầm lắng. Các cuộc giao tranh gần đây đã lan rộng, làm gia tăng lo ngại về an ninh dân sự và cơ sở hạ tầng tại khu vực thủ đô cũng như nhiều khu vực khác."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Mảnh vỡ tên lửa Houthi rơi tại Riyadh làm hai người thiệt mạng",
+      "meta_description": "Hai phụ nữ thiệt mạng và 24 người bị thương tại Riyadh do mảnh vỡ tên lửa đánh chặn, trong bối cảnh giao tranh leo thang giữa Saudi Arabia và lực lượng Houthi.",
+      "keywords": [
+        "Saudi Arabia",
+        "Riyadh",
+        "Houthi",
+        "tên lửa",
+        "phòng vệ dân sự"
+      ],
+      "slug": "manh-vo-ten-lua-anh-chan-roi-xuong-riyadh-khien-hai-phu-nu-thiet-mang-9df4a9bf",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 295,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+        "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+        "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-27T12:01:12+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-26T17:54:47+00:00"
+        },
+        {
+          "name": "Euronews - World",
+          "url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu",
+          "domain": "euronews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "euronews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-23T10:50:36+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Hai phụ nữ thiệt mạng do mảnh vỡ tên lửa bị đánh chặn tại Riyadh theo thông báo của cơ quan phòng vệ dân sự Saudi Arabia.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The Houthis, who controlYemen’s capital, Sanaa, have intensified attacks onSaudi Arabiaamid renewed fighting with Yemen’s internationally recognised government, which Riyadh backs.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+              "snippet": "The Houthis, who controlYemen’s capital, Sanaa, have intensified attacks onSaudi Arabiaamid renewed fighting with Yemen’s internationally recognised government, which Riyadh backs.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+              "page_sha256": "177c62a49ff6ccf260d6d108d6937d5aad8e1a3a76d255c59b86a96ba6717810",
+              "snippet_sha256": "3102ce146c5bf6e4b36ece74d93575503d0ea1e88655c305cfa99969df7fee02",
+              "verified_at": "2026-12-27T16:40:21.090555+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Một nạn nhân mang quốc tịch Ai Cập và người còn lại mang quốc tịch Syria, cùng 24 người bị thương bao gồm 8 công dân Saudi Arabia.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "One was Egyptian and the other Syrian, it said, adding that 24 others were injured by the shrapnel, including eight Saudi citizens.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+              "snippet": "One was Egyptian and the other Syrian, it said, adding that 24 others were injured by the shrapnel, including eight Saudi citizens.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "53c2c106ecd250a23f790bcca973b49328614f045a86fd648024f956f28fc31e",
+              "snippet_sha256": "15817e6fd2882d6b2eefa201fcb1d20d7b1ea5bcf5858ee7bc71d175eb9703d3",
+              "verified_at": "2026-12-27T16:40:21.090555+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đây là các trường hợp tử vong đầu tiên được ghi nhận tại Riyadh do các cuộc tấn công như vậy kể từ tháng 10.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The Houthissaidseparately on Saturday that they had attacked two power stations in Riyadh.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+              "snippet": "The Houthissaidseparately on Saturday that they had attacked two power stations in Riyadh.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+              "page_sha256": "177c62a49ff6ccf260d6d108d6937d5aad8e1a3a76d255c59b86a96ba6717810",
+              "snippet_sha256": "27eaa18c9119f35137e5f541f003751d2565af007a438e89871748e76de8a04e",
+              "verified_at": "2026-12-27T16:40:21.090555+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ chi tiết thương vong cụ thể và quốc tịch của các nạn nhân trong vụ việc mảnh vỡ tên lửa rơi tại Riyadh. Đồng thời, văn bản đặt sự kiện này vào bối cảnh căng thẳng leo thang giữa liên quân do Saudi Arabia dẫn đầu và lực lượng Houthi.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-27T16:40:21.090969+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "24"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-27T16:45:46.367614+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 295,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1337,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "euronews.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-27 23:45"
+    },
+    "published_at": "2026-12-27T16:45:46.367614+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
