@@ -2089,7 +2089,7 @@
   },
   {
     "queue_id": "6e68ee0050dd19ea1ce4",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-28T12:32:43.791225+00:00",
     "expires_at": "2026-12-31T12:30:25.051124+00:00",
     "category_hint": "sports",
@@ -2918,11 +2918,12 @@
       ]
     },
     "research_ready_at": "2026-12-28T12:32:43.791246+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "dien-bien-kich-tinh-ngay-thi-au-thu-ba-nam-phi-gia-tang-cach-biet-truoc--7c49b681"
   },
   {
     "queue_id": "bb7c427bb847d1704c92",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-28T12:32:41.790275+00:00",
     "expires_at": "2026-12-31T12:30:25.051124+00:00",
     "category_hint": "sports",
@@ -3618,11 +3619,12 @@
       ]
     },
     "research_ready_at": "2026-12-28T12:32:41.790295+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "pha-bat-bong-mot-tay-cua-ja-kobi-lane-gay-an-tuong-tai-nfl-353a1656"
   },
   {
     "queue_id": "c052ba6c2d91b0f3cc60",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-28T12:32:36.209667+00:00",
     "expires_at": "2026-12-31T12:30:25.051124+00:00",
     "category_hint": "vietnam",
@@ -4510,11 +4512,12 @@
       ]
     },
     "research_ready_at": "2026-12-28T12:32:36.209688+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "thanh-tra-chinh-phu-phat-hien-hai-trung-tam-quan-trac-thuoc-so-o-ha-noi--78b28c46"
   },
   {
     "queue_id": "f23800b80170bdeefc43",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-28T12:32:27.372267+00:00",
     "expires_at": "2026-12-31T12:30:25.051124+00:00",
     "category_hint": "vietnam",
@@ -6476,7 +6479,8 @@
       ]
     },
     "research_ready_at": "2026-12-28T12:32:27.372290+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "viet-nam-chinh-thuc-co-san-giao-dich-tai-san-ma-hoa-au-tien-uoc-cap-phep-df61fa36"
   },
   {
     "queue_id": "vodafone-thong-bao-bi-tan-cong-mang-anh-huong-du-lieu-cua-mot-so-khach-h-5ef49289",
@@ -86722,7 +86726,7 @@
   },
   {
     "queue_id": "bing-crosby-lan-au-vuon-len-quan-quan-album-my-sau-gan-69-nam-04940bf4",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-28T12:33:20.377214+00:00",
     "expires_at": "2026-12-29T12:33:20.377214+00:00",
     "source_urls": [
@@ -86741,7 +86745,7 @@
       "source_url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
       "published_at": "2026-12-28T11:15:24+00:00",
       "fetched_at": "2026-12-28T12:33:23.939153+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-28T13:44:10.894995+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -86959,26 +86963,36 @@
         "69"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-28T12:33:23.940441+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-28T13:44:10.894995+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 194,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 894
-        },
-        "independent_domains": [
-          "bbc.com",
-          "euronews.com",
-          "sportingnews.com",
-          "techcrunch.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 894,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "euronews.com",
+            "sportingnews.com",
+            "techcrunch.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-28 20:44"
+    },
+    "published_at": "2026-12-28T13:44:10.894995+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "nhat-ban-thu-nghiem-thung-rac-tu-hanh-tai-nha-ga-ban-ron-nhat-the-gioi-c1dc0b5a",
@@ -87366,5 +87380,916 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "dien-bien-kich-tinh-ngay-thi-au-thu-ba-nam-phi-gia-tang-cach-biet-truoc--7c49b681",
+    "status": "HOLD",
+    "prepared_at": "2026-12-28T13:43:05.955159+00:00",
+    "expires_at": "2026-12-29T13:43:05.955159+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+      "https://www.skysports.com/cricket/news/12040/13628024/jack-leach-recalled-to-england-squad-for-third-test-vs-south-africa-in-cape-town-as-selectors-seek-cover-amid-illness-fears",
+      "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "dien-bien-kich-tinh-ngay-thi-au-thu-ba-nam-phi-gia-tang-cach-biet-truoc--7c49b681",
+      "title": "Diễn biến kịch tính ngày thi đấu thứ ba: Nam Phi gia tăng cách biệt trước Anh",
+      "summary": "Trong ngày thi đấu thứ ba của trận Test thứ hai tại Centurion, Nam Phi đang nắm lợi thế lớn khi David Bedingham ghi dấu ấn với phong độ xuất sắc, đẩy cách biệt lên mức gây áp lực cho đội tuyển Anh.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+      "published_at": "2026-12-28T12:22:30+00:00",
+      "fetched_at": "2026-12-28T13:43:24.153469+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngày thi đấu thứ ba của trận Test thứ hai giữa Nam Phi và Anh tại Centurion đang chứng kiến những diễn biến đầy căng thẳng. Sau khi vượt qua giai đoạn khó khăn đầu ngày, đội chủ nhà Nam Phi đã thiết lập được vị thế vững chắc nhờ màn trình diễn cá nhân xuất sắc của David Bedingham. Với việc đạt cột mốc 150 điểm, Bedingham đã trở thành điểm tựa quan trọng giúp Nam Phi gia tăng cách biệt lên con số 250 điểm so với đội khách.",
+        "Sự áp đảo này đặt ra thách thức lớn cho đội tuyển Anh trong hiệp đấu thứ tư. Các chuyên gia nhận định rằng mục tiêu này có thể trở nên quá tầm đối với đội khách trên mặt sân hiện tại. Dù Jofra Archer đã nỗ lực tạo ra áp lực bằng những pha bóng chất lượng, đặc biệt là việc loại bỏ Ryan Rickelton, nhưng sự kiên trì của Bedingham cùng các đồng đội đã giúp Nam Phi duy trì thế trận ổn định. Trước đó, Nam Phi cũng đã mất các wicket của Temba Bavuma và Tony de Zorzi, nhưng sự ổn định của hàng công đã bù đắp cho những tổn thất này.",
+        "Bên cạnh diễn biến trên sân, chuyến du đấu của đội tuyển Anh tại Nam Phi cũng đang gặp nhiều khó khăn ngoài chuyên môn. Đội khách hiện đang đối mặt với tình trạng sức khỏe không ổn định của nhiều thành viên, buộc ban huấn luyện phải triệu tập bổ sung Jack Leach cho trận Test thứ ba tại Cape Town như một biện pháp dự phòng. Ngoài ra, không khí của trận đấu cũng bị ảnh hưởng bởi một số sự cố hy hữu, bao gồm việc Aiden Markram vô tình làm bị thương một cổ động viên sau khi ném gậy vì thất vọng sau khi bị loại, cũng như việc đội trưởng Joe Root gặp chấn thương do va chạm với chốt kim loại tại biên sân trong ngày thi đấu đầu tiên.",
+        "Với cục diện hiện tại, trận đấu đang tiến vào giai đoạn quyết định. Dù Anh vẫn nuôi hy vọng giành chiến thắng chung cuộc để tạo cách biệt không thể san lấp trong loạt trận, nhưng lịch sử tại Centurion không hoàn toàn ủng hộ họ. Mọi ánh mắt hiện đang đổ dồn vào khả năng xoay chuyển tình thế của đội khách trong những giờ thi đấu tiếp theo."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Nam Phi đối đầu Anh: Diễn biến ngày thi đấu thứ ba tại Centurion",
+      "meta_description": "Cập nhật diễn biến ngày thi đấu thứ ba trận Test thứ hai giữa Nam Phi và Anh tại Centurion với màn trình diễn ấn tượng của David Bedingham.",
+      "keywords": [
+        "Cricket",
+        "Nam Phi",
+        "Anh",
+        "Centurion",
+        "David Bedingham"
+      ],
+      "slug": "dien-bien-kich-tinh-ngay-thi-au-thu-ba-nam-phi-gia-tang-cach-biet-truoc--7c49b681",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 416,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+        "https://www.skysports.com/cricket/news/12040/13628024/jack-leach-recalled-to-england-squad-for-third-test-vs-south-africa-in-cape-town-as-selectors-seek-cover-amid-illness-fears",
+        "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.skysports.com/cricket/news/12040/13628024/jack-leach-recalled-to-england-squad-for-third-test-vs-south-africa-in-cape-town-as-selectors-seek-cover-amid-illness-fears",
+        "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T12:22:30+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/cricket/news/12040/13628024/jack-leach-recalled-to-england-squad-for-third-test-vs-south-africa-in-cape-town-as-selectors-seek-cover-amid-illness-fears",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T09:00:00+00:00"
+        },
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-27T17:50:43+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "David Bedingham đạt cột mốc 150 điểm trong ngày thi đấu thứ ba tại Centurion.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "David Bedingham celebrates reaching his 150 during day three of the test at Centurion.Photograph: Stu Forster/Getty ImagesView image in fullscreenDavid Bedingham celebrates reaching his 150 during day three of the test at Centurion.Photograph: Stu Forster/Getty ImagesKey events",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+              "snippet": "David Bedingham celebrates reaching his 150 during day three of the test at Centurion.Photograph: Stu Forster/Getty ImagesView image in fullscreenDavid Bedingham celebrates reaching his 150 during day three of the test at Centurion.Photograph: Stu Forster/Getty ImagesKey events",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+              "page_sha256": "816251d16b853494ddecdb4e174596436c3fc848f6fa3208f4b74bbda418845f",
+              "snippet_sha256": "a1fdd16b3279044c630ed6c09aea56590c359a4fbe609caf1bf1adf589269af9",
+              "verified_at": "2026-12-28T13:43:24.152649+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Jack Leach được triệu tập bổ sung vào đội hình Anh cho trận Test thứ ba do lo ngại về vấn đề sức khỏe của đội.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "63rd over: South Africa 242-5 (Bedingham 143, Mulder 0)Archer continues, still testing even though he no longer has a left-hander to torment.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+              "snippet": "63rd over: South Africa 242-5 (Bedingham 143, Mulder 0)Archer continues, still testing even though he no longer has a left-hander to torment.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+              "page_sha256": "816251d16b853494ddecdb4e174596436c3fc848f6fa3208f4b74bbda418845f",
+              "snippet_sha256": "562c5a3125db8ee19b29ab94a3a0219305aa0528021bc97c0c49107194cbf535",
+              "verified_at": "2026-12-28T13:43:24.152649+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nam Phi đã xin lỗi sau khi gậy của Aiden Markram văng trúng một cổ động viên Anh.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "61st over: South Africa 240-5 (Bedingham 141)So, after a serene partnership of 167, South Africa have lost three wickets for 32.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+              "snippet": "61st over: South Africa 240-5 (Bedingham 141)So, after a serene partnership of 167, South Africa have lost three wickets for 32.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+              "page_sha256": "816251d16b853494ddecdb4e174596436c3fc848f6fa3208f4b74bbda418845f",
+              "snippet_sha256": "1a2647890b41b8cbe40da81d3838e3053bd6591c72daf54bc7d0932ae99de71d",
+              "verified_at": "2026-12-28T13:43:24.152649+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp diễn biến chuyên môn từ ngày thi đấu thứ ba cùng bối cảnh khó khăn về nhân sự và các sự cố ngoài sân cỏ. Việc đặt các yếu tố này cạnh nhau giúp độc giả hiểu rõ áp lực mà đội tuyển Anh đang phải đối mặt trong nỗ lực giành chiến thắng loạt trận.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-28T13:43:24.153578+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "150",
+        "250"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-28T13:43:24.155169+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 416,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1926
+        },
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-28T13:44:10.894995+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-28T13:44:10.894995+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 416,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1926,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "pha-bat-bong-mot-tay-cua-ja-kobi-lane-gay-an-tuong-tai-nfl-353a1656",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-28T13:43:05.955159+00:00",
+    "expires_at": "2026-12-29T13:43:05.955159+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+      "https://www.sportingnews.com/us/nfl/news/monday-night-football-time-channel-schedule-stream-nfl-week-16/f8d91778becf4d511501a0cb"
+    ],
+    "article": {
+      "id": "pha-bat-bong-mot-tay-cua-ja-kobi-lane-gay-an-tuong-tai-nfl-353a1656",
+      "title": "Pha bắt bóng một tay của Ja'Kobi Lane gây ấn tượng tại NFL",
+      "summary": "Cầu thủ Ja'Kobi Lane của Baltimore Ravens vừa thực hiện một pha bắt bóng một tay ngoạn mục, được đánh giá là một trong những tình huống đáng chú ý nhất tại vòng đấu NFL Chủ nhật vừa qua.",
+      "category": "sports",
+      "source_name": "BBC Sport - All",
+      "source_url": "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T12:23:48+00:00",
+      "fetched_at": "2026-12-28T13:43:36.613546+00:00",
+      "appnho_published_at": "2026-12-28T13:44:10.894995+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong loạt trận NFL diễn ra vào Chủ nhật vừa qua, người hâm mộ đã được chứng kiến nhiều tình huống thi đấu đẳng cấp. Nổi bật trong số đó là pha bắt bóng một tay đầy kỹ thuật của Ja'Kobi Lane, cầu thủ đang thi đấu cho Baltimore Ravens. Tình huống này nhanh chóng được giới chuyên môn và người hâm mộ ghi nhận như một trong những pha bóng ấn tượng nhất của vòng đấu.",
+        "Pha xử lý của Lane không chỉ thể hiện khả năng kiểm soát bóng điêu luyện mà còn cho thấy sự tập trung cao độ trong những tình huống tranh chấp quyết liệt. Việc thực hiện thành công cú bắt bóng bằng một tay trong điều kiện thi đấu áp lực cao tại NFL là minh chứng cho kỹ năng cá nhân xuất sắc của cầu thủ này. Những tình huống như vậy thường xuyên trở thành tâm điểm trong các video tổng hợp điểm nhấn sau mỗi vòng đấu, thu hút sự quan tâm lớn từ cộng đồng yêu thích bóng bầu dục.",
+        "Dù giải đấu vẫn đang diễn ra với cường độ cao và nhiều diễn biến khó lường, những khoảnh khắc cá nhân tỏa sáng như của Ja'Kobi Lane luôn đóng vai trò quan trọng trong việc tạo nên sức hấp dẫn cho các trận đấu. Sự kết hợp giữa kỹ thuật cá nhân và tư duy chiến thuật trên sân cỏ tiếp tục là yếu tố then chốt giúp các cầu thủ khẳng định vị thế của mình tại giải đấu hàng đầu này. Người hâm mộ hiện đang chờ đợi liệu những pha bóng xuất thần tương tự có tiếp tục xuất hiện trong các lượt trận sắp tới hay không, khi cuộc đua tại NFL đang bước vào giai đoạn quyết định."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Ja'Kobi Lane thực hiện pha bắt bóng một tay xuất sắc tại NFL",
+      "meta_description": "Cầu thủ Ja'Kobi Lane của Baltimore Ravens đã có pha bắt bóng một tay đầy kỹ thuật, trở thành điểm nhấn nổi bật trong các trận đấu NFL diễn ra vào Chủ nhật.",
+      "keywords": [
+        "NFL",
+        "Ja'Kobi Lane",
+        "Baltimore Ravens",
+        "bóng bầu dục",
+        "thể thao"
+      ],
+      "slug": "pha-bat-bong-mot-tay-cua-ja-kobi-lane-gay-an-tuong-tai-nfl-353a1656",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 305,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+        "https://www.sportingnews.com/us/nfl/news/monday-night-football-time-channel-schedule-stream-nfl-week-16/f8d91778becf4d511501a0cb"
+      ],
+      "source_links": [
+        "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+        "https://www.sportingnews.com/us/nfl/news/monday-night-football-time-channel-schedule-stream-nfl-week-16/f8d91778becf4d511501a0cb"
+      ],
+      "source_references": [
+        {
+          "name": "BBC Sport - All",
+          "url": "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T12:23:48+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-27T17:13:00+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nfl/news/monday-night-football-time-channel-schedule-stream-nfl-week-16/f8d91778becf4d511501a0cb",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T05:10:01+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ja'Kobi Lane của Baltimore Ravens đã thực hiện một pha bắt bóng một tay được đánh giá là một trong những tình huống hay nhất tại NFL vào Chủ nhật.",
+          "source_urls": [
+            "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Baltimore Raven's Ja'Kobi Lane pulls off a brilliant one-handed catch, among the best plays in the NFL on Sunday.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss",
+              "snippet": "Baltimore Raven's Ja'Kobi Lane pulls off a brilliant one-handed catch, among the best plays in the NFL on Sunday.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "37622835589bef31f728fa15ff8502c4a658e8798d8d03c5e9cb8be809dd5711",
+              "snippet_sha256": "989a713bc31d7886c7c720eef7fc09fc1395e31170b095366aca08265e90460e",
+              "verified_at": "2026-12-28T13:43:36.613045+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nguồn ghi nhận: Xabi Alonso reveals Joao Pedro felt a knock on his knee after scoring a hat-trick in Chelsea's 3-1 win at Coventry; Brazilian among world's best, adds Alonso, after netting eighth league goal in as many games",
+          "importance": "supporting",
+          "source_urls": [
+            "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution"
+          ],
+          "evidence_snippet": "Xabi Alonso reveals Joao Pedro felt a knock on his knee after scoring a hat-trick in Chelsea's 3-1 win at Coventry; Brazilian among world's best, adds Alonso, after netting eighth league goal in as many games",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+              "snippet": "Xabi Alonso reveals Joao Pedro felt a knock on his knee after scoring a hat-trick in Chelsea's 3-1 win at Coventry; Brazilian among world's best, adds Alonso, after netting eighth league goal in as many games",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+              "page_sha256": "70dfa92f962616e122c54a5244961ef99f4fe2095c8ca540c02329a6e85571bd",
+              "snippet_sha256": "5319305e873fb97ee32b39f79f98ac9ecc15e017059084be830597ce2e18f112",
+              "verified_at": "2026-12-28T13:43:36.613045+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nguồn ghi nhận: Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
+          "importance": "supporting",
+          "source_urls": [
+            "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution"
+          ],
+          "evidence_snippet": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+              "snippet": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+              "page_sha256": "70dfa92f962616e122c54a5244961ef99f4fe2095c8ca540c02329a6e85571bd",
+              "snippet_sha256": "f06027a5d1c662da2de3057eaa5471380ddf7626978ae42209c32c989946a776",
+              "verified_at": "2026-12-28T13:43:36.613045+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ tầm quan trọng của các pha xử lý cá nhân trong việc nâng cao sức hấp dẫn của giải đấu NFL. Đồng thời, bài báo cung cấp bối cảnh về sự công nhận của giới chuyên môn đối với kỹ năng của cầu thủ trong các tình huống thi đấu áp lực cao.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-28T13:43:36.613634+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-28T13:44:10.894995+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 305,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1407,
+          "source_access": [
+            {
+              "url": "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            },
+            {
+              "url": "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "skysports.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-28 20:44"
+    },
+    "published_at": "2026-12-28T13:44:10.894995+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "thanh-tra-chinh-phu-phat-hien-hai-trung-tam-quan-trac-thuoc-so-o-ha-noi--78b28c46",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-28T13:43:05.955159+00:00",
+    "expires_at": "2026-12-29T13:43:05.955159+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm",
+      "https://thanhnien.vn/tphcm-kiem-dem-hien-trang-truoc-khi-thu-hoi-dat-tu-nam-2027-185261228172737339.htm"
+    ],
+    "article": {
+      "id": "thanh-tra-chinh-phu-phat-hien-hai-trung-tam-quan-trac-thuoc-so-o-ha-noi--78b28c46",
+      "title": "Thanh tra Chính phủ phát hiện hai trung tâm quan trắc thuộc sở ở Hà Nội và TP.HCM làm giả giấy tờ",
+      "summary": "Thanh tra Chính phủ vừa công bố kết luận thanh tra, chỉ ra nhiều sai phạm nghiêm trọng tại các đơn vị dịch vụ quan trắc môi trường, trong đó có hai trung tâm thuộc cơ quan quản lý tại Hà Nội và TP.HCM.",
+      "category": "vietnam",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm",
+      "published_at": "2026-12-28T10:30:00+00:00",
+      "fetched_at": "2026-12-28T13:43:44.794239+00:00",
+      "appnho_published_at": "2026-12-28T13:44:10.894995+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Theo thông báo kết luận của Thanh tra Chính phủ, trong số các tổ chức hoạt động dịch vụ quan trắc môi trường bị thanh tra, có hai đơn vị trực thuộc cơ quan quản lý nhà nước tại Hà Nội và TP.HCM vướng sai phạm nghiêm trọng.",
+        "Cụ thể, Trung tâm Kỹ thuật Nông nghiệp và Môi trường Hà Nội và Trung tâm Quan trắc Tài nguyên và Môi trường TP.HCM bị phát hiện có hành vi làm, cấp giấy tờ giả, sửa chữa và làm sai lệch hồ sơ quan trắc môi trường, cùng tình trạng không lưu trữ đầy đủ dữ liệu gốc.",
+        "Tại Hà Nội, cơ quan thanh tra ghi nhận 18 hồ sơ cùng 24 phiếu kết quả bị làm giả và 4 hồ sơ bị sửa chữa nội dung. Trong khi đó, đơn vị tại TP.HCM có 7 hồ sơ làm giả và 12 hồ sơ bị làm sai lệch.",
+        "Cơ quan thanh tra xác định các hành vi trên có dấu hiệu của tội giả mạo trong công tác. Đoàn thanh tra đã xử phạt vi phạm hành chính, tước giấy chứng nhận đủ điều kiện hoạt động trong 9 tháng đối với các đơn vị liên quan và chuyển hồ sơ sang cơ quan công an."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Hai trung tâm quan trắc ở Hà Nội và TP.HCM làm giả giấy tờ",
+      "meta_description": "Thanh tra Chính phủ phát hiện hai trung tâm thuộc sở ở Hà Nội và TP.HCM có hành vi làm giả giấy tờ, sai lệch hồ sơ quan trắc môi trường.",
+      "keywords": [
+        "quan trắc môi trường",
+        "Thanh tra Chính phủ",
+        "Hà Nội",
+        "TP.HCM",
+        "sai phạm"
+      ],
+      "slug": "thanh-tra-chinh-phu-phat-hien-hai-trung-tam-quan-trac-thuoc-so-o-ha-noi--78b28c46",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 214,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm",
+        "https://thanhnien.vn/tphcm-kiem-dem-hien-trang-truoc-khi-thu-hoi-dat-tu-nam-2027-185261228172737339.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/tphcm-kiem-dem-hien-trang-truoc-khi-thu-hoi-dat-tu-nam-2027-185261228172737339.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T10:30:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/tphcm-kiem-dem-hien-trang-truoc-khi-thu-hoi-dat-tu-nam-2027-185261228172737339.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T11:32:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Trung tâm Kỹ thuật Nông nghiệp và Môi trường Hà Nội và Trung tâm Quan trắc Tài nguyên và Môi trường TP.HCM bị Thanh tra Chính phủ phát hiện làm giả giấy tờ và sửa chữa hồ sơ quan trắc môi trường.",
+          "source_urls": [
+            "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Tại Trung tâm Kỹ thuật Nông nghiệp và Môi trường Hà Nội, cơ quan thanh tra phát hiện việc “sử dụng thiết bị đo chưa hiệu chuẩn hoặc hết hiệu lực hiệu chuẩn”, không lập kế hoạch bảo trì, bảo dưỡng, sửa chữa, thay thế thiết bị quan trắc hiện trường.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm",
+              "snippet": "Tại Trung tâm Kỹ thuật Nông nghiệp và Môi trường Hà Nội, cơ quan thanh tra phát hiện việc “sử dụng thiết bị đo chưa hiệu chuẩn hoặc hết hiệu lực hiệu chuẩn”, không lập kế hoạch bảo trì, bảo dưỡng, sửa chữa, thay thế thiết bị quan trắc hiện trường.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm",
+              "page_sha256": "f8714cf444abdd898b7df4f1fda7a30169a2b46898596d4eb23482e4f43aed79",
+              "snippet_sha256": "d38d64b02b4ad67064e596883369f077186f6fe8a8d4edc195d93a8de425b9e4",
+              "verified_at": "2026-12-28T13:43:44.793614+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tại trung tâm Hà Nội, thanh tra phát hiện 18 hồ sơ và 24 phiếu kết quả giả cùng 4 hồ sơ bị sửa chữa nội dung.",
+          "source_urls": [
+            "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Cụ thể, tại Trung tâm Kỹ thuật Nông nghiệp và Môi trường Hà Nội, cơ quan thanh tra phát hiện hành vi làm, cấp giấy tờ giả liên quan đến 18 hồ sơ và 24 phiếu kết quả quan trắc môi trường.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm",
+              "snippet": "Cụ thể, tại Trung tâm Kỹ thuật Nông nghiệp và Môi trường Hà Nội, cơ quan thanh tra phát hiện hành vi làm, cấp giấy tờ giả liên quan đến 18 hồ sơ và 24 phiếu kết quả quan trắc môi trường.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm",
+              "page_sha256": "f8714cf444abdd898b7df4f1fda7a30169a2b46898596d4eb23482e4f43aed79",
+              "snippet_sha256": "8f7800e15e20361435becc085b5eea13322de0075f790f4b6a4afeaf7dbceb14",
+              "verified_at": "2026-12-28T13:43:44.793614+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tại trung tâm TP.HCM, cơ quan chức năng phát hiện 7 hồ sơ giả và 12 hồ sơ bị sửa chữa, làm sai lệch nội dung.",
+          "source_urls": [
+            "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Tại TP.HCM, Trung tâm Quan trắc Tài nguyên và Môi trường bị phát hiện làm, cấp giấy tờ giả liên quan đến 7 hồ sơ, sửa chữa, làm sai lệch nội dung 12 hồ sơ khác.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm",
+              "snippet": "Tại TP.HCM, Trung tâm Quan trắc Tài nguyên và Môi trường bị phát hiện làm, cấp giấy tờ giả liên quan đến 7 hồ sơ, sửa chữa, làm sai lệch nội dung 12 hồ sơ khác.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm",
+              "page_sha256": "f8714cf444abdd898b7df4f1fda7a30169a2b46898596d4eb23482e4f43aed79",
+              "snippet_sha256": "8d96de50c5cf405c127331238f2751265e19679f0c38fab4c64f478d39862144",
+              "verified_at": "2026-12-28T13:43:44.793614+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô và chi tiết các vi phạm cụ thể tại hai trung tâm quan trắc thuộc sở ở hai thành phố lớn. Đồng thời, thông tin phản ánh đúng kết luận của Thanh tra Chính phủ về các hành vi làm giả hồ sơ và hình thức xử lý pháp lý.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-28T13:43:44.794306+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "12",
+        "18",
+        "24",
+        "4",
+        "7",
+        "9"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-28T13:44:10.894995+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 214,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 936,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/hai-trung-tam-thuoc-so-o-ha-noi-va-tphcm-bi-thanh-tra-phat-hien-lam-gia-giay-to-quan-trac-moi-truong-100261228161137327.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-28 20:44"
+    },
+    "published_at": "2026-12-28T13:44:10.894995+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "viet-nam-chinh-thuc-co-san-giao-dich-tai-san-ma-hoa-au-tien-uoc-cap-phep-df61fa36",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-28T13:43:05.955159+00:00",
+    "expires_at": "2026-12-29T01:43:05.955159+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+      "https://dantri.com.vn/cong-nghe/starlink-mini-vua-giam-nua-gia-tai-viet-nam-the-he-moi-da-ra-mat-20261228120637814.htm",
+      "https://thanhnien.vn/aeon-viet-nam-mo-rong-co-hoi-viec-lam-tu-mua-tet-den-nam-2027-185261228180923876.htm"
+    ],
+    "article": {
+      "id": "viet-nam-chinh-thuc-co-san-giao-dich-tai-san-ma-hoa-au-tien-uoc-cap-phep-df61fa36",
+      "title": "Việt Nam chính thức có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+      "summary": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) vừa nhận giấy phép số 01 từ Bộ Tài chính, trở thành đơn vị đầu tiên được cấp phép tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam.",
+      "category": "technology",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+      "published_at": "2026-12-28T10:34:00+00:00",
+      "fetched_at": "2026-12-28T13:44:08.616588+00:00",
+      "appnho_published_at": "2026-12-28T13:44:10.894995+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Thị trường tài sản số tại Việt Nam ghi nhận một bước ngoặt quan trọng khi Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) chính thức nhận giấy phép số 01 của Bộ Tài chính. Sự kiện này đánh dấu mốc pháp lý đầu tiên cho việc tổ chức thị trường giao dịch tài sản mã hóa trong nước, diễn ra trong bối cảnh phân khúc này bước vào giai đoạn thí điểm.",
+        "Để đáp ứng các tiêu chuẩn pháp lý ngặt nghèo, SCEX đã hoàn thiện mức vốn điều lệ 10.000 tỉ đồng. Về hạ tầng kỹ thuật và bảo mật, hồ sơ đề xuất an toàn thông tin cấp độ 4 của doanh nghiệp này đã được Cục An ninh mạng thuộc Bộ Công an chấp thuận vào cuối tháng 10 năm 2026. Nền tảng này được thiết kế với hệ thống giao dịch và lưu ký tách biệt, trong đó phần lớn tài sản của nhà đầu tư được bảo quản trong ví lạnh cùng cơ chế phê duyệt đa chữ ký và giám sát liên tục.",
+        "Bên cạnh nền tảng công nghệ, định hướng vận hành của sàn tập trung vào công tác thẩm định kỹ lưỡng thay vì gia tăng số lượng mã token. Danh mục dự kiến sẽ hướng tới các đồng tiền mã hóa có quy mô vốn hóa lớn trên thế giới cũng như các tài sản gắn liền với tài sản thực có cơ sở pháp lý rõ ràng. Lãnh đạo doanh nghiệp kỳ vọng bước đi này sẽ góp phần xây dựng một môi trường giao dịch minh bạch, mang lại thêm lựa chọn hợp pháp cho khoảng 17 triệu người quan tâm và nắm giữ tài sản số tại Việt Nam theo các số liệu thống kê ghi nhận."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+      "meta_description": "Cập nhật thông tin về SCEX - sàn giao dịch tài sản mã hóa đầu tiên nhận giấy phép chính thức từ Bộ Tài chính tại Việt Nam với vốn điều lệ 10.000 tỉ đồng.",
+      "keywords": [
+        "sàn giao dịch tài sản mã hóa",
+        "SCEX",
+        "tài sản số",
+        "Bộ Tài chính",
+        "thị trường tiền số"
+      ],
+      "slug": "viet-nam-chinh-thuc-co-san-giao-dich-tai-san-ma-hoa-au-tien-uoc-cap-phep-df61fa36",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 305,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+        "https://dantri.com.vn/cong-nghe/starlink-mini-vua-giam-nua-gia-tai-viet-nam-the-he-moi-da-ra-mat-20261228120637814.htm",
+        "https://thanhnien.vn/aeon-viet-nam-mo-rong-co-hoi-viec-lam-tu-mua-tet-den-nam-2027-185261228180923876.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/cong-nghe/starlink-mini-vua-giam-nua-gia-tai-viet-nam-the-he-moi-da-ra-mat-20261228120637814.htm",
+        "https://thanhnien.vn/aeon-viet-nam-mo-rong-co-hoi-viec-lam-tu-mua-tet-den-nam-2027-185261228180923876.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T10:34:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/cong-nghe/starlink-mini-vua-giam-nua-gia-tai-viet-nam-the-he-moi-da-ra-mat-20261228120637814.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T07:57:44+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/aeon-viet-nam-mo-rong-co-hoi-viec-lam-tu-mua-tet-den-nam-2027-185261228180923876.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T11:02:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) được cấp giấy phép số 01 của Bộ Tài chính.",
+          "source_urls": [
+            "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "SCEX chính thức được cấp giấy phép số 01 của Bộ Tài chính để tổ chức thị trường giao dịchtài sản mã hóatại Việt Nam.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+              "snippet": "SCEX chính thức được cấp giấy phép số 01 của Bộ Tài chính để tổ chức thị trường giao dịchtài sản mã hóatại Việt Nam.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+              "page_sha256": "940faeab1ac3ee94505c01f0ad4163c141369cd81dd5b19ac11c46c1ef2e22c5",
+              "snippet_sha256": "4920325260d37b1bf660efb02a2e57d30d6c261c4f3c81d5d50fcb8d43ffca8a",
+              "verified_at": "2026-12-28T13:44:08.616009+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "SCEX hoàn thiện vốn điều lệ 10.000 tỉ đồng để đáp ứng quy định pháp luật.",
+          "source_urls": [
+            "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo SCEX, doanh nghiệp đã hoàn thiện vốn điều lệ 10.000 tỉ đồng để đáp ứng quy định pháp luật.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+              "snippet": "Theo SCEX, doanh nghiệp đã hoàn thiện vốn điều lệ 10.000 tỉ đồng để đáp ứng quy định pháp luật.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+              "page_sha256": "940faeab1ac3ee94505c01f0ad4163c141369cd81dd5b19ac11c46c1ef2e22c5",
+              "snippet_sha256": "18fbde711da0b5117f8dfaae63e9265d5a055ea921d0ae74e954bc8d5192784d",
+              "verified_at": "2026-12-28T13:44:08.616009+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hồ sơ an toàn thông tin cấp độ 4 của sàn được Cục An ninh mạng, Bộ Công an chấp thuận ngày 22-10-2026.",
+          "source_urls": [
+            "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Về hạ tầng an ninh, ngày 22-10-2026, hồ sơ đề xuất cấp độan toàn thông tin cấp độ 4của sàn đã được Cục An ninh mạng, Bộ Công an chấp thuận.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+              "snippet": "Về hạ tầng an ninh, ngày 22-10-2026, hồ sơ đề xuất cấp độan toàn thông tin cấp độ 4của sàn đã được Cục An ninh mạng, Bộ Công an chấp thuận.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+              "page_sha256": "940faeab1ac3ee94505c01f0ad4163c141369cd81dd5b19ac11c46c1ef2e22c5",
+              "snippet_sha256": "d3c3184a3ee5ff966ed5eec1d02f5e046c336290f08dd5510348fafe3abf26b5",
+              "verified_at": "2026-12-28T13:44:08.616009+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ các tiêu chuẩn về vốn điều lệ và hạ tầng an ninh mạng cấp độ 4 mà sàn giao dịch đầu tiên phải đáp ứng theo quy định. Đồng thời, văn bản phân tích định hướng niêm yết tài sản và bối cảnh pháp lý thí điểm của thị trường tài sản số tại Việt Nam.",
+      "risk_level": "R2",
+      "verification_timestamp": "2026-12-28T13:44:08.616670+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "01",
+        "10.000",
+        "17",
+        "2026",
+        "4"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-28T13:44:10.894995+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 305,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1350,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-28 20:44"
+    },
+    "published_at": "2026-12-28T13:44:10.894995+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
