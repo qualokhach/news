@@ -1762,7 +1762,7 @@
   },
   {
     "queue_id": "world-cup-2026-tai-my-mot-khoanh-khac-thoang-qua-hay-cu-hich-dai-han-ecb94084",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-28T19:30:25.532913+00:00",
     "expires_at": "2026-12-29T19:30:25.532913+00:00",
     "source_urls": [
@@ -1779,7 +1779,7 @@
       "source_url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
       "published_at": "2026-12-28T18:00:26+00:00",
       "fetched_at": "2026-12-28T19:32:17.320841+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-29T04:25:01.892995+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -1955,24 +1955,34 @@
         "2026"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-28T19:32:17.322772+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-29T04:25:01.892995+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 463,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 2070
-        },
-        "independent_domains": [
-          "skysports.com",
-          "sportingnews.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 2070,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "skysports.com",
+            "sportingnews.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-29 11:25"
+    },
+    "published_at": "2026-12-29T04:25:01.892995+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "fe3cb8618e95e51e24e6",
@@ -5313,7 +5323,7 @@
   },
   {
     "queue_id": "nhat-ban-thu-nghiem-thung-rac-tu-hanh-tai-nha-ga-ban-ron-nhat-the-gioi-c1dc0b5a",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-28T12:33:20.377214+00:00",
     "expires_at": "2026-12-29T12:33:20.377214+00:00",
     "source_urls": [
@@ -5329,7 +5339,7 @@
       "source_url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station",
       "published_at": "2026-12-28T10:30:00+00:00",
       "fetched_at": "2026-12-28T12:33:41.683143+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-29T04:25:01.892995+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -5489,23 +5499,33 @@
         "2,7"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-28T12:33:41.684287+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-29T04:25:01.892995+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 306,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1405
-        },
-        "independent_domains": [
-          "bbc.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1405,
+          "source_access": [
+            {
+              "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-29 11:25"
+    },
+    "published_at": "2026-12-29T04:25:01.892995+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "buc-tranh-truyen-hinh-truc-tuyen-nam-2026-cac-tac-pham-noi-bat-qua-tong--fc5d9cc7",
@@ -81102,7 +81122,7 @@
   },
   {
     "queue_id": "kiem-long-3d-chinh-thuc-ra-mat-mo-hanh-trinh-kiem-hiep-a-nen-tang-09c34c9b",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-29T04:04:42.182586+00:00",
     "expires_at": "2026-12-30T04:04:42.182586+00:00",
     "source_urls": [
@@ -81118,7 +81138,7 @@
       "source_url": "https://thanhnien.vn/kiem-long-3d-chinh-thuc-ra-mat-mo-hanh-trinh-kiem-hiep-da-nen-tang-185261229105248439.htm",
       "published_at": "2026-12-29T03:49:00+00:00",
       "fetched_at": "2026-12-29T04:04:52.566255+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-29T04:25:01.892995+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -81283,27 +81303,37 @@
         "69"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-29T04:04:52.567477+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-29T04:25:01.892995+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 269,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1227
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1227,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/kiem-long-3d-chinh-thuc-ra-mat-mo-hanh-trinh-kiem-hiep-da-nen-tang-185261229105248439.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-29 11:25"
+    },
+    "published_at": "2026-12-29T04:25:01.892995+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "sinh-vien-ai-hoc-duy-tan-gianh-giai-quoc-te-voi-phim-hoat-hinh-3d-ve-hat-d1d89262",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-29T04:04:42.182586+00:00",
     "expires_at": "2026-12-30T04:04:42.182586+00:00",
     "source_urls": [
@@ -81319,7 +81349,7 @@
       "source_url": "https://thanhnien.vn/sv-dh-duy-tan-gianh-giai-quoc-te-voi-phim-hoat-hinh-3d-ve-hat-boi-185261229100745343.htm",
       "published_at": "2026-12-29T04:00:00+00:00",
       "fetched_at": "2026-12-29T04:04:59.969279+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-29T04:25:01.892995+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -81484,22 +81514,32 @@
         "92"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-29T04:04:59.970472+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-29T04:25:01.892995+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 239,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1151
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1151,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/sv-dh-duy-tan-gianh-giai-quoc-te-voi-phim-hoat-hinh-3d-ve-hat-boi-185261229100745343.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-29 11:25"
+    },
+    "published_at": "2026-12-29T04:25:01.892995+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
