@@ -2054,7 +2054,7 @@
   },
   {
     "queue_id": "9bda3a6d6043c7931046",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-29T11:44:31.224581+00:00",
     "expires_at": "2027-01-01T11:42:18.021647+00:00",
     "category_hint": "world",
@@ -3563,11 +3563,12 @@
       ]
     },
     "research_ready_at": "2026-12-29T11:44:31.224616+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cang-thang-leo-thang-my-oi-mat-chi-trich-phap-ly-sau-vu-tan-cong-cuba-56e3dec5"
   },
   {
     "queue_id": "cf28eb4c789ee1705de5",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-29T11:44:29.441369+00:00",
     "expires_at": "2027-01-01T11:42:18.021647+00:00",
     "category_hint": "world",
@@ -5272,11 +5273,12 @@
       ]
     },
     "research_ready_at": "2026-12-29T11:44:29.441394+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "iran-len-an-vu-tan-cong-cuba-cua-my-canh-bao-moi-e-doa-voi-hoa-binh-976bc30f"
   },
   {
     "queue_id": "13b43454d4cb46069c64",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-29T11:44:27.423265+00:00",
     "expires_at": "2027-01-01T11:42:18.021647+00:00",
     "category_hint": "vietnam",
@@ -6582,11 +6584,12 @@
       ]
     },
     "research_ready_at": "2026-12-29T11:44:27.423292+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-c4373600"
   },
   {
     "queue_id": "14b78a37c01c1394012a",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-29T11:44:19.060299+00:00",
     "expires_at": "2027-01-01T11:42:18.021647+00:00",
     "category_hint": "vietnam",
@@ -7182,7 +7185,8 @@
       ]
     },
     "research_ready_at": "2026-12-29T11:44:19.060324+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nguoi-trong-ca-phe-can-thay-oi-tu-duy-e-ung-pho-voi-bien-ong-thi-truong-da893287"
   },
   {
     "queue_id": "fb4c040ed79cf2e7cdbd",
@@ -83002,7 +83006,7 @@
   },
   {
     "queue_id": "chi-phi-dich-vu-di-ong-buc-tranh-thay-oi-sau-mot-thap-ky-f95ffe38",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-29T11:45:10.035755+00:00",
     "expires_at": "2026-12-29T23:45:10.035755+00:00",
     "source_urls": [
@@ -83020,7 +83024,7 @@
       "source_url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026",
       "published_at": "2026-12-29T01:30:00+00:00",
       "fetched_at": "2026-12-29T11:45:27.250671+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-29T13:08:04.785890+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -83221,25 +83225,35 @@
         "80"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-29T11:45:27.253006+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-29T13:08:04.785890+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 384,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1715
-        },
-        "independent_domains": [
-          "engadget.com",
-          "npr.org",
-          "sportingnews.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1715,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "npr.org",
+            "sportingnews.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-29 20:08"
+    },
+    "published_at": "2026-12-29T13:08:04.785890+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "nigel-farage-oi-mat-nghi-van-moi-ve-thue-vu-e2d38345",
@@ -83632,5 +83646,946 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "cang-thang-leo-thang-my-oi-mat-chi-trich-phap-ly-sau-vu-tan-cong-cuba-56e3dec5",
+    "status": "HOLD",
+    "prepared_at": "2026-12-29T13:06:59.943651+00:00",
+    "expires_at": "2026-12-30T13:06:59.943651+00:00",
+    "source_urls": [
+      "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+      "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+    ],
+    "article": {
+      "id": "cang-thang-leo-thang-my-oi-mat-chi-trich-phap-ly-sau-vu-tan-cong-cuba-56e3dec5",
+      "title": "Căng thẳng leo thang: Mỹ đối mặt chỉ trích pháp lý sau vụ tấn công Cuba",
+      "summary": "Các cuộc không kích của Mỹ vào Cuba đang gây ra làn sóng phản đối quốc tế và tranh cãi gay gắt về tính hợp hiến tại Washington, khi các chuyên gia pháp lý và giới chính trị đặt câu hỏi về cơ sở thực thi quân sự của Tổng thống Donald Trump.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "published_at": "2026-12-29T11:31:14+00:00",
+      "fetched_at": "2026-12-29T13:07:16.077300+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tổng thống Mỹ Donald Trump vừa xác nhận quân đội nước này đã thực hiện các cuộc tấn công nhắm vào Cuba với lý do tiêu diệt tên lửa, máy bay không người lái và ngư lôi mà ông cho là đe dọa đến tàu thuyền và công dân Mỹ. Ông Trump cũng cáo buộc Havana đang phát triển chương trình vũ khí tinh vi và có lịch sử hoạt động gián điệp chống lại Mỹ. Tuy nhiên, hành động quân sự này đã ngay lập tức vấp phải sự phản đối mạnh mẽ từ cộng đồng quốc tế và các nhà lập pháp trong nước.",
+        "Tại Anh, Ngoại trưởng Ed Miliband tuyên bố chính phủ nước này không thể ủng hộ các cuộc tấn công của Mỹ, khẳng định chưa thấy bằng chứng nào đủ để biện minh cho hành động quân sự này dưới góc độ luật pháp quốc tế. Trong khi đó, tại Washington, các nghị sĩ Đảng Dân chủ đang yêu cầu chính quyền Trump giải trình chi tiết về cơ sở pháp lý và thông tin tình báo đằng sau vụ việc. Mark Warner, chủ tịch sắp tới của Ủy ban Tình báo Thượng viện, cảnh báo rằng Tổng thống đang mạo hiểm tham gia vào một cuộc xung đột gây bất ổn mà không có chiến lược rõ ràng hay sự ủy quyền từ Quốc hội.",
+        "Giới chuyên gia pháp lý hiện đang đặt câu hỏi liệu hành động này có vi hiến hay không, đặc biệt trong bối cảnh Quốc hội Mỹ sắp chuyển giao quyền lực. Các nhà lập pháp có thể cân nhắc viện dẫn Đạo luật Quyền hạn Chiến tranh năm 1973 để kiểm soát các chiến dịch quân sự của ông Trump. Hội đồng Bảo an Liên Hợp Quốc dự kiến sẽ tổ chức phiên họp khẩn cấp để thảo luận về tình hình, trong khi Tổng thống Cuba Miguel Diaz-Canel khẳng định chính phủ và người dân nước này sẽ không đầu hàng trước các đe dọa."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Mỹ tấn công Cuba: Tranh cãi về tính hợp hiến và phản ứng quốc tế",
+      "meta_description": "Tổng thống Donald Trump đối mặt với sự chỉ trích từ quốc tế và các nhà lập pháp Mỹ sau khi ra lệnh tấn công quân sự vào Cuba, làm dấy lên lo ngại về tính hợp hi",
+      "keywords": [
+        "Mỹ",
+        "Cuba",
+        "Donald Trump",
+        "xung đột quân sự",
+        "luật pháp quốc tế"
+      ],
+      "slug": "cang-thang-leo-thang-my-oi-mat-chi-trich-phap-ly-sau-vu-tan-cong-cuba-56e3dec5",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 339,
+      "display_source": true,
+      "source_urls": [
+        "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+        "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional"
+      ],
+      "source_references": [
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T11:39:02+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T11:31:14+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tổng thống Donald Trump xác nhận Mỹ tấn công Cuba để tiêu diệt các loại vũ khí như tên lửa, máy bay không người lái và ngư lôi.",
+          "source_urls": [
+            "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional"
+          ],
+          "importance": "core",
+          "evidence_snippet": "President Donald Trump said on Monday the US military ⁠attacked Cuba to ​destroy drones, missiles and torpedoes that he said threatened Americans and US shipping.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+              "snippet": "President Donald Trump said on Monday the US military ⁠attacked Cuba to ​destroy drones, missiles and torpedoes that he said threatened Americans and US shipping.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+              "page_sha256": "f00227bcbf2f74d0a15783530f73bd0c632d76dbc3a572deff17acad3a88ab1c",
+              "snippet_sha256": "08305ee7e459ce9a2ffc012762f299c51b9f1aa607e464bcda014c6fbeec360f",
+              "verified_at": "2026-12-29T13:07:16.076162+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ngoại trưởng Anh Ed Miliband tuyên bố Anh không ủng hộ cuộc tấn công vì thiếu bằng chứng biện minh theo luật pháp quốc tế.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Miliband’s comments come a day after a cross-party group of 43 parliamentarians wrote to the prime minister,Andy Burnham, demanding the UK government condemn the US attack.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+              "snippet": "Miliband’s comments come a day after a cross-party group of 43 parliamentarians wrote to the prime minister,Andy Burnham, demanding the UK government condemn the US attack.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+              "page_sha256": "8895ecbb2118b9ad537db91b566ed4ec9fc98e023b0c096491b8d10dfc4da854",
+              "snippet_sha256": "0fba4f149e9a10572db4d593f1449eb8e2cbcd4749c411bf1a564e20275c4697",
+              "verified_at": "2026-12-29T13:07:16.076162+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Nghị sĩ Mark Warner yêu cầu chính quyền Trump giải trình về cơ sở pháp lý và thông tin tình báo cho cuộc tấn công.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "“TheTrump administrationowes Congress and the American people an immediate explanation of the intelligence underpinning these strikes, the nature and imminence of any specific threat to the United States, and a legal basis for this military action,” said Mark Warner, the incoming Democratic chair of the Senate intelligence committee.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+              "snippet": "“TheTrump administrationowes Congress and the American people an immediate explanation of the intelligence underpinning these strikes, the nature and imminence of any specific threat to the United States, and a legal basis for this military action,” said Mark Warner, the incoming Democratic chair of the Senate intelligence committee.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+              "page_sha256": "8895ecbb2118b9ad537db91b566ed4ec9fc98e023b0c096491b8d10dfc4da854",
+              "snippet_sha256": "cbc6bbc4841b624b5a9ad18f14116c7182af70d53da82b74e35f3b64b5b3c357",
+              "verified_at": "2026-12-29T13:07:16.076162+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hội đồng Bảo an Liên Hợp Quốc dự kiến tổ chức phiên họp khẩn cấp về tình hình Cuba.",
+          "source_urls": [
+            "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "He said the UK has had “a longstanding difference of view” with Washington on the issues in Cuba, adding he ​had ​talked to ​the US secretary of ​state, ‌Marco Rubio, last night to emphasise the need for de-escalation.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+              "snippet": "He said the UK has had “a longstanding difference of view” with Washington on the issues in Cuba, adding he ​had ​talked to ​the US secretary of ​state, ‌Marco Rubio, last night to emphasise the need for de-escalation.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+              "page_sha256": "8895ecbb2118b9ad537db91b566ed4ec9fc98e023b0c096491b8d10dfc4da854",
+              "snippet_sha256": "d06e02cc7e1fc2edbe516ab22a43481df9fd2077b2500e9a77ad7e26cd206b85",
+              "verified_at": "2026-12-29T13:07:16.076162+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự đối lập giữa lý do an ninh mà chính quyền Mỹ đưa ra và các thách thức pháp lý quốc tế cũng như nội bộ. Đồng thời, bài báo đặt vụ việc vào bối cảnh chính trị nhạy cảm ngay trước khi Quốc hội mới của Mỹ tuyên thệ nhậm chức.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-29T13:07:16.077425+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1973"
+      ],
+      "quality_audit": {
+        "checked_at": "2026-12-29T13:07:16.078960+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 339,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1552
+        },
+        "independent_domains": [
+          "france24.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[4] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2026-12-29T13:08:04.785890+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2026-12-29T13:08:04.785890+00:00",
+      "errors": [
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[4] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 3,
+        "words": 339,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1552,
+        "source_access": [
+          {
+            "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          },
+          {
+            "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "france24.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "iran-len-an-vu-tan-cong-cuba-cua-my-canh-bao-moi-e-doa-voi-hoa-binh-976bc30f",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-29T13:06:59.943651+00:00",
+    "expires_at": "2026-12-30T13:06:59.943651+00:00",
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+      "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack"
+    ],
+    "article": {
+      "id": "iran-len-an-vu-tan-cong-cuba-cua-my-canh-bao-moi-e-doa-voi-hoa-binh-976bc30f",
+      "title": "Iran lên án vụ tấn công Cuba của Mỹ, cảnh báo mối đe dọa với hòa bình",
+      "summary": "Nhiều quan chức Iran đã lên án mạnh mẽ cuộc không kích của Mỹ nhằm vào Cuba, gọi đây là hành vi vi phạm luật pháp quốc tế và là mối đe dọa nghiêm trọng đối với an ninh toàn cầu.",
+      "category": "world",
+      "source_name": "Al Jazeera - All",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+      "published_at": "2026-12-29T09:43:25+00:00",
+      "fetched_at": "2026-12-29T13:07:30.773679+00:00",
+      "appnho_published_at": "2026-12-29T13:08:04.785890+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Các quan chức cấp cao tại Tehran đã đưa ra những tuyên bố chỉ trích gay gắt sau khi quân đội Mỹ thực hiện các cuộc không kích nhắm vào một cơ sở quân sự và xưởng đóng tàu hải quân tại thủ đô Havana của Cuba. Vụ tấn công này nằm trong chuỗi các hoạt động quân sự của Washington dưới thời Tổng thống Donald Trump, tiếp sau các chiến dịch tại Venezuela và Iran.",
+        "Ngoại trưởng Iran Abbas Araghchi đã lên tiếng trên nền tảng mạng xã hội X, mô tả hành động của Washington là bất hợp pháp, đồng thời khẳng định Mỹ đang trở thành mối đe dọa đáng kể và cấp bách đối với hòa bình cũng như an ninh quốc tế. Ông cũng bày tỏ sự đoàn kết mạnh mẽ của Tehran với chính phủ và nhân dân Cuba trước sức ép từ phía Mỹ.",
+        "Trong khi đó, Chủ tịch Quốc hội Iran Mohammad Bagher Ghalibaf phát biểu trong một phiên họp công khai rằng vụ việc cho thấy Mỹ vẫn đang duy trì tư duy áp đặt ý chí và cổ súy cho \"luật rừng\" trong quan hệ quốc tế. Ông kêu gọi các quốc gia độc lập đứng lên trước những hành động can thiệp từ phía Washington.",
+        "Bộ Ngoại giao Iran cũng ra tuyên bố chính thức lên án vụ không kích với mức độ mạnh mẽ nhất, đồng thời yêu cầu cộng đồng quốc tế đưa ra phản ứng rõ ràng và dứt khoát. Giới chức ngoại giao nước này cảnh báo rằng sự im lặng trước các hành động vượt rào pháp lý sẽ tạo tiền lệ xấu cho tương lai.",
+        "Bên cạnh các cơ quan ngoại giao, lực lượng lập pháp và quân sự Iran cũng bày tỏ lập trường cứng rắn. Người phát ngôn của Lực lượng Vệ binh Cách mạng Hồi giáo Iran (IRGC) cáo buộc chính quyền Mỹ đã mất phương hướng thực tế trong các chiến dịch quân sự tốn kém, trong khi các nghị sĩ khác coi đợt tập kích này là nỗ lực nhằm chuyển hướng chú ý sau những bế tắc chính trị tại khu vực Trung Đông."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Iran lên án vụ không kích Cuba của Mỹ, cảnh báo đe dọa hòa bình",
+      "meta_description": "Các quan chức cấp cao Iran chỉ trích cuộc tấn công của Mỹ vào Cuba, cáo buộc Washington vi phạm luật pháp quốc tế và kêu gọi cộng đồng quốc tế phản ứng.",
+      "keywords": [
+        "Iran",
+        "Cuba",
+        "Mỹ",
+        "Abbas Araghchi",
+        "Hội đồng Bảo an"
+      ],
+      "slug": "iran-len-an-vu-tan-cong-cuba-cua-my-canh-bao-moi-e-doa-voi-hoa-binh-976bc30f",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 367,
+      "display_source": true,
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+        "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+        "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack"
+      ],
+      "source_links": [
+        "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+        "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack"
+      ],
+      "source_references": [
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T09:43:25+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T11:20:54+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T10:00:48+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Các quan chức Iran đã lên án cuộc tấn công của Mỹ vào Cuba, cáo buộc Washington vi phạm luật pháp quốc tế.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Iranian officials have condemned the United States’ attack on Cuba, accusing Washington of breaking international law and urging other countries to respond.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+              "snippet": "Iranian officials have condemned the United States’ attack on Cuba, accusing Washington of breaking international law and urging other countries to respond.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+              "page_sha256": "ef7e18d4e3bb006dced9f62709c0e2a9fd191748c2814b395daf5cce6c14a92d",
+              "snippet_sha256": "817b2d776a86d1b891a1caf9a3cf8f2f3f45bfa8bbfcba71d21223821304749c",
+              "verified_at": "2026-12-29T13:07:30.773148+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Ngoại trưởng Iran Abbas Araghchi gọi vụ tấn công là bất hợp pháp và là mối đe dọa đối với hòa bình, an ninh quốc tế.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Add Al Jazeera on GoogleIranian Foreign Minister Abbas Araghchi in Baghdad [File: Ahmad al-Rubaye/AFP]ByAl Jazeera StaffPublished On 29 Dec 202629 Dec 2026",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+              "snippet": "Add Al Jazeera on GoogleIranian Foreign Minister Abbas Araghchi in Baghdad [File: Ahmad al-Rubaye/AFP]ByAl Jazeera StaffPublished On 29 Dec 202629 Dec 2026",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+              "page_sha256": "ef7e18d4e3bb006dced9f62709c0e2a9fd191748c2814b395daf5cce6c14a92d",
+              "snippet_sha256": "bec48d332026f8a73b1a6ebd6d491762f64224de2e965bf7d2bf2626026eeca8",
+              "verified_at": "2026-12-29T13:07:30.773148+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chủ tịch Quốc hội Iran Mohammad Bagher Ghalibaf phát biểu rằng Mỹ đang áp đặt luật rừng trong quan hệ quốc tế.",
+          "source_urls": [
+            "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Iranian parliament speaker Mohammad Bagher Ghalibaf told an open session on Tuesday that the attack showed the US was “still under the delusion of imposing its will” and establishing “the law of the jungle” in international relations.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+              "snippet": "Iranian parliament speaker Mohammad Bagher Ghalibaf told an open session on Tuesday that the attack showed the US was “still under the delusion of imposing its will” and establishing “the law of the jungle” in international relations.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+              "page_sha256": "ef7e18d4e3bb006dced9f62709c0e2a9fd191748c2814b395daf5cce6c14a92d",
+              "snippet_sha256": "28040b7ed4a598d9f2142bd6e646db2e99292fe94c32f51bfc7049fc510a6401",
+              "verified_at": "2026-12-29T13:07:30.773148+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ các phản ứng cụ thể từ nhiều cấp lãnh đạo Iran trước sự kiện Mỹ tấn công quân sự vào Cuba. Phân tích kết nối lập trường ngoại giao của Tehran với bối cảnh các chiến dịch quân sự trước đó của Washington tại khu vực.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-29T13:07:30.773800+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-29T13:08:04.785890+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 367,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1686,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "npr.org",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-29 20:08"
+    },
+    "published_at": "2026-12-29T13:08:04.785890+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-c4373600",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-29T13:06:59.943651+00:00",
+    "expires_at": "2026-12-30T13:06:59.943651+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+      "https://thanhnien.vn/thai-son-nam-tphcm-bao-ve-thanh-cong-ngoi-vo-dich-giai-futsal-nu-vdqg-2026-185261228195937889.htm",
+      "https://dantri.com.vn/du-lich/bao-quoc-te-xep-viet-nam-vao-nhom-diem-den-re-va-an-toan-nhat-the-gioi-20261229172709928.htm"
+    ],
+    "article": {
+      "id": "vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-c4373600",
+      "title": "Vượt Thái Lan về GDP theo sức mua: Phép thử năng lực nội sinh",
+      "summary": "Theo dự báo của IMF, GDP theo sức mua của Việt Nam sẽ vượt Thái Lan trong năm 2026, phản ánh đà tăng trưởng mạnh mẽ song đồng thời đặt ra bài toán về năng lực nội sinh và mức sống.",
+      "category": "vietnam",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+      "published_at": "2026-12-29T09:43:00+00:00",
+      "fetched_at": "2026-12-29T13:07:45.665330+00:00",
+      "appnho_published_at": "2026-12-29T13:08:04.785890+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Theo Quỹ Tiền tệ Quốc tế (IMF), tổng sản phẩm quốc nội (GDP) tính theo ngang giá sức mua (PPP) của Việt Nam dự kiến sẽ vượt qua Thái Lan trong năm 2026, vươn lên trở thành nền kinh tế lớn thứ hai trong khu vực Đông Nam Á. Cột mốc này đánh dấu một bước tiến mới trong bối cảnh kinh tế Việt Nam duy trì đà tăng trưởng nhanh sau quá trình Đổi mới.",
+        "Báo cáo Triển vọng kinh tế thế giới tháng 10-2026 của IMF ước tính GDP theo PPP của Việt Nam đạt 2,06 nghìn tỉ USD, trong khi con số của Thái Lan là 1,98 nghìn tỉ USD. Phương pháp tính này cho phép điều chỉnh theo chênh lệch giá cả giữa các quốc gia để so sánh sản lượng thực tế. Cùng với đó, IMF dự báo tốc độ tăng trưởng kinh tế của Việt Nam có thể đạt 8,4% trong năm 2026, cao hơn nhiều so với mức 2,1% của Thái Lan.",
+        "Sự bứt phá của kinh tế Việt Nam được thúc đẩy bởi dòng vốn đầu tư trực tiếp nước ngoài mạnh mẽ, sự mở rộng của khu vực sản xuất và xuất khẩu, đặc biệt trong lĩnh vực điện tử và công nghệ, cùng với các khoản đầu tư công vào cơ sở hạ tầng. Trong khi đó, Thái Lan đang đối mặt với một số rào cản cơ cấu như dân số già hóa, nợ hộ gia đình ở mức cao và năng suất lao động cải thiện chậm.",
+        "Mặc dù vậy, giới chuyên gia lưu ý rằng quy mô kinh tế lớn hơn chưa đồng nghĩa với mức sống của người dân cao hơn. Với quy mô dân số khoảng 103 triệu người, GDP bình quân đầu người của Việt Nam năm 2026 ước đạt 5.295 USD, bằng khoảng 63% so với mức 8.372 USD của Thái Lan. Ngoài ra, Thái Lan vẫn giữ khoảng cách dẫn trước về GDP danh nghĩa và các chỉ số phát triển cốt lõi khác.",
+        "Sự dịch chuyển vị thế này đã thu hút sự quan tâm lớn từ dư luận và báo chí quốc tế. Tạp chí Monocle nhận định sự trỗi dậy của kinh tế Việt Nam đang tạo ra sức hút và tác động lớn tại khu vực, đồng thời nhắc lại những thách thức dài hạn mà Thái Lan phải đối mặt trong việc vượt qua bẫy thu nhập trung bình và nâng cao năng lực cạnh tranh công nghệ."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Việt Nam vượt Thái Lan về GDP theo sức mua vào năm 2026",
+      "meta_description": "Phân tích cột mốc kinh tế khi GDP theo sức mua của Việt Nam dự kiến vượt Thái Lan trong năm 2026 theo dữ liệu của IMF và góc nhìn quốc tế.",
+      "keywords": [
+        "GDP theo sức mua",
+        "kinh tế Việt Nam",
+        "kinh tế Thái Lan",
+        "IMF",
+        "bẫy thu nhập trung bình"
+      ],
+      "slug": "vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-c4373600",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 421,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+        "https://thanhnien.vn/thai-son-nam-tphcm-bao-ve-thanh-cong-ngoi-vo-dich-giai-futsal-nu-vdqg-2026-185261228195937889.htm",
+        "https://dantri.com.vn/du-lich/bao-quoc-te-xep-viet-nam-vao-nhom-diem-den-re-va-an-toan-nhat-the-gioi-20261229172709928.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/thai-son-nam-tphcm-bao-ve-thanh-cong-ngoi-vo-dich-giai-futsal-nu-vdqg-2026-185261228195937889.htm",
+        "https://dantri.com.vn/du-lich/bao-quoc-te-xep-viet-nam-vao-nhom-diem-den-re-va-an-toan-nhat-the-gioi-20261229172709928.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T09:43:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/thai-son-nam-tphcm-bao-ve-thanh-cong-ngoi-vo-dich-giai-futsal-nu-vdqg-2026-185261228195937889.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T12:59:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/du-lich/bao-quoc-te-xep-viet-nam-vao-nhom-diem-den-re-va-an-toan-nhat-the-gioi-20261229172709928.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T10:29:45+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "GDP theo sức mua của Việt Nam dự kiến vượt Thái Lan để thành nền kinh tế lớn thứ hai ASEAN vào năm 2026 theo IMF.",
+          "source_urls": [
+            "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo Quỹ Tiền tệ Quốc tế (IMF), GDP theo sức mua của Việt Nam dự kiến sẽ vượt qua Thái Lan để trở thành nền kinh tế lớn thứ hai Đông Nam Á trong năm 2026.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+              "snippet": "Theo Quỹ Tiền tệ Quốc tế (IMF), GDP theo sức mua của Việt Nam dự kiến sẽ vượt qua Thái Lan để trở thành nền kinh tế lớn thứ hai Đông Nam Á trong năm 2026.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+              "page_sha256": "129d523ab9ffb9203dd4fff589edc69847ea9bf9a605685212e6ff990fa01635",
+              "snippet_sha256": "fe4fa1e9e746dea049aee13fc84e5853aaa7ff9ebefaa68916e5ea44f9242235",
+              "verified_at": "2026-12-29T13:07:45.664317+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Báo cáo WEO tháng 10-2026 của IMF ước tính GDP theo PPP của Việt Nam đạt 2,06 nghìn tỉ USD, Thái Lan đạt 1,98 nghìn tỉ USD.",
+          "source_urls": [
+            "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Báo cáo Triển vọng kinh tế thế giới (WEO) tháng 10-2026 của IMF ước tính tổng sản phẩm quốc nội (GDP) của Việt Nam theo ngang giá sức mua (PPP) đạt 2,06 nghìn tỉ USD, còn Thái Lan là 1,98 nghìn tỉ USD.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+              "snippet": "Báo cáo Triển vọng kinh tế thế giới (WEO) tháng 10-2026 của IMF ước tính tổng sản phẩm quốc nội (GDP) của Việt Nam theo ngang giá sức mua (PPP) đạt 2,06 nghìn tỉ USD, còn Thái Lan là 1,98 nghìn tỉ USD.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+              "page_sha256": "129d523ab9ffb9203dd4fff589edc69847ea9bf9a605685212e6ff990fa01635",
+              "snippet_sha256": "28fb609ac2c4f8fbace70eefc4df43ea2f83e2415f63a4cfcdefffb360116a7a",
+              "verified_at": "2026-12-29T13:07:45.664317+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "IMF dự báo kinh tế Việt Nam tăng trưởng 8,4% và Thái Lan tăng trưởng 2,1% trong năm 2026.",
+          "source_urls": [
+            "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "IMF cũng dự báo kinh tế Việt Nam tăng trưởng 8,4% trong năm 2026, gấp bốn lần mức 2,1% của Thái Lan.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+              "snippet": "IMF cũng dự báo kinh tế Việt Nam tăng trưởng 8,4% trong năm 2026, gấp bốn lần mức 2,1% của Thái Lan.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+              "page_sha256": "129d523ab9ffb9203dd4fff589edc69847ea9bf9a605685212e6ff990fa01635",
+              "snippet_sha256": "9c2c0e909aa2e799c32521357e4c367a056e5dad85d8731872aaf396ee2902d2",
+              "verified_at": "2026-12-29T13:07:45.664317+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "GDP bình quân đầu người năm 2026 của Việt Nam đạt 5.295 USD, bằng khoảng 63% mức 8.372 USD của Thái Lan.",
+          "source_urls": [
+            "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Với khoảng 103 triệu dân, GDP bình quân đầu người năm 2026 của Việt Nam mới đạt 5.295 USD, chỉ bằng khoảng 63% mức 8.372 USD của Thái Lan.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+              "snippet": "Với khoảng 103 triệu dân, GDP bình quân đầu người năm 2026 của Việt Nam mới đạt 5.295 USD, chỉ bằng khoảng 63% mức 8.372 USD của Thái Lan.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+              "page_sha256": "129d523ab9ffb9203dd4fff589edc69847ea9bf9a605685212e6ff990fa01635",
+              "snippet_sha256": "79a238da8518eb5fd4757844905fc3f9462a372b2e84e0f76424b3e98fc0a05e",
+              "verified_at": "2026-12-29T13:07:45.664317+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài báo làm rõ bối cảnh và ý nghĩa của dự báo IMF về GDP theo sức mua giữa Việt Nam và Thái Lan. Phân tích đặt các chỉ số PPP cạnh GDP danh nghĩa và thu nhập bình quân đầu người để cung cấp góc nhìn đa chiều.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-29T13:07:45.665455+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1,98",
+        "103",
+        "2,06",
+        "2,1",
+        "2026",
+        "5.295",
+        "63",
+        "8,4",
+        "8.372"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-29T13:08:04.785890+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 421,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1869,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-29 20:08"
+    },
+    "published_at": "2026-12-29T13:08:04.785890+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "nguoi-trong-ca-phe-can-thay-oi-tu-duy-e-ung-pho-voi-bien-ong-thi-truong-da893287",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-29T13:06:59.943651+00:00",
+    "expires_at": "2026-12-30T13:06:59.943651+00:00",
+    "source_urls": [
+      "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm",
+      "https://dantri.com.vn/lao-dong-viec-lam/trong-thu-loai-cay-la-nguyen-bi-thu-dang-uy-xa-thanh-ty-phu-20261229161554982.htm"
+    ],
+    "article": {
+      "id": "nguoi-trong-ca-phe-can-thay-oi-tu-duy-e-ung-pho-voi-bien-ong-thi-truong-da893287",
+      "title": "Người trồng cà phê cần thay đổi tư duy để ứng phó với biến động thị trường",
+      "summary": "Trước áp lực từ biến động giá và biến đổi khí hậu, chuyên gia khuyến cáo nông dân không nên cắt giảm chi phí chăm sóc một cách cực đoan mà cần chuyển đổi tư duy từ 'nông hộ' sang 'nhà sản xuất' để phát triển bền vững.",
+      "category": "vietnam",
+      "source_name": "Tuổi Trẻ - Tin mới",
+      "source_url": "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm",
+      "published_at": "2026-12-29T09:50:00+00:00",
+      "fetched_at": "2026-12-29T13:08:01.823851+00:00",
+      "appnho_published_at": "2026-12-29T13:08:04.785890+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngành cà phê Việt Nam, với khoảng 93-95% sản lượng là Robusta, đang đối mặt với áp lực kép từ biến động giá thị trường và các tác động tiêu cực của biến đổi khí hậu. Theo dự báo, đến năm 2030, hạn hán và ngập lụt có thể khiến năng suất cà phê giảm lần lượt 17% và 13%. Trong bối cảnh đó, một thực trạng đáng lo ngại là nhiều nông dân thường có xu hướng cắt giảm phân bón và chi phí chăm sóc ngay khi giá cà phê trên thị trường hạ thấp.",
+        "TS. Lê Hoàng Kiệt, Giám đốc Sản phẩm mới và Giải pháp dịch vụ nông nghiệp tại PVCFC, cảnh báo rằng việc cắt giảm đầu vào một cách cảm tính sẽ dẫn đến tình trạng vườn cây bị suy kiệt. Khi giá phục hồi, cây trồng không còn đủ sức để tái đầu tư, gây thiệt hại lâu dài cho người sản xuất. Thay vì cắt giảm cực đoan, nông dân cần áp dụng nguyên tắc 'hiểu đất - biết cây', sử dụng vật tư phù hợp với nhu cầu dinh dưỡng thực tế của vườn cây để tránh lãng phí.",
+        "Để thích ứng bền vững, chuyên gia nhấn mạnh nông dân cần thay đổi tư duy, không chỉ dừng lại ở vai trò 'nông hộ' mà phải trở thành 'nhà sản xuất' thực thụ. Việc liên kết thông qua các hợp tác xã là giải pháp then chốt giúp giảm chi phí trung gian, tăng lợi thế thương lượng khi mua vật tư và minh bạch hóa quy trình canh tác. Việc áp dụng công nghệ số trong theo dõi thời tiết, sâu bệnh và hệ thống tưới tiết kiệm cũng được xem là hướng đi cần thiết để duy trì vườn cây khỏe mạnh và tối ưu hóa lợi nhuận trong dài hạn."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Giải pháp bền vững cho ngành cà phê Việt Nam trước biến động giá",
+      "meta_description": "Chuyên gia cảnh báo việc cắt giảm phân bón khi giá cà phê xuống thấp gây suy kiệt vườn cây, đồng thời đề xuất giải pháp liên kết và quản lý chi phí hiệu quả.",
+      "keywords": [
+        "cà phê",
+        "nông nghiệp",
+        "biến đổi khí hậu",
+        "giá cà phê",
+        "phân bón"
+      ],
+      "slug": "nguoi-trong-ca-phe-can-thay-oi-tu-duy-e-ung-pho-voi-bien-ong-thi-truong-da893287",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 312,
+      "display_source": true,
+      "source_urls": [
+        "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm",
+        "https://dantri.com.vn/lao-dong-viec-lam/trong-thu-loai-cay-la-nguyen-bi-thu-dang-uy-xa-thanh-ty-phu-20261229161554982.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/lao-dong-viec-lam/trong-thu-loai-cay-la-nguyen-bi-thu-dang-uy-xa-thanh-ty-phu-20261229161554982.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T09:50:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/lao-dong-viec-lam/trong-thu-loai-cay-la-nguyen-bi-thu-dang-uy-xa-thanh-ty-phu-20261229161554982.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T10:11:37+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Việt Nam xuất khẩu chủ yếu cà phê Robusta, chiếm 93-95% tổng sản lượng.",
+          "source_urls": [
+            "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Việt Nam hiện chủ yếu xuất khẩu cà phê Robusta, chiếm khoảng 93-95% tổng sản lượng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm",
+              "snippet": "Việt Nam hiện chủ yếu xuất khẩu cà phê Robusta, chiếm khoảng 93-95% tổng sản lượng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm",
+              "page_sha256": "ab4f754f42af9921b93b41d751b9404afe6c5696bfb1d736614125b3ee5fa19c",
+              "snippet_sha256": "e22b608046b96fecd6238b2ba35adb5527b23d4ef01ac44e1cb843be8bbbd137",
+              "verified_at": "2026-12-29T13:08:01.823124+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Dự báo đến năm 2030, hạn hán có thể làm giảm 17% năng suất cà phê và ngập lụt có thể làm giảm thêm 13%.",
+          "source_urls": [
+            "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo ông Kiệt, đến năm 2030, hạn hán có thể làm giảm 17% năng suất cà phê, trong khi nguy cơ ngập lụt có thể khiến năng suất giảm thêm 13%.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm",
+              "snippet": "Theo ông Kiệt, đến năm 2030, hạn hán có thể làm giảm 17% năng suất cà phê, trong khi nguy cơ ngập lụt có thể khiến năng suất giảm thêm 13%.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm",
+              "page_sha256": "ab4f754f42af9921b93b41d751b9404afe6c5696bfb1d736614125b3ee5fa19c",
+              "snippet_sha256": "2d61bb02becc0c148a52a3965b9bc1b65a78b0baaf943ff04421cfe6851bd607",
+              "verified_at": "2026-12-29T13:08:01.823124+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Phân bón, thuốc bảo vệ thực vật, nhân công, điện tưới và giống chiếm 60-70% tổng chi phí sản xuất cà phê.",
+          "source_urls": [
+            "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Trong khi đó, phân bón, thuốc bảo vệ thực vật, nhân công, điện tưới và giống chiếm tới 60-70% tổng chi phí sản xuất.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm",
+              "snippet": "Trong khi đó, phân bón, thuốc bảo vệ thực vật, nhân công, điện tưới và giống chiếm tới 60-70% tổng chi phí sản xuất.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm",
+              "page_sha256": "ab4f754f42af9921b93b41d751b9404afe6c5696bfb1d736614125b3ee5fa19c",
+              "snippet_sha256": "ae3d08a8d1ab914c02a7223e1e4f4c1e09a665d294b6542903e2f05d2909eee0",
+              "verified_at": "2026-12-29T13:08:01.823124+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ mối quan hệ nhân quả giữa hành vi cắt giảm chi phí của nông dân và sự suy giảm năng suất vườn cây trong dài hạn. Đồng thời, bài phân tích sự cần thiết của việc chuyển đổi mô hình từ hộ sản xuất nhỏ lẻ sang liên kết hợp tác xã để nâng cao vị thế trong chuỗi giá trị.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-29T13:08:01.823961+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "13",
+        "17",
+        "2030"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-29T13:08:04.785890+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 312,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1405,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/trong-ca-phe-dung-thay-gia-xuong-ma-giam-phan-bon-bot-cham-cay-100261229161248421.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-29 20:08"
+    },
+    "published_at": "2026-12-29T13:08:04.785890+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
