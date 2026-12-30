@@ -2799,5 +2799,20 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2026-12-30 19:19",
+    "slot_kind": "digest",
+    "checked_at": "2026-12-30T12:19:47.067419+00:00",
+    "prepared_candidates": 54,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "james-forrest-tu-tin-celtic-khong-roi-vao-tinh-trang-toi-te-trong-cuoc-u-0b30524e",
+        "status": "HOLD",
+        "reason": "fact_ledger[2] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]
