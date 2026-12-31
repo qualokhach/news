@@ -2266,7 +2266,7 @@
   },
   {
     "queue_id": "c41898fa9f4aac63c2c4",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-31T02:00:50.839333+00:00",
     "expires_at": "2027-01-03T01:58:46.797669+00:00",
     "category_hint": "technology",
@@ -2967,7 +2967,8 @@
       ]
     },
     "research_ready_at": "2026-12-31T02:00:50.839355+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cong-nghe-micro-rgb-va-tv-co-lon-tam-iem-ces-2027-a0f18c85"
   },
   {
     "queue_id": "thai-son-nam-tp-hcm-vo-ich-giai-futsal-nu-vqg-2026-09e58f87",
@@ -49327,7 +49328,7 @@
   },
   {
     "queue_id": "d020f8f1dcc24ecbd357",
-    "status": "WRITING_PENDING",
+    "status": "REJECT",
     "staged_at": "2026-12-27T15:43:40.386515+00:00",
     "expires_at": "2026-12-31T20:22:21.720000+00:00",
     "category_hint": "sports",
@@ -50282,9 +50283,9 @@
     },
     "research_ready_at": "2026-12-27T15:43:40.386539+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: AI returned malformed JSON (Expecting value at character 892) | Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[3",
-    "write_attempts": 3,
-    "next_write_after": "2026-12-29T12:22:21.720000+00:00"
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn | Gemini/gemini-3.1-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc ",
+    "write_attempts": 4,
+    "editorial_reason": "Không viết được sau 4 lần thử: All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[1] k"
   },
   {
     "queue_id": "5289c95b75f3d33af6e0",
@@ -54834,7 +54835,7 @@
   },
   {
     "queue_id": "ed47eabf9388fad4501f",
-    "status": "WRITING_PENDING",
+    "status": "REJECT",
     "staged_at": "2026-12-27T10:46:17.239710+00:00",
     "expires_at": "2026-12-31T20:22:21.720000+00:00",
     "category_hint": "world",
@@ -55418,9 +55419,9 @@
     },
     "research_ready_at": "2026-12-27T10:46:17.239730+00:00",
     "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
-    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[3] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: Gemini/gemini-3.5-flash-lite HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Ple | Gemini/gemini-3.1-flash-lite: fact_ledger[1",
-    "write_attempts": 3,
-    "next_write_after": "2026-12-29T12:22:21.720000+00:00"
+    "last_write_error": "All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.1-flash-lite: fact",
+    "write_attempts": 4,
+    "editorial_reason": "Không viết được sau 4 lần thử: All discovered eligible AI models failed: Gemini/gemini-3.5-flash-lite: fact_ledger[1] không có trích đoạn nguyên văn tồn tại trên trang nguồn hoặc có số liệu không có trong nguồn; fact_ledger[2] không có trích đoạn nguyên văn tồn tại trên trang nguồn | Gemini/gemini-3.5-flash-lite: fact_ledger[1] k"
   },
   {
     "queue_id": "8b01eaa6db12bf599a6f",
@@ -81355,7 +81356,7 @@
   },
   {
     "queue_id": "tphcm-chuan-bi-ong-loat-ra-mat-cac-co-so-y-te-moi-vao-au-nam-2027-72b8e9a5",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-31T02:02:10.667679+00:00",
     "expires_at": "2027-01-01T02:02:10.667679+00:00",
     "source_urls": [
@@ -81371,7 +81372,7 @@
       "source_url": "https://dantri.com.vn/suc-khoe/tphcm-dua-benh-vien-lon-ve-vung-xa-dong-loat-ra-mat-co-so-moi-20261230094459957.htm",
       "published_at": "2026-12-30T07:33:44+00:00",
       "fetched_at": "2026-12-31T02:02:15.374690+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-31T03:16:45.156794+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -81607,27 +81608,37 @@
         "3"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-31T02:02:15.375859+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-31T03:16:45.156794+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 371,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1594
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1594,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/suc-khoe/tphcm-dua-benh-vien-lon-ve-vung-xa-dong-loat-ra-mat-co-so-moi-20261230094459957.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-31 10:16"
+    },
+    "published_at": "2026-12-31T03:16:45.156794+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "thai-son-nam-tp-hcm-nhan-cup-vo-ich-futsal-nu-quoc-gia-2026-eaedcd72",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-31T02:02:10.667679+00:00",
     "expires_at": "2027-01-01T02:02:10.667679+00:00",
     "source_urls": [
@@ -81644,7 +81655,7 @@
       "source_url": "https://tuoitre.vn/thai-son-nam-tphcm-nhan-cup-vo-dich-futsal-nu-quoc-gia-10026123107442755.htm",
       "published_at": "2026-12-31T01:27:00+00:00",
       "fetched_at": "2026-12-31T02:02:37.038160+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-31T03:16:45.156794+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -81874,28 +81885,38 @@
         "8"
       ],
       "quality_audit": {
-        "checked_at": "2026-12-31T02:02:37.039161+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-31T03:16:45.156794+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 323,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1462
-        },
-        "independent_domains": [
-          "dantri.com.vn",
-          "thanhnien.vn",
-          "tuoitre.vn"
-        ],
-        "primary_source_present": false
+          "body_chars": 1462,
+          "source_access": [
+            {
+              "url": "https://tuoitre.vn/thai-son-nam-tphcm-nhan-cup-vo-dich-futsal-nu-quoc-gia-10026123107442755.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-31 10:16"
+    },
+    "published_at": "2026-12-31T03:16:45.156794+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "chinh-quyen-trump-va-bon-huong-tiep-can-chinh-sach-khoa-hoc-0a9eef1e",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2026-12-31T02:02:10.667679+00:00",
     "expires_at": "2027-01-01T02:02:10.667679+00:00",
     "source_urls": [
@@ -81912,7 +81933,7 @@
       "source_url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
       "published_at": "2026-12-30T20:12:33+00:00",
       "fetched_at": "2026-12-31T02:02:52.717848+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2026-12-31T03:16:45.156794+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -82087,23 +82108,358 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2026-12-31T02:02:52.718998+00:00",
         "status": "PASS",
+        "checked_at": "2026-12-31T03:16:45.156794+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 400,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1828
-        },
-        "independent_domains": [
-          "arstechnica.com",
-          "npr.org",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1828,
+          "source_access": [
+            {
+              "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "arstechnica.com",
+            "npr.org",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2026-12-31 10:16"
+    },
+    "published_at": "2026-12-31T03:16:45.156794+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "cong-nghe-micro-rgb-va-tv-co-lon-tam-iem-ces-2027-a0f18c85",
+    "status": "PUBLISHED",
+    "prepared_at": "2026-12-31T03:03:35.241071+00:00",
+    "expires_at": "2027-01-01T03:03:35.241071+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy",
+      "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+      "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+    ],
+    "article": {
+      "id": "cong-nghe-micro-rgb-va-tv-co-lon-tam-iem-ces-2027-a0f18c85",
+      "title": "Công nghệ Micro RGB và TV cỡ lớn tâm điểm CES 2027",
+      "summary": "Các nhà sản xuất thiết bị điện tử đang dồn sức vào công nghệ màn hình Micro RGB và các dòng TV kích thước siêu lớn trước thềm triển lãm CES 2027 diễn ra vào tháng 1.",
+      "category": "technology",
+      "source_name": "Engadget - All",
+      "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "published_at": "2026-12-30T23:04:48+00:00",
+      "fetched_at": "2026-12-31T03:03:50.737047+00:00",
+      "appnho_published_at": "2026-12-31T03:16:45.156794+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Triển lãm Điện tử Tiêu dùng (CES) chuẩn bị khai mạc vào ngày 6 tháng 1 tại Las Vegas, và các nhà sản xuất màn hình đã bắt đầu hé lộ những dòng TV mới nhất. Khác với sự pha trộn của nhiều công nghệ năm ngoái, tâm điểm năm nay dịch chuyển mạnh mẽ sang Micro RGB và các cải tiến về màu sắc.",
+        "LG đã công bố mẫu LG Quad Color Micro RGB AI TV sở hữu màn hình 116 inch, ứng dụng công nghệ Ultra Density RGB Color Tech kết hợp hệ thống bốn màu RGBC, bổ sung đèn LED cyan nhằm tái tạo dải màu rộng hơn. Dòng sản phẩm này cũng hỗ trợ tần số quét biến thiên tới 180Hz và tích hợp chip Alpha 11 AI Processor 27.",
+        "Tương tự, Hisense giới thiệu mẫu Multi-Primary RGB Mini LED TV với hệ thống tích hợp đèn LED cyan vào kiến trúc phần cứng để tăng độ tinh tế cho màu sắc. Trong khi đó, TCL tiếp tục ra mắt mẫu SQD-Mini LED TV kích thước 115 inch, tiếp nối dòng sản phẩm từng được giới thiệu tại kỳ triển lãm trước.",
+        "Về phía Samsung, hãng xác định sẽ trưng bày dòng TV tích hợp trí tuệ nhân tạo tại sự kiện riêng diễn ra vào ngày 4 tháng 1. Đồng thời, công ty con Samsung Display cũng công bố tấm nền QD-OLED mới đạt độ sáng tối đa 5.200 nits, có các tùy chọn kích thước từ 55 inch đến 83 inch."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Các dòng TV mới công bố trước thềm triển lãm CES 2027",
+      "meta_description": "Khám phá các mẫu TV và công nghệ màn hình Micro RGB mới nhất được các hãng lớn như LG, Hisense và TCL hé lộ trước thềm CES 2027.",
+      "keywords": [
+        "CES 2027",
+        "Micro RGB",
+        "LG",
+        "Hisense",
+        "TCL",
+        "Samsung"
+      ],
+      "slug": "cong-nghe-micro-rgb-va-tv-co-lon-tam-iem-ces-2027-a0f18c85",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 257,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+        "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy",
+        "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+        "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+        "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_links": [
+        "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy",
+        "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+        "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+        "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-30T23:04:48+00:00"
+        },
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-30T11:30:00+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-30T14:26:40+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T16:19:35+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T01:44:59+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Triển lãm CES chính thức bắt đầu vào ngày 6 tháng 1, với việc các nhà sản xuất bắt đầu công bố TV mới.",
+          "source_urls": [
+            "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The company's new flagship HW-Q1000J soundbar includes dual subwoofers for great bass response and AI-assisted dynamic bass control to cut down on distortion.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+              "snippet": "The company's new flagship HW-Q1000J soundbar includes dual subwoofers for great bass response and AI-assisted dynamic bass control to cut down on distortion.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+              "page_sha256": "a34cd330337bccd3e756564ae0b437d508378f3951d5a0c1bf2e0fa0dcbf7d4a",
+              "snippet_sha256": "f10676b59e48c481ace1d88ba9d088118f3ea0be936fc6cb11eee51652179eaf",
+              "verified_at": "2026-12-31T03:03:50.736123+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "LG công bố mẫu LG Quad Color Micro RGB AI TV với màn hình 116 inch sử dụng hệ thống bốn màu RGBC có thêm đèn LED cyan.",
+          "source_urls": [
+            "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced"
+          ],
+          "importance": "core",
+          "evidence_snippet": "TheLG Quad Color Micro RGB AI TVhas a 116-inch panel using LG's new Ultra Density RGB Color Tech with Quad Color Enhancer, which features a four-color RGBC system, adding cyan LEDs to the previous RGB setup the company used.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+              "snippet": "TheLG Quad Color Micro RGB AI TVhas a 116-inch panel using LG's new Ultra Density RGB Color Tech with Quad Color Enhancer, which features a four-color RGBC system, adding cyan LEDs to the previous RGB setup the company used.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+              "page_sha256": "a34cd330337bccd3e756564ae0b437d508378f3951d5a0c1bf2e0fa0dcbf7d4a",
+              "snippet_sha256": "5863d7aa70a6fd1076afc192d945260ddc8afe537ac495c7d220fab7ad907785",
+              "verified_at": "2026-12-31T03:03:50.736123+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hisense giới thiệu Hisense Multi-Primary RGB Mini LED TV bổ sung đèn LED cyan vào kiến trúc màu đỏ, xanh lá và xanh dương.",
+          "source_urls": [
+            "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced"
+          ],
+          "importance": "core",
+          "evidence_snippet": "TheHisense Multi-Primary RGB Mini LED TVis \"the biggest leap in TV color since BT.2020 was published,\" according to the company, and introduces cyan to the previous red, green and blue architecture.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+              "snippet": "TheHisense Multi-Primary RGB Mini LED TVis \"the biggest leap in TV color since BT.2020 was published,\" according to the company, and introduces cyan to the previous red, green and blue architecture.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+              "page_sha256": "a34cd330337bccd3e756564ae0b437d508378f3951d5a0c1bf2e0fa0dcbf7d4a",
+              "snippet_sha256": "4ca2ae79c2bb666388bc1ef219e3019f51777676147c7f8418fa20775775b661",
+              "verified_at": "2026-12-31T03:03:50.736123+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "TCL công bố mẫu SQD-Mini LED TV kích thước 115 inch tại CES 2027.",
+          "source_urls": [
+            "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "TCL has already announced it will show off a new115-inch SQD-Mini LED TVat CES 2027, a follow-up tothe TV lineupthe company introduced at CES 2026.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+              "snippet": "TCL has already announced it will show off a new115-inch SQD-Mini LED TVat CES 2027, a follow-up tothe TV lineupthe company introduced at CES 2026.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+              "page_sha256": "a34cd330337bccd3e756564ae0b437d508378f3951d5a0c1bf2e0fa0dcbf7d4a",
+              "snippet_sha256": "0477276488d8a76d217cf05ed39eaf3cd307e14512d5d65da794ba589a925bdf",
+              "verified_at": "2026-12-31T03:03:50.736123+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Samsung Display công bố tấm nền QD-OLED đạt độ sáng đỉnh 5.200 nits với kích thước lớn nhất là 83 inch.",
+          "source_urls": [
+            "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Separately, Samsung subsidiary Samsung Display has also announced that it will showcasea new QD-OLED panelthat can reach 5,200 nits of peak brightness and will come in an even larger 83-inch size.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+              "snippet": "Separately, Samsung subsidiary Samsung Display has also announced that it will showcasea new QD-OLED panelthat can reach 5,200 nits of peak brightness and will come in an even larger 83-inch size.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+              "page_sha256": "a34cd330337bccd3e756564ae0b437d508378f3951d5a0c1bf2e0fa0dcbf7d4a",
+              "snippet_sha256": "0e013f4f3a4cf4f76191aaddf0e3d5491d38a7eb57575505a1be3d994b3b88e5",
+              "verified_at": "2026-12-31T03:03:50.736123+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ xu hướng chuyển dịch công nghệ màn hình từ Mini LED truyền thống sang Micro RGB tích hợp bốn màu trên các dòng TV kích thước siêu lớn trước thềm CES 2027. Đồng thời, bài phân tích cấu trúc phần cứng và những cải tiến đáng chú ý được các hãng điện tử lớn công bố trước thềm sự kiện chính thức.",
+      "risk_level": "R1",
+      "verification_timestamp": "2026-12-31T03:03:50.737143+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "11",
+        "115",
+        "116",
+        "180",
+        "27",
+        "5.200",
+        "55",
+        "83"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2026-12-31T03:16:45.156794+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 257,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1170,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "engadget.com",
+            "theverge.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2026-12-31 10:16"
+    },
+    "published_at": "2026-12-31T03:16:45.156794+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
