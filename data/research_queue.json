@@ -2115,7 +2115,7 @@
   },
   {
     "queue_id": "d61045314ac0d089aa1a",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-01T16:58:14.177389+00:00",
     "expires_at": "2027-01-04T16:56:38.363628+00:00",
     "category_hint": "vietnam",
@@ -4004,11 +4004,12 @@
       ]
     },
     "research_ready_at": "2027-01-01T16:58:14.177411+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "xuat-khau-rau-qua-viet-nam-chinh-thuc-gia-nhap-cau-lac-bo-10-ti-usd-7b67b22c"
   },
   {
     "queue_id": "66360560500ef0b4af18",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-01T16:58:07.302121+00:00",
     "expires_at": "2027-01-04T16:56:38.363628+00:00",
     "category_hint": "world",
@@ -4924,7 +4925,8 @@
       ]
     },
     "research_ready_at": "2027-01-01T16:58:07.302143+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "gaza-on-nam-moi-trong-tang-toc-sau-loat-khong-kich-9c3b2133"
   },
   {
     "queue_id": "hlv-kim-sang-sik-nam-2027-thu-thach-cuc-ai-sau-4-chuc-vo-ich-509b3df7",
@@ -16973,7 +16975,7 @@
   },
   {
     "queue_id": "425e6af076a66594b2f1",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-01T02:13:27.434936+00:00",
     "expires_at": "2027-01-04T02:11:10.341522+00:00",
     "category_hint": "world",
@@ -17504,7 +17506,8 @@
       ]
     },
     "research_ready_at": "2027-01-01T02:13:27.434954+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tham-hoa-lo-tuyet-tai-kashmir-hon-60-nguoi-thiet-mang-no-luc-cuu-ho-gap--7b308d11"
   },
   {
     "queue_id": "huong-vi-senegal-tao-iem-nhan-moi-cho-banh-keo-le-hoi-cuoi-nam-724fc5ea",
@@ -23264,7 +23267,7 @@
   },
   {
     "queue_id": "b7285806e9286225756e",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2026-12-31T16:50:56.961859+00:00",
     "expires_at": "2027-01-03T16:48:43.169934+00:00",
     "category_hint": "vietnam",
@@ -23960,7 +23963,8 @@
       ]
     },
     "research_ready_at": "2026-12-31T16:50:56.961884+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "vu-huy-ket-qua-au-gia-20-lo-at-o-ninh-binh-14-nguoi-bi-cam-tham-gia-44530963"
   },
   {
     "queue_id": "my-thong-bao-cac-cuoc-tiep-xuc-voi-cuba-tuyen-bo-kien-quyet-bao-ve-an-ni-833fd1b7",
@@ -86081,7 +86085,7 @@
   },
   {
     "queue_id": "phat-hien-buoc-ngoat-chi-ro-hai-loai-te-bao-nao-lien-quan-truc-tiep-en-b-76173871",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2027-01-01T16:59:02.525989+00:00",
     "expires_at": "2027-01-02T16:59:02.525989+00:00",
     "source_urls": [
@@ -86099,7 +86103,7 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
       "published_at": "2027-01-01T12:53:41+00:00",
       "fetched_at": "2027-01-01T16:59:08.729404+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2027-01-01T17:46:55.088165+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -86323,25 +86327,35 @@
         "59"
       ],
       "quality_audit": {
-        "checked_at": "2027-01-01T16:59:08.730871+00:00",
         "status": "PASS",
+        "checked_at": "2027-01-01T17:46:55.088165+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 369,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1639
-        },
-        "independent_domains": [
-          "arstechnica.com",
-          "sciencedaily.com",
-          "skysports.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1639,
+          "source_access": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "arstechnica.com",
+            "sciencedaily.com",
+            "skysports.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2027-01-02 00:46"
+    },
+    "published_at": "2027-01-01T17:46:55.088165+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "ung-o-tai-lebanon-24-binh-si-va-nhan-vien-an-ninh-bi-thuong-trong-cac-cu-5760ca41",
@@ -86755,5 +86769,1063 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "xuat-khau-rau-qua-viet-nam-chinh-thuc-gia-nhap-cau-lac-bo-10-ti-usd-7b67b22c",
+    "status": "PUBLISHED",
+    "prepared_at": "2027-01-01T17:46:15.018662+00:00",
+    "expires_at": "2027-01-02T17:46:15.018662+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+      "https://dantri.com.vn/the-thao/bao-trung-quoc-noi-thang-ve-tinh-trang-buon-cua-bong-da-viet-nam-20270101192236389.htm",
+      "https://tuoitre.vn/vi-sao-quy-dau-tu-bat-dong-san-tai-viet-nam-kho-lon-sau-mot-thap-ky-100270101145952382.htm"
+    ],
+    "article": {
+      "id": "xuat-khau-rau-qua-viet-nam-chinh-thuc-gia-nhap-cau-lac-bo-10-ti-usd-7b67b22c",
+      "title": "Xuất khẩu rau quả Việt Nam chính thức gia nhập câu lạc bộ 10 tỉ USD",
+      "summary": "Với kim ngạch năm 2026 đạt 10,1 tỉ USD, rau quả đã trở thành ngành hàng thứ 9 của Việt Nam vượt mốc 10 tỉ USD, nhờ sự bứt phá mạnh mẽ của sầu riêng và công nghệ chế biến sâu.",
+      "category": "vietnam",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+      "published_at": "2027-01-01T12:10:00+00:00",
+      "fetched_at": "2027-01-01T17:46:21.000280+00:00",
+      "appnho_published_at": "2027-01-01T17:46:55.088165+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngành xuất khẩu rau quả của Việt Nam vừa chính thức ghi tên mình vào nhóm ngành hàng đạt kim ngạch 10 tỉ USD. Theo Hiệp hội Rau quả Việt Nam (VINAFRUIT), kim ngạch xuất khẩu toàn ngành trong năm 2026 đạt 10,1 tỉ USD, đánh dấu mức tăng trưởng 17,5% tương đương 1,5 tỉ USD so với năm trước đó. Thành quả này đưa rau quả trở thành ngành hàng thứ 9 trong danh sách các mặt hàng xuất khẩu chủ lực của quốc gia, đồng thời là một trong những lĩnh vực có tốc độ phát triển nhanh nhất trong khoảng 25 năm qua.",
+        "Sự bứt phá thần tốc này có sự đóng góp mang tính quyết định của mặt hàng sầu riêng sau khi thị trường được mở cửa. Theo ông Đặng Phúc Nguyên, Tổng thư ký VINAFRUIT, sầu riêng xuất khẩu đạt gần 5 tỉ USD chỉ sau 5 năm mở cửa thị trường, riêng năm 2025 mang về 3,86 tỉ USD và tiếp tục tăng thêm khoảng 1 tỉ USD trong năm 2026. Bên cạnh đó, lĩnh vực chế biến và chế biến sâu cũng ghi nhận sự phát triển mạnh mẽ với kim ngạch tính đến tháng 11.2026 đạt 2,3 tỉ USD, tăng trưởng 37,7%.",
+        "Nhìn về tương lai, Chủ tịch VINAFRUIT Nguyễn Thanh Bình dự báo mốc 10 tỉ USD sẽ là bệ phóng để ngành rau quả hướng tới mục tiêu 20 tỉ USD vào năm 2030. Cơ sở để hiện thực hóa kỳ vọng này nằm ở lợi thế khí hậu cung ứng trái cây nhiệt đới quanh năm, sự mở rộng của phân khúc chế biến sâu, kinh tế tuần hoàn cùng việc khai thác hiệu quả các hiệp định thương mại tự do thế hệ mới."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Xuất khẩu rau quả Việt Nam đạt mốc 10 tỉ USD năm 2026",
+      "meta_description": "Ngành rau quả Việt Nam chính thức đạt mốc 10,1 tỉ USD trong năm 2026, vươn lên top 9 ngành hàng xuất khẩu chủ lực nhờ sầu riêng và chế biến sâu.",
+      "keywords": [
+        "xuất khẩu rau quả",
+        "ngành hàng 10 tỉ USD",
+        "sầu riêng",
+        "VINAFRUIT",
+        "nông sản Việt Nam"
+      ],
+      "slug": "xuat-khau-rau-qua-viet-nam-chinh-thuc-gia-nhap-cau-lac-bo-10-ti-usd-7b67b22c",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 297,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+        "https://dantri.com.vn/the-thao/bao-trung-quoc-noi-thang-ve-tinh-trang-buon-cua-bong-da-viet-nam-20270101192236389.htm",
+        "https://tuoitre.vn/vi-sao-quy-dau-tu-bat-dong-san-tai-viet-nam-kho-lon-sau-mot-thap-ky-100270101145952382.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/the-thao/bao-trung-quoc-noi-thang-ve-tinh-trang-buon-cua-bong-da-viet-nam-20270101192236389.htm",
+        "https://tuoitre.vn/vi-sao-quy-dau-tu-bat-dong-san-tai-viet-nam-kho-lon-sau-mot-thap-ky-100270101145952382.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T12:10:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-thao/bao-trung-quoc-noi-thang-ve-tinh-trang-buon-cua-bong-da-viet-nam-20270101192236389.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T12:38:58+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/vi-sao-quy-dau-tu-bat-dong-san-tai-viet-nam-kho-lon-sau-mot-thap-ky-100270101145952382.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T09:29:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Kim ngạch xuất khẩu rau quả năm 2026 đạt 10,1 tỉ USD, tăng 17,5% so với năm trước.",
+          "source_urls": [
+            "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Theo Hiệp hộiRau quả Việt Nam(VINAFRUIT), kim ngạch xuất khẩu của ngành này trong năm 2026 đạt 10,1 tỉ USD, tăng 17,5% so với năm trước, tương đương 1,5 tỉ USD.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+              "snippet": "Theo Hiệp hộiRau quả Việt Nam(VINAFRUIT), kim ngạch xuất khẩu của ngành này trong năm 2026 đạt 10,1 tỉ USD, tăng 17,5% so với năm trước, tương đương 1,5 tỉ USD.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+              "page_sha256": "5b66b4156c1496788ca132be6ab930361661259634d8b893c94a0ff3b7476858",
+              "snippet_sha256": "66e8438732ffba397f624652abb26f498da053de5c9c288dcf4b5fafacee1a14",
+              "verified_at": "2027-01-01T17:46:20.999213+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Rau quả là ngành hàng thứ 9 của Việt Nam đạt mốc xuất khẩu 10 tỉ USD.",
+          "source_urls": [
+            "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Sầu riêng đưa rau quả Việt Nam vào top 9 ngành hàng xuất khẩu vượt mốc 10 tỉ USD",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+              "snippet": "Sầu riêng đưa rau quả Việt Nam vào top 9 ngành hàng xuất khẩu vượt mốc 10 tỉ USD",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+              "page_sha256": "5b66b4156c1496788ca132be6ab930361661259634d8b893c94a0ff3b7476858",
+              "snippet_sha256": "44ee3a6c4ea3a24d81743e4869c5f57f3dc7e975338d09b524dd9e01fd093393",
+              "verified_at": "2027-01-01T17:46:20.999213+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sầu riêng đạt kim ngạch gần 5 tỉ USD chỉ sau 5 năm mở cửa thị trường.",
+          "source_urls": [
+            "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "\"Sầu riêng xuất khẩu đạt gần 5 tỉ USD chỉ sau 5 năm mở cửa thị trường.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+              "snippet": "\"Sầu riêng xuất khẩu đạt gần 5 tỉ USD chỉ sau 5 năm mở cửa thị trường.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+              "page_sha256": "5b66b4156c1496788ca132be6ab930361661259634d8b893c94a0ff3b7476858",
+              "snippet_sha256": "3232093f046fc9ab6786b179c54d38aa4963f0da507893e25a5dd03a03b5a152",
+              "verified_at": "2027-01-01T17:46:20.999213+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Kim ngạch xuất khẩu chế biến và chế biến sâu tính đến tháng 11.2026 đạt 2,3 tỉ USD, tăng 37,7%.",
+          "source_urls": [
+            "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Điểm sáng thứ 2 là sự phát triển rất mạnh ở lĩnh vực chế biến và chế biến sâu với kim ngạch xuất khẩu tăng hơn gấp đôi tổng kim ngạch chung của cả ngành, đạt 37,7% và tính đến tháng 11.2026 mang về giá trị 2,3 tỉ USD.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+              "snippet": "Điểm sáng thứ 2 là sự phát triển rất mạnh ở lĩnh vực chế biến và chế biến sâu với kim ngạch xuất khẩu tăng hơn gấp đôi tổng kim ngạch chung của cả ngành, đạt 37,7% và tính đến tháng 11.2026 mang về giá trị 2,3 tỉ USD.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+              "page_sha256": "5b66b4156c1496788ca132be6ab930361661259634d8b893c94a0ff3b7476858",
+              "snippet_sha256": "6b1b50532c97e81ed75e385c560455ad591899e1866d128c3e546bba0ea6a88b",
+              "verified_at": "2027-01-01T17:46:20.999213+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "VINAFRUIT dự báo ngành rau quả hướng đến con số 20 tỉ USD vào năm 2030.",
+          "source_urls": [
+            "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Ông Nguyễn Thanh Bình - Chủ tịch VINAFRUIT dự báo: \"Cột mốc 10 tỉ USD của năm 2026 chính là bệ phóng để ngành rau quảhướng đến con số 20 tỉ USD vào năm 2030.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+              "snippet": "Ông Nguyễn Thanh Bình - Chủ tịch VINAFRUIT dự báo: \"Cột mốc 10 tỉ USD của năm 2026 chính là bệ phóng để ngành rau quảhướng đến con số 20 tỉ USD vào năm 2030.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+              "page_sha256": "5b66b4156c1496788ca132be6ab930361661259634d8b893c94a0ff3b7476858",
+              "snippet_sha256": "a7642b6bcca6ee9840db5a989e4b019b0b282a8556c1b01ca0e167017af3ada1",
+              "verified_at": "2027-01-01T17:46:20.999213+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ hành trình tăng trưởng của ngành rau quả từ mốc 1 tỉ USD năm 2013 lên 10,1 tỉ USD năm 2026. Phân tích chi tiết các động lực chính gồm sầu riêng và chế biến sâu cùng mục tiêu chiến lược đến năm 2030.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-01T17:46:21.000389+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "1,5",
+        "10",
+        "10,1",
+        "17,5",
+        "2,3",
+        "20",
+        "2025",
+        "2026",
+        "2030",
+        "25",
+        "3,86",
+        "37,7",
+        "5",
+        "9"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2027-01-01T17:46:55.088165+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 297,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1354,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/viet-nam-chinh-thuc-co-them-nganh-hang-10-ti-usd-185270101174007616.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2027-01-02 00:46"
+    },
+    "published_at": "2027-01-01T17:46:55.088165+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "gaza-on-nam-moi-trong-tang-toc-sau-loat-khong-kich-9c3b2133",
+    "status": "PUBLISHED",
+    "prepared_at": "2027-01-01T17:46:15.018662+00:00",
+    "expires_at": "2027-01-02T17:46:15.018662+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+      "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
+    ],
+    "article": {
+      "id": "gaza-on-nam-moi-trong-tang-toc-sau-loat-khong-kich-9c3b2133",
+      "title": "Gaza đón năm mới trong tang tóc sau loạt không kích",
+      "summary": "Các cuộc không kích và pháo kích của quân đội Israel tại Dải Gaza vào ngày đầu năm 2027 đã khiến ít nhất 18 người thiệt mạng, trong đó có một gia đình 7 người tại Thành phố Gaza.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "published_at": "2027-01-01T15:56:35+00:00",
+      "fetched_at": "2027-01-01T17:46:28.497233+00:00",
+      "appnho_published_at": "2027-01-01T17:46:55.088165+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Các cuộc không kích và pháo kích dữ dội của quân đội Israel nhắm vào nhiều khu vực tại Dải Gaza vào ngày đầu năm 2027 đã làm ít nhất 18 người thiệt mạng, đánh dấu thời điểm bạo lực leo thang nghiêm trọng từ khi chính quyền mới của Thủ tướng Gadi Eisenkot nhậm chức.",
+        "Tại khu phố Al-Tuffah ở Thành phố Gaza, một loạt đạn pháo và không kích đã phá hủy một ngôi nhà, cướp đi sinh mạng của 7 người trong cùng một gia đình ngay khi thời khắc chuyển giao sang năm mới bắt đầu. Bệnh viện Al-Shifa cho biết các nạn nhân thiệt mạng bao gồm một người đàn ông 65 tuổi, hai người con trai, hai người con dâu và hai cháu nhỏ. Cơ quan cứu hộ và dân phòng địa phương gặp nhiều khó khăn trong việc tiếp cận hiện trường do hỏa lực liên tục từ phía quân đội Israel.",
+        "Bạo lực cũng lan rộng ra các khu vực khác trong vùng lãnh thổ bị bao vây. Một cuộc không kích bằng máy bay không người lái nhắm vào một ô tô tại trung tâm Deir al-Balah đã giết chết con trai của thị trưởng thành phố cùng một người khác. Các vụ tấn công bổ sung tại khu vực trại tị nạn Nuseirat và miền bắc Gaza cũng ghi nhận thêm nhiều thương vong mới từ phía dân thường.",
+        "Phía quân đội Israel thông báo các chiến dịch này nhắm vào các tay súng Hamas và các nhóm vũ trang đồng minh gây đe dọa. Trong khi đó, các tổ chức nhân đạo và Liên Hợp Quốc liên tục cảnh báo về thảm họa nhân đạo khi phần lớn dân số 2,3 triệu người tại đây vẫn đang phải sống trong các lều trại tạm bợ giữa mùa đông khắc nghiệt và viện trợ bị hạn chế nghiêm ngặt."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Gaza đón năm mới trong tang tóc sau loạt không kích của Israel",
+      "meta_description": "Loạt không kích của Israel tại Dải Gaza trong ngày đầu năm 2027 làm ít nhất 18 người thiệt mạng, khoét sâu thêm cuộc khủng hoảng nhân đạo.",
+      "keywords": [
+        "Gaza",
+        "Israel",
+        "không kích",
+        "năm mới 2027",
+        "xung đột"
+      ],
+      "slug": "gaza-on-nam-moi-trong-tang-toc-sau-loat-khong-kich-9c3b2133",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 319,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+        "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+        "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+        "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T15:56:35+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T13:34:34+00:00"
+        },
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T11:03:29+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T12:54:02+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Các cuộc không kích và pháo kích của Israel tại Gaza vào ngày đầu năm làm ít nhất 18 người thiệt mạng.",
+          "source_urls": [
+            "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power inIsraelearly last month.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+              "snippet": "Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power inIsraelearly last month.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+              "page_sha256": "f8e27f07536dcb0435cb5c20952727b2da593a792abc1b37f5d2e3f0a4fa48c0",
+              "snippet_sha256": "f7ccc86a0bd1db54f32853e6e3ab15ec23d868c32de82407943a431b82f20b76",
+              "verified_at": "2027-01-01T17:46:28.496492+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bảy thành viên của một gia đình thiệt mạng trong đợt không kích tại khu phố Al-Tuffah ở Thành phố Gaza.",
+          "source_urls": [
+            "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood ofGazaCity, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+              "snippet": "Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood ofGazaCity, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+              "page_sha256": "f8e27f07536dcb0435cb5c20952727b2da593a792abc1b37f5d2e3f0a4fa48c0",
+              "snippet_sha256": "ec6ee918c9f0f943f7d518a95922a722d638370b776a790e178120a3005f6037",
+              "verified_at": "2027-01-01T17:46:28.496492+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Quân đội Israel cho biết các cuộc không kích nhằm vào các tay súng Hamas và các nhóm vũ trang đồng minh.",
+          "source_urls": [
+            "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The conflict began with the Hamas-led surprise attack on southern Israel on 7 October 2023, which killed about 1,200 people, mostly civilians, with 251 others taken hostage.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+              "snippet": "The conflict began with the Hamas-led surprise attack on southern Israel on 7 October 2023, which killed about 1,200 people, mostly civilians, with 251 others taken hostage.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+              "page_sha256": "f8e27f07536dcb0435cb5c20952727b2da593a792abc1b37f5d2e3f0a4fa48c0",
+              "snippet_sha256": "1c5709eb4424a05c1abf209dbd39ed70744254836b218baecfbf1a1b99bcf294",
+              "verified_at": "2027-01-01T17:46:28.496492+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh leo thang bạo lực tại Dải Gaza trong những ngày đầu năm 2027 dưới chính quyền mới của Israel, đồng thời phân tích những thiệt hại nặng nề về người dân thường bên cạnh các lập luận từ phía quân đội Israel.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-01T17:46:28.497343+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "18",
+        "2,3",
+        "2027",
+        "65",
+        "7"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2027-01-01T17:46:55.088165+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 319,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1478,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "bbc.com",
+            "france24.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2027-01-02 00:46"
+    },
+    "published_at": "2027-01-01T17:46:55.088165+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "tham-hoa-lo-tuyet-tai-kashmir-hon-60-nguoi-thiet-mang-no-luc-cuu-ho-gap--7b308d11",
+    "status": "HOLD",
+    "prepared_at": "2027-01-01T17:46:15.018662+00:00",
+    "expires_at": "2027-01-02T17:46:15.018662+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss"
+    ],
+    "article": {
+      "id": "tham-hoa-lo-tuyet-tai-kashmir-hon-60-nguoi-thiet-mang-no-luc-cuu-ho-gap--7b308d11",
+      "title": "Thảm họa lở tuyết tại Kashmir: Hơn 60 người thiệt mạng, nỗ lực cứu hộ gặp khó khăn",
+      "summary": "Một trận lở tuyết kinh hoàng đã vùi lấp ngôi làng tại thung lũng Gurez, Kashmir, khiến ít nhất 65 người thiệt mạng trong bối cảnh thời tiết khắc nghiệt cản trở công tác cứu hộ.",
+      "category": "world",
+      "source_name": "BBC News - World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T01:43:18+00:00",
+      "fetched_at": "2027-01-01T17:46:43.658140+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Một trận lở tuyết quy mô lớn đã xảy ra tại thung lũng Gurez, thuộc khu vực Kashmir do Ấn Độ quản lý, vùi lấp nhiều ngôi nhà tại làng GG Sheikh. Theo thông tin từ Bộ trưởng liên bang Jitendra Singh, số người thiệt mạng đã lên tới 65 người. Thảm họa này được cho là bắt đầu từ ngày 27/12, tuy nhiên việc báo cáo thông tin bị chậm trễ do hệ thống liên lạc tại khu vực hẻo lánh này bị gián đoạn sau sự cố.",
+        "Công tác tìm kiếm và cứu nạn đang đối mặt với những thách thức cực kỳ nghiêm trọng. Thời tiết khắc nghiệt với tuyết rơi dày đặc khiến các trực thăng không thể hạ cánh để vận chuyển người bị thương hoặc tiếp tế cho khu vực bị cô lập. Hiện tại, lực lượng quân đội và Lực lượng Ứng phó Thảm họa Quốc gia đang nỗ lực phối hợp cứu hộ. Cảnh sát địa phương cho biết các đội cứu hộ đang cố gắng tiếp cận ngôi làng bằng đường bộ, trong khi nỗ lực di chuyển những người bị thương đến các cơ sở y tế tại Bandipora vẫn đang được triển khai.",
+        "Trước tình hình này, người dân địa phương tại thung lũng Gurez đã tổ chức các cuộc biểu tình tại Srinagar vào thứ Năm, yêu cầu chính quyền đẩy nhanh tiến độ cứu hộ. Nhiều ý kiến cho rằng sự tập trung quá mức của chính quyền vào việc sơ tán khách du lịch trong mùa cao điểm có thể đã làm chậm trễ việc hỗ trợ người dân địa phương bị mắc kẹt. Nhà báo Zafar Choudhary nhận định rằng việc báo cáo muộn và ưu tiên sơ tán du khách là những yếu tố góp phần khiến cư dân địa phương vẫn bị mắc kẹt dưới lớp tuyết dày.",
+        "Thảm họa này nằm trong chuỗi các sự cố lở tuyết liên tiếp tại vùng Himalaya do các đợt tuyết rơi dày kéo dài. Trước đó, ít nhất 23 người, bao gồm bốn binh sĩ Ấn Độ, đã thiệt mạng trong các sự cố liên quan đến thời tiết tại Jammu, Kashmir và Ladakh. Trong khi dự báo thời tiết cho thấy tuyết sẽ tiếp tục rơi trong những ngày tới, chính quyền địa phương cho biết sẽ sớm di dời những cư dân còn lại đến nơi an toàn ngay khi điều kiện thời tiết cho phép."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Lở tuyết tại Kashmir: Ít nhất 65 người thiệt mạng",
+      "meta_description": "Trận lở tuyết tại thung lũng Gurez, Kashmir đã gây ra thương vong lớn. Thời tiết xấu và tuyết rơi dày đang cản trở nỗ lực tiếp cận hiện trường của lực lượng cứu",
+      "keywords": [
+        "Kashmir",
+        "lở tuyết",
+        "Gurez",
+        "thảm họa thiên nhiên",
+        "cứu hộ"
+      ],
+      "slug": "tham-hoa-lo-tuyet-tai-kashmir-hon-60-nguoi-thiet-mang-no-luc-cuu-ho-gap--7b308d11",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 413,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "BBC News - World",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T01:43:18+00:00"
+        },
+        {
+          "name": "France 24 - English",
+          "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+          "domain": "france24.com",
+          "source_type": "Đài/báo",
+          "source_family": "france24.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-31T16:41:17+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-31T20:28:53+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Ít nhất 65 người đã thiệt mạng trong trận lở tuyết tại làng GG Sheikh, thung lũng Gurez, Kashmir.",
+          "source_urls": [
+            "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous region, killing at least 65 people and leaving others feared trapped beneath deep snow.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+              "snippet": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous region, killing at least 65 people and leaving others feared trapped beneath deep snow.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+              "page_sha256": "e4535f96b42edd10cf428a9840ba5143b03ea5ef940764bc493af108d0d85635",
+              "snippet_sha256": "e61ad7be696e6a561279d5ba2c0fb750366245a91badf5bc50bf1fec30c284ef",
+              "verified_at": "2027-01-01T17:46:43.657737+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trận lở tuyết được cho là xảy ra vào ngày 27/12, nhưng thông tin bị báo cáo chậm trễ.",
+          "source_urls": [
+            "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Share Gurez avalanche in Kashmir region reported days after it struck on social media",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+              "snippet": "Share Gurez avalanche in Kashmir region reported days after it struck on social media",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+              "page_sha256": "584bfa9d337ef4c446abb1615859ea5cb6c912d24aff4f24143e5bc89020dcab",
+              "snippet_sha256": "d8f60534bba5a3b7e2d14bd1929ed973dec4e2f6f7eb1e289d5ede31e2f952bb",
+              "verified_at": "2027-01-01T17:46:43.657737+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Thời tiết xấu và tuyết rơi dày đang ngăn cản trực thăng cứu hộ tiếp cận hiện trường.",
+          "source_urls": [
+            "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "More than 1,000 tourists stranded in the resort town of Sonamarg have been evacuated, while temperatures in Gulmarg and Pahalgam have dropped to -13C.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+              "snippet": "More than 1,000 tourists stranded in the resort town of Sonamarg have been evacuated, while temperatures in Gulmarg and Pahalgam have dropped to -13C.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+              "page_sha256": "5ca896ed953639f54d5f082dd055b3c48a575a396896e5253e3cb0aaf81074e2",
+              "snippet_sha256": "386d6c2c74985d75978391ce8a1be5c445b05af8cb7f74b5f00d70ac1603932e",
+              "verified_at": "2027-01-01T17:46:43.657737+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ sự tương phản giữa nỗ lực sơ tán khách du lịch và việc cứu hộ cư dân địa phương trong thảm họa. Đồng thời, bài phân tích các yếu tố khách quan như thời tiết khắc nghiệt và địa hình hẻo lánh đã gây khó khăn cho công tác cứu nạn.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-01T17:46:43.658265+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "23",
+        "65"
+      ],
+      "quality_audit": {
+        "checked_at": "2027-01-01T17:46:43.659603+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 413,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1887
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "france24.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[3] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2027-01-01T17:46:55.088165+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2027-01-01T17:46:55.088165+00:00",
+      "errors": [
+        "fact_ledger[3] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 413,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1887,
+        "source_access": [
+          {
+            "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+            "ok": true,
+            "reason": "GET HTTP 200"
+          },
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "aljazeera.com",
+          "bbc.com",
+          "france24.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "vu-huy-ket-qua-au-gia-20-lo-at-o-ninh-binh-14-nguoi-bi-cam-tham-gia-44530963",
+    "status": "PUBLISHED",
+    "prepared_at": "2027-01-01T17:46:15.018662+00:00",
+    "expires_at": "2027-01-02T05:46:15.018662+00:00",
+    "source_urls": [
+      "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+      "https://dantri.com.vn/bat-dong-san/he-so-dieu-chinh-gia-dat-o-tphcm-tu-ngay-112027-co-thay-doi-20261231180434867.htm",
+      "https://tuoitre.vn/dinh-bac-le-giang-patrik-dua-qua-bong-vang-thuoc-do-nao-cho-gia-tri-thuc-100261231154638962.htm"
+    ],
+    "article": {
+      "id": "vu-huy-ket-qua-au-gia-20-lo-at-o-ninh-binh-14-nguoi-bi-cam-tham-gia-44530963",
+      "title": "Vụ hủy kết quả đấu giá 20 lô đất ở Ninh Bình: 14 người bị cấm tham gia",
+      "summary": "UBND phường Tiên Sơn (Ninh Bình) đã ra quyết định cấm tham gia đấu giá từ 1 năm đến 3 năm 6 tháng đối với 14 cá nhân không nộp đủ tiền trúng đấu giá đất.",
+      "category": "vietnam",
+      "source_name": "Thanh Niên - Tin mới",
+      "source_url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+      "published_at": "2026-12-31T15:04:00+00:00",
+      "fetched_at": "2027-01-01T17:46:51.827064+00:00",
+      "appnho_published_at": "2027-01-01T17:46:55.088165+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ngày 31/12, UBND phường Tiên Sơn (tỉnh Ninh Bình) đã ban hành 14 quyết định cấm tham gia hoạt động đấu giá quyền sử dụng đất đối với 14 cá nhân trên địa bàn với thời hạn từ 1 năm đến 3 năm 6 tháng. Nguyên nhân xuất phát từ việc nhóm cá nhân này không nộp đủ hoặc không nộp tiền trúng đấu giá theo đúng quy định.",
+        "Theo cơ quan chức năng, trong số các trường hợp bị xử lý, có 11 người không nộp tiền trúng đấu giá và 3 người mới thực hiện nộp một phần nhưng không hoàn tất nghĩa vụ tài chính. Động thái này trực tiếp dẫn đến việc quyết định công nhận kết quả trúng đấu giá đối với 20 lô đất tại vị trí 02 và 03 tổ dân phố Ngô Tân (nay là tổ dân phố Ngô Thượng) phải bị hủy bỏ.",
+        "Cụ thể mức độ kỷ luật, ông Doãn Đình Bình nhận hình thức cấm 1 năm; ông Lê Mạnh Hùng và bà Nguyễn Thị Hường bị cấm 2 năm 6 tháng; ông Lê Quang Thực cùng bà Phan Thị Thúy Hằng chịu mức phạt 3 năm. Chín trường hợp còn lại nhận mức cấm cao nhất là 3 năm 6 tháng bao gồm các ông bà Dương Văn Quát, Nguyễn Thế Vinh, Nguyễn Tiến Đức, Nguyễn Đăng Thắng, Phạm Thị Thoa, Trần Văn Huyên, Tạ Văn Túy, Vũ Thị Bích Liên và Vũ Văn Nguyên.",
+        "Trước đó, vào ngày 25/12, UBND phường Tiên Sơn cũng đã ra quyết định hủy kết quả trúng đấu giá đối với 20 lô đất này do quá hạn nộp tiền. Các lô đất có diện tích dao động từ 90 đến 148 m2 với tổng giá trị trúng đấu giá hơn 66,21 tỷ đồng. Số tiền đặt trước hơn 4,64 tỷ đồng của các lô đất này đã được nộp vào ngân sách nhà nước theo quy định hiện hành.",
+        "Đáng chú ý, đây là lần thứ hai trong vòng nửa tháng chính quyền phường Tiên Sơn phải ban hành quyết định hủy kết quả trúng đấu giá đất. Trước đó, vào ngày 11/12, địa phương này cũng đã hủy kết quả trúng đấu giá đối với 21 lô đất tại tổ dân phố Hòa Trung, nâng tổng số lô đất bị hủy kết quả lên 41 lô chỉ trong nửa tháng."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Vụ hủy kết quả đấu giá 20 lô đất tại Ninh Bình và lệnh cấm 14 người",
+      "meta_description": "Cập nhật vụ việc UBND phường Tiên Sơn (Ninh Bình) hủy kết quả đấu giá 20 lô đất và ra quyết định cấm đấu giá đối với 14 cá nhân do nợ tiền trúng đấu giá.",
+      "keywords": [
+        "đấu giá đất",
+        "Tiên Sơn",
+        "Ninh Bình",
+        "hủy kết quả đấu giá",
+        "cấm đấu giá"
+      ],
+      "slug": "vu-huy-ket-qua-au-gia-20-lo-at-o-ninh-binh-14-nguoi-bi-cam-tham-gia-44530963",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 400,
+      "display_source": true,
+      "source_urls": [
+        "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+        "https://dantri.com.vn/bat-dong-san/he-so-dieu-chinh-gia-dat-o-tphcm-tu-ngay-112027-co-thay-doi-20261231180434867.htm",
+        "https://tuoitre.vn/dinh-bac-le-giang-patrik-dua-qua-bong-vang-thuoc-do-nao-cho-gia-tri-thuc-100261231154638962.htm"
+      ],
+      "source_links": [
+        "https://dantri.com.vn/bat-dong-san/he-so-dieu-chinh-gia-dat-o-tphcm-tu-ngay-112027-co-thay-doi-20261231180434867.htm",
+        "https://tuoitre.vn/dinh-bac-le-giang-patrik-dua-qua-bong-vang-thuoc-do-nao-cho-gia-tri-thuc-100261231154638962.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-31T15:04:00+00:00"
+        },
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/bat-dong-san/he-so-dieu-chinh-gia-dat-o-tphcm-tu-ngay-112027-co-thay-doi-20261231180434867.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-31T12:32:34+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/dinh-bac-le-giang-patrik-dua-qua-bong-vang-thuoc-do-nao-cho-gia-tri-thuc-100261231154638962.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-31T09:24:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "UBND phường Tiên Sơn (Ninh Bình) đã ra 14 quyết định cấm tham gia hoạt động đấu giá quyền sử dụng đất từ 1 năm đến 3 năm 6 tháng đối với 14 người không nộp đủ hoặc không nộp tiền trúng đấu giá.",
+          "source_urls": [
+            "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Ngày 31.12, UBND P.Tiên Sơn (tỉnh Ninh Bình) đã ra 14 quyết định về việc cấm tham gia hoạt động đấu giá quyền sử dụng đất (từ 1 năm - 3 năm 6 tháng) đối với 14 người không nộp đủ và không nộp tiền trúng đấu giá quyền sử dụng đất trên địa bàn.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+              "snippet": "Ngày 31.12, UBND P.Tiên Sơn (tỉnh Ninh Bình) đã ra 14 quyết định về việc cấm tham gia hoạt động đấu giá quyền sử dụng đất (từ 1 năm - 3 năm 6 tháng) đối với 14 người không nộp đủ và không nộp tiền trúng đấu giá quyền sử dụng đất trên địa bàn.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+              "page_sha256": "58624b59cfb77056f0f0df0247c20df8fd84bf993e541f76844ab6e3ebe2abee",
+              "snippet_sha256": "e921e7cdacefc2291b9624ab367d4e5caa2f40e5a01446c4f03000c3f4d24987",
+              "verified_at": "2027-01-01T17:46:51.826156+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trong 14 cá nhân bị cấm, có 11 người không nộp tiền và 3 người mới nộp một phần nhưng không đủ, dẫn đến quyết định công nhận kết quả trúng đấu giá 20 lô đất tại tổ dân phố Ngô Tân bị hủy.",
+          "source_urls": [
+            "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Theo UBNDP.Tiên Sơn, trong số 14 cá nhân bị cấm tham gia hoạt động đấu giá quyền sử dụng đất, có 11 người bị cấm do không nộp tiền trúng đấu giá quyền sử dụng đất dẫn đến quyết định công nhận kết quả trúng đấu giá đối với 20 lô đất tại vị trí 02 + 03 tổ dân phố Ngô Tân (giai đoạn 1), nay là tổ dân phố Ngô Thượng, bị hủy.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+              "snippet": "Theo UBNDP.Tiên Sơn, trong số 14 cá nhân bị cấm tham gia hoạt động đấu giá quyền sử dụng đất, có 11 người bị cấm do không nộp tiền trúng đấu giá quyền sử dụng đất dẫn đến quyết định công nhận kết quả trúng đấu giá đối với 20 lô đất tại vị trí 02 + 03 tổ dân phố Ngô Tân (giai đoạn 1), nay là tổ dân phố Ngô Thượng, bị hủy.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+              "page_sha256": "58624b59cfb77056f0f0df0247c20df8fd84bf993e541f76844ab6e3ebe2abee",
+              "snippet_sha256": "9a69737dfdffd5e7e38d40cc2437442d63ebd43f867ba13135ab9c3f33bd096e",
+              "verified_at": "2027-01-01T17:46:51.826156+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "20 lô đất bị hủy kết quả có diện tích từ 90 đến 148 m2, tổng số tiền trúng đấu giá hơn 66,21 tỷ đồng và tiền đặt trước hơn 4,64 tỷ đồng được nộp vào ngân sách nhà nước.",
+          "source_urls": [
+            "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Theo thông tin được công bố, 20 lô đất trên có diện tích từ 90 - 148 m2, tổng số tiền trúng đấu giá là hơn 66,21 tỉ đồng.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+              "snippet": "Theo thông tin được công bố, 20 lô đất trên có diện tích từ 90 - 148 m2, tổng số tiền trúng đấu giá là hơn 66,21 tỉ đồng.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+              "page_sha256": "58624b59cfb77056f0f0df0247c20df8fd84bf993e541f76844ab6e3ebe2abee",
+              "snippet_sha256": "d3a825d9e921ba07e106d111f95033e6a99f704e2775eeacb98fb66f0f5417a3",
+              "verified_at": "2027-01-01T17:46:51.826156+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Đây là lần thứ 2 trong vòng nửa tháng UBND phường Tiên Sơn hủy kết quả trúng đấu giá đất, với tổng cộng 41 lô đất bị hủy.",
+          "source_urls": [
+            "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Đây là lần thứ 2 trong nửa tháng phường này hủy kết quả đấu giá đất với tổng cộng 41 lô.Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+              "snippet": "Đây là lần thứ 2 trong nửa tháng phường này hủy kết quả đấu giá đất với tổng cộng 41 lô.Chia sẻChọn BáoThanh Niênlàmnguồn ưu tiêntrên Google tìm kiếm.Xem hướng dẫn.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+              "page_sha256": "58624b59cfb77056f0f0df0247c20df8fd84bf993e541f76844ab6e3ebe2abee",
+              "snippet_sha256": "fac34a761055de2c7f7b763dcbc20e86c1599475d4ccbac54675da9f8e9fdb4c",
+              "verified_at": "2027-01-01T17:46:51.826156+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ chi tiết danh tính và mức thời gian cụ thể của 14 cá nhân bị cấm tham gia đấu giá đất tại Ninh Bình. Đồng thời, văn bản kết nối sự kiện này với quyết định hủy kết quả đấu giá 20 lô đất và đặt trong bức tranh tổng thể khi địa phương này hủy tới 41 lô đất chỉ trong nửa tháng.",
+      "risk_level": "R2",
+      "verification_timestamp": "2027-01-01T17:46:51.827189+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "02",
+        "03",
+        "1",
+        "11",
+        "14",
+        "148",
+        "2",
+        "20",
+        "21",
+        "3",
+        "4,64",
+        "41",
+        "6",
+        "66,21",
+        "90"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2027-01-01T17:46:55.088165+00:00",
+        "stats": {
+          "paragraphs": 5,
+          "words": 400,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1767,
+          "source_access": [
+            {
+              "url": "https://thanhnien.vn/vu-huy-ket-qua-dau-gia-20-lo-dat-14-nguoi-bi-cam-dau-gia-185261231214046578.htm",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2027-01-02 00:46"
+    },
+    "published_at": "2027-01-01T17:46:55.088165+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]

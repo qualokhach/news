@@ -2874,5 +2874,20 @@
     "published_count": 4,
     "result": "published",
     "rejected_or_held": []
+  },
+  {
+    "slot": "2027-01-02 00:46",
+    "slot_kind": "regular",
+    "checked_at": "2027-01-01T17:46:55.088165+00:00",
+    "prepared_candidates": 65,
+    "published_count": 4,
+    "result": "published",
+    "rejected_or_held": [
+      {
+        "id": "tham-hoa-lo-tuyet-tai-kashmir-hon-60-nguoi-thiet-mang-no-luc-cuu-ho-gap--7b308d11",
+        "status": "HOLD",
+        "reason": "fact_ledger[3] trích đoạn từ bbc.co.uk không còn xuất hiện tại thời điểm xuất bản"
+      }
+    ]
   }
 ]
