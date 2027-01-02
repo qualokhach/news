@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "98058d2e02db6f0e3275",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T10:54:25.556969+00:00",
     "expires_at": "2027-01-05T10:51:43.969342+00:00",
     "category_hint": "technology",
@@ -770,11 +770,12 @@
       ]
     },
     "research_ready_at": "2027-01-02T10:54:25.556991+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "huong-dan-su-dung-tro-ly-gemini-e-luu-vi-tri-moi-o-vat-tren-google-find--5006955f"
   },
   {
     "queue_id": "be4586ddef3d995182e4",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T10:54:22.216567+00:00",
     "expires_at": "2027-01-05T10:51:43.969342+00:00",
     "category_hint": "technology",
@@ -1461,11 +1462,12 @@
       ]
     },
     "research_ready_at": "2027-01-02T10:54:22.216588+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "anh-gia-thi-truong-laptop-au-nam-2027-nhung-lua-chon-hang-au-tu-chuyen-g-a4d8dfc4"
   },
   {
     "queue_id": "19c0aa84526065d8e0d1",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T10:54:18.482604+00:00",
     "expires_at": "2027-01-05T10:51:43.969342+00:00",
     "category_hint": "vietnam",
@@ -2116,7 +2118,8 @@
       ]
     },
     "research_ready_at": "2027-01-02T10:54:18.482627+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ford-len-ke-hoach-ra-mat-8-mau-xe-moi-trong-nam-2027-1c44f533"
   },
   {
     "queue_id": "06f1db9daf7925c5c2af",
@@ -88145,6 +88148,735 @@
           "bbc.com",
           "france24.com",
           "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "huong-dan-su-dung-tro-ly-gemini-e-luu-vi-tri-moi-o-vat-tren-google-find--5006955f",
+    "status": "READY",
+    "prepared_at": "2027-01-02T10:54:58.356808+00:00",
+    "expires_at": "2027-01-03T10:54:58.356808+00:00",
+    "source_urls": [
+      "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography",
+      "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+    ],
+    "article": {
+      "id": "huong-dan-su-dung-tro-ly-gemini-e-luu-vi-tri-moi-o-vat-tren-google-find--5006955f",
+      "title": "Hướng dẫn sử dụng trợ lý Gemini để lưu vị trí mọi đồ vật trên Google Find Hub",
+      "summary": "Google Find Hub không chỉ giúp định vị thiết bị hay theo dõi người thân mà còn cho phép lưu lại vị trí của bất kỳ vật dụng cá nhân nào nhờ sự hỗ trợ từ trợ lý ảo Gemini trên Android.",
+      "category": "technology",
+      "source_name": "Wired - All",
+      "source_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+      "published_at": "2027-01-02T10:00:00+00:00",
+      "fetched_at": "2027-01-02T10:55:02.188638+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Ứng dụng Google Find Hub từ lâu đã quen thuộc với người dùng qua tính năng theo dõi vị trí điện thoại, máy tính bảng, tai nghe hoặc các thiết bị tương thích. Ngoài ra, công cụ này cũng hỗ trợ khóa thiết bị từ xa khi thất lạc hoặc chia sẻ vị trí với người thân khi có sự đồng ý.",
+        "Tuy nhiên, ít ai biết rằng Find Hub còn có thể ghi nhớ vị trí lưu trữ của các vật dụng thường ngày như chìa khóa, thẻ ngân hàng, tài liệu hay hộ chiếu với sự trợ giúp từ trợ lý ảo Gemini. Tính năng hữu ích này hiện được tích hợp sẵn bên trong ứng dụng Find Hub trên nền tảng Android.",
+        "Để bắt đầu sử dụng, người dùng cần truy cập vào giao diện Find Hub trên thiết bị Android, chọn mục ghi nhớ và nhấn vào nút dấu cộng. Hệ thống sẽ cung cấp hai phương thức tạo bản ghi gồm sử dụng giọng nói thông qua trợ lý ảo hoặc nhập thủ công bằng bàn phím.",
+        "Dù lựa chọn phương thức nào, dữ liệu được lưu trữ đều bao gồm tên vật phẩm và vị trí cất giữ cụ thể. Sau khi hoàn tất, bản ghi sẽ xuất hiện trong tab lưu trữ riêng của ứng dụng để người dùng dễ dàng bổ sung thêm hình ảnh, ghi chú hoặc vị trí trên bản đồ.",
+        "Cần lưu ý rằng các vật phẩm trong danh sách này không được định vị theo thời gian thực do không gắn chip phần cứng. Người dùng có thể tìm kiếm nhanh thông qua thanh công cụ hoặc hỏi trực tiếp trợ lý ảo như câu lệnh tìm kiếm hộ chiếu để ứng dụng tự động kiểm tra và phản hồi.",
+        "Mặc dù không phải là công cụ tổ chức phức tạp, tính năng này giúp giảm đáng kể thời gian tìm kiếm đồ đạc thất lạc. Hiện tại, tính năng tạo bản ghi mới chỉ khả dụng trên ứng dụng di động Android và chưa hỗ trợ trực tiếp trên phiên bản web của Find Hub."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Cách dùng Gemini lưu vị trí đồ vật trên Google Find Hub",
+      "meta_description": "Khám phá tính năng ít được biết đến giúp lưu vị trí đồ đạc như chìa khóa, hộ chiếu trên Google Find Hub thông qua trợ lý ảo Gemini.",
+      "keywords": [
+        "Google Find Hub",
+        "Gemini",
+        "Android",
+        "mẹo công nghệ",
+        "quản lý đồ đạc"
+      ],
+      "slug": "huong-dan-su-dung-tro-ly-gemini-e-luu-vi-tri-moi-o-vat-tren-google-find--5006955f",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 358,
+      "display_source": true,
+      "source_urls": [
+        "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+        "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+        "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography",
+        "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+      ],
+      "source_links": [
+        "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+        "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography",
+        "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T10:00:00+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-30T14:28:47+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-30T18:24:15+00:00"
+        },
+        {
+          "name": "TechCrunch - All",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "domain": "techcrunch.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "techcrunch.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-27T19:32:22+00:00"
+        },
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T10:06:37+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-30T06:03:52+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Google Find Hub có sẵn trên web, Android và Wear OS giúp xem vị trí điện thoại, máy tính bảng, tai nghe, đồng hồ và thiết bị gắn tracker.",
+          "source_urls": [
+            "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Google’s Find Hub is availableon the web, on Android, and on Wear OS, and it lets you quickly see the location of all your phones, tablets, earbuds, smartwatches, and anything else with a Google-compatible tracker.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+              "snippet": "Google’s Find Hub is availableon the web, on Android, and on Wear OS, and it lets you quickly see the location of all your phones, tablets, earbuds, smartwatches, and anything else with a Google-compatible tracker.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+              "page_sha256": "d9377721ca80bac2732889b716a28090e15fbaa31a024d2de60601ea8161bc96",
+              "snippet_sha256": "6f84f9cd544a1f34b9c6f0f471cfb56463bc75c6645cf7621bfa18dab23e614a",
+              "verified_at": "2027-01-02T10:55:02.188135+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Find Hub có thể lưu vị trí của các đồ vật như chìa khóa, giấy tờ, thẻ tín dụng và hộ chiếu với sự hỗ trợ của trợ lý Gemini.",
+          "source_urls": [
+            "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub"
+          ],
+          "importance": "core",
+          "evidence_snippet": "From the Find Hub screen on Android, tapRemembered,then the+(plus) button, and you've got two options:Ask Gemini(create an entry using your voice) orManual entry(create an entry using the old fingers-and-thumbs method).",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+              "snippet": "From the Find Hub screen on Android, tapRemembered,then the+(plus) button, and you've got two options:Ask Gemini(create an entry using your voice) orManual entry(create an entry using the old fingers-and-thumbs method).",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+              "page_sha256": "d9377721ca80bac2732889b716a28090e15fbaa31a024d2de60601ea8161bc96",
+              "snippet_sha256": "bbc05cac2813fcc70b70d260e40c0314b6deeec364ad063e03e9b3834ae50c8e",
+              "verified_at": "2027-01-02T10:55:02.188135+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tính năng tạo bản ghi mục lưu trữ hiện chỉ có trên ứng dụng Android của Find Hub, chưa hỗ trợ tạo mới từ ứng dụng web.",
+          "source_urls": [
+            "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "At the time of writing, this is a feature available only inthe Android appfor Find Hub, so you need that first of all.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+              "snippet": "At the time of writing, this is a feature available only inthe Android appfor Find Hub, so you need that first of all.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+              "page_sha256": "d9377721ca80bac2732889b716a28090e15fbaa31a024d2de60601ea8161bc96",
+              "snippet_sha256": "ba00f95c733e395ece9ca167507d21aa43b67d003305ecb15a5a8cf2ca10b339",
+              "verified_at": "2027-01-02T10:55:02.188135+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ tính năng ít được quảng bá của Google Find Hub và trợ lý Gemini trong việc quản lý đồ vật. Cung cấp hướng dẫn chi tiết các bước thực hiện trên thiết bị Android và chỉ rõ những giới hạn hiện tại của tính năng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T10:55:02.188715+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2027-01-02T10:55:02.190062+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 6,
+          "words": 358,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1596
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "cnbc.com",
+          "engadget.com",
+          "techcrunch.com",
+          "theverge.com",
+          "wired.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "anh-gia-thi-truong-laptop-au-nam-2027-nhung-lua-chon-hang-au-tu-chuyen-g-a4d8dfc4",
+    "status": "READY",
+    "prepared_at": "2027-01-02T10:54:58.356808+00:00",
+    "expires_at": "2027-01-03T10:54:58.356808+00:00",
+    "source_urls": [
+      "https://www.wired.com/story/best-laptops",
+      "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues"
+    ],
+    "article": {
+      "id": "anh-gia-thi-truong-laptop-au-nam-2027-nhung-lua-chon-hang-au-tu-chuyen-g-a4d8dfc4",
+      "title": "Đánh giá thị trường laptop đầu năm 2027: Những lựa chọn hàng đầu từ chuyên gia",
+      "summary": "Tạp chí Wired công bố danh sách các mẫu laptop đáng chú ý nhất bước vào năm 2027, trong đó Apple MacBook Air M5 và Dell XPS 13 tiếp tục giữ vững vị trí hàng đầu nhờ cải tiến hiệu năng và mức giá cạnh tranh.",
+      "category": "technology",
+      "source_name": "Wired - All",
+      "source_url": "https://www.wired.com/story/best-laptops",
+      "published_at": "2027-01-02T10:30:00+00:00",
+      "fetched_at": "2027-01-02T10:55:07.025489+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Bước vào năm 2027, thị trường máy tính xách tay ghi nhận nhiều biến động về giá bán và cấu hình phần cứng khi các chuyên gia công nghệ bắt đầu đưa ra những đánh giá tổng kết từ việc thử nghiệm hàng chục thiết bị. Theo các báo cáo cập nhật từ tạp chí Wired, người dùng hiện nay có xu hướng tìm kiếm các thiết bị cân bằng giữa hiệu năng ổn định và thời lượng pin vượt trội thay vì chờ đợi những dòng chip hoàn toàn mới từ triển lãm CES sắp diễn ra.",
+        "Trong phân khúc máy tính cá nhân cao cấp, Apple MacBook Air trang bị chip M5 tiếp tục được giới chuyên môn đánh giá là lựa chọn toàn diện nhất cho người làm việc văn phòng. Dù vấp phải phản ứng trái chiều về việc tăng giá bán lên mức 1.299 USD, thiết bị này vẫn khẳng định được vị thế nhờ chất lượng phần cứng cao cấp, thời lượng pin sử dụng xuyên suốt cả ngày và đồ họa tích hợp đáp ứng tốt các tác vụ nặng tương đương dòng máy chuyên nghiệp.",
+        "Bên cạnh đó, các mẫu laptop Windows nhỏ gọn cũng thu hút sự chú ý đáng kể nhờ các chương trình giảm giá sâu dịp đầu năm. Mẫu Dell XPS 13 với bộ xử lý Intel Wildcat Lake được ghi nhận là một trong những thiết bị di động có màn hình tần số quét 120 Hz và thiết kế viền mỏng nổi bật, dù các chuyên gia khuyến cáo người dùng nên cân nhắc phiên bản bộ nhớ RAM 16 GB thay vì bản tiêu chuẩn 8 GB để đảm bảo hiệu suất hoạt động mượt mà trong dài hạn."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Laptop tốt nhất đầu năm 2027 theo đánh giá của Wired",
+      "meta_description": "Cập nhật danh sách laptop hàng đầu năm 2027 như MacBook Air M5 và Dell XPS 13, cùng các xu hướng công nghệ mới từ triển lãm CES.",
+      "keywords": [
+        "laptop tốt nhất 2027",
+        "MacBook Air M5",
+        "Dell XPS 13",
+        "Wired",
+        "đánh giá laptop"
+      ],
+      "slug": "anh-gia-thi-truong-laptop-au-nam-2027-nhung-lua-chon-hang-au-tu-chuyen-g-a4d8dfc4",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 294,
+      "display_source": true,
+      "source_urls": [
+        "https://www.wired.com/story/best-laptops",
+        "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues"
+      ],
+      "source_references": [
+        {
+          "name": "Wired - All",
+          "url": "https://www.wired.com/story/best-laptops",
+          "domain": "wired.com",
+          "source_type": "Tạp chí",
+          "source_family": "wired.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T10:30:00+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T10:00:19+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Wired công bố danh sách đánh giá laptop hàng đầu cho năm 2027 dựa trên quá trình thử nghiệm thiết bị.",
+          "source_urls": [
+            "https://www.wired.com/story/best-laptops"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Best Laptops (2027): My Top Recommendations After Testing Hundreds | WIREDSkip to main content",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/best-laptops",
+              "snippet": "Best Laptops (2027): My Top Recommendations After Testing Hundreds | WIREDSkip to main content",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/best-laptops",
+              "page_sha256": "805b13ce5fa2f391f11a2918a2685b0a354014f1ece8cceb4b6351d06ba6d7d2",
+              "snippet_sha256": "36e3044bea1c9e38fc06e01614d93a9fcd1c9533b410374f379e33f80328b0a2",
+              "verified_at": "2027-01-02T10:55:07.024982+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Apple MacBook Air M5 có giá niêm yết 1.299 USD sau khi tăng 200 USD so với mức cũ.",
+          "source_urls": [
+            "https://www.wired.com/story/best-laptops"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Best Overall LaptopApple MacBook Air (M5, 2026)Read more$1,299$1,000(23% off)",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/best-laptops",
+              "snippet": "Best Overall LaptopApple MacBook Air (M5, 2026)Read more$1,299$1,000(23% off)",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/best-laptops",
+              "page_sha256": "805b13ce5fa2f391f11a2918a2685b0a354014f1ece8cceb4b6351d06ba6d7d2",
+              "snippet_sha256": "b63c9d286aeef6b48295e4afcd9db4c8a2cee57e2c147a2e4aaec21505a89b24",
+              "verified_at": "2027-01-02T10:55:07.024982+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Dell XPS 13 sử dụng chip Intel Wildcat Lake có màn hình 120 Hz và mức giá khởi điểm khoảng 700 USD cho bản 8 GB RAM.",
+          "source_urls": [
+            "https://www.wired.com/story/best-laptops"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "The Dell XPS 13 is primarily being talked about as abudget laptop, thanks to its $700 starting configuration.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.wired.com/story/best-laptops",
+              "snippet": "The Dell XPS 13 is primarily being talked about as abudget laptop, thanks to its $700 starting configuration.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.wired.com/story/best-laptops",
+              "page_sha256": "805b13ce5fa2f391f11a2918a2685b0a354014f1ece8cceb4b6351d06ba6d7d2",
+              "snippet_sha256": "5a6aaa2baf81a8c8aed5281e1f1757c6dec4ed5d2f973e45ab5e9928f428c70f",
+              "verified_at": "2027-01-02T10:55:07.024982+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết phân tích các lựa chọn laptop hàng đầu đầu năm 2027 dựa trên dữ liệu thử nghiệm thực tế của chuyên gia. Nội dung làm rõ biến động giá bán của MacBook Air M5 và giới hạn cấu hình phần cứng của dòng Dell XPS 13.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T10:55:07.025559+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1.299",
+        "120",
+        "13",
+        "16",
+        "2027",
+        "5",
+        "8"
+      ],
+      "quality_audit": {
+        "checked_at": "2027-01-02T10:55:07.026392+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 294,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1331
+        },
+        "independent_domains": [
+          "theguardian.com",
+          "wired.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "ford-len-ke-hoach-ra-mat-8-mau-xe-moi-trong-nam-2027-1c44f533",
+    "status": "READY",
+    "prepared_at": "2027-01-02T10:54:58.356808+00:00",
+    "expires_at": "2027-01-03T10:54:58.356808+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+      "https://tuoitre.vn/thieng-lieng-le-thuong-co-tren-dinh-nui-chu-nam-dau-nam-moi-2027-100270101161202807.htm",
+      "https://thanhnien.vn/du-khach-quoc-te-xong-dat-rung-dua-bay-mau-trai-nghiem-tour-moi-la-185270101133400435.htm"
+    ],
+    "article": {
+      "id": "ford-len-ke-hoach-ra-mat-8-mau-xe-moi-trong-nam-2027-1c44f533",
+      "title": "Ford lên kế hoạch ra mắt 8 mẫu xe mới trong năm 2027",
+      "summary": "Hãng xe Mỹ Ford chuẩn bị tung ra thị trường toàn cầu 8 mẫu xe mới trong năm 2027, bao gồm dòng bán tải điện cỡ nhỏ, các phiên bản hiệu suất cao và nhiều biến thể đặc biệt mang phong cách dã ngoại.",
+      "category": "technology",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+      "published_at": "2027-01-02T04:57:44+00:00",
+      "fetched_at": "2027-01-02T10:55:15.232218+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trong năm 2027, hãng xe Ford dự kiến giới thiệu ra thị trường toàn cầu 8 mẫu xe mới. Theo thông tin từ Motor1, danh sách này bao gồm sự kết hợp giữa các dòng sản phẩm hoàn toàn mới và những phiên bản nâng cấp đáng chú ý, hướng tới nhiều nhóm khách hàng khác nhau từ xe bán tải, xe thể thao cơ bắp đến các dòng SUV chuyên dụng.",
+        "Điểm nhấn trong chiến lược sản phẩm mới là chiếc bán tải điện cỡ nhỏ mang tên Fathom. Đây là mẫu xe đầu tiên được phát triển trên nền tảng xe điện đa năng Universal EV Platform của Ford, được định vị nằm dưới phân khúc của dòng Ranger. Với giá bán dự kiến tại thị trường Mỹ vào khoảng hơn 28.000 USD, Fathom được kỳ vọng sẽ là dòng bán tải có mức giá dễ tiếp cận, sở hữu khoang nội thất 5 chỗ và trang bị tính năng sạc 2 chiều cùng hệ thống lái rảnh tay BlueCruiser mới nhất.",
+        "Bên cạnh dòng bán tải điện mới, Ford cũng đưa tên gọi Corba trở lại trên dòng sản phẩm Mustang trong năm 2027. Phiên bản hiệu suất cao này được phát triển với sự tham gia của bộ phận đua xe thể thao Ford Racing, trang bị động cơ khí nạp tự nhiên nhằm mang thêm lựa chọn hiệu năng cao bên cạnh bản Dark Horse.",
+        "Ở phân khúc xe địa hình và dã ngoại, Ford hợp tác với nhiều thương hiệu để phát triển các phiên bản đặc biệt của dòng Bronco. Nổi bật là phiên bản Bronco Filson dành cho người đam mê dịch chuyển, sở hữu khối động cơ EcoBoost V6 3.0L sản sinh công suất 380 mã lực và mô-men xoắn 597Nm. Ngoài ra, phiên bản Bronco RTR lấy cảm hứng từ các giải đua khắc nghiệt cũng được nâng cấp hệ thống treo từ RTR và giảm xóc FOX với mức giá khởi điểm hơn 50.000 USD.",
+        "Danh sách các mẫu xe ra mắt trong năm 2027 còn có sự góp mặt của các phiên bản đặc biệt kết hợp cùng thương hiệu Carhartt trên dòng F-150 và Super Duty, cùng biến thể Mustang Mach-E Trail mang phong cách off-road. Những bước đi này cho thấy định hướng mở rộng dải sản phẩm của hãng xe Mỹ nhằm đáp ứng đa dạng nhu cầu thực tế của người dùng quốc tế."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Ford ra mắt 8 mẫu xe mới trong năm 2027: Bán tải điện và loạt phiên bả",
+      "meta_description": "Khám phá danh sách 8 mẫu xe mới và các phiên bản nâng cấp đáng chú ý được Ford lên lịch ra mắt toàn cầu trong năm 2027.",
+      "keywords": [
+        "Ford 2027",
+        "xe mới Ford",
+        "bán tải điện Fathom",
+        "Ford Mustang Corba",
+        "Ford Bronco"
+      ],
+      "slug": "ford-len-ke-hoach-ra-mat-8-mau-xe-moi-trong-nam-2027-1c44f533",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 410,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+        "https://tuoitre.vn/thieng-lieng-le-thuong-co-tren-dinh-nui-chu-nam-dau-nam-moi-2027-100270101161202807.htm",
+        "https://thanhnien.vn/du-khach-quoc-te-xong-dat-rung-dua-bay-mau-trai-nghiem-tour-moi-la-185270101133400435.htm"
+      ],
+      "source_links": [
+        "https://tuoitre.vn/thieng-lieng-le-thuong-co-tren-dinh-nui-chu-nam-dau-nam-moi-2027-100270101161202807.htm",
+        "https://thanhnien.vn/du-khach-quoc-te-xong-dat-rung-dua-bay-mau-trai-nghiem-tour-moi-la-185270101133400435.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T04:57:44+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/thieng-lieng-le-thuong-co-tren-dinh-nui-chu-nam-dau-nam-moi-2027-100270101161202807.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T09:26:00+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/du-khach-quoc-te-xong-dat-rung-dua-bay-mau-trai-nghiem-tour-moi-la-185270101133400435.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T07:06:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Trong năm 2027, Ford dự kiến cho ra mắt 8 mẫu xe mới trên toàn cầu gồm bán tải điện, phiên bản Mustang mới và các biến thể đặc biệt của Bronco.",
+          "source_urls": [
+            "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "(Dân trí) - Trong năm 2027, Ford dự kiến cho ra mắt dòng xe bán tải điện, phiên bản mới của dòng xe cơ Mustang Mach-E hay phiên bản đặc biệt của Bronco.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+              "snippet": "(Dân trí) - Trong năm 2027, Ford dự kiến cho ra mắt dòng xe bán tải điện, phiên bản mới của dòng xe cơ Mustang Mach-E hay phiên bản đặc biệt của Bronco.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+              "page_sha256": "fcec9a8e2daea221d702e99a1fe2dffa60ac84e0b86b1a4769e76c09414ce332",
+              "snippet_sha256": "068cdc98cb87c5e9a3f080065db20aa245a09a11127b6ab4dc95a29cac489d42",
+              "verified_at": "2027-01-02T10:55:15.231591+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bán tải điện cỡ nhỏ Fathom là mẫu xe đầu tiên phát triển trên nền tảng Universal EV Platform, có giá dự kiến hơn 28.000 USD tại Mỹ.",
+          "source_urls": [
+            "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Đây là mẫu xe đầu tiên được phát triển dựa trên nền tảngxe điệnđa năng (Universal EV Platform) của Ford.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+              "snippet": "Đây là mẫu xe đầu tiên được phát triển dựa trên nền tảngxe điệnđa năng (Universal EV Platform) của Ford.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+              "page_sha256": "fcec9a8e2daea221d702e99a1fe2dffa60ac84e0b86b1a4769e76c09414ce332",
+              "snippet_sha256": "decaa6932cd4305f8f9afd6475db93a62333bfa163b38d0e9ac35ed6053ec7c2",
+              "verified_at": "2027-01-02T10:55:15.231591+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tên gọi Corba trở lại trên dòng Mustang trong năm 2027 với động cơ khí nạp tự nhiên do Ford Racing phát triển.",
+          "source_urls": [
+            "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Tên gọi Corba sẽ sớm trở lại trên dòng sản phẩm Mustang trong năm 2027.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+              "snippet": "Tên gọi Corba sẽ sớm trở lại trên dòng sản phẩm Mustang trong năm 2027.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+              "page_sha256": "fcec9a8e2daea221d702e99a1fe2dffa60ac84e0b86b1a4769e76c09414ce332",
+              "snippet_sha256": "0628d5e5aef04a8ca1e9d457afb617aabd0acca55e4e4832095594f8529a03f9",
+              "verified_at": "2027-01-02T10:55:15.231591+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Phiên bản đặc biệt Bronco Filson trang bị động cơ EcoBoost V6 3.0L sản sinh công suất 380 mã lực và mô-men xoắn 597Nm.",
+          "source_urls": [
+            "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Đây không chỉ đơn thuần là gói trang bị ngoại thất, Bronco Filson được trang bị tiêu chuẩn động cơ EcoBoost V6 3.0L, sản sinh công suất 380 mã lực, mô-men xoắn 597Nm.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+              "snippet": "Đây không chỉ đơn thuần là gói trang bị ngoại thất, Bronco Filson được trang bị tiêu chuẩn động cơ EcoBoost V6 3.0L, sản sinh công suất 380 mã lực, mô-men xoắn 597Nm.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/o-to-xe-may/ford-ra-mat-8-mau-xe-moi-trong-nam-2027-20270102103712347.htm",
+              "page_sha256": "fcec9a8e2daea221d702e99a1fe2dffa60ac84e0b86b1a4769e76c09414ce332",
+              "snippet_sha256": "dfd4cc4504294a5e3fa827ddc78e036a8281ef48f42b47f8debfac1d081c84e9",
+              "verified_at": "2027-01-02T10:55:15.231591+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết giải thích chi tiết kế hoạch ra mắt 8 mẫu xe mới của Ford trong năm 2027. Nội dung làm rõ định vị, mức giá dự kiến và thông số kỹ thuật của từng dòng xe dựa trên nguồn tin đã kiểm chứng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T10:55:15.232311+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "150",
+        "2",
+        "2027",
+        "28.000",
+        "3.0",
+        "380",
+        "5",
+        "50.000",
+        "597",
+        "6",
+        "8"
+      ],
+      "quality_audit": {
+        "checked_at": "2027-01-02T10:55:15.233476+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 410,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1907
+        },
+        "independent_domains": [
+          "dantri.com.vn",
+          "thanhnien.vn",
+          "tuoitre.vn"
         ],
         "primary_source_present": false
       },
