@@ -1,7 +1,7 @@
 [
   {
     "queue_id": "3f23f567154880cf3a63",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T02:16:02.798893+00:00",
     "expires_at": "2027-01-05T02:14:17.698871+00:00",
     "category_hint": "technology",
@@ -668,11 +668,12 @@
       ]
     },
     "research_ready_at": "2027-01-02T02:16:02.798914+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "anthropic-thua-nhan-vo-tinh-truyen-du-lieu-nguoi-dung-claude-cho-ben-thu-3845f238"
   },
   {
     "queue_id": "d3cf8241af854f1b0532",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T02:16:00.728390+00:00",
     "expires_at": "2027-01-05T02:14:17.698871+00:00",
     "category_hint": "world",
@@ -1266,11 +1267,12 @@
       ]
     },
     "research_ready_at": "2027-01-02T02:16:00.728414+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cuu-thu-tuong-bangladesh-sheikh-hasina-bi-tu-choi-nhap-canh-tai-bien-gio-29278b79"
   },
   {
     "queue_id": "2d8f22d4dbf4ec567431",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T02:16:00.163195+00:00",
     "expires_at": "2027-01-05T02:14:17.698871+00:00",
     "category_hint": "world",
@@ -2029,7 +2031,8 @@
       ]
     },
     "research_ready_at": "2027-01-02T02:16:00.163218+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "trien-vong-chien-su-iran-nam-2027-gioi-chuyen-gia-nhan-inh-xung-ot-co-ng-fb848a65"
   },
   {
     "queue_id": "71cf99d5a45a60bd0495",
@@ -85359,6 +85362,608 @@
           "dantri.com.vn",
           "thanhnien.vn",
           "tuoitre.vn"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "anthropic-thua-nhan-vo-tinh-truyen-du-lieu-nguoi-dung-claude-cho-ben-thu-3845f238",
+    "status": "READY",
+    "prepared_at": "2027-01-02T02:16:27.403023+00:00",
+    "expires_at": "2027-01-03T02:16:27.403023+00:00",
+    "source_urls": [
+      "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+    ],
+    "article": {
+      "id": "anthropic-thua-nhan-vo-tinh-truyen-du-lieu-nguoi-dung-claude-cho-ben-thu-3845f238",
+      "title": "Anthropic thừa nhận vô tình truyền dữ liệu người dùng Claude cho bên thứ ba",
+      "summary": "Công ty trí tuệ nhân tạo Anthropic xác nhận các tiêu đề trò chuyện, địa chỉ trang web và dữ liệu vị trí của người dùng Claude đã bị truyền nhầm sang Sift, một nền tảng phòng chống gian lận.",
+      "category": "technology",
+      "source_name": "The Verge - All",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "published_at": "2027-01-01T16:56:47+00:00",
+      "fetched_at": "2027-01-02T02:16:32.027545+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Công ty trí tuệ nhân tạo Anthropic vừa phải đối mặt với một vấn đề bảo mật mới khi xác nhận thông tin người dùng Claude đã bị truyền nhầm sang một bên thứ ba. Theo thông báo từ hãng, các tiêu đề trò chuyện, dự án và tác phẩm nghệ thuật đã vô tình bị gửi đến Sift, một nhà cung cấp dịch vụ phát hiện gian lận và tài khoản giả mạo.",
+        "Sự việc này diễn ra trong bối cảnh Anthropic sử dụng Sift để kiểm tra và bảo vệ nền tảng của mình. Tuy nhiên, đại diện công ty thừa nhận rằng đối tác này không cần đến lượng thông tin lớn như vậy và việc truyền dữ liệu là một sai sót cần phải khắc phục ngay lập tức.",
+        "Ngoài tiêu đề đoạn chat, dữ liệu vị trí thiết bị di động của người dùng cũng bị chia sẻ trong một số trường hợp giới hạn. Cụ thể, Sift có thể đã thu thập vị trí từ ứng dụng di động nếu người dùng cấp quyền truy cập, diễn ra trong khoảng thời gian từ tháng 9 năm 2025 đến tháng 7 năm 2026. Các địa chỉ trang web từ liên kết có sẵn nội dung nhắc nhở cũng bị ghi nhận nhầm.",
+        "Anthropic cho biết các khu vực chịu ảnh hưởng bao gồm ứng dụng Claude trên nền tảng web và máy tính để bàn qua nhiều gói dịch vụ khác nhau từ tháng 6 năm 2024 đến tháng 12 năm 2026. Dù vậy, công ty khẳng định Sift đã cam kết không sử dụng các tiêu đề trò chuyện để huấn luyện mô hình riêng của họ.",
+        "Ngay sau khi phát hiện sự cố, Anthropic khẳng định đang phối hợp cùng Sift để xóa bỏ toàn bộ dữ liệu liên quan khỏi hệ thống của đối tác này. Đồng thời, hãng công nghệ này cũng tiến hành rà soát lại toàn bộ các mối quan hệ với nhà cung cấp và quy trình chia sẻ dữ liệu hiện tại."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Anthropic vô tình gửi dữ liệu người dùng Claude cho bên phòng chống gi",
+      "meta_description": "Anthropic vừa thừa nhận các tiêu đề trò chuyện và dữ liệu vị trí của người dùng Claude đã bị truyền nhầm sang nền tảng Sift trong thời gian dài.",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Sift",
+        "bảo mật dữ liệu",
+        "trí tuệ nhân tạo"
+      ],
+      "slug": "anthropic-thua-nhan-vo-tinh-truyen-du-lieu-nguoi-dung-claude-cho-ben-thu-3845f238",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 345,
+      "display_source": true,
+      "source_urls": [
+        "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+        "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+      ],
+      "source_links": [
+        "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+        "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+      ],
+      "source_references": [
+        {
+          "name": "Engadget - All",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "domain": "engadget.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "engadget.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T22:36:00+00:00"
+        },
+        {
+          "name": "The Verge - All",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "domain": "theverge.com",
+          "source_type": "Báo chuyên ngành",
+          "source_family": "theverge.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T16:56:47+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-30T10:31:09+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Anthropic thừa nhận tiêu đề trò chuyện, dự án và tác phẩm nghệ thuật của người dùng Claude bị gửi nhầm sang Sift.",
+          "source_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Around the same time,users foundthat the Claude app sends information to Sift, a company that Anthropic uses to detect fake accounts and fraud.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "snippet": "Around the same time,users foundthat the Claude app sends information to Sift, a company that Anthropic uses to detect fake accounts and fraud.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "page_sha256": "cc991d70172f79a995dce8a81862bedf8a8ada5ed8facf307db2aa82face28a1",
+              "snippet_sha256": "f3215778b65fc0927f5f4a2ad32f7c6786c2ca20757767d0c0f431c88cde9217",
+              "verified_at": "2027-01-02T02:16:32.027123+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Dữ liệu vị trí thiết bị di động của người dùng Claude có thể đã bị Sift thu thập từ tháng 9 năm 2025 đến tháng 7 năm 2026 nếu được cấp quyền.",
+          "source_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Additionally, Claude’s mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "snippet": "Additionally, Claude’s mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "page_sha256": "cc991d70172f79a995dce8a81862bedf8a8ada5ed8facf307db2aa82face28a1",
+              "snippet_sha256": "e327476facb39c2efec004fb21bea806f3f9f23cd396f521e06546decb499b6e",
+              "verified_at": "2027-01-02T02:16:32.027123+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Anthropic đang làm việc với Sift để xóa dữ liệu và tiến hành kiểm toán lại việc chia sẻ thông tin với các nhà cung cấp.",
+          "source_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The company says it’s working with Sift to delete all this information, adding that Sift “assured” Anthropic that it isn’t using the data for training.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "snippet": "The company says it’s working with Sift to delete all this information, adding that Sift “assured” Anthropic that it isn’t using the data for training.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "page_sha256": "cc991d70172f79a995dce8a81862bedf8a8ada5ed8facf307db2aa82face28a1",
+              "snippet_sha256": "e2c396b9280c0bf5895888150077eefd97688f34f011e20f13fa2904a1b5a668",
+              "verified_at": "2027-01-02T02:16:32.027123+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ quy mô và phạm vi các loại dữ liệu người dùng Claude bị chia sẻ nhầm cho bên phòng chống gian lận Sift. Đồng thời, tác phẩm cung cấp mốc thời gian cụ thể của sự cố và phản ứng khắc phục từ phía công ty.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T02:16:32.027609+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "quality_audit": {
+        "checked_at": "2027-01-02T02:16:32.028481+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 345,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1540
+        },
+        "independent_domains": [
+          "cnbc.com",
+          "engadget.com",
+          "theverge.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "cuu-thu-tuong-bangladesh-sheikh-hasina-bi-tu-choi-nhap-canh-tai-bien-gio-29278b79",
+    "status": "READY",
+    "prepared_at": "2027-01-02T02:16:27.403023+00:00",
+    "expires_at": "2027-01-03T02:16:27.403023+00:00",
+    "source_urls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+      "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+    ],
+    "article": {
+      "id": "cuu-thu-tuong-bangladesh-sheikh-hasina-bi-tu-choi-nhap-canh-tai-bien-gio-29278b79",
+      "title": "Cựu Thủ tướng Bangladesh Sheikh Hasina bị từ chối nhập cảnh tại biên giới Ấn Độ",
+      "summary": "Cựu Thủ tướng Bangladesh Sheikh Hasina đã tới cửa khẩu biên giới với Ấn Độ trong nỗ lực trở về nước sau hơn hai năm lưu vong, nhưng không thể nhập cảnh do chính phủ đương nhiệm ngăn chặn.",
+      "category": "world",
+      "source_name": "The Guardian - World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "published_at": "2026-12-28T08:24:07+00:00",
+      "fetched_at": "2027-01-02T02:16:37.846619+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Cựu Thủ tướng Bangladesh Sheikh Hasina vừa tới cửa khẩu Petrapole bên phía Ấn Độ trong nỗ lực trở về quê hương sau hơn hai năm sống lưu vong. Tuy nhiên, giới chức biên phòng và chính quyền Dhaka đã ngăn cản, khiến bà chưa thể bước qua lãnh thổ Bangladesh.",
+        "Theo đại diện chính phủ đương nhiệm, phía Bangladesh giữ quan điểm rằng bà Hasina phải được đưa về thông qua các thủ tục dẫn độ chính thức dựa trên hiệp ước song phương, thay vì được tạo điều kiện tự nguyện hồi hương khi đang đối mặt với án tử hình vắng mặt vì tội ác chống lại loài người.",
+        "Tại khu vực biên giới, bà Hasina chỉ trích các biện pháp phong tỏa đường sá và đóng cửa khẩu của nhà chức trách. Trong khi đó, lực lượng Biên phòng Bangladesh khẳng định không có sự xâm nhập trái phép nào xảy ra nhờ các biện pháp an ninh nghiêm ngặt.",
+        "Sự kiện này diễn ra trong bối cảnh tình hình chính trị trong nước leo thang căng thẳng. Các cuộc đụng độ giữa lực lượng an ninh và những người ủng hộ đảng Awami League đã làm ít nhất ba người thiệt mạng, đồng thời chính quyền Dhaka tiếp tục củng cố liên minh cầm quyền để đối phó với động thái từ phía cựu thủ tướng."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Cựu Thủ tướng Bangladesh Sheikh Hasina bị từ chối nhập cảnh tại biên g",
+      "meta_description": "Cựu Thủ tướng Bangladesh Sheikh Hasina không thể vượt biên giới từ Ấn Độ về nước sau khi bị chính quyền đương nhiệm chặn lại và yêu cầu tuân thủ thủ tục dẫn độ.",
+      "keywords": [
+        "Sheikh Hasina",
+        "Bangladesh",
+        "bien gioi An Do",
+        "Tarique Rahman"
+      ],
+      "slug": "cuu-thu-tuong-bangladesh-sheikh-hasina-bi-tu-choi-nhap-canh-tai-bien-gio-29278b79",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 231,
+      "display_source": true,
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+        "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss"
+      ],
+      "source_references": [
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T07:11:29+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T08:24:07+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Cựu Thủ tướng Bangladesh Sheikh Hasina đã đến khu vực cửa khẩu biên giới Petrapole của Ấn Độ nhằm trở về nước nhưng bị từ chối nhập cảnh.",
+          "source_urls": [
+            "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Former Bangladeshi PM Sheikh Hasina has reached India’s Petrapole border crossing, where she plans to cross into Bangladesh.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+              "snippet": "Former Bangladeshi PM Sheikh Hasina has reached India’s Petrapole border crossing, where she plans to cross into Bangladesh.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+              "page_sha256": "6fb66f2867f35582b9c976195b893fadd8bd29fd57c8cf05cf02aaa92320732b",
+              "snippet_sha256": "e27564f11c95220ea48582c14c703b0f4f3c376152dee4b88323b56ffb6d8752",
+              "verified_at": "2027-01-02T02:16:37.846304+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Chính phủ Bangladesh yêu cầu bà Hasina phải trở về thông qua các thủ tục dẫn độ chính thức theo hiệp ước song phương thay vì tự nguyện.",
+          "source_urls": [
+            "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+              "snippet": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+              "page_sha256": "f725b32d3bcfe36858506009308f5e1267e0ac13dfc69858fb5f36e96c40271b",
+              "snippet_sha256": "e977a636938ef3eb55a7dba86267d4255c5df344998deeaf282f148ab5bd0163",
+              "verified_at": "2027-01-02T02:16:37.846304+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bà Hasina 79 tuổi, đã phải rời sang Ấn Độ sau cuộc nổi dậy vào tháng 8 năm 2024 và bị kết án tử hình vắng mặt vào tháng 11 năm 2025.",
+          "source_urls": [
+            "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Hasina, 79,fled to Indiaafter being ousted in a popular uprising in August 2024 and wassentenced to deathin absentia for crimes against humanity in November 2025.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+              "snippet": "Hasina, 79,fled to Indiaafter being ousted in a popular uprising in August 2024 and wassentenced to deathin absentia for crimes against humanity in November 2025.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+              "page_sha256": "f725b32d3bcfe36858506009308f5e1267e0ac13dfc69858fb5f36e96c40271b",
+              "snippet_sha256": "732d5765518e876e564b924a97d2324d10061d3d266c43d3a73dab02bc2bac2d",
+              "verified_at": "2027-01-02T02:16:37.846304+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ chi tiết về hành động chặn cửa khẩu của chính quyền Bangladesh đối với cựu thủ tướng Sheikh Hasina. Đồng thời, văn bản phân tích lập trường pháp lý và các biện pháp an ninh liên quan đến yêu cầu dẫn độ.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T02:16:37.846671+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "checked_at": "2027-01-02T02:16:37.847155+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 231,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1110
+        },
+        "independent_domains": [
+          "aljazeera.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "trien-vong-chien-su-iran-nam-2027-gioi-chuyen-gia-nhan-inh-xung-ot-co-ng-fb848a65",
+    "status": "READY",
+    "prepared_at": "2027-01-02T02:16:27.403023+00:00",
+    "expires_at": "2027-01-02T14:16:27.403023+00:00",
+    "source_urls": [
+      "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices"
+    ],
+    "article": {
+      "id": "trien-vong-chien-su-iran-nam-2027-gioi-chuyen-gia-nhan-inh-xung-ot-co-ng-fb848a65",
+      "title": "Triển vọng chiến sự Iran năm 2027: Giới chuyên gia nhận định xung đột có nguy cơ kéo dài",
+      "summary": "Bước sang năm 2027, các chuyên gia quốc tế nhận định cuộc xung đột tại Iran có khả năng tiếp tục rơi vào trạng thái giằng co, khi các nỗ lực ngoại giao chưa mang lại kết quả rõ rệt và eo biển Hormuz vẫn là điểm nóng chiến lược.",
+      "category": "world",
+      "source_name": "CNBC - Top News",
+      "source_url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "published_at": "2027-01-01T08:05:30+00:00",
+      "fetched_at": "2027-01-02T02:16:45.657484+00:00",
+      "appnho_published_at": "",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Bước sang năm 2027, cuộc xung đột bắt đầu từ các chiến dịch quân sự hồi đầu năm 2026 giữa một bên là Mỹ, Israel và một bên là Iran vẫn chưa đạt được giải pháp hòa bình toàn diện. Dù từng xuất hiện những thỏa thuận ngừng bắn tạm thời trong năm ngoái, tình hình thực tế cho thấy các bên vẫn duy trì lập trường cứng rắn, khiến xung đột có nguy cơ tiếp tục kéo dài dưới hình thức các cuộc va chạm rải rác và biện pháp phong tỏa kinh tế.",
+        "Tại eo biển Hormuz, tuyến hàng hải huyết mạch phục vụ hoạt động vận chuyển dầu mỏ toàn cầu, căng thẳng tiếp tục leo thang. Các cuộc tấn công nhằm vào tàu thuyền thương mại và các cơ sở có liên quan đến Mỹ trong khu vực vẫn diễn ra, gây áp lực trực tiếp lên nguồn cung năng lượng và đẩy lạm phát tại nhiều nền kinh tế lớn tăng cao. Phía Iran yêu cầu các lệnh trừng phong tỏa và cấm vận phải được dỡ bỏ trước khi tiến hành các bước đàm phán tiếp theo.",
+        "Trong bối cảnh chính trị khu vực có những thay đổi, đơn cử như việc chính quyền Israel có sự kiện nhân sự lãnh đạo mới, giới quan sát quốc tế cho rằng một bước đột phá ngoại giao khó có thể xảy ra trong thời gian ngắn nếu thiếu một động thái leo thang hoặc thay đổi đáng kể từ các bên liên quan. Các nhà phân tích từ các viện nghiên cứu chính sách đánh giá trạng thái hiện tại nhiều khả năng sẽ tiếp tục duy trì trong thời gian tới khi chưa bên nào sẵn sàng nhượng bộ trước."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Triển vọng chiến sự Iran 2027 và góc nhìn từ giới chuyên gia",
+      "meta_description": "Cập nhật tình hình chiến sự Iran bước sang năm 2027, các thách thức ngoại giao và tác động đối với tuyến vận tải dầu mỏ chiến lược.",
+      "keywords": [
+        "chiến sự Iran",
+        "eo biển Hormuz",
+        "năm 2027",
+        "xung đột Trung Đông"
+      ],
+      "slug": "trien-vong-chien-su-iran-nam-2027-gioi-chuyen-gia-nhan-inh-xung-ot-co-ng-fb848a65",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 296,
+      "display_source": true,
+      "source_urls": [
+        "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+        "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices"
+      ],
+      "source_references": [
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T08:05:30+00:00"
+        },
+        {
+          "name": "The Guardian - World",
+          "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T15:00:22+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Xung đột Iran và các chiến dịch quân sự lớn bắt đầu từ ngày 28 tháng 2 năm 2026.",
+          "source_urls": [
+            "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "28, 2026, the United States and Israellaunched\"major combat operations\" in Iran.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+              "snippet": "28, 2026, the United States and Israellaunched\"major combat operations\" in Iran.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+              "page_sha256": "ef212a65e84f463c5d3e03312d0ced5b5e4fca9123a329322d3de2888fddb9f9",
+              "snippet_sha256": "5e6763c14708e2414f9e952470acd263b5a2ce028424c1e19f9c894d41510890",
+              "verified_at": "2027-01-02T02:16:45.657123+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Eo biển Hormuz trở thành tâm điểm của sự kiện do các cuộc tấn công tàu chở dầu và phong tỏa hải quân.",
+          "source_urls": [
+            "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Iranreportedlyramped up attacks on tankers transiting the Strait of Hormuz in December.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+              "snippet": "Iranreportedlyramped up attacks on tankers transiting the Strait of Hormuz in December.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+              "page_sha256": "ef212a65e84f463c5d3e03312d0ced5b5e4fca9123a329322d3de2888fddb9f9",
+              "snippet_sha256": "865f7aece6bbde8ed865d0cf81f67960dcbfae843ead61401a9201a8bfd0a515",
+              "verified_at": "2027-01-02T02:16:45.657123+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Iran tuyên bố chỉ đàm phán nếu Mỹ dỡ bỏ lệnh trừng phạt và chấm dứt phong tỏa hải quân.",
+          "source_urls": [
+            "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "\"Both the Trump Administration and the Iranians have signaled an unwillingness to be the first to back down,\" she added.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+              "snippet": "\"Both the Trump Administration and the Iranians have signaled an unwillingness to be the first to back down,\" she added.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+              "page_sha256": "ef212a65e84f463c5d3e03312d0ced5b5e4fca9123a329322d3de2888fddb9f9",
+              "snippet_sha256": "deb5634cfb551a3590ec07f6653253ea7f9effcd0e2ca9f91e1eda62a544410e",
+              "verified_at": "2027-01-02T02:16:45.657123+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ triển vọng bế tắc của cuộc xung đột Iran trong năm 2027 bằng cách xâu chuỗi các dữ kiện về tình hình ngoại giao, diễn biến tại eo biển Hormuz và nhận định từ các chuyên gia chính sách. Nội dung tập trung phân tích các yếu tố cốt lõi cản trở tiến trình hòa bình mà không đưa ra dự báo chủ quan.",
+      "risk_level": "R2",
+      "verification_timestamp": "2027-01-02T02:16:45.657542+00:00",
+      "freshness_ttl_hours": 12,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2026",
+        "2027"
+      ],
+      "quality_audit": {
+        "checked_at": "2027-01-02T02:16:45.658205+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 3,
+          "words": 296,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1355
+        },
+        "independent_domains": [
+          "cnbc.com",
+          "theguardian.com"
         ],
         "primary_source_present": false
       },
