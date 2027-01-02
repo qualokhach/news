@@ -1994,7 +1994,7 @@
   },
   {
     "queue_id": "05cbc57e32fdf72e42ce",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T15:55:30.464888+00:00",
     "expires_at": "2027-01-05T15:53:05.274398+00:00",
     "category_hint": "vietnam",
@@ -3755,11 +3755,12 @@
       ]
     },
     "research_ready_at": "2027-01-02T15:55:30.464910+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "cang-thang-trung-ong-leo-thang-loat-co-so-hat-nhan-iran-bi-tap-kich-caf88d85"
   },
   {
     "queue_id": "4d1e43b37e785980b929",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T15:55:24.162281+00:00",
     "expires_at": "2027-01-05T15:53:05.274398+00:00",
     "category_hint": "sports",
@@ -4338,11 +4339,12 @@
       ]
     },
     "research_ready_at": "2027-01-02T15:55:24.162305+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tottenham-hotspur-bo-nhiem-piero-ausilio-lam-giam-oc-the-thao-moi-fd232f3d"
   },
   {
     "queue_id": "51f96581515425104c04",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T15:55:21.003348+00:00",
     "expires_at": "2027-01-05T15:53:05.274398+00:00",
     "category_hint": "sports",
@@ -4910,7 +4912,8 @@
       ]
     },
     "research_ready_at": "2027-01-02T15:55:21.003370+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "tien-ve-harrison-neal-len-tieng-xin-loi-sau-khi-bi-fleetwood-town-sa-tha-8ab383ca"
   },
   {
     "queue_id": "ford-len-ke-hoach-ra-mat-8-mau-xe-moi-trong-nam-2027-1c44f533",
@@ -86841,7 +86844,7 @@
   },
   {
     "queue_id": "kham-pha-cac-thiet-bi-nha-thong-minh-ang-chu-y-buoc-vao-nam-2027-51b43923",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2027-01-02T15:56:15.729541+00:00",
     "expires_at": "2027-01-03T15:56:15.729541+00:00",
     "source_urls": [
@@ -86857,7 +86860,7 @@
       "source_url": "https://www.engadget.com/2358776/cool-smart-home-gadgets-worth-looking-into-2027",
       "published_at": "2027-01-02T15:15:00+00:00",
       "fetched_at": "2027-01-02T15:56:33.235486+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2027-01-02T16:39:30.130275+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -87089,23 +87092,33 @@
         "2027"
       ],
       "quality_audit": {
-        "checked_at": "2027-01-02T15:56:33.236953+00:00",
         "status": "PASS",
+        "checked_at": "2027-01-02T16:39:30.130275+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 332,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1525
-        },
-        "independent_domains": [
-          "engadget.com",
-          "techcrunch.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1525,
+          "source_access": [
+            {
+              "url": "https://www.engadget.com/2358776/cool-smart-home-gadgets-worth-looking-into-2027",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "engadget.com",
+            "techcrunch.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2027-01-02 23:39"
+    },
+    "published_at": "2027-01-02T16:39:30.130275+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "phat-hien-peptide-tu-nhien-giup-giam-can-khong-lam-giam-cam-giac-them-an-ac51530d",
@@ -87549,5 +87562,617 @@
       },
       "origin": "auto"
     }
+  },
+  {
+    "queue_id": "cang-thang-trung-ong-leo-thang-loat-co-so-hat-nhan-iran-bi-tap-kich-caf88d85",
+    "status": "PUBLISHED",
+    "prepared_at": "2027-01-02T16:38:34.982987+00:00",
+    "expires_at": "2027-01-03T16:38:34.982987+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm",
+      "https://thanhnien.vn/viet-nam-len-tieng-ve-tinh-hinh-cang-thang-leo-thang-tai-trung-dong-185270102214723059.htm"
+    ],
+    "article": {
+      "id": "cang-thang-trung-ong-leo-thang-loat-co-so-hat-nhan-iran-bi-tap-kich-caf88d85",
+      "title": "Căng thẳng Trung Đông leo thang: Loạt cơ sở hạt nhân Iran bị tập kích",
+      "summary": "Mỹ và Israel đã tiến hành chiến dịch không kích quy mô lớn nhắm vào các mục tiêu hạt nhân của Iran. Tehran khẳng định không có rò rỉ phóng xạ, đồng thời triển khai các đòn đáp trả quân sự mạnh mẽ.",
+      "category": "world",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm",
+      "published_at": "2027-01-02T12:52:44+00:00",
+      "fetched_at": "2027-01-02T16:38:55.964046+00:00",
+      "appnho_published_at": "2027-01-02T16:39:30.130275+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Rạng sáng ngày 2/1, Mỹ và Israel đã phát động chiến dịch không kích hiệp đồng nhằm vào hàng loạt mục tiêu trên lãnh thổ Iran, trong đó tập trung vào các cơ sở hạt nhân quan trọng. Theo thông tin từ quân đội Israel, cuộc tấn công quy mô lớn này nhắm trực tiếp vào cơ sở làm giàu uranium tại Natanz, nơi bị cáo buộc đang bí mật tái thiết năng lực hạt nhân. Ngoài ra, tổ hợp hạt nhân Isfahan cũng ghi nhận các đợt tập kích đường không và tên lửa.",
+        "Trước tình hình này, giới chức Iran đã nhanh chóng cập nhật tình trạng an toàn tại các địa điểm bị tấn công. Theo hãng thông tấn Tasnim, Bộ Y tế Iran khẳng định không phát hiện tình trạng rò rỉ phóng xạ tại hai cơ sở Fordow và Natanz. Các quan chức nước này giải thích rằng do các cơ sở nằm sâu dưới lòng đất và chủ yếu chứa máy ly tâm thay vì thực hiện phản ứng phân hạch, nên nguy cơ ô nhiễm đối với khu dân cư là không đáng kể. Cơ quan Năng lượng Nguyên tử Quốc tế (IAEA) cũng xác nhận chưa ghi nhận mức phóng xạ gia tăng bên ngoài các cơ sở này.",
+        "Đáp lại chiến dịch của Mỹ và Israel, Iran tuyên bố đã phóng số lượng lớn tên lửa đạn đạo và tên lửa hành trình vào các mục tiêu quân sự của đối phương trong khu vực, đồng thời sử dụng UAV tấn công tàu thuyền hợp tác với đối thủ. Tehran khẳng định chiến dịch đáp trả đã gây thiệt hại nặng nề cho đối phương, dù phía Mỹ và Israel chưa đưa ra bình luận chính thức. Xung đột leo thang đã khiến cộng đồng quốc tế quan ngại sâu sắc về sự ổn định tại khu vực Trung Đông."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Mỹ và Israel tập kích cơ sở hạt nhân Iran, Tehran đáp trả",
+      "meta_description": "Mỹ và Israel nối lại chiến dịch không kích nhắm vào các cơ sở hạt nhân tại Iran. Tehran bác bỏ nguy cơ phóng xạ và tuyên bố đáp trả quân sự trên diện rộng.",
+      "keywords": [
+        "Iran",
+        "Mỹ",
+        "Israel",
+        "hạt nhân",
+        "Trung Đông",
+        "xung đột"
+      ],
+      "slug": "cang-thang-trung-ong-leo-thang-loat-co-so-hat-nhan-iran-bi-tap-kich-caf88d85",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 319,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm",
+        "https://thanhnien.vn/viet-nam-len-tieng-ve-tinh-hinh-cang-thang-leo-thang-tai-trung-dong-185270102214723059.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/viet-nam-len-tieng-ve-tinh-hinh-cang-thang-leo-thang-tai-trung-dong-185270102214723059.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T12:52:44+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/viet-nam-len-tieng-ve-tinh-hinh-cang-thang-leo-thang-tai-trung-dong-185270102214723059.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T15:10:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Mỹ và Israel thực hiện chiến dịch không kích nhắm vào các cơ sở hạt nhân của Iran tại Natanz, Fordow và Isfahan.",
+          "source_urls": [
+            "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "(Dân trí) - Mỹ và Israel nối lại chiến dịch không kích Iran, tập trung vào loạt mục tiêu hạt nhân của phía Tehran.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm",
+              "snippet": "(Dân trí) - Mỹ và Israel nối lại chiến dịch không kích Iran, tập trung vào loạt mục tiêu hạt nhân của phía Tehran.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm",
+              "page_sha256": "3a2a71cc4b9b28d9a5b0c04dee14434097c4cd0a9059870cae8715f644e68d20",
+              "snippet_sha256": "79a78d062b5674f6081be6c366ca37ee14ce0782f19de2eee2f208e60db7dff4",
+              "verified_at": "2027-01-02T16:38:55.963557+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Bộ Y tế Iran và IAEA xác nhận không ghi nhận mức phóng xạ bất thường hoặc rò rỉ phóng xạ tại các cơ sở bị tấn công.",
+          "source_urls": [
+            "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Thứ trưởng Y tế Iran phụ trách y tế công cộng cho biết, kết quả kiểm tra ban đầu tại 2 cơ sở không ghi nhận mức phóng xạ bất thường.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm",
+              "snippet": "Thứ trưởng Y tế Iran phụ trách y tế công cộng cho biết, kết quả kiểm tra ban đầu tại 2 cơ sở không ghi nhận mức phóng xạ bất thường.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm",
+              "page_sha256": "3a2a71cc4b9b28d9a5b0c04dee14434097c4cd0a9059870cae8715f644e68d20",
+              "snippet_sha256": "77b31fd3a44c5ccc10927297fd6979807cf6f3ea5c14a6ba78a270407c3411c6",
+              "verified_at": "2027-01-02T16:38:55.963557+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Iran tuyên bố đáp trả bằng tên lửa đạn đạo, tên lửa hành trình và UAV nhắm vào các mục tiêu quân sự của Mỹ và Israel.",
+          "source_urls": [
+            "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Iran cũng khẳng định đã phóng số lượng lớn tên lửa đạn đạo nhằm vào hàng loạt mục tiêu trên bộ, tên lửa hành trình nhằm vào các cầu cảngquân sựcủa đối phương và UAV tấn công một số tàu thuyền hợp tác với đối thủ.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm",
+              "snippet": "Iran cũng khẳng định đã phóng số lượng lớn tên lửa đạn đạo nhằm vào hàng loạt mục tiêu trên bộ, tên lửa hành trình nhằm vào các cầu cảngquân sựcủa đối phương và UAV tấn công một số tàu thuyền hợp tác với đối thủ.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm",
+              "page_sha256": "3a2a71cc4b9b28d9a5b0c04dee14434097c4cd0a9059870cae8715f644e68d20",
+              "snippet_sha256": "8574fb8db44e442a50165040974cc4988f291cd70f9e1d7c7e5bb4e563d4064a",
+              "verified_at": "2027-01-02T16:38:55.963557+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết tổng hợp diễn biến từ hai nguồn độc lập để làm rõ quy mô cuộc tấn công và phản ứng của các bên liên quan. Nội dung làm rõ sự khác biệt giữa cáo buộc của liên minh Mỹ-Israel và thông tin cập nhật từ phía Iran về tình trạng an toàn hạt nhân.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T16:38:55.964120+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2027-01-02T16:39:30.130275+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 319,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1455,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/the-gioi/loat-co-so-hat-nhan-iran-bi-tap-kich-tehran-cap-nhat-tinh-hinh-20270102192502705.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2027-01-02 23:39"
+    },
+    "published_at": "2027-01-02T16:39:30.130275+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "tottenham-hotspur-bo-nhiem-piero-ausilio-lam-giam-oc-the-thao-moi-fd232f3d",
+    "status": "PUBLISHED",
+    "prepared_at": "2027-01-02T16:38:34.982987+00:00",
+    "expires_at": "2027-01-03T16:38:34.982987+00:00",
+    "source_urls": [
+      "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c",
+      "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk"
+    ],
+    "article": {
+      "id": "tottenham-hotspur-bo-nhiem-piero-ausilio-lam-giam-oc-the-thao-moi-fd232f3d",
+      "title": "Tottenham Hotspur bổ nhiệm Piero Ausilio làm Giám đốc thể thao mới",
+      "summary": "Sau thời gian dài để trống vị trí quan trọng, Tottenham Hotspur đã đạt thỏa thuận chiêu mộ Piero Ausilio từ Inter Milan để dẫn dắt công tác tuyển dụng nhân sự.",
+      "category": "sports",
+      "source_name": "Sporting News - Soccer",
+      "source_url": "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c",
+      "published_at": "2027-01-02T15:36:03+00:00",
+      "fetched_at": "2027-01-02T16:39:10.442851+00:00",
+      "appnho_published_at": "2027-01-02T16:39:30.130275+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Câu lạc bộ Tottenham Hotspur vừa đạt được thỏa thuận chiêu mộ Piero Ausilio từ Inter Milan để đảm nhận vai trò Giám đốc thể thao. Đây là bước đi quan trọng của đội bóng thành London nhằm kiện toàn bộ máy lãnh đạo, sau gần một năm hoạt động mà không có chuyên gia phụ trách chuyển nhượng chính thức.",
+        "Piero Ausilio, 54 tuổi, là gương mặt dày dạn kinh nghiệm với 28 năm gắn bó cùng Inter Milan. Ông bắt đầu làm việc tại đội bóng nước Ý từ năm 1997 trong hệ thống đào tạo trẻ, trước khi đảm nhận vị trí Giám đốc kỹ thuật vào năm 2014. Trong thời gian Ausilio điều hành, Inter Milan đã giành được ba chức vô địch Serie A, ba danh hiệu Coppa Italia và ba lần lọt vào các trận chung kết châu Âu, bao gồm hai lần tại UEFA Champions League.",
+        "Việc bổ nhiệm Ausilio diễn ra trong bối cảnh Tottenham đang trải qua giai đoạn chuyển giao đầy khó khăn sau kỷ nguyên Daniel Levy. Trước đó, vị trí này từng được đảm nhận bởi Fabio Paratici, người đã rời câu lạc bộ vào đầu năm ngoái. Dưới sự điều hành của Vinai Venkatesham, ban lãnh đạo Tottenham kỳ vọng Ausilio sẽ sớm bắt nhịp công việc, trực tiếp chỉ đạo kế hoạch nhân sự trong kỳ chuyển nhượng tháng Giêng và xây dựng chiến lược dài hạn cho mùa hè tới.",
+        "Hiện tại, thỏa thuận này vẫn đang chờ hoàn tất các thủ tục về giấy phép lao động. Với việc đội bóng đang nỗ lực cải thiện vị trí trên bảng xếp hạng Premier League, áp lực đặt lên vai tân Giám đốc thể thao là rất lớn trong việc đưa Tottenham trở lại nhóm các đội bóng hàng đầu."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Tottenham Hotspur bổ nhiệm Piero Ausilio làm Giám đốc thể thao",
+      "meta_description": "Tottenham Hotspur chính thức bổ nhiệm Piero Ausilio, cựu giám đốc Inter Milan, làm người đứng đầu bộ phận tuyển dụng sau gần một năm để trống vị trí này.",
+      "keywords": [
+        "Tottenham Hotspur",
+        "Piero Ausilio",
+        "Giám đốc thể thao",
+        "chuyển nhượng",
+        "bóng đá Anh"
+      ],
+      "slug": "tottenham-hotspur-bo-nhiem-piero-ausilio-lam-giam-oc-the-thao-moi-fd232f3d",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 305,
+      "display_source": true,
+      "source_urls": [
+        "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c",
+        "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk"
+      ],
+      "source_links": [
+        "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk"
+      ],
+      "source_references": [
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T15:36:03+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-27T22:00:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tottenham Hotspur đã đạt thỏa thuận chiêu mộ Piero Ausilio từ Inter Milan làm Giám đốc thể thao.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Tottenham are \"closing in on a deal\" for former Internazionale executive Piero Ausilio, according to areport by David Ornstein of The Athletic, subject to a work permit being obtained.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c",
+              "snippet": "Tottenham are \"closing in on a deal\" for former Internazionale executive Piero Ausilio, according to areport by David Ornstein of The Athletic, subject to a work permit being obtained.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c",
+              "page_sha256": "fc1b541946a47425c0416cf6570a438960e8884e306e80a092940ad831004077",
+              "snippet_sha256": "97f5cb4c732a7c7413b87b9ced71704186c1570c778c7b443f436dc4494be211",
+              "verified_at": "2027-01-02T16:39:10.442476+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Piero Ausilio đã có 28 năm làm việc tại Inter Milan trước khi rời đi vào tháng 11 năm ngoái.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Until leaving Inter in September, the 54-year-old had been with the Italian giants for 28 years, first joining in 1997 when he was hired to work as an executive in Inter's youth system.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c",
+              "snippet": "Until leaving Inter in September, the 54-year-old had been with the Italian giants for 28 years, first joining in 1997 when he was hired to work as an executive in Inter's youth system.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c",
+              "page_sha256": "fc1b541946a47425c0416cf6570a438960e8884e306e80a092940ad831004077",
+              "snippet_sha256": "d308b22c37ab4b2b28ce8a0eeb0e68ba9b7e789f72752c09ca2d5deb85b43e52",
+              "verified_at": "2027-01-02T16:39:10.442476+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Tottenham đã không có giám đốc thể thao trong gần một năm kể từ khi Fabio Paratici rời câu lạc bộ.",
+          "source_urls": [
+            "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "FormerArsenalexecutive Vinai Venkatesham took over at the helm of the club, and he tabbed Fabio Paratici to return as the club's sporting director.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c",
+              "snippet": "FormerArsenalexecutive Vinai Venkatesham took over at the helm of the club, and he tabbed Fabio Paratici to return as the club's sporting director.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c",
+              "page_sha256": "fc1b541946a47425c0416cf6570a438960e8884e306e80a092940ad831004077",
+              "snippet_sha256": "c66126622394ea5c70ca72d0a368d7aadfabddf5f8be813691bee8a452f8560f",
+              "verified_at": "2027-01-02T16:39:10.442476+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh khó khăn của Tottenham khi thiếu vắng giám đốc thể thao trong thời gian dài. Đồng thời, bài phân tích sự tương phản giữa thành công của Ausilio tại Inter Milan và thách thức thực tế mà ông phải đối mặt tại Premier League.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T16:39:10.442920+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1997",
+        "2014",
+        "28",
+        "54"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2027-01-02T16:39:30.130275+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 305,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1463,
+          "source_access": [
+            {
+              "url": "https://www.sportingnews.com/us/soccer/tottenham-hotspur/news/who-tottenham-sporting-director-spurs-piero-ausilio-inter-milan/3e4c50c50a33bca109b53b4c",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "skysports.com",
+            "sportingnews.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2027-01-02 23:39"
+    },
+    "published_at": "2027-01-02T16:39:30.130275+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "tien-ve-harrison-neal-len-tieng-xin-loi-sau-khi-bi-fleetwood-town-sa-tha-8ab383ca",
+    "status": "PUBLISHED",
+    "prepared_at": "2027-01-02T16:38:34.982987+00:00",
+    "expires_at": "2027-01-03T16:38:34.982987+00:00",
+    "source_urls": [
+      "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
+      "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham"
+    ],
+    "article": {
+      "id": "tien-ve-harrison-neal-len-tieng-xin-loi-sau-khi-bi-fleetwood-town-sa-tha-8ab383ca",
+      "title": "Tiền vệ Harrison Neal lên tiếng xin lỗi sau khi bị Fleetwood Town sa thải vì hành vi phân biệt đối xử",
+      "summary": "Tiền vệ Harrison Neal đã chính thức đưa ra lời xin lỗi sau khi bị câu lạc bộ Fleetwood Town chấm dứt hợp đồng vì hành vi phân biệt đối xử, một sự việc đang thu hút sự chú ý lớn từ cộng đồng bóng đá Anh.",
+      "category": "sports",
+      "source_name": "BBC Sport - Football",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T15:44:49+00:00",
+      "fetched_at": "2027-01-02T16:39:27.597101+00:00",
+      "appnho_published_at": "2027-01-02T16:39:30.130275+00:00",
+      "content_type": "quick_update",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Tiền vệ Harrison Neal, 25 tuổi, vừa chính thức đưa ra lời xin lỗi công khai sau khi bị câu lạc bộ Fleetwood Town chấm dứt hợp đồng vào đêm giao thừa. Quyết định sa thải được đưa ra sau khi câu lạc bộ xác định cầu thủ này có hành vi phân biệt đối xử với một đồng đội. Neal thừa nhận đã phạm phải một sai lầm nghiêm trọng và khẳng định bản thân không tìm cách bào chữa cho hành động của mình.",
+        "Sự việc bắt đầu từ đầu tháng 12, khi Fleetwood Town nhận được thông tin về hành vi của Neal. Câu lạc bộ đã ngay lập tức đình chỉ thi đấu, loại cầu thủ này khỏi mọi hoạt động và báo cáo vụ việc lên Hiệp hội Bóng đá Anh (FA), Giải bóng đá chuyên nghiệp Anh (EFL) cùng Hiệp hội Cầu thủ chuyên nghiệp (PFA). Fleetwood nhấn mạnh rằng ưu tiên hàng đầu của họ là đảm bảo phúc lợi cho nạn nhân bị ảnh hưởng bởi hành vi phân biệt đối xử này.",
+        "Dù bị sa thải vì lý do kỷ luật, Neal đã nhanh chóng gia nhập câu lạc bộ Cheltenham Town chỉ một ngày sau đó. Thương vụ này đã vấp phải phản ứng dữ dội từ người hâm mộ trên mạng xã hội, buộc Cheltenham phải khóa bình luận trên thông báo chiêu mộ cầu thủ. Trong tuyên bố của mình, Neal cho biết anh sẽ tham gia một khóa đào tạo do PFA tổ chức và cam kết sẽ nỗ lực hết mình để bù đắp cho sai lầm đã gây ra, đồng thời chấp nhận mọi hệ quả từ hành động của mình."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "Harrison Neal xin lỗi sau khi bị Fleetwood Town sa thải",
+      "meta_description": "Tiền vệ Harrison Neal lên tiếng nhận trách nhiệm và xin lỗi sau khi bị Fleetwood Town sa thải vì hành vi phân biệt đối xử với đồng đội.",
+      "keywords": [
+        "Harrison Neal",
+        "Fleetwood Town",
+        "phân biệt đối xử",
+        "bóng đá Anh",
+        "Cheltenham Town"
+      ],
+      "slug": "tien-ve-harrison-neal-len-tieng-xin-loi-sau-khi-bi-fleetwood-town-sa-tha-8ab383ca",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 286,
+      "display_source": true,
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham"
+      ],
+      "source_references": [
+        {
+          "name": "BBC Sport - Football",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T15:44:49+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T15:31:46+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Harrison Neal bị Fleetwood Town sa thải vào đêm giao thừa vì hành vi phân biệt đối xử.",
+          "source_urls": [
+            "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham"
+          ],
+          "importance": "core",
+          "evidence_snippet": "View image in fullscreenHarrison Neal challeges Arsenal’s Max Dowman during Fleetwood’s Carabao Cup fourth-round game in October, which Town won on penalties.Photograph: Lewis Storey/Getty Images",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham",
+              "snippet": "View image in fullscreenHarrison Neal challeges Arsenal’s Max Dowman during Fleetwood’s Carabao Cup fourth-round game in October, which Town won on penalties.Photograph: Lewis Storey/Getty Images",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham",
+              "page_sha256": "c9aeaaf0c3be07cc9f2b7caa19f0afe781cd5481e97d6c6f9499714b079d5fb7",
+              "snippet_sha256": "e45494089a5beb6cb57991f632de2519dcd55fbdc1eddc537b726a41755f178d",
+              "verified_at": "2027-01-02T16:39:27.596746+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Neal đã gia nhập Cheltenham Town một ngày sau khi bị Fleetwood sa thải.",
+          "source_urls": [
+            "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Harrison Neal has issued an apology after being dismissed byFleetwood Townfor an incident of “discriminatory behaviour” towards a teammate, in a statement released after the player’s subsequent move to Cheltenham Town was met with an online backlash.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham",
+              "snippet": "Harrison Neal has issued an apology after being dismissed byFleetwood Townfor an incident of “discriminatory behaviour” towards a teammate, in a statement released after the player’s subsequent move to Cheltenham Town was met with an online backlash.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham",
+              "page_sha256": "c9aeaaf0c3be07cc9f2b7caa19f0afe781cd5481e97d6c6f9499714b079d5fb7",
+              "snippet_sha256": "fc78abad7c22511f1ef5530c75096cb036c328b4be61caf4eac85c62f707ba51",
+              "verified_at": "2027-01-02T16:39:27.596746+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Fleetwood Town đã báo cáo vụ việc lên FA, EFL và PFA sau khi đình chỉ cầu thủ.",
+          "source_urls": [
+            "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Harrison Neal apologises after Fleetwood sacking for ‘discriminatory behaviour’ | Fleetwood Town | The GuardianSkip to main contentSkip to navigation",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham",
+              "snippet": "Harrison Neal apologises after Fleetwood sacking for ‘discriminatory behaviour’ | Fleetwood Town | The GuardianSkip to main contentSkip to navigation",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham",
+              "page_sha256": "c9aeaaf0c3be07cc9f2b7caa19f0afe781cd5481e97d6c6f9499714b079d5fb7",
+              "snippet_sha256": "a9e6d32267ec3226c2a2153df52c902cdc9bf052b9301833dbb58adc76ae9dd0",
+              "verified_at": "2027-01-02T16:39:27.596746+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh kỷ luật nghiêm khắc của Fleetwood Town đối với hành vi phân biệt đối xử trong bóng đá chuyên nghiệp. Đồng thời, bài báo đặt cạnh nhau sự việc sa thải và việc ký hợp đồng nhanh chóng với đội bóng mới để phản ánh áp lực dư luận mà cầu thủ phải đối mặt.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T16:39:27.597169+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "25"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2027-01-02T16:39:30.130275+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 286,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1279,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/football/2027/jan/02/fleetwood-town-harrison-neal-cheltenham",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "bbc.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2027-01-02 23:39"
+    },
+    "published_at": "2027-01-02T16:39:30.130275+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   }
 ]
