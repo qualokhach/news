@@ -2036,7 +2036,7 @@
   },
   {
     "queue_id": "71cf99d5a45a60bd0495",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T02:15:58.087011+00:00",
     "expires_at": "2027-01-05T02:14:17.698871+00:00",
     "category_hint": "sports",
@@ -2703,11 +2703,12 @@
       ]
     },
     "research_ready_at": "2027-01-02T02:15:58.087034+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "new-york-giants-chieu-mo-carson-wentz-sau-khi-j-j-mccarthy-phai-nghi-thi-dea630b0"
   },
   {
     "queue_id": "d7502d7a251a7e831f7f",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T02:15:57.336509+00:00",
     "expires_at": "2027-01-05T02:14:17.698871+00:00",
     "category_hint": "sports",
@@ -3458,11 +3459,12 @@
       ]
     },
     "research_ready_at": "2027-01-02T02:15:57.336534+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "hoan-tran-rose-bowl-sang-thu-bay-do-bao-lon-va-nguy-co-ngap-lut-tai-nam--4b8df078"
   },
   {
     "queue_id": "ung-o-tai-lebanon-24-binh-si-va-nhan-vien-an-ninh-bi-thuong-trong-cac-cu-5760ca41",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2027-01-01T16:59:02.525989+00:00",
     "expires_at": "2027-01-02T16:59:02.525989+00:00",
     "source_urls": [
@@ -3479,7 +3481,7 @@
       "source_url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
       "published_at": "2027-01-01T14:47:35+00:00",
       "fetched_at": "2027-01-01T16:59:24.819796+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2027-01-02T02:55:40.370502+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -3656,24 +3658,34 @@
         "24"
       ],
       "quality_audit": {
-        "checked_at": "2027-01-01T16:59:24.820629+00:00",
         "status": "PASS",
+        "checked_at": "2027-01-02T02:55:40.370502+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 228,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1050
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "france24.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1050,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "france24.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2027-01-02 09:55"
+    },
+    "published_at": "2027-01-02T02:55:40.370502+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "tri-tue-nhan-tao-du-oan-cac-nha-vo-ich-bong-a-chau-au-nam-2027-c40171a4",
@@ -85370,7 +85382,7 @@
   },
   {
     "queue_id": "anthropic-thua-nhan-vo-tinh-truyen-du-lieu-nguoi-dung-claude-cho-ben-thu-3845f238",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2027-01-02T02:16:27.403023+00:00",
     "expires_at": "2027-01-03T02:16:27.403023+00:00",
     "source_urls": [
@@ -85387,7 +85399,7 @@
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "published_at": "2027-01-01T16:56:47+00:00",
       "fetched_at": "2027-01-02T02:16:32.027545+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2027-01-02T02:55:40.370502+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -85567,28 +85579,38 @@
         "2026"
       ],
       "quality_audit": {
-        "checked_at": "2027-01-02T02:16:32.028481+00:00",
         "status": "PASS",
+        "checked_at": "2027-01-02T02:55:40.370502+00:00",
         "stats": {
           "paragraphs": 5,
           "words": 345,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1540
-        },
-        "independent_domains": [
-          "cnbc.com",
-          "engadget.com",
-          "theverge.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1540,
+          "source_access": [
+            {
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "cnbc.com",
+            "engadget.com",
+            "theverge.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2027-01-02 09:55"
+    },
+    "published_at": "2027-01-02T02:55:40.370502+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "cuu-thu-tuong-bangladesh-sheikh-hasina-bi-tu-choi-nhap-canh-tai-bien-gio-29278b79",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2027-01-02T02:16:27.403023+00:00",
     "expires_at": "2027-01-03T02:16:27.403023+00:00",
     "source_urls": [
@@ -85604,7 +85626,7 @@
       "source_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
       "published_at": "2026-12-28T08:24:07+00:00",
       "fetched_at": "2027-01-02T02:16:37.846619+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2027-01-02T02:55:40.370502+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -85759,27 +85781,42 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2027-01-02T02:16:37.847155+00:00",
         "status": "PASS",
+        "checked_at": "2027-01-02T02:55:40.370502+00:00",
         "stats": {
           "paragraphs": 4,
           "words": 231,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1110
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "theguardian.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1110,
+          "source_access": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2027-01-02 09:55"
+    },
+    "published_at": "2027-01-02T02:55:40.370502+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "trien-vong-chien-su-iran-nam-2027-gioi-chuyen-gia-nhan-inh-xung-ot-co-ng-fb848a65",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2027-01-02T02:16:27.403023+00:00",
     "expires_at": "2027-01-02T14:16:27.403023+00:00",
     "source_urls": [
@@ -85795,7 +85832,7 @@
       "source_url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
       "published_at": "2027-01-01T08:05:30+00:00",
       "fetched_at": "2027-01-02T02:16:45.657484+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2027-01-02T02:55:40.370502+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -85952,22 +85989,596 @@
         "2027"
       ],
       "quality_audit": {
-        "checked_at": "2027-01-02T02:16:45.658205+00:00",
         "status": "PASS",
+        "checked_at": "2027-01-02T02:55:40.370502+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 296,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1355
+          "body_chars": 1355,
+          "source_access": [
+            {
+              "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+              "ok": true,
+              "reason": "GET HTTP 200"
+            }
+          ],
+          "independent_domains": [
+            "cnbc.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2027-01-02 09:55"
+    },
+    "published_at": "2027-01-02T02:55:40.370502+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "new-york-giants-chieu-mo-carson-wentz-sau-khi-j-j-mccarthy-phai-nghi-thi-dea630b0",
+    "status": "HOLD",
+    "prepared_at": "2027-01-02T02:55:28.483184+00:00",
+    "expires_at": "2027-01-03T02:55:28.483184+00:00",
+    "source_urls": [
+      "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+      "https://www.theguardian.com/sport/2026/dec/29/jj-mccarthy-thumb-injury-status-new-york-giants",
+      "https://www.sportingnews.com/us/nfl/new-york-giants/news/jj-mccarthy-injury-update-thumb-throwing-hand-hurt-lions/c59821f9cdc6eecdddf9ba96"
+    ],
+    "article": {
+      "id": "new-york-giants-chieu-mo-carson-wentz-sau-khi-j-j-mccarthy-phai-nghi-thi-dea630b0",
+      "title": "New York Giants chiêu mộ Carson Wentz sau khi J.J. McCarthy phải nghỉ thi đấu",
+      "summary": "New York Giants đã đưa quarterback Carson Wentz về đội qua diện waivers và đưa J.J. McCarthy vào danh sách chấn thương (IR), trong bối cảnh đội bóng chuẩn bị cho chặng đường nước rút của mùa giải.",
+      "category": "sports",
+      "source_name": "ESPN - Top News",
+      "source_url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+      "published_at": "2027-01-02T02:06:32+00:00",
+      "fetched_at": "2027-01-02T02:55:33.544958+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Đội bóng bầu dục New York Giants vừa thực hiện sự thay đổi quan trọng về nhân sự ở vị trí quarterback khi chiêu mộ Carson Wentz từ danh sách waivers, chỉ một ngày sau khi cầu thủ 34 tuổi này bị Minnesota Vikings thanh lý hợp đồng. Cùng lúc đó, đội bóng đã đưa starting quarterback J.J. McCarthy vào danh sách chấn thương (IR) sau chấn thương ngón tay cái tay ném trong trận đấu với Detroit Lions.",
+        "Việc McCarthy phải chuyển vào danh sách IR đồng nghĩa với việc anh phải bỏ lỡ tối thiểu 4 trận đấu, bao gồm cả giai đoạn vòng playoff. Do mùa giải regular season chỉ còn lại hai vòng đấu, thời điểm sớm nhất mà cầu thủ này có thể tái xuất là trận chung kết NFC Championship, nếu New York tiến sâu. Trước tình hình này, ban huấn luyện Giants phải nhanh chóng tìm kiếm phương án dự phòng giàu kinh nghiệm để hỗ trợ cho đội hình trong giai đoạn căng thẳng.",
+        "Trọng trách dẫn dắt hàng công của Giants trong thời điểm hiện tại được giao cho Jameis Winston, người sẽ đảm nhận vị trí đá chính trong chuyến làm khách quan trọng trước Dallas Cowboys. Winston đã gắn bó với đội bóng từ mùa giải trước và ký hợp đồng gia hạn trước khi mùa giải năm nay khởi tranh. Sự quen thuộc với hệ thống chiến thuật và mối quan hệ sẵn có với các đồng đội là những yếu tố giúp Winston trở thành lựa chọn ưu tiên khi đội bóng đối mặt với khủng hoảng nhân sự.",
+        "Trong khi đó, sự xuất hiện của Carson Wentz mang lại chiều sâu lực lượng cần thiết cho đội ngũ dự phòng. Wentz từng có thời gian làm việc cùng điều phối viên tấn công Matt Nagy trong giai đoạn khoác áo Kansas City Chiefs vào năm 2024, điều này giúp anh có thể nhanh chóng làm quen với sơ đồ chiến thuật mới của New York. Với việc Jaxson Dart vẫn chưa thể trở lại sau chấn thương đầu gối từ tuần thứ hai và Jake Haener là quarterback khỏe mạnh còn lại, sự góp mặt của Wentz tạo ra phương án bảo hiểm quan trọng cho chặng đường tiếp theo."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Giants chiêu mộ Carson Wentz sau khi J.J. McCarthy vào danh sách IR",
+      "meta_description": "New York Giants ký hợp đồng với Carson Wentz và đưa J.J. McCarthy vào danh sách IR sau chấn thương ngón tay cái, với Jameis Winston đảm nhận vị trí đá chính.",
+      "keywords": [
+        "New York Giants",
+        "Carson Wentz",
+        "J.J. McCarthy",
+        "Jameis Winston",
+        "NFL"
+      ],
+      "slug": "new-york-giants-chieu-mo-carson-wentz-sau-khi-j-j-mccarthy-phai-nghi-thi-dea630b0",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 384,
+      "display_source": true,
+      "source_urls": [
+        "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+        "https://www.theguardian.com/sport/2026/dec/29/jj-mccarthy-thumb-injury-status-new-york-giants",
+        "https://www.sportingnews.com/us/nfl/new-york-giants/news/jj-mccarthy-injury-update-thumb-throwing-hand-hurt-lions/c59821f9cdc6eecdddf9ba96"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/sport/2026/dec/29/jj-mccarthy-thumb-injury-status-new-york-giants",
+        "https://www.sportingnews.com/us/nfl/new-york-giants/news/jj-mccarthy-injury-update-thumb-throwing-hand-hurt-lions/c59821f9cdc6eecdddf9ba96"
+      ],
+      "source_references": [
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T02:06:32+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/29/jj-mccarthy-thumb-injury-status-new-york-giants",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T17:15:56+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/nfl/new-york-giants/news/jj-mccarthy-injury-update-thumb-throwing-hand-hurt-lions/c59821f9cdc6eecdddf9ba96",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-29T16:40:18+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Giants chiêu mộ quarterback Carson Wentz qua diện waivers vào ngày thứ Sáu sau khi anh bị Vikings thanh lý hợp đồng.",
+          "source_urls": [
+            "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
+          ],
+          "importance": "core",
+          "evidence_snippet": "-- TheGiantsclaimed quarterbackCarson Wentzoff waivers Friday, a day after he was released by theVikings, and sent starterJ.J.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+              "snippet": "-- TheGiantsclaimed quarterbackCarson Wentzoff waivers Friday, a day after he was released by theVikings, and sent starterJ.J.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+              "page_sha256": "29cafb56de067e27e015aee9c151d7499c98de932e3d883c2122dd0d67847246",
+              "snippet_sha256": "1271b3cf00b311183738f67fc5deea66a4d4c26a5934b1bdc1e3262fb1da39a4",
+              "verified_at": "2027-01-02T02:55:33.544219+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "J.J. McCarthy bị đưa vào danh sách chấn thương (IR) sau khi bị gãy ngón tay cái ném bóng trong trận gặp Detroit Lions.",
+          "source_urls": [
+            "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Giants claim QB Wentz off waivers; McCarthy out at least 4 games after IR moveMinnesota Vikings5hJordan RaananLions' Campbell: 'Full movement' in extremities, responding in 'incredible ways'Detroit Lions3h",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+              "snippet": "Giants claim QB Wentz off waivers; McCarthy out at least 4 games after IR moveMinnesota Vikings5hJordan RaananLions' Campbell: 'Full movement' in extremities, responding in 'incredible ways'Detroit Lions3h",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+              "page_sha256": "29cafb56de067e27e015aee9c151d7499c98de932e3d883c2122dd0d67847246",
+              "snippet_sha256": "a36d2401534e44f321a5a2cc89e8a1a35e65b3a2edf31caf4222cb8df3c752ea",
+              "verified_at": "2027-01-02T02:55:33.544219+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Việc chuyển vào danh sách IR buộc McCarthy phải vắng mặt tối thiểu 4 trận đấu, với khả năng sớm nhất có thể trở lại là vòng chung kết NFC Championship nếu Giants tiến sâu.",
+          "source_urls": [
+            "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
+          ],
+          "importance": "core",
+          "evidence_snippet": "McCarthy, whom the Giants traded for in late September and installed as the starter several weeks later, now won't be able to return until deep in the playoffs, if the Giants advance that far.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+              "snippet": "McCarthy, whom the Giants traded for in late September and installed as the starter several weeks later, now won't be able to return until deep in the playoffs, if the Giants advance that far.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+              "page_sha256": "29cafb56de067e27e015aee9c151d7499c98de932e3d883c2122dd0d67847246",
+              "snippet_sha256": "a3ca996ee70a0868d1e7370817835b3b0ce99ae3587cd77a58465e7ff611b18a",
+              "verified_at": "2027-01-02T02:55:33.544219+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Jameis Winston sẽ đảm nhận vị trí đá chính trong trận đấu gặp Dallas Cowboys, với Jake Haener là quarterback dự phòng.",
+          "source_urls": [
+            "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Wentz, 34, is insurance behind starterJameis Winstonafter McCarthy fractured his right throwing thumb against the hostLionson Monday night.Jake Haeneris the only other healthy quarterback on their roster.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+              "snippet": "Wentz, 34, is insurance behind starterJameis Winstonafter McCarthy fractured his right throwing thumb against the hostLionson Monday night.Jake Haeneris the only other healthy quarterback on their roster.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+              "page_sha256": "29cafb56de067e27e015aee9c151d7499c98de932e3d883c2122dd0d67847246",
+              "snippet_sha256": "bc0a0573cac44b7102c7d799cd7e5c6ff99a9a550694467d64e2cea3ba47eade",
+              "verified_at": "2027-01-02T02:55:33.544219+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Carson Wentz có kinh nghiệm làm việc với điều phối viên tấn công Matt Nagy khi cả hai ở Kansas City vào năm 2024.",
+          "source_urls": [
+            "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Nagy was the offensive coordinator inKansas Citywhen Wentz was the backup toPatrick Mahomesin 2024.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+              "snippet": "Nagy was the offensive coordinator inKansas Citywhen Wentz was the backup toPatrick Mahomesin 2024.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+              "page_sha256": "29cafb56de067e27e015aee9c151d7499c98de932e3d883c2122dd0d67847246",
+              "snippet_sha256": "472f78971b5a51f113583b274c920f913edc3090f04fc51ba52bbede87b15033",
+              "verified_at": "2027-01-02T02:55:33.544219+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh khủng hoảng vị trí quarterback của New York Giants và lý do chiến lược đằng sau việc chiêu mộ Carson Wentz. Phân tích kết nối thời hạn nghỉ ngơi tối thiểu của J.J. McCarthy trên danh sách IR với tình hình lực lượng hiện tại của đội bóng.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T02:55:33.545032+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2024",
+        "34",
+        "4"
+      ],
+      "quality_audit": {
+        "checked_at": "2027-01-02T02:55:33.546043+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 4,
+          "words": 384,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1860
         },
         "independent_domains": [
-          "cnbc.com",
+          "espn.com",
+          "sportingnews.com",
           "theguardian.com"
         ],
         "primary_source_present": false
       },
       "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: espn.com (HTTP 202)",
+    "checked_at": "2027-01-02T02:55:40.370502+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2027-01-02T02:55:40.370502+00:00",
+      "errors": [
+        "Nguồn không truy cập được: espn.com (HTTP 202)"
+      ],
+      "stats": {
+        "paragraphs": 4,
+        "words": 384,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1860,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+            "ok": false,
+            "reason": "HTTP 202"
+          }
+        ],
+        "independent_domains": [
+          "espn.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
+    }
+  },
+  {
+    "queue_id": "hoan-tran-rose-bowl-sang-thu-bay-do-bao-lon-va-nguy-co-ngap-lut-tai-nam--4b8df078",
+    "status": "HOLD",
+    "prepared_at": "2027-01-02T02:55:28.483184+00:00",
+    "expires_at": "2027-01-03T02:55:28.483184+00:00",
+    "source_urls": [
+      "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+      "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+      "https://www.sportingnews.com/us/ncaa-football/news/weather-impact-rose-bowl-tradition-experience/86950b2fb5c0a6ec0806ed2e",
+      "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding"
+    ],
+    "article": {
+      "id": "hoan-tran-rose-bowl-sang-thu-bay-do-bao-lon-va-nguy-co-ngap-lut-tai-nam--4b8df078",
+      "title": "Hoãn trận Rose Bowl sang thứ Bảy do bão lớn và nguy cơ ngập lụt tại Nam California",
+      "summary": "Trận đấu bóng bầu dục đại học Rose Bowl lần thứ 113 giữa Wake Forest và Texas buộc phải hoãn lại sang ngày thứ Bảy do ảnh hưởng của các trận bão kéo dài, gây ngập lụt và đe dọa an toàn công cộng tại khu vực Pasadena và Los Angeles.",
+      "category": "sports",
+      "source_name": "ESPN - Top News",
+      "source_url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+      "published_at": "2027-01-02T02:06:32+00:00",
+      "fetched_at": "2027-01-02T02:55:38.427571+00:00",
+      "appnho_published_at": "",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Trận đấu Rose Bowl lần thứ 113, sự kiện bóng bầu dục đại học thuộc vòng tứ kết College Football Playoff giữa đội Wake Forest và Texas, đã chính thức bị hoãn sang ngày hôm sau do tình hình thời tiết nguy hiểm tại khu vực Nam California.",
+        "Quyết định rời lịch thi đấu sang 1 giờ trưa giờ địa phương ngày thứ Bảy được đưa ra sau khi các trận mưa lớn kéo dài, tình trạng ngập lụt diện rộng cùng cảnh báo lốc xoáy bao trùm khu vực Los Angeles và thành phố Pasadena từ đêm thứ Năm đến sáng thứ Sáu.",
+        "Ban tổ chức cho biết động thái này là quyết định chung từ phía Ủy ban College Football Playoff (CFP), Tournament of Roses, chính quyền thành phố Pasadena, sân vận động Rose Bowl cùng các bên liên quan nhằm đảm bảo an toàn tuyệt đối.",
+        "Theo cơ quan khí tượng, một dải mây mưa mới được dự báo sẽ di chuyển qua khu vực đúng vào thời điểm khán giả bắt đầu di chuyển vào sân, làm gia tăng rủi ro về giao thông và áp lực lên lực lượng ứng phó khẩn cấp.",
+        "Dù mặt sân tại Rose Bowl được che chắn kỹ và giữ ở trạng thái tốt, các tuyến đường xung quanh đã bị ngập nước đáng kể, khiến việc hoãn trận đấu trở thành phương án bắt buộc để bảo vệ cầu thủ, cổ động viên và nhân viên sự kiện."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Hoãn trận Rose Bowl sang thứ Bảy do bão và ngập lụt tại Nam California",
+      "meta_description": "Trận tứ kết bóng bầu dục đại học Rose Bowl giữa Wake Forest và Texas phải dời sang thứ Bảy do thời tiết cực đoan, ngập lụt và cảnh báo lốc xoáy tại Pasadena.",
+      "keywords": [
+        "Rose Bowl",
+        "bóng bầu dục đại học",
+        "thời tiết Nam California",
+        "lũ lụt Pasadena",
+        "Wake Forest Texas"
+      ],
+      "slug": "hoan-tran-rose-bowl-sang-thu-bay-do-bao-lon-va-nguy-co-ngap-lut-tai-nam--4b8df078",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 249,
+      "display_source": true,
+      "source_urls": [
+        "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+        "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+        "https://www.sportingnews.com/us/ncaa-football/news/weather-impact-rose-bowl-tradition-experience/86950b2fb5c0a6ec0806ed2e",
+        "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding"
+      ],
+      "source_links": [
+        "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+        "https://www.sportingnews.com/us/ncaa-football/news/weather-impact-rose-bowl-tradition-experience/86950b2fb5c0a6ec0806ed2e",
+        "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding"
+      ],
+      "source_references": [
+        {
+          "name": "ESPN - Top News",
+          "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+          "domain": "espn.com",
+          "source_type": "Báo thể thao",
+          "source_family": "espn.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T02:06:32+00:00"
+        },
+        {
+          "name": "NPR - News",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+          "domain": "npr.org",
+          "source_type": "Chưa phân loại",
+          "source_family": "npr.org",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T01:13:46+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/ncaa-football/news/weather-impact-rose-bowl-tradition-experience/86950b2fb5c0a6ec0806ed2e",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T23:59:49+00:00"
+        },
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T19:07:23+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Trận Rose Bowl lần thứ 113 bị hoãn do mưa lớn, ngập lụt và cảnh báo lốc xoáy tại khu vực Los Angeles và Pasadena.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday"
+          ],
+          "importance": "core",
+          "evidence_snippet": "LOS ANGELES -- The 113th Rose Bowl Game has been postponed.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+              "snippet": "LOS ANGELES -- The 113th Rose Bowl Game has been postponed.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+              "page_sha256": "48ada2b1fd595ff7d0b62ccbe48b1d7c7c773defdaef8ce43a01584c93ed7de9",
+              "snippet_sha256": "ab782076610cf4a0a499c7d285ac748b0001f8889614dc8fa73b4f1745301041",
+              "verified_at": "2027-01-02T02:55:38.427128+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Trận đấu giữa Wake Forest và Texas được dời lại lịch thi đấu sang 1 giờ trưa giờ địa phương vào ngày thứ Bảy.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday"
+          ],
+          "importance": "core",
+          "evidence_snippet": "5Texaswill now play Saturday at 1 p.m.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+              "snippet": "5Texaswill now play Saturday at 1 p.m.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+              "page_sha256": "48ada2b1fd595ff7d0b62ccbe48b1d7c7c773defdaef8ce43a01584c93ed7de9",
+              "snippet_sha256": "78a22896feddb7e062d24046f93c64652baa60f9ab5867012c0023822676aeeb",
+              "verified_at": "2027-01-02T02:55:38.427128+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Quyết định hoãn trận đấu là sự thống nhất giữa CFP, Tournament of Roses, thành phố Pasadena và các trường đại học liên quan.",
+          "source_urls": [
+            "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "According to David Eads, the chief executive officer of the Pasadena Tournament of Roses, tickets for the game will be honored as purchased for Saturday and fans can request a refund from the vendor they bought the tickets from up until 1 p.m.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+              "snippet": "According to David Eads, the chief executive officer of the Pasadena Tournament of Roses, tickets for the game will be honored as purchased for Saturday and fans can request a refund from the vendor they bought the tickets from up until 1 p.m.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+              "page_sha256": "48ada2b1fd595ff7d0b62ccbe48b1d7c7c773defdaef8ce43a01584c93ed7de9",
+              "snippet_sha256": "7e9d069e2675c3ca78f9bbe3ed48035dbe7c6f405a1642e2ba8aed0a210cb34a",
+              "verified_at": "2027-01-02T02:55:38.427128+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết giải thích chi tiết nguyên nhân và quá trình ra quyết định hoãn trận Rose Bowl lịch sử. Đồng thời, văn bản làm rõ bối cảnh thời tiết cực đoan và tác động của nó đến công tác tổ chức sự kiện thể thao.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T02:55:38.427638+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "1",
+        "113"
+      ],
+      "quality_audit": {
+        "checked_at": "2027-01-02T02:55:38.428480+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 249,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1158
+        },
+        "independent_domains": [
+          "espn.com",
+          "npr.org",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "Nguồn không truy cập được: espn.com (HTTP 202)",
+    "checked_at": "2027-01-02T02:55:40.370502+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2027-01-02T02:55:40.370502+00:00",
+      "errors": [
+        "Nguồn không truy cập được: espn.com (HTTP 202)"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 249,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 1158,
+        "source_access": [
+          {
+            "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+            "ok": false,
+            "reason": "HTTP 202"
+          }
+        ],
+        "independent_domains": [
+          "espn.com",
+          "npr.org",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]
