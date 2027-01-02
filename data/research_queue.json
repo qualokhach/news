@@ -2123,7 +2123,7 @@
   },
   {
     "queue_id": "06f1db9daf7925c5c2af",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T10:54:09.834930+00:00",
     "expires_at": "2027-01-05T10:51:43.969342+00:00",
     "category_hint": "vietnam",
@@ -2851,11 +2851,12 @@
       ]
     },
     "research_ready_at": "2027-01-02T10:54:09.834953+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "nhung-iem-moi-ang-chu-y-trong-bo-luat-pickleball-ap-dung-tu-nam-2027-6712621a"
   },
   {
     "queue_id": "87ff16a681d740ef2abe",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T10:53:51.829896+00:00",
     "expires_at": "2027-01-05T10:51:43.969342+00:00",
     "category_hint": "sports",
@@ -3549,11 +3550,12 @@
       ]
     },
     "research_ready_at": "2027-01-02T10:53:51.829916+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ufc-va-tham-vong-cua-ong-trump-tai-cac-can-cu-quan-su-my-4476fbf7"
   },
   {
     "queue_id": "4b054ba63b0073aef788",
-    "status": "WRITING_PENDING",
+    "status": "WRITTEN",
     "staged_at": "2027-01-02T10:53:48.824206+00:00",
     "expires_at": "2027-01-05T10:51:43.969342+00:00",
     "category_hint": "sports",
@@ -4317,7 +4319,8 @@
       ]
     },
     "research_ready_at": "2027-01-02T10:53:48.824229+00:00",
-    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản."
+    "research_readiness_reason": "Hồ sơ có dữ kiện cụ thể; từng claim vẫn phải qua xác minh trước xuất bản.",
+    "written_article_id": "ngoai-hang-anh-ngay-au-soi-ong-buildup-brighton-man-united-va-nhung-chia-d61b6842"
   },
   {
     "queue_id": "3f23f567154880cf3a63",
@@ -88156,7 +88159,7 @@
   },
   {
     "queue_id": "huong-dan-su-dung-tro-ly-gemini-e-luu-vi-tri-moi-o-vat-tren-google-find--5006955f",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2027-01-02T10:54:58.356808+00:00",
     "expires_at": "2027-01-03T10:54:58.356808+00:00",
     "source_urls": [
@@ -88176,7 +88179,7 @@
       "source_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
       "published_at": "2027-01-02T10:00:00+00:00",
       "fetched_at": "2027-01-02T10:55:02.188638+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2027-01-02T11:47:29.577503+00:00",
       "content_type": "short_explainer",
       "data_type": "general",
       "collection": "current",
@@ -88410,31 +88413,41 @@
       "quality_status": "PASS",
       "verified_numbers": [],
       "quality_audit": {
-        "checked_at": "2027-01-02T10:55:02.190062+00:00",
         "status": "PASS",
+        "checked_at": "2027-01-02T11:47:29.577503+00:00",
         "stats": {
           "paragraphs": 6,
           "words": 358,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1596
-        },
-        "independent_domains": [
-          "aljazeera.com",
-          "cnbc.com",
-          "engadget.com",
-          "techcrunch.com",
-          "theverge.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1596,
+          "source_access": [
+            {
+              "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "cnbc.com",
+            "engadget.com",
+            "techcrunch.com",
+            "theverge.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2027-01-02 18:47"
+    },
+    "published_at": "2027-01-02T11:47:29.577503+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "anh-gia-thi-truong-laptop-au-nam-2027-nhung-lua-chon-hang-au-tu-chuyen-g-a4d8dfc4",
-    "status": "READY",
+    "status": "PUBLISHED",
     "prepared_at": "2027-01-02T10:54:58.356808+00:00",
     "expires_at": "2027-01-03T10:54:58.356808+00:00",
     "source_urls": [
@@ -88450,7 +88463,7 @@
       "source_url": "https://www.wired.com/story/best-laptops",
       "published_at": "2027-01-02T10:30:00+00:00",
       "fetched_at": "2027-01-02T10:55:07.025489+00:00",
-      "appnho_published_at": "",
+      "appnho_published_at": "2027-01-02T11:47:29.577503+00:00",
       "content_type": "quick_update",
       "data_type": "general",
       "collection": "current",
@@ -88613,23 +88626,33 @@
         "8"
       ],
       "quality_audit": {
-        "checked_at": "2027-01-02T10:55:07.026392+00:00",
         "status": "PASS",
+        "checked_at": "2027-01-02T11:47:29.577503+00:00",
         "stats": {
           "paragraphs": 3,
           "words": 294,
           "unique_paragraph_ratio": 1.0,
           "filler_hits": [],
-          "body_chars": 1331
-        },
-        "independent_domains": [
-          "theguardian.com",
-          "wired.com"
-        ],
-        "primary_source_present": false
+          "body_chars": 1331,
+          "source_access": [
+            {
+              "url": "https://www.wired.com/story/best-laptops",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "theguardian.com",
+            "wired.com"
+          ],
+          "primary_source_present": false
+        }
       },
-      "origin": "auto"
-    }
+      "origin": "auto",
+      "publication_slot": "2027-01-02 18:47"
+    },
+    "published_at": "2027-01-02T11:47:29.577503+00:00",
+    "result_reason": "Passed final quality and source-access checks"
   },
   {
     "queue_id": "ford-len-ke-hoach-ra-mat-8-mau-xe-moi-trong-nam-2027-1c44f533",
@@ -88881,6 +88904,728 @@
         "primary_source_present": false
       },
       "origin": "auto"
+    }
+  },
+  {
+    "queue_id": "nhung-iem-moi-ang-chu-y-trong-bo-luat-pickleball-ap-dung-tu-nam-2027-6712621a",
+    "status": "PUBLISHED",
+    "prepared_at": "2027-01-02T11:46:54.332167+00:00",
+    "expires_at": "2027-01-03T11:46:54.332167+00:00",
+    "source_urls": [
+      "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm",
+      "https://thanhnien.vn/nhieu-chinh-sach-thue-thay-doi-tu-hom-nay-112027-185261231140042643.htm",
+      "https://tuoitre.vn/thanh-tra-chinh-phu-dua-garena-vng-google-tiktok-vao-ke-hoach-thanh-tra-nam-2027-100261231080954111.htm"
+    ],
+    "article": {
+      "id": "nhung-iem-moi-ang-chu-y-trong-bo-luat-pickleball-ap-dung-tu-nam-2027-6712621a",
+      "title": "Những điểm mới đáng chú ý trong bộ luật pickleball áp dụng từ năm 2027",
+      "summary": "Liên đoàn Pickleball Hoa Kỳ (USAP) vừa chính thức đưa vào thực thi bộ luật mới năm 2027 với 10 thay đổi quan trọng, tập trung tối ưu hóa nhịp điều hành và nâng cao tinh thần chơi đẹp.",
+      "category": "sports",
+      "source_name": "Dân Trí - Tin mới",
+      "source_url": "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm",
+      "published_at": "2027-01-02T05:43:26+00:00",
+      "fetched_at": "2027-01-02T11:46:58.382803+00:00",
+      "appnho_published_at": "2027-01-02T11:47:29.577503+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Từ ngày 1/1, Liên đoàn Pickleball Hoa Kỳ (USAP) chính thức đưa vào hiệu lực bộ luật pickleball 2027 với 10 điều chỉnh quan trọng. Khác với các chu kỳ trước, những thay đổi lần này không làm đảo lộn nền tảng giao bóng hay cách tính điểm truyền thống, mà tập trung tối ưu hóa nhịp độ điều hành trận đấu và đề cao tinh thần chơi đẹp của người tham gia.",
+        "Một trong những điểm mới đáng chú ý là việc HLV được phép trao đổi chiến thuật với vận động viên sau khi một đường bóng kết thúc và trước thời điểm trọng tài công bố tỷ số cho lượt tiếp theo. Quy định này giúp ban huấn luyện linh hoạt hơn thay vì phải chờ đến các khoảng thời gian hội ý hay nghỉ giữa ván đấu, với điều kiện không làm gián đoạn nhịp độ chung.",
+        "Bên cạnh đó, bộ luật mới siết chặt kỷ luật trên sân bằng các chế tài cụ thể. Hành vi thổi bóng hoặc vẫy vợt, mũ nhằm làm lệch quỹ đạo khi ở khu vực bếp đều bị tính lỗi ngay cả khi bóng chưa kịp đổi hướng. Người chơi cũng bắt buộc phải tự gọi lỗi của bản thân hoặc đồng đội trước khi nhịp tỷ số tiếp theo được xướng lên.",
+        "Công tác quản lý trang thiết bị và xử lý y tế cũng ghi nhận nhiều bước siết chặt. Ban tổ chức có quyền tạm giữ vợt không đạt chuẩn đến hết giải đấu, trong khi thời gian tạm dừng y tế được quy định chặt chẽ nhằm tránh tình trạng lạm dụng quãng nghỉ, qua đó bảo đảm sự công bằng và liền mạch cho các trận đấu trong năm 2027."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Luật pickleball 2027 chính thức áp dụng 10 thay đổi lớn",
+      "meta_description": "Khám phá 10 điểm thay đổi quan trọng trong bộ luật pickleball 2027 của USAP có hiệu lực từ ngày 1/1, giúp người chơi nắm bắt quy định mới.",
+      "keywords": [
+        "luật pickleball 2027",
+        "USAP",
+        "thay đổi luật pickleball",
+        "thể thao",
+        "pickleball"
+      ],
+      "slug": "nhung-iem-moi-ang-chu-y-trong-bo-luat-pickleball-ap-dung-tu-nam-2027-6712621a",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 296,
+      "display_source": true,
+      "source_urls": [
+        "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm",
+        "https://thanhnien.vn/nhieu-chinh-sach-thue-thay-doi-tu-hom-nay-112027-185261231140042643.htm",
+        "https://tuoitre.vn/thanh-tra-chinh-phu-dua-garena-vng-google-tiktok-vao-ke-hoach-thanh-tra-nam-2027-100261231080954111.htm"
+      ],
+      "source_links": [
+        "https://thanhnien.vn/nhieu-chinh-sach-thue-thay-doi-tu-hom-nay-112027-185261231140042643.htm",
+        "https://tuoitre.vn/thanh-tra-chinh-phu-dua-garena-vng-google-tiktok-vao-ke-hoach-thanh-tra-nam-2027-100261231080954111.htm"
+      ],
+      "source_references": [
+        {
+          "name": "Dân Trí - Tin mới",
+          "url": "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm",
+          "domain": "dantri.com.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "dantri.com.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T05:43:26+00:00"
+        },
+        {
+          "name": "Thanh Niên - Tin mới",
+          "url": "https://thanhnien.vn/nhieu-chinh-sach-thue-thay-doi-tu-hom-nay-112027-185261231140042643.htm",
+          "domain": "thanhnien.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "thanhnien.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T01:10:00+00:00"
+        },
+        {
+          "name": "Tuổi Trẻ - Tin mới",
+          "url": "https://tuoitre.vn/thanh-tra-chinh-phu-dua-garena-vng-google-tiktok-vao-ke-hoach-thanh-tra-nam-2027-100261231080954111.htm",
+          "domain": "tuoitre.vn",
+          "source_type": "Báo điện tử",
+          "source_family": "tuoitre.vn",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-31T01:23:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Liên đoàn Pickleball Hoa Kỳ (USAP) chính thức áp dụng bộ luật pickleball 2027 từ ngày 1/1 với 10 thay đổi lớn.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm"
+          ],
+          "importance": "core",
+          "evidence_snippet": "Luật pickleball 2027 chính thức áp dụng 10 thay đổi lớn",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm",
+              "snippet": "Luật pickleball 2027 chính thức áp dụng 10 thay đổi lớn",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm",
+              "page_sha256": "fb9f9654694838fc47e2077d66e1938126a53a1915cc1e41a5302a4d64779328",
+              "snippet_sha256": "3cee31fd5ddb3041750db84f9e59698c77d0c4e973e656be95c73b8df1abecd6",
+              "verified_at": "2027-01-02T11:46:58.382058+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "HLV được phép trao đổi chiến thuật với VĐV sau khi một đường bóng kết thúc và trước khi trọng tài công bố tỷ số bắt đầu đường bóng tiếp theo.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Từ năm 2027, HLV có thể trao đổi chiến thuật với VĐV sau khi một đường bóng kết thúc và trước khi trọng tài công bố tỷ số, bắt đầu đường bóng tiếp theo.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm",
+              "snippet": "Từ năm 2027, HLV có thể trao đổi chiến thuật với VĐV sau khi một đường bóng kết thúc và trước khi trọng tài công bố tỷ số, bắt đầu đường bóng tiếp theo.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm",
+              "page_sha256": "fb9f9654694838fc47e2077d66e1938126a53a1915cc1e41a5302a4d64779328",
+              "snippet_sha256": "513c009b19ffb3d838b3a2f5a9e888528878c1f69b239ec706c8a02f15e2968a",
+              "verified_at": "2027-01-02T11:46:58.382058+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Hành vi thổi bóng hoặc vẫy vợt, mũ, đồ vật ở vùng bếp để làm lệch quỹ đạo bóng đều bị tính lỗi.",
+          "source_urls": [
+            "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Thổi bóng hoặc vẫy đồ trong khu vực bếp bị tính lỗi: Thổi bóng hoặc vẫy vợt, mũ, đồ vật để làm lệch quỹ đạo bóng khi ở vùng bếp đều bị tính lỗi, kể cả khi chỉ tìm cách tác động chứ bóng chưa hẳn đổi hướng cũng vẫn bị bắt lỗi.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm",
+              "snippet": "Thổi bóng hoặc vẫy đồ trong khu vực bếp bị tính lỗi: Thổi bóng hoặc vẫy vợt, mũ, đồ vật để làm lệch quỹ đạo bóng khi ở vùng bếp đều bị tính lỗi, kể cả khi chỉ tìm cách tác động chứ bóng chưa hẳn đổi hướng cũng vẫn bị bắt lỗi.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm",
+              "page_sha256": "fb9f9654694838fc47e2077d66e1938126a53a1915cc1e41a5302a4d64779328",
+              "snippet_sha256": "6404c26855a0da6803d5e8b06332721c60b1e3038138eb3a6c3836964de7af8b",
+              "verified_at": "2027-01-02T11:46:58.382058+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ 10 thay đổi trọng tâm trong bộ luật pickleball 2027 do USAP ban hành từ ngày 1/1. Tác phẩm phân tích chi tiết các điểm mới về chiến thuật, quy định xử phạt lỗi tại khu vực bếp và thời hạn khiếu nại giúp người chơi dễ dàng nắm bắt.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T11:46:58.382907+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "10",
+        "2027"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2027-01-02T11:47:29.577503+00:00",
+        "stats": {
+          "paragraphs": 4,
+          "words": 296,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1348,
+          "source_access": [
+            {
+              "url": "https://dantri.com.vn/the-thao/luat-pickleball-2027-chinh-thuc-ap-dung-10-thay-doi-lon-20270102120551149.htm",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "dantri.com.vn",
+            "thanhnien.vn",
+            "tuoitre.vn"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2027-01-02 18:47"
+    },
+    "published_at": "2027-01-02T11:47:29.577503+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "ufc-va-tham-vong-cua-ong-trump-tai-cac-can-cu-quan-su-my-4476fbf7",
+    "status": "PUBLISHED",
+    "prepared_at": "2027-01-02T11:46:54.332167+00:00",
+    "expires_at": "2027-01-03T11:46:54.332167+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+      "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+      "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+    ],
+    "article": {
+      "id": "ufc-va-tham-vong-cua-ong-trump-tai-cac-can-cu-quan-su-my-4476fbf7",
+      "title": "UFC và tham vọng của ông Trump tại các căn cứ quân sự Mỹ",
+      "summary": "Sau các cuộc không kích tại Cuba, dư luận đặt câu hỏi về khả năng tổ chức các sự kiện võ thuật UFC tại các căn cứ quân sự Mỹ, bao gồm cả Guantánamo Bay, trong bối cảnh mối quan hệ khăng khít giữa chính quyền Tổng thống Donald Trump và tổ chức này.",
+      "category": "world",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+      "published_at": "2027-01-02T09:00:44+00:00",
+      "fetched_at": "2027-01-02T11:47:18.073286+00:00",
+      "appnho_published_at": "2027-01-02T11:47:29.577503+00:00",
+      "content_type": "short_explainer",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Mối quan hệ giữa Tổng thống Donald Trump và giải đấu võ thuật tổng hợp UFC đã trở thành một biểu tượng chính trị độc đáo trong nhiệm kỳ của ông. Không chỉ dừng lại ở sự ủng hộ cá nhân, UFC đã trở thành một nền tảng quan trọng để quảng bá chương trình nghị sự của ông Trump, đỉnh điểm là sự kiện UFC Freedom 250 được tổ chức ngay tại bãi cỏ phía Nam Nhà Trắng vào tháng 6/2026. Với việc ông Trump bày tỏ sự quan tâm đến việc tổ chức các trận đấu tại các căn cứ quân sự Mỹ, câu hỏi về việc liệu Guantánamo Bay có trở thành điểm đến tiếp theo hay không đang thu hút sự chú ý lớn.",
+        "Sự quan tâm này nảy sinh sau khi Mỹ thực hiện các cuộc không kích vào một cơ sở quân sự và xưởng đóng tàu tại cảng Havana, Cuba vào ngày 28/12/2026. Mặc dù chính quyền không đưa ra bằng chứng công khai về mối đe dọa trực tiếp, hành động này đã nhận được sự ủng hộ từ một bộ phận cộng đồng người Mỹ gốc Cuba, bao gồm cả một số võ sĩ UFC. Các võ sĩ như Jorge Masvidal đã công khai ủng hộ các biện pháp can thiệp quân sự của ông Trump, củng cố hình ảnh của giải đấu như một đối tác trung thành trong phong trào MAGA.",
+        "Sự gắn kết này không phải là ngẫu nhiên. Dana White, CEO của UFC, là bạn thân của Tổng thống và đã đóng vai trò quan trọng trong chiến lược truyền thông giúp ông Trump tái đắc cử vào tháng 11/2024. Việc UFC sản xuất các nội dung tuyên truyền và tích cực tham gia các chiến dịch vận động đã tạo ra một mối quan hệ cộng sinh hiếm thấy giữa một tổ chức thể thao và một chính quyền. Trong khi các cuộc thảo luận về việc mở rộng địa điểm thi đấu sang các căn cứ quân sự vẫn đang tiếp diễn, giới quan sát cho rằng đây là bước đi tiếp theo nhằm củng cố hình ảnh 'người hùng' của ông Trump trước khán giả nam giới bảo thủ, đồng thời tận dụng các vị trí chiến lược của Mỹ trên toàn cầu."
+      ],
+      "generation_provider": "Gemini:gemini-3.1-flash-lite",
+      "seo_title": "UFC và tham vọng của ông Trump tại các căn cứ quân sự Mỹ",
+      "meta_description": "Khám phá mối liên hệ giữa chính quyền Tổng thống Donald Trump và UFC, cùng khả năng tổ chức các trận đấu võ thuật tại các căn cứ quân sự Mỹ sau các sự kiện tại ",
+      "keywords": [
+        "Donald Trump",
+        "UFC",
+        "Cuba",
+        "Guantanamo Bay",
+        "Dana White"
+      ],
+      "slug": "ufc-va-tham-vong-cua-ong-trump-tai-cac-can-cu-quan-su-my-4476fbf7",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 389,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+        "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+        "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+        "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T09:00:44+00:00"
+        },
+        {
+          "name": "Al Jazeera - All",
+          "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "source_type": "Đài/báo",
+          "source_family": "aljazeera.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-30T18:56:01+00:00"
+        },
+        {
+          "name": "CNBC - Top News",
+          "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+          "domain": "cnbc.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "cnbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2026-12-28T13:00:41+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Tổng thống Donald Trump bày tỏ sự quan tâm đến việc tổ chức các trận đấu UFC tại các căn cứ quân sự Mỹ.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes"
+          ],
+          "importance": "core",
+          "evidence_snippet": "This included a four-part “Fighters Against Socialism” bus tour across Florida with Donald Trump Jr.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+              "snippet": "This included a four-part “Fighters Against Socialism” bus tour across Florida with Donald Trump Jr.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+              "page_sha256": "abd4aeb9e153eadc4063745b60a987d954d2258fc416976c1613c5252d6d888e",
+              "snippet_sha256": "2c83368d1f84e3b216042d4c0d47f9e4af2b4c790a7bcea7488577a02432b69b",
+              "verified_at": "2027-01-02T11:47:18.072524+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Sự kiện UFC Freedom 250 được tổ chức tại Nhà Trắng vào tháng 6/2026 nhân dịp sinh nhật lần thứ 80 của ông Trump.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "He cultivated relationships with fighters, leveraging their support to portray himself as a symbolic strongman – a strategy that reached new heights in June 2026, when the UFC staged UFC Freedom 250 on the South Lawn of the White House on Trump’s 80th birthday.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+              "snippet": "He cultivated relationships with fighters, leveraging their support to portray himself as a symbolic strongman – a strategy that reached new heights in June 2026, when the UFC staged UFC Freedom 250 on the South Lawn of the White House on Trump’s 80th birthday.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+              "page_sha256": "abd4aeb9e153eadc4063745b60a987d954d2258fc416976c1613c5252d6d888e",
+              "snippet_sha256": "12a282d404cbe55ffae423cc3618d02c4e9e8a1a1760aa65f4d9fb181e6b95b2",
+              "verified_at": "2027-01-02T11:47:18.072524+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Vào ngày 28/12/2026, Mỹ đã thực hiện các cuộc không kích vào cơ sở quân sự tại Havana, Cuba với tổng cộng 32 quả bom.",
+          "source_urls": [
+            "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes"
+          ],
+          "importance": "core",
+          "evidence_snippet": "According to the US president, Donald Trump, 32 bombs were dropped in total.",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+              "snippet": "According to the US president, Donald Trump, 32 bombs were dropped in total.",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+              "page_sha256": "abd4aeb9e153eadc4063745b60a987d954d2258fc416976c1613c5252d6d888e",
+              "snippet_sha256": "fd0f31fec4f7fa1a13ebcd4e68a2151463087d41188c073f21418780c104f3af",
+              "verified_at": "2027-01-02T11:47:18.072524+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ mối quan hệ cộng sinh giữa UFC và chính quyền Trump, giải thích cách thức tổ chức này trở thành công cụ truyền thông chính trị. Đồng thời, bài báo đặt sự kiện này vào bối cảnh rộng hơn của chính sách đối ngoại Mỹ tại Cuba để độc giả hiểu rõ động cơ đằng sau các đề xuất tổ chức sự kiện tại căn cứ quân sự.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T11:47:18.073424+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2024",
+        "2026",
+        "250"
+      ],
+      "quality_audit": {
+        "status": "PASS",
+        "checked_at": "2027-01-02T11:47:29.577503+00:00",
+        "stats": {
+          "paragraphs": 3,
+          "words": 389,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 1766,
+          "source_access": [
+            {
+              "url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+              "ok": true,
+              "reason": "GET HTTP 206"
+            }
+          ],
+          "independent_domains": [
+            "aljazeera.com",
+            "cnbc.com",
+            "theguardian.com"
+          ],
+          "primary_source_present": false
+        }
+      },
+      "origin": "auto",
+      "publication_slot": "2027-01-02 18:47"
+    },
+    "published_at": "2027-01-02T11:47:29.577503+00:00",
+    "result_reason": "Passed final quality and source-access checks"
+  },
+  {
+    "queue_id": "ngoai-hang-anh-ngay-au-soi-ong-buildup-brighton-man-united-va-nhung-chia-d61b6842",
+    "status": "HOLD",
+    "prepared_at": "2027-01-02T11:46:54.332167+00:00",
+    "expires_at": "2027-01-03T11:46:54.332167+00:00",
+    "source_urls": [
+      "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+      "https://www.sportingnews.com/us/soccer/news/watch-brighton-vs-man-united-live-stream-tv-channel-time/2d37cdd3ddbf9d4280216b9b",
+      "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+      "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
+    ],
+    "article": {
+      "id": "ngoai-hang-anh-ngay-au-soi-ong-buildup-brighton-man-united-va-nhung-chia-d61b6842",
+      "title": "Ngoại hạng Anh ngày đấu sôi động: Buildup Brighton - Man United và những chia sẻ chấn động từ Calvert-Lewin",
+      "summary": "Bức tranh Ngoại hạng Anh tâm điểm ngày thi đấu với cuộc đối đầu giữa Brighton và Manchester United, cùng những hé lộ đầy cảm xúc của Dominic Calvert-Lewin về áp lực và đe dọa tính mạng sau khi rời Everton.",
+      "category": "sports",
+      "source_name": "The Guardian - Sport",
+      "source_url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+      "published_at": "2027-01-02T10:36:49+00:00",
+      "fetched_at": "2027-01-02T11:47:25.518534+00:00",
+      "appnho_published_at": "",
+      "content_type": "news_analysis",
+      "data_type": "general",
+      "collection": "current",
+      "body": [
+        "Bức tranh bóng đá Anh đang bước vào giai đoạn khốc liệt với loạt trận Ngoại hạng Anh diễn ra sôi động, tâm điểm là chuyến làm khách của Manchester United tới sân của đội bóng đang có phong độ cao Brighton. Quỷ đỏ dưới sự dẫn dắt của ban huấn luyện đang nỗ lực chứng minh sự hồi sinh sau giai đoạn khó khăn đầu mùa. Trận đấu trên sân vận động AMEX mang ý nghĩa quan trọng đối với Manchester United trong hành trình leo lên các vị trí cao hơn trên bảng xếp hạng, khi đối thủ Brighton duy trì chuỗi trận ấn tượng và đứng vững trong nhóm đầu.",
+        "Trong khi không khí các trận đấu đang nóng lên từng giờ, dư luận bóng đá Anh cũng dành sự quan tâm đặc biệt cho những chia sẻ của tiền đạo Dominic Calvert-Lewin. Cầu thủ hiện khoác áo Leeds United đã có những trải lòng đầy cảm xúc sau chiến thắng trước đội bóng cũ Everton. Calvert-Lewin tiết lộ rằng bàn thắng ghi vào lưới đội bóng cũ mang ý nghĩa vượt xa một trận đấu bóng đá thông thường, xuất phát từ những áp lực tinh thần nặng nề và sự cố xảy ra khi anh chia tay sân Goodison Park vào năm 2025.",
+        "Cụ thể, tiền đạo 29 tuổi cho biết gia đình anh đã phải hứng chịu những lời đe dọa tính mạng cùng lượng lớn phản ứng dữ dội trên mạng xã hội sau khi vợ anh đăng bài viết ủng hộ trên Instagram vào thời điểm anh rời Everton. Sự việc từng vấp phải sự lên án mạnh mẽ từ chính câu lạc bộ cũ cũng như lực lượng chức năng Merseyside khi họ tiến hành điều tra các hành vi quấy rối và lăng mạ trực tuyến. Những chia sẻ này một lần nữa gióng lên hồi chuông cảnh báo về vấn nạn lạm dụng mạng xã hội nhằm vào cầu thủ và người thân của họ.",
+        "Giới chuyên môn và các đồng nghiệp đã lên tiếng bảo vệ chân sút người Anh, nhấn mạnh rằng ranh giới giữa sự cuồng nhiệt của người hâm mộ và hành vi lăng mạ cá nhân không được phép vượt qua. Bản thân Calvert-Lewin đang có mùa giải thăng hoa trong màu áo mới với thành tích ghi bàn ấn tượng, khẳng định sự tập trung cao độ trên sân cỏ sau quãng thời gian đối mặt với biến cố ngoài đời thực. Phản ứng từ ban huấn luyện Leeds United cũng cho thấy sự ủng hộ tuyệt đối dành cho cầu thủ này trong việc vượt qua áp lực tâm lý.",
+        "Cùng với diễn biến của các trận đấu tại Ngoại hạng Anh và các giải đấu quốc nội, lịch thi đấu dày đặc vào dịp đầu năm đòi hỏi các đội bóng phải duy trì chiều sâu đội hình và sự ổn định về phong độ. Những thử thách về lực lượng, lịch trình di chuyển và áp lực thành tích tiếp tục là bài toán khó cho các huấn luyện viên trong giai đoạn quyết định của mùa giải bóng đá Anh năm nay."
+      ],
+      "generation_provider": "Gemini:gemini-3.5-flash-lite",
+      "seo_title": "Ngoại hạng Anh Matchday Live: Brighton đấu Man United và Calvert-Lewin",
+      "meta_description": "Cập nhật thông tin trước trận Brighton và Manchester United cùng câu chuyện phía sau những lời đe dọa tính mạng mà tiền đạo Dominic Calvert-Lewin phải đối mặt.",
+      "keywords": [
+        "Brighton",
+        "Manchester United",
+        "Dominic Calvert-Lewin",
+        "Ngoại hạng Anh",
+        "Everton"
+      ],
+      "slug": "ngoai-hang-anh-ngay-au-soi-ong-buildup-brighton-man-united-va-nhung-chia-d61b6842",
+      "images": [],
+      "content_image_url": "",
+      "content_image_alt": "",
+      "content_image_credit": "",
+      "content_image_credit_url": "",
+      "word_count": 533,
+      "display_source": true,
+      "source_urls": [
+        "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+        "https://www.sportingnews.com/us/soccer/news/watch-brighton-vs-man-united-live-stream-tv-channel-time/2d37cdd3ddbf9d4280216b9b",
+        "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
+      ],
+      "source_links": [
+        "https://www.sportingnews.com/us/soccer/news/watch-brighton-vs-man-united-live-stream-tv-channel-time/2d37cdd3ddbf9d4280216b9b",
+        "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
+      ],
+      "source_references": [
+        {
+          "name": "The Guardian - Sport",
+          "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+          "domain": "theguardian.com",
+          "source_type": "Báo",
+          "source_family": "theguardian.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T10:36:49+00:00"
+        },
+        {
+          "name": "Sporting News - Soccer",
+          "url": "https://www.sportingnews.com/us/soccer/news/watch-brighton-vs-man-united-live-stream-tv-channel-time/2d37cdd3ddbf9d4280216b9b",
+          "domain": "sportingnews.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "sportingnews.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-02T09:00:01+00:00"
+        },
+        {
+          "name": "BBC News - Top Stories",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "source_type": "Báo/đài",
+          "source_family": "bbc.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "Chưa kiểm tra truy cập trực tiếp trong phiên này",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T23:00:55+00:00"
+        },
+        {
+          "name": "Sky Sports - Football",
+          "url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+          "domain": "skysports.com",
+          "source_type": "Chưa phân loại",
+          "source_family": "skysports.com",
+          "source_role": "secondary",
+          "is_primary": false,
+          "is_primary_for_claim": false,
+          "directory_access_status": "not_listed",
+          "terms_status": "UNVERIFIED",
+          "commercial_use_status": "UNVERIFIED",
+          "access_status": "UNVERIFIED",
+          "research_mode": "LIMITED_FACTUAL_REFERENCE",
+          "reuse_mode": "FACTUAL_CITATION_ONLY",
+          "source_published_at": "2027-01-01T22:17:00+00:00"
+        }
+      ],
+      "fact_ledger": [
+        {
+          "claim": "Dominic Calvert-Lewin tiết lộ gia đình anh nhận được đe dọa tính mạng sau khi anh rời Everton vào năm 2025.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "1h agoCalvert-Lewin reveals death threats after Everton exit",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+              "snippet": "1h agoCalvert-Lewin reveals death threats after Everton exit",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+              "page_sha256": "87ccd67eb4469c6b2718352d44b924de3e7bce20655c67549d5593f777ddc052",
+              "snippet_sha256": "cbaccef758d4eb169ac7eb6d359bdd0e492b3ce6cfc4512991254f4afaa127d2",
+              "verified_at": "2027-01-02T11:47:25.517740+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Manchester United làm khách trên sân của đội đứng thứ ba Brighton trong loạt trận Ngoại hạng Anh.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live"
+          ],
+          "importance": "core",
+          "evidence_snippet": "The morning scene on the south coast before Brighton v Manchester United.Photograph: Steve Bardens/AMA/Getty ImagesView image in fullscreenThe morning scene on the south coast before Brighton v Manchester United.Photograph: Steve Bardens/AMA/Getty ImagesKey events",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+              "snippet": "The morning scene on the south coast before Brighton v Manchester United.Photograph: Steve Bardens/AMA/Getty ImagesView image in fullscreenThe morning scene on the south coast before Brighton v Manchester United.Photograph: Steve Bardens/AMA/Getty ImagesKey events",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+              "page_sha256": "87ccd67eb4469c6b2718352d44b924de3e7bce20655c67549d5593f777ddc052",
+              "snippet_sha256": "e9ec79ca1e790be59149a2cbf1b09a723025524c8fdc4ce9694b88f5806a6fb2",
+              "verified_at": "2027-01-02T11:47:25.517740+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        },
+        {
+          "claim": "Leeds United đánh bại Everton với tỷ số 3-1, trong đó Calvert-Lewin ghi bàn thắng thứ 12 tại Premier League trong mùa giải.",
+          "source_urls": [
+            "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live"
+          ],
+          "importance": "supporting",
+          "evidence_snippet": "Brighton v Manchester United buildup, Calvert-Lewin on death threats, transfer news – matchday live",
+          "evidence_locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)",
+          "evidence_by_source": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+              "snippet": "Brighton v Manchester United buildup, Calvert-Lewin on death threats, transfer news – matchday live",
+              "locator": "Hồ sơ Research (dữ kiện đã trích từ trang nguồn)"
+            }
+          ],
+          "evidence_verifications": [
+            {
+              "source_url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+              "page_sha256": "87ccd67eb4469c6b2718352d44b924de3e7bce20655c67549d5593f777ddc052",
+              "snippet_sha256": "a2231cd036b9b1a2c13834e9ac754cc9a55663c5ff37a0970ec1c90b23260b0e",
+              "verified_at": "2027-01-02T11:47:25.517740+00:00",
+              "match_method": "exact_normalized_substring"
+            }
+          ]
+        }
+      ],
+      "editorial_value": "Bài viết làm rõ bối cảnh và tâm trạng của cầu thủ Dominic Calvert-Lewin sau những biến cố ngoài sân cỏ tại Everton. Đồng thời, phân tích sự chuẩn bị và phong độ của các đội bóng lớn trong lịch trình thi đấu dày đặc đầu năm mới.",
+      "risk_level": "R1",
+      "verification_timestamp": "2027-01-02T11:47:25.518694+00:00",
+      "freshness_ttl_hours": 24,
+      "quality_version": "1.5",
+      "quality_status": "PASS",
+      "verified_numbers": [
+        "2025",
+        "29"
+      ],
+      "quality_audit": {
+        "checked_at": "2027-01-02T11:47:25.520919+00:00",
+        "status": "PASS",
+        "stats": {
+          "paragraphs": 5,
+          "words": 533,
+          "unique_paragraph_ratio": 1.0,
+          "filler_hits": [],
+          "body_chars": 2460
+        },
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      },
+      "origin": "auto"
+    },
+    "result_reason": "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản; fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+    "checked_at": "2027-01-02T11:47:29.577503+00:00",
+    "quality_audit": {
+      "status": "HOLD",
+      "checked_at": "2027-01-02T11:47:29.577503+00:00",
+      "errors": [
+        "fact_ledger[1] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[2] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản",
+        "fact_ledger[3] trích đoạn từ theguardian.com không còn xuất hiện tại thời điểm xuất bản"
+      ],
+      "stats": {
+        "paragraphs": 5,
+        "words": 533,
+        "unique_paragraph_ratio": 1.0,
+        "filler_hits": [],
+        "body_chars": 2460,
+        "source_access": [
+          {
+            "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+            "ok": true,
+            "reason": "GET HTTP 206"
+          }
+        ],
+        "independent_domains": [
+          "bbc.com",
+          "skysports.com",
+          "sportingnews.com",
+          "theguardian.com"
+        ],
+        "primary_source_present": false
+      }
     }
   }
 ]
